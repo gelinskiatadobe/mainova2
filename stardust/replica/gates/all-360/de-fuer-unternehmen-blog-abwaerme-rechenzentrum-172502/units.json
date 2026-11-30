@@ -1,0 +1,494 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T04:37:54.296Z",
+  "tol": 4,
+  "n": 2,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+  "at": "2026-11-23T23:13:48.892Z",
+  "docH": 12463
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+  "at": "2026-11-24T04:37:54.240Z",
+  "docH": 12428
+ },
+ "results": [
+  {
+   "sel": ".module-teaser-two-col__item=.duo .duo-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#20554"
+     },
+     "eds": {
+      "path": "div.duo.block > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203,
+        "sel": "a.duo-img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:das frankfurter fußballstadion deutsche ",
+       "role": "image",
+       "text": "das frankfurter fußballstadion deutsche bank park von oben",
+       "edsText": "das frankfurter fußballstadion deutsche bank park von oben",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:energielösungen im einsatz",
+       "role": "heading",
+       "text": "energielösungen im einsatz",
+       "edsText": "energielösungen im einsatz",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 235,
+        "w": 328,
+        "h": 30
+       },
+       "eds": {
+        "x": 16,
+        "y": 235,
+        "w": 328,
+        "h": 30,
+        "sel": "h3#energielösungen-im-einsatz",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/30/700",
+        "eds": "25/30/700"
+       }
+      },
+      {
+       "key": "text:fußballstadion, parkhaus oder klinikum: ",
+       "role": "text",
+       "text": "fußballstadion, parkhaus oder klinikum: mainova überzeugt mi",
+       "edsText": "fußballstadion, parkhaus oder klinikum: mainova überzeugt mi",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 283,
+        "w": 328,
+        "h": 59
+       },
+       "eds": {
+        "x": 16,
+        "y": 283,
+        "w": 328,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:referenzen",
+       "role": "link",
+       "text": "referenzen",
+       "edsText": "referenzen",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 376,
+        "w": 132,
+        "h": 44
+       },
+       "eds": {
+        "x": 16,
+        "y": 376,
+        "w": 132,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 10160,
+       "w": 360,
+       "h": 452
+      },
+      "eds": {
+       "x": 0,
+       "y": 10126,
+       "w": 360,
+       "h": 452
+      },
+      "dx": 0,
+      "dy": -34,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#20560"
+     },
+     "eds": {
+      "path": "div.duo.block > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203,
+        "sel": "a.duo-img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:energieaudit für unternehmen",
+       "role": "image",
+       "text": "energieaudit für unternehmen",
+       "edsText": "energieaudit für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 203,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:flexible contracting-pakete",
+       "role": "heading",
+       "text": "flexible contracting-pakete",
+       "edsText": "flexible contracting-pakete",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 235,
+        "w": 328,
+        "h": 30
+       },
+       "eds": {
+        "x": 16,
+        "y": 235,
+        "w": 328,
+        "h": 30,
+        "sel": "h3#flexible-contracting-pakete",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/30/700",
+        "eds": "25/30/700"
+       }
+      },
+      {
+       "key": "text:unternehmen profitieren bei mainova von ",
+       "role": "text",
+       "text": "unternehmen profitieren bei mainova von modernem energie-con",
+       "edsText": "unternehmen profitieren bei mainova von modernem energie-con",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 283,
+        "w": 328,
+        "h": 59
+       },
+       "eds": {
+        "x": 16,
+        "y": 283,
+        "w": 328,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:referenzen energie-contracting",
+       "role": "link",
+       "text": "referenzen energie-contracting",
+       "edsText": "referenzen energie-contracting",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 376,
+        "w": 262,
+        "h": 44
+       },
+       "eds": {
+        "x": 16,
+        "y": 376,
+        "w": 262,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 10642,
+       "w": 360,
+       "h": 452
+      },
+      "eds": {
+       "x": 0,
+       "y": 10608,
+       "w": 360,
+       "h": 452
+      },
+      "dx": 0,
+      "dy": -34,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

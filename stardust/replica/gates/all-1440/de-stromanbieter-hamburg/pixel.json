@@ -1,0 +1,202 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-stromanbieter-hamburg/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-stromanbieter-hamburg/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6190,
+    "mode": "overlap"
+  },
+  "heightDelta": 57,
+  "differingPixels": 493207,
+  "pct": 5.53,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-stromanbieter-hamburg/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 3.79,
+  "textBoxes": 152,
+  "textPixels": 1205199,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 12.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 29.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6190,
+      "pct": 30.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.32,
+    "differingPixels": 118872,
+    "compared": {
+      "width": 1440,
+      "height": 6247,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3729,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4763,
+        "shift": -56,
+        "cumulative": -57
+      }
+    ],
+    "maxOffset": 57,
+    "totalShift": 57,
+    "insertedRows": 0,
+    "deletedRows": 57,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.8,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 11.2,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 29.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6247,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-stromanbieter-hamburg/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 62,
+    "totalShift": 57,
+    "pass": true
+  },
+  "reason": null
+}

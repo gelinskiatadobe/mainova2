@@ -1,0 +1,412 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T04:36:15.782Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/fernwaerme-stellenangebote",
+  "at": "2026-11-23T19:44:01.755Z",
+  "docH": 9761
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/fernwaerme-stellenangebote",
+  "at": "2026-11-24T04:36:15.706Z",
+  "docH": 9363
+ },
+ "results": [
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article__wrapper > div.module-article__item-link > div.module-article__item"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 170,
+       "dw": 0,
+       "dh": -166,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:kartenbild von der frankfurter innenstad",
+       "role": "image",
+       "text": "kartenbild von der frankfurter innenstadt mit abstrakter kar",
+       "edsText": "kartenbild von der frankfurter innenstadt mit abstrakter kar",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:städtische liegenschaften",
+       "role": "heading",
+       "text": "städtische liegenschaften",
+       "edsText": "städtische liegenschaften",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 193,
+        "w": 328,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#städtische-liegenschaften",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 12,
+       "dw": 0,
+       "dh": -2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:mainova unterstützt die stadt frankfurt ",
+       "role": "text",
+       "text": "mainova unterstützt die stadt frankfurt bei der geplanten um",
+       "edsText": "mainova unterstützt die stadt frankfurt bei der geplanten um",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 295,
+        "h": 200
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 200,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.module-article__item-separator",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 225,
+       "w": 32,
+       "h": 2,
+       "absY": 3497,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": "rgb(0, 151, 211)",
+       "position": "static",
+       "key": "box:div.module-article__item-separator#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 3273,
+       "w": 328,
+       "h": 489
+      },
+      "eds": {
+       "x": 16,
+       "y": 3125,
+       "w": 328,
+       "h": 481
+      },
+      "dx": 0,
+      "dy": -148,
+      "dw": 0,
+      "dh": -8
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article__wrapper > div.module-article__item-link > div.module-article__item"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 170,
+       "dw": 0,
+       "dh": -166,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:kartenbild von der frankfurter innenstad",
+       "role": "image",
+       "text": "kartenbild von der frankfurter innenstadt nahaufnahme mit ab",
+       "edsText": "kartenbild von der frankfurter innenstadt nahaufnahme mit ab",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:umstellung des dampfnetzes in der tönges",
+       "role": "heading",
+       "text": "umstellung des dampfnetzes in der töngesgasse",
+       "edsText": "umstellung des dampfnetzes in der töngesgasse",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 193,
+        "w": 328,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 43,
+        "sel": "h3#umstellung-des-dampfnetzes-in-der-töngesgasse",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 12,
+       "dw": 0,
+       "dh": -5,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:seit herbst 2024 wird das dampfnetz in d",
+       "role": "text",
+       "text": "seit herbst 2024 wird das dampfnetz in der töngesgasse moder",
+       "edsText": "seit herbst 2024 wird das dampfnetz in der töngesgasse moder",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 261,
+        "w": 295,
+        "h": 140
+       },
+       "eds": {
+        "x": 0,
+        "y": 258,
+        "w": 295,
+        "h": 140,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.module-article__item-separator",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 249,
+       "w": 32,
+       "h": 2,
+       "absY": 4034,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": "rgb(0, 151, 211)",
+       "position": "static",
+       "key": "box:div.module-article__item-separator#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 3785,
+       "w": 328,
+       "h": 453
+      },
+      "eds": {
+       "x": 16,
+       "y": 3630,
+       "w": 328,
+       "h": 442
+      },
+      "dx": 0,
+      "dy": -155,
+      "dw": 0,
+      "dh": -11
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 4,
+  "off": 4,
+  "hidden": 0,
+  "missing": 2,
+  "errors": 0,
+  "requiredOff": 6
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-24T03:34:15.979Z",
+  "url": "https://www.mainova.de/de/wohnungswirtschaft",
+  "width": 1440,
+  "vh": 900,
+  "height": 6047,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 2,
+    "intervals": 2,
+    "chains": 0,
+    "delays": [
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6456,
+    "pct": 15.74,
+    "heightDelta": 409
+  },
+  "captures": 2,
+  "heights": [
+    6047,
+    6456
+  ],
+  "noiseFloor": 15.52,
+  "heightSpread": 409,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3252,
+      "h": 1316,
+      "pct": 74.1
+    },
+    {
+      "y": 4612,
+      "h": 436,
+      "pct": 79.5
+    },
+    {
+      "y": 5072,
+      "h": 975,
+      "pct": 100
+    }
+  ],
+  "variableShare": 45.1,
+  "maskArg": "3252:1316,4612:436,5072:975",
+  "stable": false,
+  "reason": "heights 6047 vs 6456",
+  "frozenAt": "2026-11-24T03:35:03.117Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

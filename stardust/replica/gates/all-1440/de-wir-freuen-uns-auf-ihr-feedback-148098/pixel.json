@@ -1,0 +1,102 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-wir-freuen-uns-auf-ihr-feedback-148098/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-wir-freuen-uns-auf-ihr-feedback-148098/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1873,
+    "mode": "overlap"
+  },
+  "heightDelta": -92,
+  "differingPixels": 308016,
+  "pct": 11.42,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-wir-freuen-uns-auf-ihr-feedback-148098/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.11,
+  "textBoxes": 52,
+  "textPixels": 150020,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 16.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.4
+    },
+    {
+      "y0": 1500,
+      "y1": 1873,
+      "pct": 22.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.36,
+    "differingPixels": 151642,
+    "compared": {
+      "width": 1440,
+      "height": 1965,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 776,
+        "shift": 92,
+        "cumulative": 92
+      }
+    ],
+    "maxOffset": 92,
+    "totalShift": 92,
+    "insertedRows": 92,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 16.3,
+        "unaligned": 16.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 1500,
+        "y1": 1873,
+        "pct": 0,
+        "unaligned": 22.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-wir-freuen-uns-auf-ihr-feedback-148098/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 19,
+    "totalShift": 92,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 92px total — +92px at y=776 (bound 19px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wir-freuen-uns-auf-ihr-feedback-148098"
+  }
+}

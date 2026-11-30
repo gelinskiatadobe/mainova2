@@ -1,0 +1,246 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T05:09:13.369Z",
+  "tol": 4,
+  "n": 2,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/impressum",
+  "at": "2026-11-23T16:57:22.860Z",
+  "docH": 3376
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/impressum",
+  "at": "2026-11-24T05:09:13.290Z",
+  "docH": 3376
+ },
+ "results": [
+  {
+   "sel": ".module-teaser-two-col__item=.duo .duo-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#24360"
+     },
+     "eds": {
+      "path": "div.duo.grey > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "heading:informationen zum datenschutz",
+       "role": "heading",
+       "text": "informationen zum datenschutz",
+       "edsText": "informationen zum datenschutz",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 32,
+        "w": 496,
+        "h": 36
+       },
+       "eds": {
+        "x": 32,
+        "y": 32,
+        "w": 496,
+        "h": 36,
+        "sel": "h3#informationen-zum-datenschutz",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/700",
+        "eds": "30/36/700"
+       }
+      },
+      {
+       "key": "link:informationen zum datenschutz",
+       "role": "link",
+       "text": "informationen zum datenschutz",
+       "edsText": "informationen zum datenschutz",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 103,
+        "w": 262,
+        "h": 44
+       },
+       "eds": {
+        "x": 32,
+        "y": 103,
+        "w": 262,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2185,
+       "w": 560,
+       "h": 179
+      },
+      "eds": {
+       "x": 144,
+       "y": 2185,
+       "w": 560,
+       "h": 179
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#26800"
+     },
+     "eds": {
+      "path": "div.duo.grey > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "heading:nutzungsbedingungen",
+       "role": "heading",
+       "text": "nutzungsbedingungen",
+       "edsText": "nutzungsbedingungen",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 32,
+        "w": 496,
+        "h": 36
+       },
+       "eds": {
+        "x": 32,
+        "y": 32,
+        "w": 496,
+        "h": 36,
+        "sel": "h3#nutzungsbedingungen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/700",
+        "eds": "30/36/700"
+       }
+      },
+      {
+       "key": "link:mehr erfahren",
+       "role": "link",
+       "text": "mehr erfahren",
+       "edsText": "mehr erfahren",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 103,
+        "w": 150,
+        "h": 44
+       },
+       "eds": {
+        "x": 32,
+        "y": 103,
+        "w": 150,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 2185,
+       "w": 560,
+       "h": 179
+      },
+      "eds": {
+       "x": 736,
+       "y": 2185,
+       "w": 560,
+       "h": 179
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 4,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

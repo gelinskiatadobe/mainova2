@@ -1,0 +1,44 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-24T01:14:58.321Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 8,
+   "textNodes": 142,
+   "controls": 112,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-track > div.carousel-list > div.carousel-slide > a.carousel-image",
+    "text": "",
+    "cutMin": 1170,
+    "cutMax": 1170
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+    "text": "damit ein großmarkt reibungslos funktioniert, brauchen die h",
+    "cutMin": 455,
+    "cutMax": 455
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

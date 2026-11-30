@@ -1,0 +1,76 @@
+/*
+ * downloads — source .module-downloads (oeb.css .module-downloads, .module-introbox,
+ * .module-headline, .link-download): grey band, centred 28 / 48 px head, 780 px wrapper
+ * of wrapping centred download links (24 px icon, 14 px bold blue label).
+ */
+main > .section.downloads-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.downloads-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.downloads-container .default-content-wrapper :is(h2, h3) {
+  margin: 0;
+  padding: 0 10px 8px;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.downloads {
+  max-width: 780px;
+  margin: 0 auto 20px;
+}
+
+.downloads .downloads-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 -10px;
+  padding: 0;
+  list-style: none;
+}
+
+.downloads .downloads-list li {
+  margin: 0 5px 10px;
+}
+
+.downloads .downloads-link {
+  display: flex;
+  align-items: flex-start;
+  color: var(--color-mainova-blue);
+  font-family: var(--body-font-family);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 21px;
+  text-align: center;
+}
+
+.downloads .downloads-link .icon {
+  min-width: 24px;
+}
+
+.downloads .downloads-label {
+  padding-top: 4px;
+  color: var(--color-mainova-blue);
+}
+
+.downloads .downloads-link:hover {
+  text-decoration: none;
+}
+
+.downloads .downloads-link:hover .downloads-label {
+  color: var(--color-mainova-newblue);
+}
+
+@media (width >= 768px) {
+  .downloads-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+}

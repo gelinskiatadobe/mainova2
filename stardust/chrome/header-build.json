@@ -1,0 +1,5002 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--67dd1727--aemcoder.aem.live/de/",
+ "at": "2026-11-24T06:02:06.551Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Mainova (Link zur Startseite)",
+     "key": "mainova link zur startseite",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>a:nth-of-type(1)",
+     "href": "https://main--67dd1727--aemcoder.aem.live/de/",
+     "expanded": null,
+     "rect": [
+      0,
+      0,
+      118,
+      56
+     ],
+     "actions": {}
+    },
+    {
+     "name": "OnlineService",
+     "key": "onlineservice",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>ul>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      231,
+      0,
+      32,
+      68
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "Zählerstand eingeben",
+          "href": "https://www.mainova.de/de/onlineservice/uc03/zaehlerstand"
+         },
+         {
+          "text": "Abschlag ändern",
+          "href": "https://www.mainova.de/de/onlineservice/uc01/ihre-abschlagsplaene"
+         },
+         {
+          "text": "Meine Rechnungen",
+          "href": "https://www.mainova.de/de/onlineservice/uc21/dokumente"
+         },
+         {
+          "text": "Meine Kundendaten",
+          "href": "https://www.mainova.de/de/onlineservice/uc28/meine-kundendaten"
+         },
+         {
+          "text": "Zählerstand bequem ohne Login erfassen",
+          "href": "https://www.mainova.de/de/onlineservice/uc50-1/zaehlerstand-erfassen"
+         },
+         {
+          "text": "Erklärvideo zum OnlineService",
+          "href": "https://www.mainova.de/de/wissenswertes/faq/erklaervideo-zum-onlineservice-63536"
+         },
+         {
+          "text": "Jetzt einloggen",
+          "href": "https://www.mainova.de/de/onlineservice/login"
+         },
+         {
+          "text": "Kostenfrei registrieren",
+          "href": "https://www.mainova.de/de/onlineservice/uc10-1/registrierung"
+         },
+         {
+          "text": "Zugangsdaten vergessen?",
+          "href": "https://www.mainova.de/de/onlineservice/uc12-1/zugangsdaten-anfordern"
+         }
+        ],
+        "headings": [
+         "Meistgenutzte Services",
+         "Mainova OnlineService kennenlernen",
+         "OnlineService"
+        ],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen"
+        ],
+        "options": 0,
+        "rect": [
+         11,
+         16,
+         363,
+         758
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "390-001-OnlineService-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "Zählerstand eingeben",
+          "href": "https://www.mainova.de/de/onlineservice/uc03/zaehlerstand"
+         },
+         {
+          "text": "Abschlag ändern",
+          "href": "https://www.mainova.de/de/onlineservice/uc01/ihre-abschlagsplaene"
+         },
+         {
+          "text": "Meine Rechnungen",
+          "href": "https://www.mainova.de/de/onlineservice/uc21/dokumente"
+         },
+         {
+          "text": "Meine Kundendaten",
+          "href": "https://www.mainova.de/de/onlineservice/uc28/meine-kundendaten"
+         },
+         {
+          "text": "Zählerstand bequem ohne Login erfassen",
+          "href": "https://www.mainova.de/de/onlineservice/uc50-1/zaehlerstand-erfassen"
+         },
+         {
+          "text": "Erklärvideo zum OnlineService",
+          "href": "https://www.mainova.de/de/wissenswertes/faq/erklaervideo-zum-onlineservice-63536"
+         },
+         {
+          "text": "Jetzt einloggen",
+          "href": "https://www.mainova.de/de/onlineservice/login"
+         },
+         {
+          "text": "Kostenfrei registrieren",
+          "href": "https://www.mainova.de/de/onlineservice/uc10-1/registrierung"
+         },
+         {
+          "text": "Zugangsdaten vergessen?",
+          "href": "https://www.mainova.de/de/onlineservice/uc12-1/zugangsdaten-anfordern"
+         }
+        ],
+        "headings": [
+         "Meistgenutzte Services",
+         "Mainova OnlineService kennenlernen",
+         "OnlineService"
+        ],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen"
+        ],
+        "options": 0,
+        "rect": [
+         11,
+         16,
+         363,
+         758
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "390-002-OnlineService-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-onlineservice>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        339,
+        20,
+        32,
+        36
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 15
+        },
+        "key": {
+         "opened": false,
+         "hides": 15
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Kontakt",
+     "key": "kontakt",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>ul>li:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      271,
+      0,
+      32,
+      68
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "069 80088077",
+          "href": "tel:06980088077"
+         },
+         {
+          "text": "069 800880000",
+          "href": "tel:069800880000"
+         },
+         {
+          "text": "Jetzt Service-Chat nutzen",
+          "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot"
+         },
+         {
+          "text": "0800 0004263",
+          "href": "tel:08000004263"
+         },
+         {
+          "text": "0800 5533388",
+          "href": "tel:08005533388"
+         },
+         {
+          "text": "069 213 - 88110",
+          "href": "tel:06921388110"
+         },
+         {
+          "text": "Zählerstand erfassen",
+          "href": "https://www.mainova.de/de/onlineservice/uc50-1/zaehlerstand-erfassen"
+         },
+         {
+          "text": "OnlineService Login",
+          "href": "https://www.mainova.de/de/onlineservice/login"
+         }
+        ],
+        "headings": [
+         "Kundenservice",
+         "Privatkunden",
+         "Geschäftskunden",
+         "Kontakt bei Notfällen",
+         "Services"
+        ],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Zusätzliche Informationen verfügbar",
+         "Zusätzliche Informationen verfügbar",
+         "Zusätzliche Informationen verfügbar",
+         "Zusätzliche Informationen verfügbar"
+        ],
+        "options": 0,
+        "rect": [
+         12,
+         16,
+         362,
+         828
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "390-003-Kontakt-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "069 80088077",
+          "href": "tel:06980088077"
+         },
+         {
+          "text": "069 800880000",
+          "href": "tel:069800880000"
+         },
+         {
+          "text": "Jetzt Service-Chat nutzen",
+          "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot"
+         },
+         {
+          "text": "0800 0004263",
+          "href": "tel:08000004263"
+         },
+         {
+          "text": "0800 5533388",
+          "href": "tel:08005533388"
+         },
+         {
+          "text": "069 213 - 88110",
+          "href": "tel:06921388110"
+         },
+         {
+          "text": "Zählerstand erfassen",
+          "href": "https://www.mainova.de/de/onlineservice/uc50-1/zaehlerstand-erfassen"
+         },
+         {
+          "text": "OnlineService Login",
+          "href": "https://www.mainova.de/de/onlineservice/login"
+         }
+        ],
+        "headings": [
+         "Kundenservice",
+         "Privatkunden",
+         "Geschäftskunden",
+         "Kontakt bei Notfällen",
+         "Services"
+        ],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Zusätzliche Informationen verfügbar",
+         "Zusätzliche Informationen verfügbar",
+         "Zusätzliche Informationen verfügbar",
+         "Zusätzliche Informationen verfügbar"
+        ],
+        "options": 0,
+        "rect": [
+         12,
+         16,
+         362,
+         828
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "390-004-Kontakt-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-kontakt>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        339,
+        20,
+        32,
+        36
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 20
+        },
+        "key": {
+         "opened": false,
+         "hides": 20
+        }
+       }
+      },
+      {
+       "name": "Zusätzliche Informationen verfügbar",
+       "key": "zusätzliche informationen verfügbar",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-kontakt>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        157,
+        284,
+        24,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Jetzt Rückruf vereinbaren",
+            "href": "https://www.mainova.de/de/rueckrufwunsch-nkh"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           62,
+           316,
+           215,
+           77
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-005-Zus-tzliche-Informationen-verf-gbar-clic.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Jetzt Rückruf vereinbaren",
+            "href": "https://www.mainova.de/de/rueckrufwunsch-nkh"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           62,
+           316,
+           215,
+           77
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-006-Zus-tzliche-Informationen-verf-gbar-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Tooltip schließen",
+         "key": "tooltip schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#tip-2>button",
+         "expanded": null,
+         "rect": [
+          245,
+          324,
+          24,
+          24
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 2
+          },
+          "key": {
+           "opened": false,
+           "hides": 2
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Zusätzliche Informationen verfügbar",
+       "key": "zusätzliche informationen verfügbar",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-kontakt>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        166,
+        344,
+        24,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "OnlineService",
+            "href": "https://www.mainova.de/de/onlineservice/uc09/persoenliche-daten"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           28,
+           376,
+           300,
+           220
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-007-Zus-tzliche-Informationen-verf-gbar-clic.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "OnlineService",
+            "href": "https://www.mainova.de/de/onlineservice/uc09/persoenliche-daten"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           28,
+           376,
+           300,
+           220
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-008-Zus-tzliche-Informationen-verf-gbar-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Tooltip schließen",
+         "key": "tooltip schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#tip-3>button",
+         "expanded": null,
+         "rect": [
+          296,
+          384,
+          24,
+          24
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 2
+          },
+          "key": {
+           "opened": false,
+           "hides": 2
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Zusätzliche Informationen verfügbar",
+       "key": "zusätzliche informationen verfügbar",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-kontakt>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(3)>p:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        157,
+        438,
+        24,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           19,
+           470,
+           300,
+           94
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-009-Zus-tzliche-Informationen-verf-gbar-clic.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           19,
+           470,
+           300,
+           94
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-010-Zus-tzliche-Informationen-verf-gbar-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Tooltip schließen",
+         "key": "tooltip schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#tip-4>button",
+         "expanded": null,
+         "rect": [
+          287,
+          478,
+          24,
+          24
+         ],
+         "actions": {
+          "click": null,
+          "key": null
+         }
+        }
+       ]
+      },
+      {
+       "name": "Zusätzliche Informationen verfügbar",
+       "key": "zusätzliche informationen verfügbar",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-kontakt>div:nth-of-type(2)>div>div:nth-of-type(2)>div>p:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        157,
+        561,
+        24,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           19,
+           593,
+           300,
+           94
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-011-Zus-tzliche-Informationen-verf-gbar-clic.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Tooltip schließen"
+          ],
+          "options": 0,
+          "rect": [
+           19,
+           593,
+           300,
+           94
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-012-Zus-tzliche-Informationen-verf-gbar-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Tooltip schließen",
+         "key": "tooltip schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#tip-5>button",
+         "expanded": null,
+         "rect": [
+          287,
+          601,
+          24,
+          24
+         ],
+         "actions": {
+          "click": null,
+          "key": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Suche",
+     "key": "suche",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>ul>li:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      311,
+      0,
+      32,
+      68
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Schließen",
+         "Suche"
+        ],
+        "options": 0,
+        "rect": [
+         12,
+         16,
+         362,
+         154
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "390-013-Suche-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Schließen",
+         "Suche"
+        ],
+        "options": 0,
+        "rect": [
+         12,
+         16,
+         362,
+         154
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "390-014-Suche-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-suche>div>button",
+       "expanded": null,
+       "rect": [
+        339,
+        20,
+        32,
+        36
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 6
+        },
+        "key": {
+         "opened": false,
+         "hides": 6
+        }
+       }
+      },
+      {
+       "name": "Suche",
+       "key": "suche",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#flyout-suche>form>label",
+       "expanded": null,
+       "rect": [
+        16,
+        84,
+        39,
+        21
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Suche",
+       "key": "suche",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-nav",
+       "expanded": null,
+       "rect": [
+        16,
+        116,
+        296,
+        54
+       ],
+       "actions": {},
+       "search": {
+        "probe": "zuhause",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.mainova.de/de/suche?query={q}"
+       }
+      },
+      {
+       "name": "Suche",
+       "key": "suche",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#flyout-suche>form>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        320,
+        116,
+        54,
+        54
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.mainova.de/de/suche?query="
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.mainova.de/de/suche?query="
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>a:nth-of-type(2)",
+     "expanded": "false",
+     "rect": [
+      348,
+      18,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "Für Zuhause",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "Für Unternehmen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/fuer-unternehmen"
+         },
+         {
+          "text": "Für die Wohnungswirtschaft",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/wohnungswirtschaft"
+         },
+         {
+          "text": "Über Mainova",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/ihre-mainova"
+         },
+         {
+          "text": "Karriere",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/ihre-mainova/karriere"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Tarife",
+         "Lösungen",
+         "Service",
+         "Wissenswertes"
+        ],
+        "options": 0,
+        "rect": [
+         12,
+         2,
+         369,
+         546
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.main-nav-drawer"
+        }
+       ],
+       "shot": "390-015-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "Für Zuhause",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/"
+         },
+         {
+          "text": "Für Unternehmen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/fuer-unternehmen"
+         },
+         {
+          "text": "Für die Wohnungswirtschaft",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/wohnungswirtschaft"
+         },
+         {
+          "text": "Über Mainova",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/ihre-mainova"
+         },
+         {
+          "text": "Karriere",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/ihre-mainova/karriere"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Tarife",
+         "Lösungen",
+         "Service",
+         "Wissenswertes"
+        ],
+        "options": 0,
+        "rect": [
+         12,
+         2,
+         369,
+         546
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.main-nav-drawer"
+        }
+       ],
+       "shot": "390-016-toggle-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#main-nav-drawer>div>button",
+       "expanded": null,
+       "rect": [
+        329,
+        2,
+        52,
+        56
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 12
+        },
+        "key": {
+         "opened": false,
+         "hides": 12
+        }
+       }
+      },
+      {
+       "name": "Tarife",
+       "key": "tarife",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(1)>button",
+       "expanded": "false",
+       "rect": [
+        16,
+        324,
+        358,
+        56
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Tarife",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+           },
+           {
+            "text": "Wasser",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/mainova-aqua-classic"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Strom",
+           "Erdgas",
+           "Wärme"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           362
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-017-Tarife-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Tarife",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+           },
+           {
+            "text": "Wasser",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/mainova-aqua-classic"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Strom",
+           "Erdgas",
+           "Wärme"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           362
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-018-Tarife-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-tarife>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          8,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 7
+          },
+          "key": {
+           "opened": false,
+           "hides": 7
+          }
+         }
+        },
+        {
+         "name": "Schließen",
+         "key": "schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-tarife>div:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": null,
+         "rect": [
+          330,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 7
+          },
+          "key": {
+           "opened": false,
+           "hides": 7
+          }
+         }
+        },
+        {
+         "name": "Strom",
+         "key": "strom",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          140,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Alle Strom-Tarife",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/strom"
+             },
+             {
+              "text": "Strom Direkt",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-direkt"
+             },
+             {
+              "text": "Strom Extra",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-extra"
+             },
+             {
+              "text": "Solarstrom für Mieter",
+              "href": "https://www.mainova.de/de/tarife/strom/solarstrom-fuer-mieter"
+             },
+             {
+              "text": "Autostrom",
+              "href": "https://www.mainova.de/de/tarife/strom/autostrom"
+             },
+             {
+              "text": "Strom Kombi",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-kombi"
+             },
+             {
+              "text": "Strom Classic",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-classic"
+             },
+             {
+              "text": "Ersatzversorgung Strom",
+              "href": "https://www.mainova.de/de/tarife/strom/ersatzversorgung-strom"
+             },
+             {
+              "text": "ÖkoPremium",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-oeko-option"
+             },
+             {
+              "text": "Strom Wärmepumpe",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-waermepumpe"
+             },
+             {
+              "text": "Strom Dynamik",
+              "href": "https://www.mainova.de/de/tarife/strom/dynamischer-tarif"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             196,
+             358,
+             451
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-019-Strom-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Alle Strom-Tarife",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/strom"
+             },
+             {
+              "text": "Strom Direkt",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-direkt"
+             },
+             {
+              "text": "Strom Extra",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-extra"
+             },
+             {
+              "text": "Solarstrom für Mieter",
+              "href": "https://www.mainova.de/de/tarife/strom/solarstrom-fuer-mieter"
+             },
+             {
+              "text": "Autostrom",
+              "href": "https://www.mainova.de/de/tarife/strom/autostrom"
+             },
+             {
+              "text": "Strom Kombi",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-kombi"
+             },
+             {
+              "text": "Strom Classic",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-classic"
+             },
+             {
+              "text": "Ersatzversorgung Strom",
+              "href": "https://www.mainova.de/de/tarife/strom/ersatzversorgung-strom"
+             },
+             {
+              "text": "ÖkoPremium",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-oeko-option"
+             },
+             {
+              "text": "Strom Wärmepumpe",
+              "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-waermepumpe"
+             },
+             {
+              "text": "Strom Dynamik",
+              "href": "https://www.mainova.de/de/tarife/strom/dynamischer-tarif"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             196,
+             358,
+             451
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-020-Strom-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Erdgas",
+         "key": "erdgas",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          196,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Alle Erdgas-Tarife",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/erdgas"
+             },
+             {
+              "text": "Erdgas Direkt",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-direkt"
+             },
+             {
+              "text": "Erdgas Extra",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-extra"
+             },
+             {
+              "text": "Erdgas Classic",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-classic"
+             },
+             {
+              "text": "Ersatzversorgung Erdgas",
+              "href": "https://www.mainova.de/de/tarife/erdgas/ersatzversorgung-erdgas"
+             },
+             {
+              "text": "Erdgas Balance",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-balance"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             252,
+             358,
+             271
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-021-Erdgas-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Alle Erdgas-Tarife",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/erdgas"
+             },
+             {
+              "text": "Erdgas Direkt",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-direkt"
+             },
+             {
+              "text": "Erdgas Extra",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-extra"
+             },
+             {
+              "text": "Erdgas Classic",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-classic"
+             },
+             {
+              "text": "Ersatzversorgung Erdgas",
+              "href": "https://www.mainova.de/de/tarife/erdgas/ersatzversorgung-erdgas"
+             },
+             {
+              "text": "Erdgas Balance",
+              "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-balance"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             252,
+             358,
+             271
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-022-Erdgas-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Wärme",
+         "key": "wärme",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          252,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Wärme Classic – Mainova Fernwärme für zu Hause",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/waerme"
+             },
+             {
+              "text": "Ihre Anschlussleistung für Fernwärme",
+              "href": "https://www.mainova.de/de/tarife/waerme/anschlussleistung-fuer-fernwaerme"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             308,
+             358,
+             154
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-023-W-rme-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Wärme Classic – Mainova Fernwärme für zu Hause",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/waerme"
+             },
+             {
+              "text": "Ihre Anschlussleistung für Fernwärme",
+              "href": "https://www.mainova.de/de/tarife/waerme/anschlussleistung-fuer-fernwaerme"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             308,
+             358,
+             154
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-024-W-rme-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Wasser",
+         "key": "wasser",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/mainova-aqua-classic",
+         "expanded": null,
+         "rect": [
+          16,
+          308,
+          358,
+          56
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Lösungen",
+       "key": "lösungen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        16,
+        380,
+        358,
+        56
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Lösungen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen"
+           },
+           {
+            "text": "PV-Strom selbst erzeugen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/photovoltaik-beratung"
+           },
+           {
+            "text": "Wärmepumpenlösung",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/waermepumpe"
+           },
+           {
+            "text": "Energieausweis erstellen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieausweis-erstellen"
+           },
+           {
+            "text": "Energieberater finden",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieberater-finden"
+           },
+           {
+            "text": "Smartes HEMS",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/home-energy-management-system"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Elektromobilität"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           474
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-025-L-sungen-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Lösungen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen"
+           },
+           {
+            "text": "PV-Strom selbst erzeugen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/photovoltaik-beratung"
+           },
+           {
+            "text": "Wärmepumpenlösung",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/waermepumpe"
+           },
+           {
+            "text": "Energieausweis erstellen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieausweis-erstellen"
+           },
+           {
+            "text": "Energieberater finden",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieberater-finden"
+           },
+           {
+            "text": "Smartes HEMS",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/home-energy-management-system"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Elektromobilität"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           474
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-026-L-sungen-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-losungen>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          8,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 9
+          },
+          "key": {
+           "opened": false,
+           "hides": 9
+          }
+         }
+        },
+        {
+         "name": "Schließen",
+         "key": "schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-losungen>div:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": null,
+         "rect": [
+          330,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 9
+          },
+          "key": {
+           "opened": false,
+           "hides": 9
+          }
+         }
+        },
+        {
+         "name": "Elektromobilität",
+         "key": "elektromobilität",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          140,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Elektromobilität",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/elektromobilitaet"
+             },
+             {
+              "text": "Wallbox für zu Hause",
+              "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/wallbox-kaufen"
+             },
+             {
+              "text": "Öffentliche Ladestationen",
+              "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/ladestationen"
+             },
+             {
+              "text": "THG-Quote",
+              "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/thg-quote-verkaufen"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             196,
+             358,
+             199
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-027-Elektromobilit-t-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Elektromobilität",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/elektromobilitaet"
+             },
+             {
+              "text": "Wallbox für zu Hause",
+              "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/wallbox-kaufen"
+             },
+             {
+              "text": "Öffentliche Ladestationen",
+              "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/ladestationen"
+             },
+             {
+              "text": "THG-Quote",
+              "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/thg-quote-verkaufen"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             196,
+             358,
+             199
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-028-Elektromobilit-t-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "PV-Strom selbst erzeugen",
+         "key": "pvstrom selbst erzeugen",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/photovoltaik-beratung",
+         "expanded": null,
+         "rect": [
+          16,
+          196,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Wärmepumpenlösung",
+         "key": "wärmepumpenlösung",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(4)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/waermepumpe",
+         "expanded": null,
+         "rect": [
+          16,
+          252,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Energieausweis erstellen",
+         "key": "energieausweis erstellen",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieausweis-erstellen",
+         "expanded": null,
+         "rect": [
+          16,
+          308,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Energieberater finden",
+         "key": "energieberater finden",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(6)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieberater-finden",
+         "expanded": null,
+         "rect": [
+          16,
+          364,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Smartes HEMS",
+         "key": "smartes hems",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(7)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/home-energy-management-system",
+         "expanded": null,
+         "rect": [
+          16,
+          420,
+          358,
+          56
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Service",
+       "key": "service",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(3)>button",
+       "expanded": "false",
+       "rect": [
+        16,
+        436,
+        358,
+        56
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Serviceangebote",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service"
+           },
+           {
+            "text": "OnlineService",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/kundenservice-online"
+           },
+           {
+            "text": "Mainova Plus",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/plus"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Services ohne Login",
+           "Services vor Ort",
+           "Weitere Angebote"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           418
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-029-Service-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Serviceangebote",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service"
+           },
+           {
+            "text": "OnlineService",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/kundenservice-online"
+           },
+           {
+            "text": "Mainova Plus",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/plus"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Services ohne Login",
+           "Services vor Ort",
+           "Weitere Angebote"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           418
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-030-Service-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-service>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          8,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 8
+          },
+          "key": {
+           "opened": false,
+           "hides": 8
+          }
+         }
+        },
+        {
+         "name": "Schließen",
+         "key": "schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-service>div:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": null,
+         "rect": [
+          330,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 8
+          },
+          "key": {
+           "opened": false,
+           "hides": 8
+          }
+         }
+        },
+        {
+         "name": "OnlineService",
+         "key": "onlineservice",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/service/kundenservice-online",
+         "expanded": null,
+         "rect": [
+          16,
+          140,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Services ohne Login",
+         "key": "services ohne login",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          196,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Services ohne Login",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/service/services-ohne-login"
+             },
+             {
+              "text": "Abschlagsrechner",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner"
+             },
+             {
+              "text": "Chatbot und Live-Chat",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot"
+             },
+             {
+              "text": "Notruf und Kontakt bei Störungen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/notruf"
+             },
+             {
+              "text": "Umzugsmeldung",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe"
+             },
+             {
+              "text": "Vertrag kündigen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/kuendigung"
+             },
+             {
+              "text": "Zählerstands­erfassung ohne Login",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+             },
+             {
+              "text": "Zahlung und Bankverbindung",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+             },
+             {
+              "text": "Steuerbare Verbrauchseinrichtungen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/steuerbare-verbrauchseinrichtungen"
+             },
+             {
+              "text": "Umlagensenkung für Wärmepumpen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/paragraph-22-enfg"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             252,
+             358,
+             415
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-031-Services-ohne-Login-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Services ohne Login",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/service/services-ohne-login"
+             },
+             {
+              "text": "Abschlagsrechner",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner"
+             },
+             {
+              "text": "Chatbot und Live-Chat",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot"
+             },
+             {
+              "text": "Notruf und Kontakt bei Störungen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/notruf"
+             },
+             {
+              "text": "Umzugsmeldung",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe"
+             },
+             {
+              "text": "Vertrag kündigen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/kuendigung"
+             },
+             {
+              "text": "Zählerstands­erfassung ohne Login",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+             },
+             {
+              "text": "Zahlung und Bankverbindung",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+             },
+             {
+              "text": "Steuerbare Verbrauchseinrichtungen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/steuerbare-verbrauchseinrichtungen"
+             },
+             {
+              "text": "Umlagensenkung für Wärmepumpen",
+              "href": "https://www.mainova.de/de/service/services-ohne-login/paragraph-22-enfg"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             252,
+             358,
+             415
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-032-Services-ohne-Login-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Services vor Ort",
+         "key": "services vor ort",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          252,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Services vor Ort",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/service/services-vor-ort"
+             },
+             {
+              "text": "ServiceCenter Frankfurt",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/kontakt/servicecenter"
+             },
+             {
+              "text": "Main Info Mobil",
+              "href": "https://www.mainova.de/de/service/services-vor-ort/main-info-mobil"
+             },
+             {
+              "text": "Sicherheit an der Haustür",
+              "href": "https://www.mainova.de/de/service/services-vor-ort/sicherheit-an-der-haustuer"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             308,
+             358,
+             199
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-033-Services-vor-Ort-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Mainova Plus",
+         "key": "mainova plus",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/service/plus",
+         "expanded": null,
+         "rect": [
+          16,
+          308,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Weitere Angebote",
+         "key": "weitere angebote",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(6)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          364,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Weitere Angebote",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/service/weitere-angebote"
+             },
+             {
+              "text": "Freunde werben",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/freundschaftswerbung"
+             },
+             {
+              "text": "Mainova Pulse",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-pulse"
+             },
+             {
+              "text": "Mainova App",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-app"
+             },
+             {
+              "text": "Mainova Newsletter",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-newsletter"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             420,
+             358,
+             235
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-034-Weitere-Angebote-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Weitere Angebote",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/service/weitere-angebote"
+             },
+             {
+              "text": "Freunde werben",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/freundschaftswerbung"
+             },
+             {
+              "text": "Mainova Pulse",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-pulse"
+             },
+             {
+              "text": "Mainova App",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-app"
+             },
+             {
+              "text": "Mainova Newsletter",
+              "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-newsletter"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             420,
+             358,
+             235
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-035-Weitere-Angebote-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Wissenswertes",
+       "key": "wissenswertes",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(4)>button",
+       "expanded": "false",
+       "rect": [
+        16,
+        492,
+        358,
+        56
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Wissensthemen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes"
+           },
+           {
+            "text": "Blog",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/privatkunden-blog"
+           },
+           {
+            "text": "Podcast",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/podcast"
+           },
+           {
+            "text": "Videos „Energie Kompakt“",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/energie-kompakt"
+           },
+           {
+            "text": "FAQ & Hilfecenter",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/faq"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Ratgeber"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           418
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-036-Wissenswertes-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Wissensthemen",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes"
+           },
+           {
+            "text": "Blog",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/privatkunden-blog"
+           },
+           {
+            "text": "Podcast",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/podcast"
+           },
+           {
+            "text": "Videos „Energie Kompakt“",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/energie-kompakt"
+           },
+           {
+            "text": "FAQ & Hilfecenter",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/faq"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Schließen",
+           "Ratgeber"
+          ],
+          "options": 0,
+          "rect": [
+           8,
+           2,
+           374,
+           418
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 600,
+           "delay": 0,
+           "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+           "target": "div.flyout"
+          }
+         ],
+         "shot": "390-037-Wissenswertes-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-wissenswertes>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          8,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 8
+          },
+          "key": {
+           "opened": false,
+           "hides": 8
+          }
+         }
+        },
+        {
+         "name": "Schließen",
+         "key": "schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-wissenswertes>div:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": null,
+         "rect": [
+          330,
+          2,
+          52,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 8
+          },
+          "key": {
+           "opened": false,
+           "hides": 8
+          }
+         }
+        },
+        {
+         "name": "Blog",
+         "key": "blog",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-wissenswertes>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/privatkunden-blog",
+         "expanded": null,
+         "rect": [
+          16,
+          140,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Podcast",
+         "key": "podcast",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-wissenswertes>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/podcast",
+         "expanded": null,
+         "rect": [
+          16,
+          196,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Videos „Energie Kompakt“",
+         "key": "videos energie kompakt",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-wissenswertes>div:nth-of-type(2)>ul>li:nth-of-type(4)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/energie-kompakt",
+         "expanded": null,
+         "rect": [
+          16,
+          252,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "FAQ & Hilfecenter",
+         "key": "faq hilfecenter",
+         "role": "link",
+         "kind": "link",
+         "sel": "#flyout-wissenswertes>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+         "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/faq",
+         "expanded": null,
+         "rect": [
+          16,
+          308,
+          358,
+          56
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Ratgeber",
+         "key": "ratgeber",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#flyout-wissenswertes>div:nth-of-type(2)>ul>li:nth-of-type(6)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          364,
+          358,
+          56
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Ratgeber",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/ratgeber"
+             },
+             {
+              "text": "Preisfakten",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/preisfakten"
+             },
+             {
+              "text": "Energie sparen",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/energiesparen"
+             },
+             {
+              "text": "Stromanbieter wechseln",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/strom-gas-anmelden"
+             },
+             {
+              "text": "Hilfsangebote bei Zahlungsschwierigkeiten",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/hilfsangebote"
+             },
+             {
+              "text": "Rechnungserklärung",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/rechnungserklaerung"
+             },
+             {
+              "text": "Strom- und Gaszähler ablesen",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/stromzaehler-gaszaehler-ablesen"
+             },
+             {
+              "text": "Fördermittelauskunft",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/foerdermittelauskunft"
+             },
+             {
+              "text": "Wasserqualität und Wasserhärte",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/wasserqualitaet-und-wasserhaerte-mainova-trinkwasser"
+             },
+             {
+              "text": "Service-PIN",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/mainova-service-pin"
+             },
+             {
+              "text": "Marktlokations-ID",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/marktlokations-id"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             420,
+             358,
+             424
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-038-Ratgeber-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Ratgeber",
+              "href": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/ratgeber"
+             },
+             {
+              "text": "Preisfakten",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/preisfakten"
+             },
+             {
+              "text": "Energie sparen",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/energiesparen"
+             },
+             {
+              "text": "Stromanbieter wechseln",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/strom-gas-anmelden"
+             },
+             {
+              "text": "Hilfsangebote bei Zahlungsschwierigkeiten",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/hilfsangebote"
+             },
+             {
+              "text": "Rechnungserklärung",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/rechnungserklaerung"
+             },
+             {
+              "text": "Strom- und Gaszähler ablesen",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/stromzaehler-gaszaehler-ablesen"
+             },
+             {
+              "text": "Fördermittelauskunft",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/foerdermittelauskunft"
+             },
+             {
+              "text": "Wasserqualität und Wasserhärte",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/wasserqualitaet-und-wasserhaerte-mainova-trinkwasser"
+             },
+             {
+              "text": "Service-PIN",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/mainova-service-pin"
+             },
+             {
+              "text": "Marktlokations-ID",
+              "href": "https://www.mainova.de/de/wissenswertes/ratgeber/marktlokations-id"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             16,
+             420,
+             358,
+             424
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-039-Ratgeber-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 68,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 68,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 68,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 68,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 39,
+   "truncated": null,
+   "loads": 40,
+   "requests": 3774,
+   "maxRequests": 4000,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8248,
+    "samples": 17,
+    "excluded": 0,
+    "regions": []
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Für Zuhause",
+     "key": "für zuhause",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+     "href": "https://main--67dd1727--aemcoder.aem.live/de/",
+     "expanded": null,
+     "rect": [
+      694,
+      0,
+      78,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Für Unternehmen",
+     "key": "für unternehmen",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+     "href": "https://main--67dd1727--aemcoder.aem.live/de/fuer-unternehmen",
+     "expanded": null,
+     "rect": [
+      798,
+      0,
+      109,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Für die Wohnungswirtschaft",
+     "key": "für die wohnungswirtschaft",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+     "href": "https://main--67dd1727--aemcoder.aem.live/de/wohnungswirtschaft",
+     "expanded": null,
+     "rect": [
+      932,
+      0,
+      177,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Über Mainova",
+     "key": "über mainova",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav:nth-of-type(1)>ul>li:nth-of-type(4)>a",
+     "href": "https://main--67dd1727--aemcoder.aem.live/de/ihre-mainova",
+     "expanded": null,
+     "rect": [
+      1134,
+      0,
+      87,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Karriere",
+     "key": "karriere",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav:nth-of-type(1)>ul>li:nth-of-type(5)>a",
+     "href": "https://main--67dd1727--aemcoder.aem.live/de/ihre-mainova/karriere",
+     "expanded": null,
+     "rect": [
+      1246,
+      0,
+      50,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Tarife",
+     "key": "tarife",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      598,
+      32,
+      61,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Alle Tarife",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+         },
+         {
+          "text": "Wasser",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/mainova-aqua-classic"
+         },
+         {
+          "text": "Zur Übersicht unserer Tarife",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Strom",
+         "Erdgas",
+         "Wärme"
+        ],
+        "options": 0,
+        "rect": [
+         144,
+         96,
+         1152,
+         490
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "1440-001-Tarife-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Alle Tarife",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+         },
+         {
+          "text": "Wasser",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/mainova-aqua-classic"
+         },
+         {
+          "text": "Zur Übersicht unserer Tarife",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Strom",
+         "Erdgas",
+         "Wärme"
+        ],
+        "options": 0,
+        "rect": [
+         144,
+         96,
+         1152,
+         490
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "1440-002-Tarife-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-tarife>div:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        1239,
+        116,
+        32,
+        36
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 8
+        },
+        "key": {
+         "opened": false,
+         "hides": 8
+        }
+       }
+      },
+      {
+       "name": "Strom",
+       "key": "strom",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        160,
+        185,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Strom-Tarife",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/strom"
+           },
+           {
+            "text": "Strom Direkt",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-direkt"
+           },
+           {
+            "text": "Strom Extra",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-extra"
+           },
+           {
+            "text": "Solarstrom für Mieter",
+            "href": "https://www.mainova.de/de/tarife/strom/solarstrom-fuer-mieter"
+           },
+           {
+            "text": "Autostrom",
+            "href": "https://www.mainova.de/de/tarife/strom/autostrom"
+           },
+           {
+            "text": "Strom Kombi",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-kombi"
+           },
+           {
+            "text": "Strom Classic",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-classic"
+           },
+           {
+            "text": "Ersatzversorgung Strom",
+            "href": "https://www.mainova.de/de/tarife/strom/ersatzversorgung-strom"
+           },
+           {
+            "text": "ÖkoPremium",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-oeko-option"
+           },
+           {
+            "text": "Strom Wärmepumpe",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-waermepumpe"
+           },
+           {
+            "text": "Strom Dynamik",
+            "href": "https://www.mainova.de/de/tarife/strom/dynamischer-tarif"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           380
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-003-Strom-hover.png"
+        },
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Strom-Tarife",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/strom"
+           },
+           {
+            "text": "Strom Direkt",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-direkt"
+           },
+           {
+            "text": "Strom Extra",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-extra"
+           },
+           {
+            "text": "Solarstrom für Mieter",
+            "href": "https://www.mainova.de/de/tarife/strom/solarstrom-fuer-mieter"
+           },
+           {
+            "text": "Autostrom",
+            "href": "https://www.mainova.de/de/tarife/strom/autostrom"
+           },
+           {
+            "text": "Strom Kombi",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-kombi"
+           },
+           {
+            "text": "Strom Classic",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-classic"
+           },
+           {
+            "text": "Ersatzversorgung Strom",
+            "href": "https://www.mainova.de/de/tarife/strom/ersatzversorgung-strom"
+           },
+           {
+            "text": "ÖkoPremium",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-oeko-option"
+           },
+           {
+            "text": "Strom Wärmepumpe",
+            "href": "https://www.mainova.de/de/tarife/strom/mainova-strom-waermepumpe"
+           },
+           {
+            "text": "Strom Dynamik",
+            "href": "https://www.mainova.de/de/tarife/strom/dynamischer-tarif"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           380
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-004-Strom-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Erdgas",
+       "key": "erdgas",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+       "expanded": "false",
+       "rect": [
+        160,
+        242,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Erdgas-Tarife",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/erdgas"
+           },
+           {
+            "text": "Erdgas Direkt",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-direkt"
+           },
+           {
+            "text": "Erdgas Extra",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-extra"
+           },
+           {
+            "text": "Erdgas Classic",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-classic"
+           },
+           {
+            "text": "Ersatzversorgung Erdgas",
+            "href": "https://www.mainova.de/de/tarife/erdgas/ersatzversorgung-erdgas"
+           },
+           {
+            "text": "Erdgas Balance",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-balance"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           280
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-005-Erdgas-hover.png"
+        },
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Erdgas-Tarife",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/erdgas"
+           },
+           {
+            "text": "Erdgas Direkt",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-direkt"
+           },
+           {
+            "text": "Erdgas Extra",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-extra"
+           },
+           {
+            "text": "Erdgas Classic",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-classic"
+           },
+           {
+            "text": "Ersatzversorgung Erdgas",
+            "href": "https://www.mainova.de/de/tarife/erdgas/ersatzversorgung-erdgas"
+           },
+           {
+            "text": "Erdgas Balance",
+            "href": "https://www.mainova.de/de/tarife/erdgas/mainova-erdgas-balance"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           280
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-006-Erdgas-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Wärme",
+       "key": "wärme",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+       "expanded": "false",
+       "rect": [
+        160,
+        299,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Wärme Classic – Mainova Fernwärme für zu Hause",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/waerme"
+           },
+           {
+            "text": "Ihre Anschlussleistung für Fernwärme",
+            "href": "https://www.mainova.de/de/tarife/waerme/anschlussleistung-fuer-fernwaerme"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           180
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-007-W-rme-hover.png"
+        },
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Wärme Classic – Mainova Fernwärme für zu Hause",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/waerme"
+           },
+           {
+            "text": "Ihre Anschlussleistung für Fernwärme",
+            "href": "https://www.mainova.de/de/tarife/waerme/anschlussleistung-fuer-fernwaerme"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           180
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-008-W-rme-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Wasser",
+       "key": "wasser",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-tarife>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/mainova-aqua-classic",
+       "expanded": null,
+       "rect": [
+        160,
+        356,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Mehr dazu hier.",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife/mainova-aqua-classic"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           427
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-009-Wasser-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Zur Übersicht unserer Tarife",
+       "key": "zur übersicht unserer tarife",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-tarife>div:nth-of-type(2)>div>p:nth-of-type(3)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/tarife",
+       "expanded": null,
+       "rect": [
+        534,
+        515,
+        201,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Lösungen",
+     "key": "lösungen",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      683,
+      32,
+      102,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Alle Lösungen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen"
+         },
+         {
+          "text": "PV-Strom selbst erzeugen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/photovoltaik-beratung"
+         },
+         {
+          "text": "Wärmepumpenlösung",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/waermepumpe"
+         },
+         {
+          "text": "Energieausweis erstellen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieausweis-erstellen"
+         },
+         {
+          "text": "Energieberater finden",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieberater-finden"
+         },
+         {
+          "text": "Smartes HEMS",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/home-energy-management-system"
+         },
+         {
+          "text": "Alle Lösungen ansehen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Elektromobilität"
+        ],
+        "options": 0,
+        "rect": [
+         144,
+         96,
+         1152,
+         502
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "1440-010-L-sungen-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Alle Lösungen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen"
+         },
+         {
+          "text": "PV-Strom selbst erzeugen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/photovoltaik-beratung"
+         },
+         {
+          "text": "Wärmepumpenlösung",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/waermepumpe"
+         },
+         {
+          "text": "Energieausweis erstellen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieausweis-erstellen"
+         },
+         {
+          "text": "Energieberater finden",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieberater-finden"
+         },
+         {
+          "text": "Smartes HEMS",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/home-energy-management-system"
+         },
+         {
+          "text": "Alle Lösungen ansehen",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Elektromobilität"
+        ],
+        "options": 0,
+        "rect": [
+         144,
+         96,
+         1152,
+         502
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "1440-011-L-sungen-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-losungen>div:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        1239,
+        116,
+        32,
+        36
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 10
+        },
+        "key": {
+         "opened": false,
+         "hides": 10
+        }
+       }
+      },
+      {
+       "name": "Elektromobilität",
+       "key": "elektromobilität",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        160,
+        185,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Elektromobilität",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/elektromobilitaet"
+           },
+           {
+            "text": "Wallbox für zu Hause",
+            "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/wallbox-kaufen"
+           },
+           {
+            "text": "Öffentliche Ladestationen",
+            "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/ladestationen"
+           },
+           {
+            "text": "THG-Quote",
+            "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/thg-quote-verkaufen"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           230
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-012-Elektromobilit-t-hover.png"
+        },
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Elektromobilität",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/elektromobilitaet"
+           },
+           {
+            "text": "Wallbox für zu Hause",
+            "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/wallbox-kaufen"
+           },
+           {
+            "text": "Öffentliche Ladestationen",
+            "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/ladestationen"
+           },
+           {
+            "text": "THG-Quote",
+            "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/thg-quote-verkaufen"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           230
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-013-Elektromobilit-t-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "PV-Strom selbst erzeugen",
+       "key": "pvstrom selbst erzeugen",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/photovoltaik-beratung",
+       "expanded": null,
+       "rect": [
+        160,
+        242,
+        330,
+        57
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Wärmepumpenlösung",
+       "key": "wärmepumpenlösung",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(4)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/waermepumpe",
+       "expanded": null,
+       "rect": [
+        160,
+        299,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Mehr dazu hier.",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/waermepumpe"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           495
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-014-W-rmepumpenl-sung-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Energieausweis erstellen",
+       "key": "energieausweis erstellen",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieausweis-erstellen",
+       "expanded": null,
+       "rect": [
+        160,
+        356,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Mehr dazu hier.",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieausweis-erstellen"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           427
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-015-Energieausweis-erstellen-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Energieberater finden",
+       "key": "energieberater finden",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(6)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieberater-finden",
+       "expanded": null,
+       "rect": [
+        160,
+        413,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Mehr dazu hier.",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/energieberater-finden"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           427
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-016-Energieberater-finden-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Smartes HEMS",
+       "key": "smartes hems",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-losungen>div:nth-of-type(2)>ul>li:nth-of-type(7)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/home-energy-management-system",
+       "expanded": null,
+       "rect": [
+        160,
+        470,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Dynamikmanager: smarte HEMS-Option",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen/home-energy-management-system"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           130
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-017-Smartes-HEMS-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Alle Lösungen ansehen",
+       "key": "alle lösungen ansehen",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-losungen>div:nth-of-type(2)>div>p:nth-of-type(3)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/loesungen",
+       "expanded": null,
+       "rect": [
+        534,
+        487,
+        172,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Service",
+     "key": "service",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      808,
+      32,
+      78,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Alle Serviceangebote",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/service"
+         },
+         {
+          "text": "OnlineService",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/service/kundenservice-online"
+         },
+         {
+          "text": "Mainova Plus",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/service/plus"
+         },
+         {
+          "text": "Jetzt Zählerstand erfassen",
+          "href": "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Services ohne Login",
+         "Services vor Ort",
+         "Weitere Angebote"
+        ],
+        "options": 0,
+        "rect": [
+         144,
+         96,
+         1152,
+         445
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "1440-018-Service-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Alle Serviceangebote",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/service"
+         },
+         {
+          "text": "OnlineService",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/service/kundenservice-online"
+         },
+         {
+          "text": "Mainova Plus",
+          "href": "https://main--67dd1727--aemcoder.aem.live/de/service/plus"
+         },
+         {
+          "text": "Jetzt Zählerstand erfassen",
+          "href": "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Schließen",
+         "Services ohne Login",
+         "Services vor Ort",
+         "Weitere Angebote"
+        ],
+        "options": 0,
+        "rect": [
+         144,
+         96,
+         1152,
+         445
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+         "target": "div.flyout"
+        }
+       ],
+       "shot": "1440-019-Service-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-service>div:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        1239,
+        116,
+        32,
+        36
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 9
+        },
+        "key": {
+         "opened": false,
+         "hides": 9
+        }
+       }
+      },
+      {
+       "name": "OnlineService",
+       "key": "onlineservice",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/service/kundenservice-online",
+       "expanded": null,
+       "rect": [
+        160,
+        185,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Mehr dazu hier.",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/kundenservice-online"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           487
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-020-OnlineService-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Services ohne Login",
+       "key": "services ohne login",
+       "role": "toggle",
+       "kind": "account",
+       "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+       "expanded": "false",
+       "rect": [
+        160,
+        242,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Services ohne Login",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/services-ohne-login"
+           },
+           {
+            "text": "Abschlagsrechner",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner"
+           },
+           {
+            "text": "Chatbot und Live-Chat",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot"
+           },
+           {
+            "text": "Notruf und Kontakt bei Störungen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/notruf"
+           },
+           {
+            "text": "Umzugsmeldung",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe"
+           },
+           {
+            "text": "Vertrag kündigen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/kuendigung"
+           },
+           {
+            "text": "Zählerstands­erfassung ohne Login",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+           },
+           {
+            "text": "Zahlung und Bankverbindung",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+           },
+           {
+            "text": "Steuerbare Verbrauchseinrichtungen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/steuerbare-verbrauchseinrichtungen"
+           },
+           {
+            "text": "Umlagensenkung für Wärmepumpen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/paragraph-22-enfg"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           380
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-021-Services-ohne-Login-hover.png"
+        },
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Services ohne Login",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/services-ohne-login"
+           },
+           {
+            "text": "Abschlagsrechner",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner"
+           },
+           {
+            "text": "Chatbot und Live-Chat",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot"
+           },
+           {
+            "text": "Notruf und Kontakt bei Störungen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/notruf"
+           },
+           {
+            "text": "Umzugsmeldung",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe"
+           },
+           {
+            "text": "Vertrag kündigen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/kuendigung"
+           },
+           {
+            "text": "Zählerstands­erfassung ohne Login",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+           },
+           {
+            "text": "Zahlung und Bankverbindung",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+           },
+           {
+            "text": "Steuerbare Verbrauchseinrichtungen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/steuerbare-verbrauchseinrichtungen"
+           },
+           {
+            "text": "Umlagensenkung für Wärmepumpen",
+            "href": "https://www.mainova.de/de/service/services-ohne-login/paragraph-22-enfg"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           380
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-022-Services-ohne-Login-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Services vor Ort",
+       "key": "services vor ort",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+       "expanded": "false",
+       "rect": [
+        160,
+        299,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Services vor Ort",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/services-vor-ort"
+           },
+           {
+            "text": "ServiceCenter Frankfurt",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/kontakt/servicecenter"
+           },
+           {
+            "text": "Main Info Mobil",
+            "href": "https://www.mainova.de/de/service/services-vor-ort/main-info-mobil"
+           },
+           {
+            "text": "Sicherheit an der Haustür",
+            "href": "https://www.mainova.de/de/service/services-vor-ort/sicherheit-an-der-haustuer"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           230
+          ]
+         },
+         "expanded": "true",
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-023-Services-vor-Ort-hover.png"
+        },
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Services vor Ort",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/service/services-vor-ort"
+           },
+           {
+            "text": "ServiceCenter Frankfurt",
+            "href": "https://main--67dd1727--aemcoder.aem.live/de/kontakt/servicecenter"
+           },
+           {
+            "text": "Main Info Mobil",
+            "href": "https://www.mainova.de/de/service/services-vor-ort/main-info-mobil"
+           },
+           {
+            "text": "Sicherheit an der Haustür",
+            "href": "https://www.mainova.de/de/service/services-vor-ort/sicherheit-an-der-haustuer"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           490,
+           96,
+           806,
+           230
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-024-Services-vor-Ort-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Mainova Plus",
+       "key": "mainova plus",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(5)>a",
+       "href": "https://main--67dd1727--aemcoder.aem.live/de/service/plus",
+       "expanded": null,
+       "rect": [
+        160,
+        356,
+        330,
+        57
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Weitere Angebote",
+       "key": "weitere angebote",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#flyout-service>div:nth-of-type(2)>ul>li:nth-of-type(6)>button",
+       "expanded": "false",
+       "rect": [
+        160,
+        413,
+        330,
+        57
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Jetzt Zählerstand erfassen",
+       "key": "jetzt zählerstand erfassen",
+       "role": "link",
+       "kind": "link",
+       "sel": "#flyout-service>div:nth-of-type(2)>div>p:nth-of-type(3)>a",
+       "href": "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+       "expanded": null,
+       "rect": [
+        534,
+        467,
+        195,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Wissenswertes",
+     "key": "wissenswertes",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#main-nav-drawer>ul:nth-of-type(2)>li:nth-of-type(4)>button",
+     "expanded": "false",
+     "rect": [
+      910,
+      32,
+      156,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "OnlineService",
+     "key": "onlineservice",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>ul>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      1106,
+      32,
+      110,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Kontakt",
+     "key": "kontakt",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>ul>li:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      1224,
+      32,
+      32,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Suche",
+     "key": "suche",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div>nav:nth-of-type(2)>div>ul>li:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      1264,
+      32,
+      32,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Mainova (Link zur Startseite)",
+     "key": "mainova link zur startseite",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>a",
+     "href": "https://main--67dd1727--aemcoder.aem.live/de/",
+     "expanded": null,
+     "rect": [
+      144,
+      0,
+      176,
+      72
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 97,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 97,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 97,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 97,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 24,
+   "truncated": null,
+   "loads": 37,
+   "requests": 3701,
+   "maxRequests": 4000,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "zuhause"
+}

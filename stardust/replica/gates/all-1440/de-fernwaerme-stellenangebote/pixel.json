@@ -1,0 +1,294 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-fernwaerme-stellenangebote/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-fernwaerme-stellenangebote/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7199,
+    "mode": "overlap"
+  },
+  "heightDelta": 169,
+  "differingPixels": 1754224,
+  "pct": 16.92,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-fernwaerme-stellenangebote/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.21,
+  "textBoxes": 156,
+  "textPixels": 1140346,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 10.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 14.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 23.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 6.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 9.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 13
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 6.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 57.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 14.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7199,
+      "pct": 95.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.34,
+    "differingPixels": 463244,
+    "compared": {
+      "width": 1440,
+      "height": 7407,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 88,
+        "shift": 8,
+        "cumulative": 8
+      },
+      {
+        "y": 1370,
+        "shift": -15,
+        "cumulative": -7
+      },
+      {
+        "y": 2104,
+        "shift": -41,
+        "cumulative": -48
+      },
+      {
+        "y": 2582,
+        "shift": -8,
+        "cumulative": -56
+      },
+      {
+        "y": 2775,
+        "shift": 1,
+        "cumulative": -55
+      },
+      {
+        "y": 3532,
+        "shift": 30,
+        "cumulative": -25
+      },
+      {
+        "y": 4480,
+        "shift": -1,
+        "cumulative": -26
+      },
+      {
+        "y": 4896,
+        "shift": -16,
+        "cumulative": -42
+      },
+      {
+        "y": 5129,
+        "shift": -2,
+        "cumulative": -44
+      },
+      {
+        "y": 5209,
+        "shift": -47,
+        "cumulative": -91
+      },
+      {
+        "y": 5538,
+        "shift": -24,
+        "cumulative": -115
+      },
+      {
+        "y": 5707,
+        "shift": -7,
+        "cumulative": -122
+      },
+      {
+        "y": 5930,
+        "shift": -19,
+        "cumulative": -141
+      },
+      {
+        "y": 6227,
+        "shift": -8,
+        "cumulative": -149
+      },
+      {
+        "y": 6524,
+        "shift": -8,
+        "cumulative": -157
+      },
+      {
+        "y": 6996,
+        "shift": -12,
+        "cumulative": -169
+      }
+    ],
+    "maxOffset": 169,
+    "totalShift": 247,
+    "insertedRows": 39,
+    "deletedRows": 208,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.9,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.2,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 12.1,
+        "unaligned": 23.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.1,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.9,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.7,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.3,
+        "unaligned": 13
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 10,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 10,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 5.1,
+        "unaligned": 57.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 2.6,
+        "unaligned": 14.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7368,
+        "pct": 2.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-fernwaerme-stellenangebote/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 247,
+    "pass": false
+  },
+  "reason": "offsets: 16 step(s), 247px total — +8px at y=88, −15px at y=1370, −41px at y=2104, −8px at y=2582, +1px at y=2775, +30px at y=3532, … 10 more (bound 74px)"
+}

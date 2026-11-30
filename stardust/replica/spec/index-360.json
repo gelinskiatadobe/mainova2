@@ -1,0 +1,546 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-23T09:26:14.811Z",
+  "url": "https://www.mainova.de/de/",
+  "width": 360,
+  "main": "main",
+  "locale": "de-DE"
+ },
+ "page": {
+  "url": "https://www.mainova.de/de/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 7839,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 39
+   },
+   {
+    "stack": "source-sans-bold, sans-serif",
+    "n": 26
+   },
+   {
+    "stack": "source-sans-semi, sans-serif",
+    "n": 13
+   }
+  ],
+  "loadedFaces": [
+   "source-sans-semi 600 normal",
+   "source-sans-bold 700 normal",
+   "Roboto 400 normal",
+   "Roboto 700 normal",
+   "Mouseflow Open Sans 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/21 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "link": 12,
+     "p": 1
+    },
+    "sample": "Blogbeitrag lesen"
+   },
+   {
+    "key": "14/20 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "label": 2,
+     "span": 1,
+     "p": 6
+    },
+    "sample": "PLZ"
+   },
+   {
+    "key": "14/21 700 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "Jetzt anmelden"
+   },
+   {
+    "key": "18/27 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Für Zuhause"
+   },
+   {
+    "key": "18/21.6 700 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h3": 6
+    },
+    "sample": "Versorgungssicherheit Frankfurt"
+   },
+   {
+    "key": "28/33.6 700 source-sans-bold",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h2": 5
+    },
+    "sample": "Gute Gründe für bessere Energie"
+   },
+   {
+    "key": "18/24 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "button": 1,
+     "span": 4
+    },
+    "sample": "Strom"
+   },
+   {
+    "key": "18/24 700 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "Engagement"
+   },
+   {
+    "key": "18/24 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "Erdgas"
+   },
+   {
+    "key": "25/30 700 source-sans-bold",
+    "fontSize": 25,
+    "lineHeight": 30,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Exklusiv für unsere Kunden - Immer bestens informiert"
+   },
+   {
+    "key": "20/26 700 source-sans-bold",
+    "fontSize": 20,
+    "lineHeight": 26,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Energiewende Award 2026 – Strom, Wärme, Energiewende"
+   },
+   {
+    "key": "18/20 700 Roboto",
+    "fontSize": 18,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 2
+    },
+    "sample": "Bis zu"
+   },
+   {
+    "key": "18/50 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 50,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "label": 2
+    },
+    "sample": "Tarife & Angebote"
+   },
+   {
+    "key": "16/22 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "field": 1,
+     "span": 1
+    },
+    "sample": "PLZ"
+   },
+   {
+    "key": "14/19.6 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 19.6,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Im Mainova Newsletter informieren wir Sie regelmäßig über aktuelle Entwicklunge…"
+   },
+   {
+    "key": "24/28 700 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 28,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "450 €"
+   },
+   {
+    "key": "20/24 700 source-sans-bold",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Energietarife voller Vorteile"
+   },
+   {
+    "key": "18/20 900 Roboto",
+    "fontSize": 18,
+    "lineHeight": 20,
+    "fontWeight": "900",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "TOOLTIPP"
+   },
+   {
+    "key": "18/20 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Mit Mainova Plus Card"
+   },
+   {
+    "key": "18/20.7 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 20.7,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   },
+   {
+    "key": "16/22 700 Roboto",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "Jahresverbrauch in kWh"
+   },
+   {
+    "key": "16/24 700 Roboto",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Strompreis berechnen"
+   },
+   {
+    "key": "12/18 400 Roboto",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "© 2026 Mainova AG"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 29
+   },
+   {
+    "color": "rgb(0, 44, 119)",
+    "n": 28
+   },
+   {
+    "color": "rgb(216, 33, 48)",
+    "n": 11
+   },
+   {
+    "color": "rgb(77, 77, 77)",
+    "n": 7
+   },
+   {
+    "color": "rgb(51, 51, 51)",
+    "n": 3
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 1
+   },
+   {
+    "color": "rgb(51, 86, 146)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 16,
+   "right": 16,
+   "content": 328,
+   "leftCommon": {
+    "x": 16,
+    "n": 31
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":68,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":""},
+  {"i":1,"region":"main","y":68,"h":203,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.module-stage.module-stage-start","firstText":"Bis zu"},
+  {"i":2,"region":"main","y":191,"h":639,"background":"rgb(240, 245, 247)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.module-background--grey","firstText":"Energietarife voller Vorteile"},
+  {"i":3,"region":"main","y":830,"h":433,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#145870.container.container--grey","firstText":"Gute Gründe für bessere Energie"},
+  {"i":4,"region":"main","y":1263,"h":496,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#114918.container.container--white","firstText":"Unsere Auszeichnungen"},
+  {"i":5,"region":"main","y":1758,"h":2854,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#93216.container.container--grey","firstText":"Verantwortungsvoller Umgang mit Energie"},
+  {"i":6,"region":"main","y":4613,"h":1259,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#140166.container.container--white","firstText":"Die Energiezukunft gestalten"},
+  {"i":7,"region":"main","y":5872,"h":543,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#74716.container.container--grey","firstText":"Kundenservice rund um die Uhr"},
+  {"i":8,"region":"footer","y":6415,"h":1424,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"Für Zuhause"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Mainova (Link zur Startseite)","x":9,"y":14,"w":100,"h":28,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[87,24],"src":"https://www.mainova.de/resource/crblob/100574/224e25bf80e7a932c8f1cb892d2f5988/mainova-logo-2-svg-data.svg","href":"/de"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":201,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":241,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":281,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":318,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Zwei Personen sitzen am Tisch mit Laptop, lachen und geben sich einen High-Five…","x":0,"y":68,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[320,180],"src":"https://www.mainova.de/resource/image/166058/landscape_ratio16x9/320/180/dde87f8f38e457922f2fef4073f187d9/F7F65521C4A3BCF3A60C151F2A20E75C/header-bonus.avif"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"button","text":"Bis zu","x":33,"y":167,"w":54,"h":20,"fontFamily":"Roboto","fontSize":18,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"button","text":"450 €","x":94,"y":161,"w":56,"h":28,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"button","text":"Neukundenbonus","x":157,"y":167,"w":142,"h":20,"fontFamily":"Roboto","fontSize":18,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"button","text":"TOOLTIPP","x":303,"y":165,"w":24,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":20,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":10,"y":78,"w":50,"h":57,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[50,57],"src":"https://www.mainova.de/img/scale/147656/50/5d50891efa577b3e0631c4f55fb6637e/A53F8C77C3FDC3632445CD8B8B406E2D/servicequalitaet-trusted-shops-v4-mit-rand.png","href":"https://www.trustedshops.de/bewertung/info_X61031E283C48FA4801191D09D3CA811A.html"},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Energietarife voller Vorteile","x":32,"y":207,"w":243,"h":24,"fontFamily":"source-sans-bold","fontSize":20,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Strom","x":40,"y":271,"w":136,"h":64,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":70,"y":291,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Erdgas","x":184,"y":271,"w":136,"h":64,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":212,"y":291,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Autostrom","x":40,"y":343,"w":136,"h":64,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":53,"y":363,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Wärmestrom","x":184,"y":343,"w":136,"h":64,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":188,"y":363,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"PLZ","x":40,"y":431,"w":25,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"PLZ","x":40,"y":460,"w":280,"h":54,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 86, 146)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Personenanzahl im Haushalt","x":40,"y":538,"w":280,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":61,"y":582,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":123,"y":582,"w":30,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"2 Personen","x":157,"y":583,"w":80,"h":22,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":275,"y":582,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"Jahresverbrauch in kWh","x":40,"y":645,"w":149,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Jahresverbrauch in kWh","x":40,"y":674,"w":280,"h":54,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Strompreis berechnen","x":40,"y":752,"w":280,"h":54,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Gute Gründe für bessere Energie","x":16,"y":866,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":80,"y":997,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/engagement"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Engagement","x":24,"y":1036,"w":145,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1,"href":"/de/ihre-mainova/ueber-uns/engagement"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":252,"y":997,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/tarife#142728"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Tarifvielfalt","x":201,"y":1036,"w":135,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1,"href":"/de/tarife#142728"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mit Mainova Plus Card","x":36,"y":1176,"w":121,"h":50,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"/de/service/plus"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":80,"y":1108,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/plus"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Vorteilsprogramm","x":24,"y":1147,"w":145,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/plus"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":252,"y":1108,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Serviceangebot","x":201,"y":1147,"w":135,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Unsere Auszeichnungen","x":16,"y":1299,"w":328,"h":42,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":44,"y":1370,"w":120,"h":138,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[120,138],"src":"https://www.mainova.de/img/fit/147656/120/160/5d50891efa577b3e0631c4f55fb6637e/C0BBD8C7CE4CC2E35FDA5FE5BFFD6554/servicequalitaet-trusted-shops-v4-mit-rand.avif","href":"https://www.trustedshops.de/bewertung/info_X61031E283C48FA4801191D09D3CA811A.html"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Energiewende Award 2026/27: Gewinner als Top-Energieversorger in der Kategorie …","x":197,"y":1370,"w":118,"h":160,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[118,160],"src":"https://www.mainova.de/img/fit/170194/120/160/b6465221da061fff19f604b86d9f44e6/F2D5BA062385819184E5541B63615C44/ewa-siegel-energiewende-2026-27.avif","href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h3","text":"Energiewende Award 2026 – Strom, Wärme, Energiewende","x":196,"y":1370,"w":120,"h":160,"fontFamily":"source-sans-bold","fontSize":20,"lineHeight":26,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Preissieger Mainova Siegel von Focus Money","x":133,"y":1562,"w":94,"h":159,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[94,160],"src":"https://www.mainova.de/img/fit/164474/120/160/423f67484b6b01ee05675537aeaff9f4/D2148FCABE8F6F3BC9F7B3841E4F29E5/focus-money-unternehmen-des-jahres-2026.avif","href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h3","text":"Unternehmen des Jahres 2026 Deutschland Test","x":120,"y":1562,"w":120,"h":160,"fontFamily":"source-sans-bold","fontSize":20,"lineHeight":26,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Verantwortungsvoller Umgang mit Energie","x":16,"y":1794,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Luftansicht Frankfurt, in der Mitte fließt vertikal der Main.","x":16,"y":1899,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/90644/landscape_ratio16x9/690/388/107f8d7b9efd613abe785edebccdf992/630A425DC7CEFC46EC452A6DC1F51589/buehne-gb-2022.avif","href":"/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Versorgungssicherheit Frankfurt","x":16,"y":2104,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Wärmepumpen, Ladepunkte, neue Rechenzentren & Co: Schon heute frisst unser Allt…","x":16,"y":2136,"w":295,"h":160,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":8},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":2316,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Blogbeitrag lesen","x":16,"y":2316,"w":136,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Kneipenwirt in Frankfurt","x":16,"y":2396,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/164968/landscape_ratio16x9/690/388/e3f977c6769c87363c77c222cb86ff8d/20A359E3D2ED0487ACDF1373FE7D2FBA/buehne-es-geht-voran-neu.avif","href":"/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Es geht voran - Energiezukunft in Frankfurt","x":16,"y":2600,"w":328,"h":43,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Mainova macht Frankfurts Energieversorgung fit für die Zukunft. Dafür verlegen …","x":16,"y":2653,"w":295,"h":100,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":5},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":2773,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Hier bauen wir an Frankfurts Energiezukunft","x":16,"y":2773,"w":300,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Frankfurt Skyline am Abend mit Lichtern","x":16,"y":2853,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/143614/landscape_ratio16x9/690/388/8d1738b7e7412b06690e88cf9540054f/89556CD04C29C7E1C25AC47E313A1DEB/buehne-fernwaerme-frankfurt.avif","href":"/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Mehr Fernwärme für Frankfurt","x":16,"y":3058,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Zuverlässig und wartungsarm: Informieren Sie sich über die Vorteile und den gep…","x":16,"y":3089,"w":295,"h":60,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":3},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":3169,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Wärme für Frankfurt","x":16,"y":3169,"w":153,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Frau und Kind vor Rechenschieber","x":16,"y":3249,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/41812/landscape_ratio16x9/690/388/e5a71e8bc52209f12c987d1ec84b6eb2/948948B21D6B4807EEAF8BEB7BFEF757/buehne-preisfakten.avif","href":"/de/wissenswertes/ratgeber/preisfakten"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Preisfakten","x":16,"y":3454,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Als verlässlicher Energiepartner an Ihrer Seite: Wir erläutern Ihnen die Zusamm…","x":16,"y":3485,"w":295,"h":80,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":4},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":3585,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/wissenswertes/ratgeber/preisfakten"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Die Preisfakten im Detail","x":16,"y":3585,"w":181,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/wissenswertes/ratgeber/preisfakten"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Junge Menschen stehen in einer Gruppe in einem großen Raum","x":16,"y":3665,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/171110/landscape_ratio16x9/690/388/be3de4310e7f845721b2673bc33cc8d2/75551A8DAA84606ACFF3185254CB265C/blog-azubistart-2026.avif","href":"/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Karrierestart bei Mainova","x":16,"y":3870,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Willkommen an Bord: Im August haben 50 Nachwuchskräfte ihre Ausbildung oder ihr…","x":16,"y":3902,"w":295,"h":140,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":7},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":4062,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Karrierestart bei Mainova","x":16,"y":4062,"w":185,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Paar sitzt mit Smartphone und Tablet auf Sofa","x":16,"y":4142,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/89526/landscape_ratio16x9/690/388/c30671cebc43eed14fe60e0fac8d7efc/D418209BB2539895EDBEECE1A051DB76/blog-buehne-kundenservice-20220127.avif","href":"/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Service, der einfach funktioniert","x":16,"y":4346,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Zählerstände online melden oder Abschläge bequem ändern – digitale Services erl…","x":16,"y":4378,"w":295,"h":100,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":5},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":4498,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Blogbeitrag lesen","x":16,"y":4498,"w":136,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Die Energiezukunft gestalten","x":16,"y":4649,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":0,"y":4724,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/99530/landscape_ratio16x9/690/388/c15e6e9c3de007287f6e707bfead85f2/07A5477A8CA50612BE27BDC93D907C6A/buehne-permission-info.avif","href":"/de/service/weitere-angebote/mainova-newsletter"},
+  {"section":6,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Exklusiv für unsere Kunden - Immer bestens informiert","x":16,"y":4958,"w":328,"h":60,"fontFamily":"source-sans-bold","fontSize":25,"lineHeight":30,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Im Mainova Newsletter informieren wir Sie regelmäßig über aktuelle Entwicklunge…","x":16,"y":5036,"w":328,"h":98,"fontFamily":"Roboto","fontSize":14,"lineHeight":19.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":5},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt anmelden","x":16,"y":5169,"w":157,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/service/weitere-angebote/mainova-newsletter"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"Mann geht mit Umzugskarton eine Treppe hinab","x":0,"y":5275,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/133264/landscape_ratio16x9/690/388/dcb9f0fb25919539baf8c8a251340988/69954504A876DBAA65BB0EEADFAD63BB/buehne-umzug-neu.avif","href":"/de/service/services-ohne-login/umzugshilfe"},
+  {"section":6,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Sie ziehen um – wir kümmern uns um Ihre Energie!","x":16,"y":5510,"w":328,"h":60,"fontFamily":"source-sans-bold","fontSize":25,"lineHeight":30,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Steht bei Ihnen ein Umzug an? Nehmen Sie Mainova mit in Ihr neues Zuhause! Wir …","x":16,"y":5588,"w":328,"h":137,"fontFamily":"Roboto","fontSize":14,"lineHeight":19.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":7},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Entspannter umziehen","x":16,"y":5760,"w":201,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/service/services-ohne-login/umzugshilfe"},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Kundenservice rund um die Uhr","x":16,"y":5908,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Machen Sie es sich leicht! Im Mainova OnlineService verwalten Sie Rechnungen, V…","x":16,"y":5997,"w":328,"h":84,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 77, 77)","lines":4},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Mainova OnlineService","x":201,"y":5999,"w":142,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":1,"href":"/de/onlineservice/dashboard"},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"FAQ","x":295,"y":6062,"w":25,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":1,"href":"/de/wissenswertes/faq"},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":null,"text":"Frau liegt auf der Couch und surft am Laptop mit Tochter auf dem Rücken","x":16,"y":6111,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[470,264],"src":"https://www.mainova.de/resource/image/73278/landscape_ratio16x9/470/264/c054ddecbac064d232ae8ef902d2b1f7/DD561B9710C88C72B9A56FE97B6F7C46/buehne-meinemainova.avif"},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"OnlineService Login","x":16,"y":6335,"w":328,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":1,"href":"/de/onlineservice/dashboard"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6460,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Zuhause","x":16,"y":6459,"w":119,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6505,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Unternehmen","x":16,"y":6503,"w":161,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6549,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Über Mainova","x":16,"y":6548,"w":130,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6594,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/karriere"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":16,"y":6592,"w":87,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/karriere"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6638,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":16,"y":6637,"w":163,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6683,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/presse"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Presse","x":16,"y":6681,"w":75,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/presse"},
+  {"section":8,"region":"footer","kind":"text","tag":"span","role":null,"text":"Kundenservice","x":16,"y":6746,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"OnlineService","x":16,"y":6790,"w":147,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/onlineservice/dashboard"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQ & Hilfecenter","x":16,"y":6854,"w":171,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/wissenswertes/faq"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Zählerstand erfassen","x":16,"y":6918,"w":194,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"},
+  {"section":8,"region":"footer","kind":"text","tag":"span","role":null,"text":"Zählerstand übermitteln:","x":16,"y":6994,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"0800 0004263","x":16,"y":7034,"w":129,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"tel:08000004263"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":7034,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:08000004263"},
+  {"section":8,"region":"footer","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":151,"y":7034,"w":24,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":20.7,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Mainova Newsletter","x":16,"y":7093,"w":185,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/weitere-angebote/mainova-newsletter"},
+  {"section":8,"region":"footer","kind":"text","tag":"span","role":null,"text":"Folgen Sie uns auf","x":16,"y":7222,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":12,"y":7262,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/MainovaAG"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":52,"y":7262,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://twitter.com/MainovaService"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":92,"y":7262,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/mainova"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":132,"y":7262,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/mainovaag/"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":172,"y":7262,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.tiktok.com/@mainovaag"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":212,"y":7262,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/mainovaag"},
+  {"section":8,"region":"footer","kind":"text","tag":"span","role":null,"text":"Mainova App","x":16,"y":7317,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":8,"region":"footer","kind":"image","tag":"picture","role":"link","text":"android","x":16,"y":7357,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90406/de16e8773b4fc92e0a177ad69c39e76b/A4EDDE66695FBAFDFF7D86BE858DA32D/logo-play-store.avif","href":"https://play.google.com/store/apps/details?id=de.mainova.mainova.app"},
+  {"section":8,"region":"footer","kind":"image","tag":"picture","role":"link","text":"apple","x":154,"y":7357,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90408/369be46f6cd51f3901e7cc602ffbb27f/20BC2A8D6D647D74A11E2C495CF4F2E1/logo-apple-store.avif","href":"https://apps.apple.com/de/app/mainova-app/id1590992330"},
+  {"section":8,"region":"footer","kind":"text","tag":"label","role":null,"text":"Tarife & Angebote","x":16,"y":7467,"w":328,"h":50,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":8,"region":"footer","kind":"text","tag":"label","role":null,"text":"Services & Informationen","x":16,"y":7517,"w":328,"h":51,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":8,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Mainova AG","x":16,"y":7797,"w":107,"h":18,"fontFamily":"Roboto","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":7635,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/impressum"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":8,"y":7635,"w":94,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/impressum"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":114,"y":7635,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/datenschutz"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz","x":114,"y":7635,"w":102,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/datenschutz"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":7681,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vertrag kündigen","x":8,"y":7681,"w":130,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":150,"y":7681,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"● Vertrag widerrufen ●","x":150,"y":7681,"w":166,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":8,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":7727,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/barrierefreiheit"},
+  {"section":8,"region":"footer","kind":"control","tag":"a","role":"link","text":"Barrierefreiheit","x":8,"y":7727,"w":116,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/barrierefreiheit"}
+ ]
+}

@@ -1,0 +1,1360 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-23T08:49:10.222Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.json",
+      "stardust/current/assets/css/oeb.css"
+    ],
+    "synthesizedInputs": [],
+    "notes": "Census measured 10 representative pages at 1440 and 360 (the full 92-page pass was stopped: the origin pace backed off to 15 s per navigation); token sheet (--color-*, --space-*) read from every page record customProps."
+  },
+  "origins": [
+    {
+      "origin": "https://www.mainova.de",
+      "role": "primary",
+      "pages": 92
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "file": "stardust/current/assets/logo.svg",
+    "variants": [
+      "stardust/current/assets/logo.svg (white, header)",
+      "stardust/current/assets/logo-blue.svg (blue, mobile flyout)"
+    ],
+    "sourceSelector": "header .main-nav__logo img"
+  },
+  "favicon": {
+    "file": "stardust/current/assets/favicon.ico"
+  },
+  "palette": [
+    {
+      "value": "#ffffff",
+      "role": "background",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/wohnungswirtschaft",
+          "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2) > h1",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(1) > div > div > h1",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2) > h1",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#002c77",
+      "role": "primary",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "body > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "body > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "body > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#d82130",
+      "role": "accent-cta",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > a > span:nth-of-type(2)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > a",
+          "prop": "link"
+        }
+      ]
+    },
+    {
+      "value": "#0097d3",
+      "role": "secondary",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#main-content > div:nth-of-type(1) > div:nth-of-type(2) > button",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/wohnungswirtschaft",
+          "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#splide02 > div:nth-of-type(1) > button:nth-of-type(1)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#d9d9d9",
+      "role": "border",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "selector": "nav > div > div:nth-of-type(2) > div > ul:nth-of-type(2) > li:nth-of-type(1) > button",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > table:nth-of-type(1) > tbody > tr:nth-of-type(1) > td:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "nav > div > div:nth-of-type(2) > div > ul:nth-of-type(2) > li:nth-of-type(1) > button",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#f0f5f7",
+      "role": "surface",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "nav",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "nav > div > div:nth-of-type(2) > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/wohnungswirtschaft",
+          "selector": "nav > div > div:nth-of-type(2) > div",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#4d4d4d",
+      "role": "text",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "selector": "#main-content > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > span > p > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(3) > div > div > div:nth-of-type(1) > p",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#333333",
+      "role": "text-strong",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#tabPill1 > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > label",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "nav > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "nav > ul:nth-of-type(2) > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#666666",
+      "role": "text-muted",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/tarife/strom",
+          "selector": "#main-content > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > span:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/wohnungswirtschaft",
+          "selector": "#main-content > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div > span:nth-of-type(1) > p:nth-of-type(3)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "nav > ul:nth-of-type(2) > li:nth-of-type(4) > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#d9e5ec",
+      "role": "surface-alt",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#trigger-tabPill2",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "selector": "#trigger-tabPill2",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > button:nth-of-type(1)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#ffffff33",
+      "role": "other",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "footer > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "footer > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "selector": "footer > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#6680ad",
+      "role": "muted-blue",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#zipAndCity-1",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "selector": "#zipAndCity-1",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/tarife/strom",
+          "selector": "#zipAndCity-1",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#9797974d",
+      "role": "other",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(11) > div > div > div:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#033572bf",
+      "role": "other",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(1) > div > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/wohnungswirtschaft",
+          "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(1) > div > div",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#002c77e0",
+      "role": "other",
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/tarife/strom",
+          "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(1)",
+          "prop": "background"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "families": [
+      {
+        "family": "Roboto",
+        "count": 379,
+        "headings": 0,
+        "text": 214,
+        "buttons": 165
+      },
+      {
+        "family": "source-sans-bold",
+        "count": 306,
+        "headings": 302,
+        "text": 0,
+        "buttons": 4
+      },
+      {
+        "family": "source-sans-semi",
+        "count": 2,
+        "headings": 0,
+        "text": 0,
+        "buttons": 2
+      }
+    ],
+    "headingFamily": "source-sans-bold",
+    "bodyFamily": "Roboto",
+    "sizes": [
+      {
+        "px": 52,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 48,
+        "count": 47,
+        "headings": 47,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 36,
+        "count": 19,
+        "headings": 19,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 30,
+        "count": 14,
+        "headings": 14,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 28,
+        "count": 99,
+        "headings": 99,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 25,
+        "count": 14,
+        "headings": 14,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 24,
+        "count": 37,
+        "headings": 37,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 20,
+        "count": 4,
+        "headings": 3,
+        "text": 1,
+        "buttons": 0
+      },
+      {
+        "px": 18,
+        "count": 73,
+        "headings": 65,
+        "text": 2,
+        "buttons": 6
+      },
+      {
+        "px": 16,
+        "count": 93,
+        "headings": 3,
+        "text": 77,
+        "buttons": 13
+      },
+      {
+        "px": 14,
+        "count": 286,
+        "headings": 0,
+        "text": 134,
+        "buttons": 152
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": 48,
+        "fontWeight": "700",
+        "count": 3,
+        "score": 145.49
+      },
+      "h2": {
+        "fontSize": 48,
+        "fontWeight": "700",
+        "count": 42,
+        "score": 544.38
+      },
+      "h3": {
+        "fontSize": 28,
+        "fontWeight": "700",
+        "count": 41,
+        "score": 313.75
+      },
+      "h4": {
+        "fontSize": 24,
+        "fontWeight": "700",
+        "count": 6,
+        "score": 102.88
+      }
+    },
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "note": "fluid clamp() headline-* scale; measured sizes 48/36/30/28/25/24/18/16/14 px have no constant ratio"
+    },
+    "files": [
+      {
+        "family": "source-sans-semi",
+        "weight": 600,
+        "file": "stardust/current/assets/fonts/source-sans-pro-v11-latin-600.woff2",
+        "license": "OFL"
+      },
+      {
+        "family": "source-sans-italic",
+        "weight": 400,
+        "style": "italic",
+        "file": "stardust/current/assets/fonts/source-sans-pro-v11-latin-italic.woff2",
+        "license": "OFL"
+      },
+      {
+        "family": "source-sans-bold",
+        "weight": 700,
+        "file": "stardust/current/assets/fonts/source-sans-pro-v11-latin-700.woff2",
+        "license": "OFL"
+      },
+      {
+        "family": "Roboto",
+        "weight": 400,
+        "file": "stardust/current/assets/fonts/roboto-regular.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "Roboto",
+        "weight": 700,
+        "file": "stardust/current/assets/fonts/roboto-bold.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "Roboto",
+        "weight": 400,
+        "style": "italic",
+        "file": "stardust/current/assets/fonts/roboto-italic.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "Roboto",
+        "weight": 700,
+        "style": "italic",
+        "file": "stardust/current/assets/fonts/roboto-bolditalic.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "roboto-light",
+        "weight": 300,
+        "file": "stardust/current/assets/fonts/roboto-v20-latin-300.woff2",
+        "license": "Apache-2.0"
+      }
+    ]
+  },
+  "motifs": {
+    "borderRadius": {
+      "mode": "8px",
+      "areaMode": "8px",
+      "pill": "100px",
+      "values": [
+        {
+          "value": "100px",
+          "count": 192,
+          "area": 1582656,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#tabPill1 > div > div:nth-of-type(2) > button"
+            },
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > a > div > div:nth-of-type(3) > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > a > div > div:nth-of-type(3) > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(1) > div > div > div > a"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "nav > ul:nth-of-type(2) > li:nth-of-type(1) > a"
+            }
+          ]
+        },
+        {
+          "value": "8px",
+          "count": 76,
+          "area": 1129284,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#trigger-tabPill1"
+            },
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#trigger-tabPill2"
+            },
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#trigger-tabPill3"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#trigger-tabPill1"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#trigger-tabPill2"
+            }
+          ]
+        },
+        {
+          "value": "2px",
+          "count": 21,
+          "area": 1344,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(11) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(11) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "0px 0px 10px",
+          "count": 20,
+          "area": 132160,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "nav > div > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "nav > div > div:nth-of-type(2) > div > div > a"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "nav > div > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "nav > div > div:nth-of-type(2) > div > div > a"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+              "selector": "nav > div > a:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "52px",
+          "count": 20,
+          "area": 216320,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/kontakt",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/kontakt",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "30px",
+          "count": 16,
+          "area": 139544,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(8) > div:nth-of-type(2) > ul"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(9) > div:nth-of-type(2) > ul"
+            },
+            {
+              "url": "https://www.mainova.de/de/impressum",
+              "selector": "#main-content > div:nth-of-type(4) > div:nth-of-type(2) > ul"
+            },
+            {
+              "url": "https://www.mainova.de/de/kontakt",
+              "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > ul"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(2) > div"
+            }
+          ]
+        },
+        {
+          "value": "50px",
+          "count": 14,
+          "area": 222825,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(8) > div > div:nth-of-type(1) > button:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(8) > div > div:nth-of-type(1) > button:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(8) > div > div:nth-of-type(1) > button:nth-of-type(3)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(8) > div > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "0px 0px 16px",
+          "count": 10,
+          "area": 126720,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "header > div:nth-of-type(2) > a"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "header > div:nth-of-type(2) > a"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+              "selector": "header > div:nth-of-type(2) > a"
+            },
+            {
+              "url": "https://www.mainova.de/de/impressum",
+              "selector": "header > div:nth-of-type(2) > a"
+            },
+            {
+              "url": "https://www.mainova.de/de/kontakt",
+              "selector": "header > div:nth-of-type(2) > a"
+            }
+          ]
+        },
+        {
+          "value": "50%",
+          "count": 8,
+          "area": 22784,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#splide01-slide01 > a > div > div > div > div > div > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#splide02 > div:nth-of-type(1) > button:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#splide02 > div:nth-of-type(1) > button:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/wohnungswirtschaft",
+              "selector": "#splide01 > div:nth-of-type(1) > button:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/wohnungswirtschaft",
+              "selector": "#splide01 > div:nth-of-type(1) > button:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "16px",
+          "count": 6,
+          "area": 988016,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(4) > form > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/stromanbieter-berlin",
+              "selector": "#main-content > div:nth-of-type(3) > form > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/wohnungswirtschaft",
+              "selector": "#main-content > div:nth-of-type(4) > form > div"
+            }
+          ]
+        },
+        {
+          "value": "0px 0px 0px 10px",
+          "count": 5,
+          "area": 472976,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(1) > div > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/service",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/stromanbieter-berlin",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/wohnungswirtschaft",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "0px 0px 0px 16px",
+          "count": 5,
+          "area": 955880,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(1) > div > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/service",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/stromanbieter-berlin",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/wohnungswirtschaft",
+              "selector": "#main-content > div:nth-of-type(1) > div > div:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "16px 16px 0px 0px",
+          "count": 4,
+          "area": 115879,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/tarife/strom",
+              "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "5px",
+          "count": 4,
+          "area": 10741,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#splide02 > div:nth-of-type(3)"
+            },
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#splide02 > div:nth-of-type(3) > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/wohnungswirtschaft",
+              "selector": "#splide01 > div:nth-of-type(3)"
+            },
+            {
+              "url": "https://www.mainova.de/de/wohnungswirtschaft",
+              "selector": "#splide01 > div:nth-of-type(3) > div"
+            }
+          ]
+        },
+        {
+          "value": "23px",
+          "count": 3,
+          "area": 6348,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div > div"
+            }
+          ]
+        },
+        {
+          "value": "40px",
+          "count": 3,
+          "area": 19200,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div > div"
+            }
+          ]
+        },
+        {
+          "value": "0px 0px 16px 16px",
+          "count": 2,
+          "area": 382448,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/tarife/strom",
+              "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "0px 16px 16px",
+          "count": 2,
+          "area": 406464,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://www.mainova.de/de/tarife/strom",
+              "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "28px",
+          "count": 2,
+          "area": 113488,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen",
+              "selector": "#main-content > div:nth-of-type(8) > div > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+              "selector": "#main-content > div:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "0px 100px 100px 0px",
+          "count": 1,
+          "area": 6860,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+              "selector": "#main-content > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > p:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "100px 0px 0px 100px",
+          "count": 1,
+          "area": 7693,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+              "selector": "#main-content > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > p:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "10px 10px 10px 0px",
+          "count": 1,
+          "area": 13552,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(1) > div:nth-of-type(2) > button"
+            }
+          ]
+        },
+        {
+          "value": "16px 16px 16px 0px",
+          "count": 1,
+          "area": 20452,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(1) > div:nth-of-type(2) > button"
+            }
+          ]
+        },
+        {
+          "value": "6px 0px 6px 6px",
+          "count": 1,
+          "area": 6035,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "6px 6px 6px 0px",
+          "count": 1,
+          "area": 6460,
+          "sources": [
+            {
+              "url": "https://www.mainova.de/de/",
+              "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1)"
+            }
+          ]
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "value": "rgb(217, 229, 236) 0px 12px 24px 0px",
+        "count": 28,
+        "sources": [
+          {
+            "url": "https://www.mainova.de/de/",
+            "selector": "#main-content > div:nth-of-type(2) > form > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://www.mainova.de/de/",
+            "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+          },
+          {
+            "url": "https://www.mainova.de/de/",
+            "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+          },
+          {
+            "url": "https://www.mainova.de/de/fuer-unternehmen",
+            "selector": "#splide02-slide01 > div > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.mainova.de/de/fuer-unternehmen",
+            "selector": "#main-content > div:nth-of-type(4) > form > div"
+          }
+        ]
+      },
+      {
+        "value": "rgba(51, 51, 51, 0.15) 0px 15px 15px -15px",
+        "count": 20,
+        "sources": [
+          {
+            "url": "https://www.mainova.de/de/",
+            "selector": "nav"
+          },
+          {
+            "url": "https://www.mainova.de/de/fuer-unternehmen",
+            "selector": "nav"
+          },
+          {
+            "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+            "selector": "nav"
+          },
+          {
+            "url": "https://www.mainova.de/de/impressum",
+            "selector": "nav"
+          },
+          {
+            "url": "https://www.mainova.de/de/kontakt",
+            "selector": "nav"
+          }
+        ]
+      },
+      {
+        "value": "rgba(51, 51, 51, 0.15) 0px 0px 15px 0px",
+        "count": 16,
+        "sources": [
+          {
+            "url": "https://www.mainova.de/de/",
+            "selector": "#main-content > div:nth-of-type(8) > div:nth-of-type(2) > ul"
+          },
+          {
+            "url": "https://www.mainova.de/de/fuer-unternehmen",
+            "selector": "#main-content > div:nth-of-type(9) > div:nth-of-type(2) > ul"
+          },
+          {
+            "url": "https://www.mainova.de/de/impressum",
+            "selector": "#main-content > div:nth-of-type(4) > div:nth-of-type(2) > ul"
+          },
+          {
+            "url": "https://www.mainova.de/de/kontakt",
+            "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > ul"
+          },
+          {
+            "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+            "selector": "#main-content > div:nth-of-type(2) > div"
+          }
+        ]
+      }
+    ],
+    "gradients": []
+  },
+  "hover": [
+    {
+      "kind": "button",
+      "from": {
+        "borderColor": "rgb(217, 217, 217)"
+      },
+      "to": {
+        "borderColor": "rgb(171, 171, 171)"
+      },
+      "count": 19,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#main-content > div:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#main-content > div:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "selector": "div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span > a"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "from": {
+        "borderColor": "rgb(0, 151, 211)"
+      },
+      "to": {
+        "borderColor": "rgb(255, 255, 255)"
+      },
+      "count": 17,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > a"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "from": {
+        "backgroundColor": "rgb(216, 33, 48)",
+        "borderColor": "rgb(216, 33, 48)"
+      },
+      "to": {
+        "backgroundColor": "rgb(162, 12, 24)",
+        "borderColor": "rgb(162, 12, 24)"
+      },
+      "count": 16,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#tabPill1 > div > div:nth-of-type(2) > button"
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#tabPill1 > div > div:nth-of-type(2) > button"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(1) > div > div > div > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(1) > div > div > div > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(4) > div > div:nth-of-type(3) > div > a"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "from": {
+        "color": "rgb(0, 44, 119)",
+        "borderColor": "rgb(0, 44, 119)"
+      },
+      "to": {
+        "color": "rgb(0, 151, 211)",
+        "borderColor": "rgb(0, 151, 211)"
+      },
+      "count": 4,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(8) > div > div:nth-of-type(1) > button:nth-of-type(1)"
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(8) > div > div:nth-of-type(1) > button:nth-of-type(1)"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(1)"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "from": {
+        "backgroundColor": "rgb(216, 33, 48)",
+        "borderColor": "rgb(217, 217, 217)"
+      },
+      "to": {
+        "backgroundColor": "rgb(162, 12, 24)",
+        "borderColor": "rgb(171, 171, 171)"
+      },
+      "count": 2,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(1) > div > div > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(1) > div > div > a"
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "from": {
+        "color": "rgb(0, 44, 119)"
+      },
+      "to": {
+        "color": "rgb(255, 255, 255)"
+      },
+      "count": 2,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "selector": "#main-content > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "from": {
+        "backgroundColor": "rgb(225, 234, 240)",
+        "color": "rgb(0, 44, 119)"
+      },
+      "to": {
+        "backgroundColor": "rgb(0, 44, 119)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "count": 1,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen",
+          "selector": "#main-content > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > button:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "from": {
+        "color": "rgb(0, 44, 119)"
+      },
+      "to": {
+        "color": "rgb(0, 151, 211)"
+      },
+      "count": 1,
+      "sources": [
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "selector": "#main-content > div:nth-of-type(2) > div > ul > li:nth-of-type(1) > a"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "heroHeadline": "Energietarife voller Vorteile",
+    "tagline": "Mainova: Wir versorgen Privathaushalte und Unternehmen zuverlässig mit Strom, Erdgas, Wasser und Wärme. Zu den Tarifen und Dienstleistungen!",
+    "firstParagraph": "Genießen Sie unsere lebenswerte Region! Wir engagieren uns für Bildung, Sport, Kultur und fördern eine nachhaltige Energiezukunft.",
+    "ctas": [
+      "Jetzt Tarif berechnen",
+      "Mehr erfahren",
+      "Zum Rechner"
+    ]
+  },
+  "iconFont": null,
+  "systemComponents": [
+    {
+      "kind": "header",
+      "occurrences": 92,
+      "notes": "portal nav + main nav with mega flyouts; slimmer careers variant on de-fernwaerme-stellenangebote"
+    },
+    {
+      "kind": "footer",
+      "occurrences": 92,
+      "notes": "navy footer: link columns, hotline 0800 0004263, app badges, social icons, legal row"
+    }
+  ],
+  "crossPromo": {
+    "detected": true,
+    "anchor": "Wir sind persönlich für Sie da",
+    "pages": 21
+  }
+}

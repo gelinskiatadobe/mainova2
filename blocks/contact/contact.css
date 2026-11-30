@@ -1,0 +1,92 @@
+/*
+ * contact — source .module-contact (+ .module-introbox with text).
+ * Ported from the gated prototype (stardust/prototypes/index.css § Contact).
+ */
+main > .section.contact-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.contact-container > .default-content-wrapper {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.contact-container .default-content-wrapper :is(h2, h3) {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.contact-container .default-content-wrapper p {
+  margin: 1em 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+main > .section.contact-container > .contact-wrapper {
+  max-width: 750px;
+}
+
+.contact {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact .contact-img {
+  max-width: 470px;
+  margin: 0 auto;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.contact .contact-img picture {
+  display: block;
+}
+
+.contact .contact-img img {
+  width: 100%;
+  max-width: 470px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.contact .contact-cta {
+  margin-top: 38px;
+}
+
+.contact .contact-cta p {
+  margin: 0;
+}
+
+.contact .contact-cta a {
+  width: 100%;
+}
+
+@media (width >= 768px) {
+  main > .section.contact-container > .default-content-wrapper {
+    margin-bottom: 40px;
+  }
+
+  .contact-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .contact-container .default-content-wrapper p {
+    font-size: 1rem;
+  }
+
+  .contact .contact-cta {
+    margin-top: 47px;
+  }
+
+  .contact .contact-cta a {
+    width: auto;
+  }
+}

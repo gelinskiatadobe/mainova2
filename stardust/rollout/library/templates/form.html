@@ -1,0 +1,86 @@
+<body>
+<header></header>
+<main>
+<div>
+<div class="request-form">
+        <div><div><p>:mail-outline:</p><h1>Kontakt f&uuml;r Gesch&auml;ftskunden</h1></div></div>
+        <div><div><h3>Ihre Anfrage</h3></div><div>line</div></div>
+        <div><div></div><div>radio*</div><div>100</div><div><ul><li>Ich bin kein Mainova Kunde<ul><li>NO_CUSTOMER</li></ul></li><li>Ich bin Mainova Kunde<ul><li>IS_CUSTOMER</li></ul></li></ul></div><div>row</div></div>
+        <div><div><p>Betreff</p></div><div>select*</div><div>75</div><div><ul><li>Betreff</li><li>Ich m&ouml;chte einen neuen Vertrag abschlie&#223;en<ul><li>DIVISION</li><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li><li>Ich w&uuml;nsche eine Tarifberatung<ul><li>DIVISION</li><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li></ul></div><div>row when NO_CUSTOMER</div></div>
+        <div><div><p>Betreff</p></div><div>select*</div><div>75</div><div><ul><li>Betreff</li><li>Abschlag &auml;ndern<ul><li>BILLING_PLAN</li><li>BILLING_DUE_DATE</li><li>FORM</li><li>BUTTON</li></ul></li><li>Fragen zur Rechnung<ul><li>BILLING_INFO</li><li>INVOICE</li><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li><li>Fragen zu Zahlungen<ul><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li><li>Ich m&ouml;chte einen neuen/weiteren Vertrag abschlie&#223;en<ul><li>DIVISION</li><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li><li>Ich w&uuml;nsche eine Tarifberatung<ul><li>DIVISION</li><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li><li>K&uuml;ndigung<ul><li>CANCELLATION</li></ul></li><li>Kundendaten &auml;ndern<ul><li>PERSONAL_DATA</li><li>FORM</li><li>BUTTON</li></ul></li><li>SEPA-Lastschriftverfahren aktivieren<ul><li>HEADLINE_PAYMENT</li><li>PAYMENT</li><li>INFO_PAYMENT</li><li>FORM</li><li>BUTTON</li></ul></li><li>Umzug<ul><li>RELOCATION</li></ul></li><li>Z&auml;hlerstand eingeben<ul><li>METER_READING</li></ul></li><li>Sonstiges<ul><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li></ul></div><div>row when IS_CUSTOMER</div></div>
+        <div><div><h4>Sparte</h4></div><div>when DIVISION</div></div>
+        <div><div><p>Sparte (Optional)</p></div><div>select</div><div>75</div><div><ul><li>Sparte (Optional)</li><li>Strom</li><li>Erdgas</li><li>W&auml;rme</li><li>Wasser</li></ul></div><div>row when DIVISION</div></div>
+        <div><div><h4>Wie hoch ist Ihr Jahresverbrauch?</h4></div><div>when DIVISION</div></div>
+        <div><div><p>Geben Sie bitte Ihren Jahresverbrauch an (Optional)</p></div><div>text</div><div>75</div><div></div><div>row when DIVISION</div></div>
+        <div><div><p>Sie k&ouml;nnen Ihren Z&auml;hlerstand auch online eingeben:</p><p><a href="https://www.mainova.de/de/onlineservice/uc03/zaehlerstand">Im OnlineService</a></p><p><a href="https://www.mainova.de/de/onlineservice/uc50-1/zaehlerstand-erfassen">Ohne Login</a></p></div><div>info when METER_READING</div></div>
+        <div><div><p>Anliegen</p></div><div>select*</div><div>75</div><div><ul><li>Anliegen</li><li>Registrierung<ul><li>REG</li><li>MESSAGE</li><li>FORM</li><li>BUTTON</li></ul></li><li>Kennwort vergessen<ul><li>KV</li></ul></li></ul></div><div>row when ISSUE</div></div>
+        <div><div><p>Sie k&ouml;nnen Ihre Kundendaten im OnlineService &auml;ndern</p><p>Oder f&uuml;llen Sie das nachfolgende Formular zum &Auml;ndern Ihrer Kundendaten aus.</p><p><em><a href="https://www.mainova.de/de/onlineservice/uc28/meine-kundendaten">OnlineService</a></em></p></div><div>info when PERSONAL_DATA</div></div>
+        <div><div><p>Weitere Informationen finden Sie auf unserer Seite Rechnungserkl&auml;rung.</p><p><em><a href="https://www.mainova.de/de/wissenswertes/ratgeber/rechnungserklaerung">Zur Rechnungserkl&auml;rung</a></em></p></div><div>info when BILLING_INFO</div></div>
+        <div><div><p>Hier k&ouml;nnen Sie bequem Ihr Kennwort zur&uuml;cksetzen.</p><p><em><a href="https://www.mainova.de/de/onlineservice/uc12-1/zugangsdaten-anfordern">Zugangsdaten anfordern</a></em></p></div><div>info when MISSING_LOGIN_CREDENTIALS</div></div>
+        <div><div><p>Sie k&ouml;nnen sich im OnlineService registrieren</p><p><em><a href="https://www.mainova.de/de/onlineservice/uc10-1/registrierung">Zur Registrierung</a></em></p><p>Oder haben Sie allgemeine Fragen zur Registrierung? Dann f&uuml;llen Sie bitte das nachfolgende Formular aus.</p></div><div>info when REG</div></div>
+        <div><div><p>Sie k&ouml;nnen Ihre Abschl&auml;ge im Onlineservice &auml;ndern.</p><p>Oder m&ouml;chten Sie Ihre Abschlagsf&auml;lligkeit &auml;ndern? Dann f&uuml;llen Sie bitte das folgende Formular aus.</p><p><em><a href="https://www.mainova.de/de/onlineservice/uc01/ihre-abschlagsplaene">Abschlag &auml;ndern</a></em></p></div><div>info when BILLING_PLAN</div></div>
+        <div><div><p>Die Trocknungsarbeiten aufgrund eines Wasserschadens haben Ihren Stromverbrauch &uuml;berdurchschnittlich nach oben getrieben? Das tut uns sehr leid. Gerne senden wir Ihnen eine Bescheinigung &uuml;ber die Stromkosten f&uuml;r den entsprechenden Zeitraum und empfehlen Ihnen, diese bei Ihrem Vermieter bzw. Ihrer Versicherung zur Erstattung einzureichen.</p></div><div>info when DRYING_CONSUMPTION</div></div>
+        <div><div><p>Kundennummer</p></div><div>text*</div><div>50</div><div></div><div>row when KZ</div></div>
+        <div><div><p>Z&auml;hlernummer</p></div><div>text*</div><div>50</div><div></div><div>when KZ</div></div>
+        <div><div><p>Kundennummer</p></div><div>text*</div><div>50</div><div></div><div>row when KI</div></div>
+        <div><div><p>IBAN</p></div><div>text*</div><div>50</div><div></div><div>when KI</div></div>
+        <div><div><p>Kundennummer</p></div><div>text*</div><div>50</div><div></div><div>row when KG</div></div>
+        <div><div><p>Geburtsdatum (TT.MM.JJJJ)</p></div><div>text*</div><div>50</div><div></div><div>when KG</div></div>
+        <div><div><h4>Welche Kundendaten m&ouml;chten Sie &auml;ndern?</h4></div><div>when PERSONAL_DATA</div></div>
+        <div><div><p>&Auml;nderung von</p></div><div>checkbox*</div><div>100</div><div><ul><li>Rechnungsadresse<ul><li>CHANGE_BILLING_ADDRESS</li></ul></li><li>Namens&auml;nderung<ul><li>CHANGE_NAME</li><li>UPLOAD_FIELD</li><li>MESSAGE</li></ul></li></ul></div><div>row when PERSONAL_DATA</div></div>
+        <div><div><p>PLZ</p></div><div>text*</div><div>25</div><div></div><div>row when CHANGE_BILLING_ADDRESS</div></div>
+        <div><div><p>Ort</p></div><div>text*</div><div>75</div><div></div><div>when CHANGE_BILLING_ADDRESS</div></div>
+        <div><div><p>Stra&#223;e</p></div><div>text*</div><div>75</div><div></div><div>row when CHANGE_BILLING_ADDRESS</div></div>
+        <div><div><p>Nr.</p></div><div>text*</div><div>25</div><div></div><div>when CHANGE_BILLING_ADDRESS</div></div>
+        <div><div><p>G&uuml;ltigkeitsdatum</p></div><div>date*</div><div>50</div><div></div><div>row when CHANGE_BILLING_ADDRESS</div></div>
+        <div><div><p>Bei &Auml;nderung des Vor- und/oder Familiennamens, ben&ouml;tigen wir eines der folgenden Dokumente: z.B. Heiratsurkunde, Urkunde &uuml;ber die &Auml;nderung des Vor- und/oder Familiennamens</p></div><div>when CHANGE_NAME</div></div>
+        <div><div><p>Was ben&ouml;tigen wir jetzt noch von Ihnen? Das Trocknungsprotokoll mit Angaben zum Zeitraum sowie zur verbrauchten kWh-Menge.</p></div><div>when DRYING_PROTOCOL</div></div>
+        <div><div><p>Bei Erkl&auml;rungen durch Dritte ben&ouml;tigen wir grunds&auml;tzlich eine Vertretungsvollmacht, bevor wir unsere Daten nach Ihren Angaben &auml;ndern.</p><p>Wir bitten um Vorlage einer entsprechenden Vollmacht - diese kann die Verwaltervollmacht, der Verwaltervertrag oder ein anderes geeignetes Dokument sein.</p><p><a href="https://www.mainova.de/resource/blob/123282/ab48ee398948fc9ee8bb89dd2f28fbf2/vollmacht-data.pdf">Vollmacht</a></p><p><br></p></div><div>info when POWER_OF_ATTORNEY</div></div>
+        <div><div><p>Laden Sie hier die ausgef&uuml;llte und unterschriebene Vollmacht hoch.</p></div><div>when ATTORNY_PROTOCOL</div></div>
+        <div><div><h4>Ihr gew&uuml;nschter F&auml;lligkeitstermin</h4></div><div>when BILLING_DUE_DATE</div></div>
+        <div><div></div><div>radio*</div><div>100</div><div><ul><li>Anfang des Monats</li><li>Mitte des Monats</li><li>Ende des Monats</li></ul></div><div>row when BILLING_DUE_DATE</div></div>
+        <div><div><p>Dateien hier ablegen oder Durchsuchen</p></div><div>file*</div><div>100</div><div></div><div>row when UPLOAD_FIELD</div></div>
+        <div><div><h4>Was m&ouml;chten Sie uns mitteilen?</h4></div><div>when MESSAGE</div></div>
+        <div><div><p>Ihre Nachricht</p></div><div>textarea*</div><div>75</div><div></div><div>row when MESSAGE</div></div>
+        <div><div><p>Rechnungsnummer (Optional)</p></div><div>text</div><div>75</div><div></div><div>row when INVOICE</div></div>
+        <div><div><p>Hier k&ouml;nnen Sie bequem Ihr Kennwort zur&uuml;cksetzen.</p><p><em><a href="https://www.mainova.de/de/onlineservice/uc12-1/zugangsdaten-anfordern">Zugangsdaten anfordern</a></em></p></div><div>info when KV</div></div>
+        <div><div><p>Pr&uuml;fen Sie im <a href="https://www.mainova.de/de/onlineservice/uc14/vertragsuebersicht">OnlineService</a>, ob ein Wechsel in einen g&uuml;nstigeren Tarif f&uuml;r Sie m&ouml;glich ist - oder rufen Sie uns an und wir machen den Preis-Check f&uuml;r Sie.</p><p>Tel.: <a href="tel:06980088099">069 80088099</a></p><p>M&ouml;chten Sie dennoch Ihren bestehenden Vertrag k&uuml;ndigen?</p><p><em><a href="https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/wissen-hilfe-unternehmen/kuendigung-fuer-gewerbekunden">K&uuml;ndigung f&uuml;r Gewerbekunden</a></em></p></div><div>info when CANCELLATION</div></div>
+        <div><div><p>M&ouml;chten Sie mit einem bestehenden Vertrag umziehen?</p><p><em><a href="https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/wissen-hilfe-unternehmen/kuendigung-fuer-gewerbekunden">K&uuml;ndigung f&uuml;r Gewerbekunden</a></em></p></div><div>info when RELOCATION</div></div>
+        <div><div><h4>Zahlungsweise</h4></div><div>when PAYMENT</div></div>
+        <div><div><p>Kontoinhaber</p></div><div>text*</div><div>75</div><div></div><div>row when PAYMENT</div></div>
+        <div><div><p>IBAN</p></div><div>text*</div><div>75</div><div></div><div>row when PAYMENT</div></div>
+        <div><div><p>Name der Bank (Optional)</p></div><div>text</div><div>75</div><div></div><div>row when PAYMENT</div></div>
+        <div><div><p>SWIFT / BIC (Optional)</p></div><div>text</div><div>75</div><div></div><div>row when PAYMENT</div></div>
+        <div><div><p>Hiermit erm&auml;chtige ich Mainova, Zahlungen von meinem Konto mittels Lastschrift einzuziehen. Zugleich weise ich mein Kreditinstitut an, die von Mainova auf mein Konto gezogenen Lastschriften einzul&ouml;sen. Ich kann innerhalb von acht Wochen, beginnend mit dem Belastungsdatum, die Erstattung des belasteten Betrages verlangen. Es gelten dabei die mit meinem Kreditinstitut vereinbarten Bedingungen. Die angezeigte Zahlungsweise gilt f&uuml;r die Zahlung der monatlichen Abschl&auml;ge, Vorauszahlungen und Rechnungen und auch f&uuml;r die Auszahlung von Guthaben.</p></div><div>when INFO_PAYMENT</div></div>
+        <div><div><h4>Ab wann soll die Bankverbindung f&uuml;r Guthabenauszahlungen genutzt werden?</h4></div><div>when HEADLINE_CREDIT</div></div>
+        <div><div><h4>Ab wann soll die Bankverbindung f&uuml;r Zahlungen genutzt werden?</h4></div><div>when HEADLINE_PAYMENT</div></div>
+        <div><div><p>Aktivierungsdatum</p></div><div>date*</div><div>50</div><div></div><div>row when PAYMENT</div></div>
+        <div><div><h3>Ihre Kontaktdaten</h3></div><div>line when FORM</div></div>
+        <div><div><p>Kundennummer</p></div><div>text*</div><div>75</div><div></div><div>row when IS_CUSTOMER</div></div>
+        <div><div><p>Anrede</p></div><div>select*</div><div>50</div><div><ul><li>Anrede<ul><li>salutation_1</li></ul></li><li>Herr<ul><li>salutation_1</li></ul></li><li>Frau<ul><li>salutation_1</li></ul></li><li>Divers<ul><li>salutation_1</li></ul></li><li>Firma<ul><li>salutation_3</li><li>salutation_4</li></ul></li></ul></div><div>row when FORM</div></div>
+        <div><div><p>Vorname</p></div><div>text*</div><div>50</div><div></div><div>row when salutation_1</div></div>
+        <div><div><p>Nachname</p></div><div>text*</div><div>50</div><div></div><div>when salutation_1</div></div>
+        <div><div><p>Firmenname</p></div><div>text*</div><div>75</div><div></div><div>row when salutation_3</div></div>
+        <div><div><p>Firmenname (Optional)</p></div><div>text</div><div>75</div><div></div><div>row when salutation_4</div></div>
+        <div><div><p>E-Mail</p></div><div>email*</div><div>75</div><div></div><div>row when FORM</div></div>
+        <div><div><p>Telefon (Optional)</p></div><div>text</div><div>75</div><div></div><div>row when FORM</div></div>
+        <div><div><p>Land (Optional)</p></div><div>select</div><div>50</div><div><ul><li>Land (Optional)</li><li>Australien</li><li>Belgien</li><li>Brasilien</li><li>Bulgarien</li><li>China</li><li>D&auml;nemark</li><li>Deutschland</li><li>Estland</li><li>Finnland</li><li>Frankreich</li><li>Griechenland</li><li>Gro&#223;britannien</li><li>Indien</li><li>Irland</li><li>Israel</li><li>Italien</li><li>Japan</li><li>Lettland</li><li>Litauen</li><li>Luxemburg</li><li>Malta</li><li>Neuseeland</li><li>Niederlande</li><li>Norwegen</li><li>&Ouml;sterreich</li><li>Polen</li><li>Portugal</li><li>Rum&auml;nien</li><li>Russland</li><li>Schweden</li><li>Schweiz</li><li>Singapur</li><li>Slowakei</li><li>Slowenien</li><li>Spanien</li><li>S&uuml;dafrika</li><li>Thailand</li><li>Tschechien</li><li>T&uuml;rkei</li><li>Ungarn</li><li>USA</li><li>Vereinigte Arabische Emirate</li><li>Zypern</li></ul></div><div>row when FORM</div></div>
+        <div><div><p>PLZ (Optional)</p></div><div>text</div><div>25</div><div></div><div>row when FORM</div></div>
+        <div><div><p>Ort (Optional)</p></div><div>text</div><div>75</div><div></div><div>when FORM</div></div>
+        <div><div><p>Stra&#223;e (Optional)</p></div><div>text</div><div>75</div><div></div><div>row when FORM</div></div>
+        <div><div><p>Nr. (Optional)</p></div><div>text</div><div>25</div><div></div><div>when FORM</div></div>
+        <div><div><p><a href="/de/datenschutz">Datenschutzerkl&auml;rung</a></p></div><div>when BUTTON</div></div>
+        <div><div>submit</div><div>Absenden</div><div>line when BUTTON</div></div>
+      </div>
+</div>
+<div>
+<div class="template-metadata">
+  <div><div>footer</div><div>/footer-business</div></div>
+  <div><div>nav</div><div>/nav-business</div></div>
+  <div><div>Title</div><div></div></div>
+  <div><div>Description</div><div></div></div>
+</div>
+</div>
+</main>
+<footer></footer>
+</body>

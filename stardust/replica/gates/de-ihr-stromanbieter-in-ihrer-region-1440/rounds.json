@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T18-07-09-685Z",
+          "at": "2026-11-23T18:07:09.687Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T19-42-51-562Z",
+          "at": "2026-11-23T19:42:51.563Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-56-29-475Z",
+          "at": "2026-11-23T20:56:29.476Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.962Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "origin unstable + lazy images unloaded on origin stitch; eds vs loaded origin ref-1: aligned 2.24% Δh -59 (ref1-vs-eds.json) — override gates/all-1440/overrides.json",
+          "at": "2026-11-23T20:57:05.358Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

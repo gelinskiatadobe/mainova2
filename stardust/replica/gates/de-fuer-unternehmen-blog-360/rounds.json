@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T18-21-36-203Z",
+          "at": "2026-11-23T18:21:36.204Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T19-00-22-666Z",
+          "at": "2026-11-23T19:00:22.670Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-02-28-187Z",
+          "at": "2026-11-23T20:02:28.187Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T21-22-59-830Z",
+          "at": "2026-11-23T21:22:59.830Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T00-08-16-115Z",
+          "at": "2026-11-24T00:08:16.118Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-01-02-658Z",
+          "at": "2026-11-24T04:01:02.660Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-48-19-768Z",
+          "at": "2026-11-24T04:48:19.770Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "content MISSING 6 = JS pager + filter 'Suche' (placeholders); pixel aligned 5.71% Δh -8 — override gates/all-360/overrides.json",
+          "at": "2026-11-23T21:41:40.254Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "source-sans-italic",
+        "createdAt": "2026-11-23T09:10:15.682Z",
+        "reason": "replica fonts policy: captured source face self-hosted as-is (stardust/current/assets/fonts)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "roboto-light",
+        "createdAt": "2026-11-23T09:10:15.688Z",
+        "reason": "replica fonts policy: captured source face self-hosted as-is (stardust/current/assets/fonts)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-11-23T09:32:14.334Z"
+      },
+      {
+        "rule": "overused-font",
+        "value": "roboto-light",
+        "createdAt": "2026-11-23T09:32:14.348Z"
+      },
+      {
+        "rule": "overused-font",
+        "value": "source-sans-bold",
+        "createdAt": "2026-11-23T09:32:14.354Z"
+      }
+    ]
+  }
+}

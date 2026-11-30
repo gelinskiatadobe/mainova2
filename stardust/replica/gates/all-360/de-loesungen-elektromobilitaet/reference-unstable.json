@@ -1,0 +1,117 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:23:40.191Z",
+  "url": "https://www.mainova.de/de/loesungen/elektromobilitaet",
+  "width": 360,
+  "vh": 900,
+  "height": 6158,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6079,
+    "pct": 34.93,
+    "heightDelta": -79
+  },
+  "captures": 2,
+  "heights": [
+    6158,
+    6178
+  ],
+  "noiseFloor": 9.43,
+  "heightSpread": 20,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 312,
+      "h": 96,
+      "pct": 9.1
+    },
+    {
+      "y": 792,
+      "h": 96,
+      "pct": 14.6
+    },
+    {
+      "y": 1292,
+      "h": 96,
+      "pct": 16.5
+    },
+    {
+      "y": 1652,
+      "h": 116,
+      "pct": 17.5
+    },
+    {
+      "y": 2012,
+      "h": 376,
+      "pct": 18.5
+    },
+    {
+      "y": 2552,
+      "h": 276,
+      "pct": 16.9
+    },
+    {
+      "y": 2892,
+      "h": 196,
+      "pct": 12.8
+    },
+    {
+      "y": 3412,
+      "h": 596,
+      "pct": 85.7
+    },
+    {
+      "y": 4092,
+      "h": 596,
+      "pct": 77.5
+    },
+    {
+      "y": 4712,
+      "h": 1446,
+      "pct": 70
+    }
+  ],
+  "variableShare": 63.17,
+  "maskArg": "312:96,792:96,1292:96,1652:116,2012:376,2552:276,2892:196,3412:596,4092:596,4712:1446",
+  "stable": false,
+  "reason": "heights 6158 vs 6178",
+  "frozenAt": "2026-11-23T23:24:17.153Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

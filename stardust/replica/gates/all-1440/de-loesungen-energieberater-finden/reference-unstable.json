@@ -1,0 +1,107 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-24T03:03:29.441Z",
+  "url": "https://www.mainova.de/de/loesungen/energieberater-finden",
+  "width": 1440,
+  "vh": 900,
+  "height": 5896,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5812,
+    "pct": 14.86,
+    "heightDelta": -84
+  },
+  "captures": 2,
+  "heights": [
+    5896,
+    5812
+  ],
+  "noiseFloor": 8.43,
+  "heightSpread": 84,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2832,
+      "h": 56,
+      "pct": 1.1
+    },
+    {
+      "y": 2932,
+      "h": 36,
+      "pct": 0.6
+    },
+    {
+      "y": 3012,
+      "h": 36,
+      "pct": 1.7
+    },
+    {
+      "y": 3092,
+      "h": 36,
+      "pct": 3.2
+    },
+    {
+      "y": 3152,
+      "h": 196,
+      "pct": 12.5
+    },
+    {
+      "y": 3372,
+      "h": 736,
+      "pct": 23.4
+    },
+    {
+      "y": 4152,
+      "h": 1076,
+      "pct": 100
+    },
+    {
+      "y": 5252,
+      "h": 560,
+      "pct": 100
+    }
+  ],
+  "variableShare": 47.01,
+  "maskArg": "2832:56,2932:36,3012:36,3092:36,3152:196,3372:736,4152:1076,5252:560",
+  "stable": false,
+  "reason": "heights 5896 vs 5812",
+  "frozenAt": "2026-11-24T03:04:11.090Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

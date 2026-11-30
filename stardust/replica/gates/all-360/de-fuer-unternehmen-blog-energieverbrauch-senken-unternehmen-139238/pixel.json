@@ -1,0 +1,420 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 13435,
+    "mode": "overlap"
+  },
+  "heightDelta": 34,
+  "differingPixels": 746428,
+  "pct": 15.43,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.5,
+  "textBoxes": 413,
+  "textPixels": 1594200,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 18.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 9.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 7.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 12.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 22.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 17.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 27.7
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 24.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 18.5
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 32.2
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 15.1
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 12.5
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 27
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 49.3
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 18.2
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 11.5
+    },
+    {
+      "y0": 13000,
+      "y1": 13435,
+      "pct": 15.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.88,
+    "differingPixels": 91176,
+    "compared": {
+      "width": 360,
+      "height": 13487,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 801,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 1568,
+        "shift": -1,
+        "cumulative": -3
+      },
+      {
+        "y": 2129,
+        "shift": 1,
+        "cumulative": -2
+      },
+      {
+        "y": 2633,
+        "shift": -1,
+        "cumulative": -3
+      },
+      {
+        "y": 3635,
+        "shift": 1,
+        "cumulative": -2
+      },
+      {
+        "y": 4851,
+        "shift": -3,
+        "cumulative": -5
+      },
+      {
+        "y": 4983,
+        "shift": 1,
+        "cumulative": -4
+      },
+      {
+        "y": 5398,
+        "shift": -1,
+        "cumulative": -5
+      },
+      {
+        "y": 6541,
+        "shift": -10,
+        "cumulative": -15
+      },
+      {
+        "y": 7360,
+        "shift": -1,
+        "cumulative": -16
+      },
+      {
+        "y": 9740,
+        "shift": -20,
+        "cumulative": -36
+      },
+      {
+        "y": 10582,
+        "shift": 14,
+        "cumulative": -22
+      },
+      {
+        "y": 10969,
+        "shift": -13,
+        "cumulative": -35
+      },
+      {
+        "y": 11269,
+        "shift": 1,
+        "cumulative": -34
+      }
+    ],
+    "maxOffset": 36,
+    "totalShift": 70,
+    "insertedRows": 18,
+    "deletedRows": 52,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.4,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 12.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.6,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.8,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.5,
+        "unaligned": 18.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.7,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 7.4,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 4.8,
+        "unaligned": 12.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.8,
+        "unaligned": 22.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 17.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 3.9,
+        "unaligned": 27.7
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 6.8,
+        "unaligned": 24.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 18.5
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 4.3,
+        "unaligned": 32.2
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 5.8,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 1.1,
+        "unaligned": 27
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.8,
+        "unaligned": 49.3
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0.3,
+        "unaligned": 18.2
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 13000,
+        "y1": 13469,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 135,
+    "totalShift": 70,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238"
+  }
+}

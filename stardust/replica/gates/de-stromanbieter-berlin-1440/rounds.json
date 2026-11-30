@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T13-39-38-983Z",
+          "at": "2026-11-23T13:39:38.983Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T13-51-51-425Z",
+          "at": "2026-11-23T13:51:51.425Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T16-00-59-496Z",
+          "at": "2026-11-23T16:00:59.496Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T16-13-53-274Z",
+          "at": "2026-11-23T16:13:53.276Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.967Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T03-21-46-784Z",
+          "at": "2026-11-24T03:21:46.794Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-22-08-865Z",
+          "at": "2026-11-24T04:22:08.873Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units off 1 = measurement-model residual: source article 3 copy is <p><span> and the probe measures the inline span rect (w 316/272 vs EDS block <p> 326/295, Δh 4, same 5 lines); the other 9 units within tol. Pixel, height, clip, content pass (gates/all-1440/de-stromanbieter-berlin/units.json).",
+          "at": "2026-11-23T13:52:21.064Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

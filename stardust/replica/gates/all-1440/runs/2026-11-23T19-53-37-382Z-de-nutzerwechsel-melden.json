@@ -1,0 +1,439 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T19:53:37.381Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "http://localhost:3041",
+    "edsHostOverride": "http://localhost:3041",
+    "only": [
+      "de-nutzerwechsel-melden",
+      "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "de-loesungen-beratungsanfrage-energieloesung",
+      "de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198"
+    ]
+  },
+  "totals": {
+    "pages": 4,
+    "pass": 3,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 4,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "path": "/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "template": "form",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.88,
+      "textPct": 19.15,
+      "heightDelta": 40,
+      "originH": 1618,
+      "edsH": 1578,
+      "alignedPct": 3.04,
+      "alignedUsed": true,
+      "totalShift": 42,
+      "steps": [
+        {
+          "y": 187,
+          "shift": -31,
+          "cumulative": -31
+        },
+        {
+          "y": 285,
+          "shift": -10,
+          "cumulative": -41
+        },
+        {
+          "y": 452,
+          "shift": 1,
+          "cumulative": -40
+        }
+      ],
+      "offsetBound": 16,
+      "offsetTolerance": 80,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 42px total, largest step 31px (strict bound 16px, tolerance 80px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 56,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.16%)",
+      "reference": "stardust/replica/gates/all-1440/de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "noiseFloor": 0.16,
+      "variableRows": 56,
+      "hint": null,
+      "hotBands": [
+        "500-1000:19.1%",
+        "1500-1578:49.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-beratungsanfrage-energieloesung",
+      "path": "/de/loesungen/beratungsanfrage-energieloesung",
+      "template": "form",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.02,
+      "textPct": 29.47,
+      "heightDelta": 308,
+      "originH": 3757,
+      "edsH": 3449,
+      "alignedPct": 10.75,
+      "alignedUsed": true,
+      "totalShift": 310,
+      "steps": [
+        {
+          "y": 200,
+          "shift": -117,
+          "cumulative": -117
+        },
+        {
+          "y": 1355,
+          "shift": -136,
+          "cumulative": -253
+        },
+        {
+          "y": 2488,
+          "shift": -29,
+          "cumulative": -282
+        },
+        {
+          "y": 2693,
+          "shift": -26,
+          "cumulative": -308
+        },
+        {
+          "y": 3431,
+          "shift": 1,
+          "cumulative": -307
+        },
+        {
+          "y": 3756,
+          "shift": -1,
+          "cumulative": -308
+        }
+      ],
+      "offsetBound": 38,
+      "offsetTolerance": 187,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 10.75% (unaligned 20.02%) > 10%",
+        "Δh 308px > 5% of 3757"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 36,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/all-1440/de-loesungen-beratungsanfrage-energieloesung",
+      "noiseFloor": 0.01,
+      "variableRows": 36,
+      "hint": null,
+      "hotBands": [
+        "500-1000:27.3%",
+        "2500-3000:59.3%",
+        "3000-3449:19.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-nutzerwechsel-melden",
+      "path": "/de/nutzerwechsel-melden",
+      "template": "form",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.41,
+      "textPct": 13.27,
+      "heightDelta": -41,
+      "originH": 5147,
+      "edsH": 5188,
+      "alignedPct": 4.89,
+      "alignedUsed": true,
+      "totalShift": 45,
+      "steps": [
+        {
+          "y": 2872,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 3142,
+          "shift": 9,
+          "cumulative": 18
+        },
+        {
+          "y": 3298,
+          "shift": 24,
+          "cumulative": 42
+        },
+        {
+          "y": 3687,
+          "shift": -1,
+          "cumulative": 41
+        },
+        {
+          "y": 4821,
+          "shift": 1,
+          "cumulative": 42
+        },
+        {
+          "y": 5146,
+          "shift": -1,
+          "cumulative": 41
+        }
+      ],
+      "offsetBound": 51,
+      "offsetTolerance": 257,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-nutzerwechsel-melden",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:15.2%",
+        "500-1000:17.4%",
+        "3500-4000:15.9%",
+        "4000-4500:23.4%",
+        "5000-5147:27.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "path": "/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "template": "form",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.37,
+      "textPct": 18.72,
+      "heightDelta": -42,
+      "originH": 1470,
+      "edsH": 1512,
+      "alignedPct": 4.25,
+      "alignedUsed": true,
+      "totalShift": 42,
+      "steps": [
+        {
+          "y": 401,
+          "shift": 42,
+          "cumulative": 42
+        }
+      ],
+      "offsetBound": 15,
+      "offsetTolerance": 73,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 42px total, largest step 42px (strict bound 15px, tolerance 73px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

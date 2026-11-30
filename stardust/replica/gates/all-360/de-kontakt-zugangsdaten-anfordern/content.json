@@ -1,0 +1,2800 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-23T23:33:01.399Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/kontakt/zugangsdaten-anfordern",
+  "at": "2026-11-23T23:32:43.128Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3688,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/kontakt/zugangsdaten-anfordern"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.main-nav.auto-init > div.main-nav__wrapper > a.main-nav__logo",
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 56,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav__wrapper > a.main-nav__logo > img",
+    "x": 9,
+    "y": 14,
+    "w": 100,
+    "h": 28,
+    "text": "mainova (link zur startseite)",
+    "file": "mainova-logo-2-svg-data"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element.meta__element-my-mainova",
+    "x": 201,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 241,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "text": "kontakt"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 281,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "text": "suche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.main-nav.auto-init > div.main-nav__wrapper > a.main-nav__menu",
+    "x": 318,
+    "y": 18,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "href": "/de/kontakt/zugangsdaten-anfordern"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.introbox.text-box > div.introbox__wrapper > default.introbox-headline",
+    "x": 16,
+    "y": 190,
+    "w": 328,
+    "h": 72,
+    "text": "Zugangsdaten anfordern per Identifizierung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#90452 > div.introbox.text-box > p",
+    "x": 16,
+    "y": 277,
+    "w": 328,
+    "h": 84,
+    "text": "Hier können Sie sich alternativ identifizieren, um Ihre Zugangsdaten anzufordern"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#90452 > div.introbox.text-box > p",
+    "x": 16,
+    "y": 376,
+    "w": 328,
+    "h": 84,
+    "text": "Kennen Sie Ihren Benutzernamen oder Ihre Kundennummer? Dann können Sie Ihre"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.introbox.text-box > p > a",
+    "x": 38,
+    "y": 420,
+    "w": 284,
+    "h": 37,
+    "text": "zugangsdaten auch ohne zusätzliche prüfung anfordern.",
+    "href": "/de/onlineservice/uc12-1/zugangsdaten-anfordern"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form#form-90452 > div.form-wrapper > h3.form-headline-h2",
+    "x": 16,
+    "y": 510,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "ihre identifizierung"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-item.form-select > div.form-input > select#Identifikation",
+    "x": 16,
+    "y": 558,
+    "w": 328,
+    "h": 48,
+    "label": "identifikationsmerkmale auswählen",
+    "value": "identifikationsmerkmale auswählen",
+    "via": "select"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form#form-90452 > div.form-wrapper > h3.form-headline-h2",
+    "x": 16,
+    "y": 664,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "ihre kontaktdaten"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-item.form-select > div.form-input > select#salutation",
+    "x": 16,
+    "y": 712,
+    "w": 328,
+    "h": 48,
+    "label": "anrede",
+    "value": "anrede",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-wrapper > p > a",
+    "x": 16,
+    "y": 1090,
+    "w": 156,
+    "h": 19,
+    "text": "datenschutzerklärung",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-wrapper > div.form-btn-wrapper > button.btn.btn--loader",
+    "x": 16,
+    "y": 1148,
+    "w": 328,
+    "h": 44,
+    "text": "absenden"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-container > div.module-introbox > h2.module-headline",
+    "x": 16,
+    "y": 1264,
+    "w": 328,
+    "h": 75,
+    "level": 2,
+    "text": "häufige fragen rund um den onlineservice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-introbox > div.module-introbox--text.text-box > p",
+    "x": 16,
+    "y": 1353,
+    "w": 328,
+    "h": 126,
+    "text": "Von der ersten Kennwortvergabe über die Änderung des Passworts und Ihrer persönl"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88776 > button#collapsibletrigger1",
+    "x": 49,
+    "y": 1535,
+    "w": 262,
+    "h": 54,
+    "text": "wie kann ich mich registrieren?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88776 > button#collapsibletrigger1",
+    "x": 49,
+    "y": 1535,
+    "w": 262,
+    "h": 54,
+    "label": "trigger",
+    "value": "wie kann ich mich registrieren?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88778 > button#collapsibletrigger2",
+    "x": 49,
+    "y": 1639,
+    "w": 262,
+    "h": 54,
+    "text": "wie funktioniert das einloggen?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88778 > button#collapsibletrigger2",
+    "x": 49,
+    "y": 1639,
+    "w": 262,
+    "h": 54,
+    "label": "trigger",
+    "value": "wie funktioniert das einloggen?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#89792 > button#collapsibletrigger3",
+    "x": 49,
+    "y": 1743,
+    "w": 262,
+    "h": 108,
+    "text": "was kann ich tun, wenn ich meine zugangsdaten vergessen habe?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#89792 > button#collapsibletrigger3",
+    "x": 49,
+    "y": 1743,
+    "w": 262,
+    "h": 108,
+    "label": "trigger",
+    "value": "was kann ich tun, wenn ich meine zugangsdaten vergessen habe",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88780 > button#collapsibletrigger4",
+    "x": 49,
+    "y": 1901,
+    "w": 262,
+    "h": 54,
+    "text": "was kann ich alles online regeln?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88780 > button#collapsibletrigger4",
+    "x": 49,
+    "y": 1901,
+    "w": 262,
+    "h": 54,
+    "label": "trigger",
+    "value": "was kann ich alles online regeln?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88782 > button#collapsibletrigger5",
+    "x": 49,
+    "y": 2005,
+    "w": 262,
+    "h": 81,
+    "text": "wie und wo kann ich meine kundendaten ändern?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#88782 > button#collapsibletrigger5",
+    "x": 49,
+    "y": 2005,
+    "w": 262,
+    "h": 81,
+    "label": "trigger",
+    "value": "wie und wo kann ich meine kundendaten ändern?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div.collapsible-item > button#collapsibletrigger88774-exp",
+    "x": 16,
+    "y": 2136,
+    "w": 328,
+    "h": 92,
+    "text": "mehr anzeigen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div.collapsible-item > button#collapsibletrigger88774-exp",
+    "x": 16,
+    "y": 2136,
+    "w": 328,
+    "h": 92,
+    "label": "trigger",
+    "value": "mehr anzeigen",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 16,
+    "y": 2308,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 16,
+    "y": 2353,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 16,
+    "y": 2397,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 16,
+    "y": 2442,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 16,
+    "y": 2486,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 16,
+    "y": 2531,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 16,
+    "y": 2595,
+    "w": 328,
+    "h": 24,
+    "text": "Kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 16,
+    "y": 2639,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 16,
+    "y": 2703,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 16,
+    "y": 2767,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 16,
+    "y": 2843,
+    "w": 328,
+    "h": 24,
+    "text": "Zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > a.footer-nav__tel-link",
+    "x": 16,
+    "y": 2883,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > button.btn-tooltip.js-tooltip",
+    "x": 151,
+    "y": 2883,
+    "w": 24,
+    "h": 24,
+    "text": "<p>kostenfrei aus allen deutschen fest- und mobilfunknetzen. bitte halten sie ih"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 16,
+    "y": 2942,
+    "w": 185,
+    "h": 44,
+    "text": "mainova newsletter",
+    "href": "/de/service/weitere-angebote/mainova-newsletter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__social > span.footer-headline",
+    "x": 16,
+    "y": 3071,
+    "w": 328,
+    "h": 24,
+    "text": "Folgen Sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 12,
+    "y": 3111,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf facebook",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 52,
+    "y": 3111,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf x",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 92,
+    "y": 3111,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf youtube",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 132,
+    "y": 3111,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf instagram",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 172,
+    "y": 3111,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf tiktok",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 212,
+    "y": 3111,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf linkedin",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__buttons > span.footer-headline",
+    "x": 16,
+    "y": 3166,
+    "w": 328,
+    "h": 24,
+    "text": "Mainova App"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 16,
+    "y": 3206,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 16,
+    "y": 3206,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "logo-play-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 154,
+    "y": 3206,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 154,
+    "y": 3206,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "logo-apple-store"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__gateway.footer-info__collapse > label.footer-info__label-toggle > span",
+    "x": 48,
+    "y": 3316,
+    "w": 136,
+    "h": 50,
+    "text": "Tarife & Angebote"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__topics.footer-info__collapse > label.footer-info__label-toggle.footer-info__topic-toggle > span",
+    "x": 48,
+    "y": 3367,
+    "w": 195,
+    "h": 50,
+    "text": "Services & Informationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-about > div.footer-about__wrapper > div.copyright",
+    "x": 16,
+    "y": 3646,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 8,
+    "y": 3484,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 114,
+    "y": 3484,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 8,
+    "y": 3530,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.footer-about__element > strong > a.link-footer.link-footer--mainovablue",
+    "x": 150,
+    "y": 3530,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 8,
+    "y": 3576,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 9,
+    "textNodes": 64,
+    "controls": 68,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/kontakt/zugangsdaten-anfordern",
+  "at": "2026-11-23T23:33:01.321Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3892,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/kontakt/zugangsdaten-anfordern"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.main-nav > div.main-nav-bar > a.main-nav-logo.main-nav-logo-mobile",
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 56,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-bar > a.main-nav-logo.main-nav-logo-mobile > img",
+    "x": 9,
+    "y": -8,
+    "w": 100,
+    "h": 72,
+    "text": "mainova (link zur startseite)",
+    "file": "mainova-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 201,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 201,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 241,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 241,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 281,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "text": "suche"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 281,
+    "y": 0,
+    "w": 32,
+    "h": 68,
+    "label": "suche",
+    "value": "suche",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.main-nav > div.main-nav-bar > a.main-nav-burger",
+    "x": 318,
+    "y": 18,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "href": "/de/kontakt/zugangsdaten-anfordern"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.request-form.block > div.request-form-head > h1#zugangsdaten-anfordern-per-identifizierung",
+    "x": 16,
+    "y": 190,
+    "w": 328,
+    "h": 72,
+    "level": 1,
+    "text": "zugangsdaten anfordern per identifizierung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.request-form.block > div.request-form-head > p",
+    "x": 16,
+    "y": 277,
+    "w": 328,
+    "h": 84,
+    "text": "Hier können Sie sich alternativ identifizieren, um Ihre Zugangsdaten anzufordern"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.request-form.block > div.request-form-head > p",
+    "x": 16,
+    "y": 376,
+    "w": 328,
+    "h": 84,
+    "text": "Kennen Sie Ihren Benutzernamen oder Ihre Kundennummer? Dann können Sie Ihre"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.request-form-head > p > a",
+    "x": 50,
+    "y": 420,
+    "w": 284,
+    "h": 37,
+    "text": "zugangsdaten auch ohne zusätzliche prüfung anfordern.",
+    "href": "/de/onlineservice/uc12-1/zugangsdaten-anfordern"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.request-form-form > div.request-form-note.request-form-headline > h3#ihre-identifizierung",
+    "x": 16,
+    "y": 510,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "ihre identifizierung"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.request-form-row > div.request-form-item.request-form-select > select#request-form-1-2",
+    "x": 16,
+    "y": 558,
+    "w": 328,
+    "h": 48,
+    "label": "identifikationsmerkmale auswählen",
+    "value": "identifikationsmerkmale auswählen",
+    "via": "select"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.request-form-form > div.request-form-note.request-form-headline > h3#ihre-kontaktdaten",
+    "x": 16,
+    "y": 664,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "ihre kontaktdaten"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.request-form-row > div.request-form-item.request-form-select > select#request-form-1-10",
+    "x": 16,
+    "y": 712,
+    "w": 328,
+    "h": 48,
+    "label": "anrede",
+    "value": "anrede",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.request-form-note > p > a",
+    "x": 16,
+    "y": 1234,
+    "w": 156,
+    "h": 19,
+    "text": "datenschutzerklärung",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.request-form-form > div.request-form-actions > button.request-form-submit",
+    "x": 16,
+    "y": 1300,
+    "w": 328,
+    "h": 44,
+    "text": "absenden"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.accordion-container > div.default-content-wrapper > h2#häufige-fragen-rund-um-den-onlineservice",
+    "x": 16,
+    "y": 1416,
+    "w": 328,
+    "h": 75,
+    "level": 2,
+    "text": "häufige fragen rund um den onlineservice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.accordion-container > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 1491,
+    "w": 328,
+    "h": 168,
+    "text": "Von der ersten Kennwortvergabe über die Änderung des Passworts und Ihrer persönl"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 1715,
+    "w": 262,
+    "h": 54,
+    "text": "wie kann ich mich registrieren?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 1715,
+    "w": 262,
+    "h": 54,
+    "label": "trigger",
+    "value": "wie kann ich mich registrieren?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 1819,
+    "w": 262,
+    "h": 54,
+    "text": "wie funktioniert das einloggen?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 1819,
+    "w": 262,
+    "h": 54,
+    "label": "trigger",
+    "value": "wie funktioniert das einloggen?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 1923,
+    "w": 262,
+    "h": 108,
+    "text": "was kann ich tun, wenn ich meine zugangsdaten vergessen habe?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 1923,
+    "w": 262,
+    "h": 108,
+    "label": "trigger",
+    "value": "was kann ich tun, wenn ich meine zugangsdaten vergessen habe",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 2081,
+    "w": 262,
+    "h": 54,
+    "text": "was kann ich alles online regeln?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 2081,
+    "w": 262,
+    "h": 54,
+    "label": "trigger",
+    "value": "was kann ich alles online regeln?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 2185,
+    "w": 262,
+    "h": 81,
+    "text": "wie und wo kann ich meine kundendaten ändern?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 49,
+    "y": 2185,
+    "w": 262,
+    "h": 81,
+    "label": "trigger",
+    "value": "wie und wo kann ich meine kundendaten ändern?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.more > div.accordion-more > div.btn.btn-secondary",
+    "x": 89,
+    "y": 2340,
+    "w": 181,
+    "h": 44,
+    "text": "mehr anzeigen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.more > div.accordion-more > div.btn.btn-secondary",
+    "x": 89,
+    "y": 2340,
+    "w": 181,
+    "h": 44,
+    "label": "trigger",
+    "value": "mehr anzeigen",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.floatnav-toggle > p > a",
+    "x": 292,
+    "y": 832,
+    "w": 60,
+    "h": 60,
+    "text": "chatbot öffnen",
+    "href": "/de/service/services-ohne-login/chatbot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 16,
+    "y": 2512,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 16,
+    "y": 2557,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 16,
+    "y": 2601,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 16,
+    "y": 2646,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 16,
+    "y": 2690,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 16,
+    "y": 2735,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#kundenservice",
+    "x": 16,
+    "y": 2799,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 16,
+    "y": 2843,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 16,
+    "y": 2907,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 16,
+    "y": 2971,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#zählerstand-übermitteln",
+    "x": 16,
+    "y": 3047,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > a.site-footer-tel-link",
+    "x": 16,
+    "y": 3087,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 151,
+    "y": 3087,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 151,
+    "y": 3087,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 16,
+    "y": 3146,
+    "w": 185,
+    "h": 44,
+    "text": "mainova newsletter",
+    "href": "/de/service/weitere-angebote/mainova-newsletter"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-social > h3#folgen-sie-uns-auf",
+    "x": 16,
+    "y": 3275,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "folgen sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 12,
+    "y": 3315,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 52,
+    "y": 3315,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 92,
+    "y": 3315,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 132,
+    "y": 3315,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 172,
+    "y": 3315,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 212,
+    "y": 3315,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-apps > h3#mainova-app",
+    "x": 16,
+    "y": 3370,
+    "w": 328,
+    "h": 24,
+    "level": 3,
+    "text": "mainova app"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 16,
+    "y": 3410,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 16,
+    "y": 3410,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "media_12547d118299efb71c7d714c0f6ce8456a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 154,
+    "y": 3410,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 154,
+    "y": 3410,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "media_18151d63dd6c9fee2a2471e16c7052731a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-gateway > h3#tarife--angebote",
+    "x": 16,
+    "y": 3520,
+    "w": 328,
+    "h": 50,
+    "level": 3,
+    "text": "tarife & angebote"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-topics > h3#services--informationen",
+    "x": 16,
+    "y": 3570,
+    "w": 328,
+    "h": 51,
+    "level": 3,
+    "text": "services & informationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-about > div.site-footer-wrap.site-footer-wrap-about > p.site-footer-copyright",
+    "x": 16,
+    "y": 3850,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 8,
+    "y": 3688,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 114,
+    "y": 3688,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 8,
+    "y": 3734,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > strong > a.footer-link.footer-link-blue",
+    "x": 150,
+    "y": 3734,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 8,
+    "y": 3780,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 20,
+    "textNodes": 72,
+    "controls": 71,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "ihre identifizierung",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "ihre kontaktdaten",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "häufige fragen rund um den onlineservice",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 6,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 6,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"zugangsdaten anfordern per identifizierung\" (y 190) has no origin heading",
+   "text": "zugangsdaten anfordern per identifizierung"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"chatbot öffnen\" served in band \"ihre kontaktdaten\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "chatbot öffnen"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 34,
+    "y": 192,
+    "w": 301,
+    "h": 31
+   },
+   {
+    "x": 106,
+    "y": 228,
+    "w": 158,
+    "h": 31
+   },
+   {
+    "x": 18,
+    "y": 279,
+    "w": 324,
+    "h": 16
+   },
+   {
+    "x": 35,
+    "y": 300,
+    "w": 291,
+    "h": 16
+   },
+   {
+    "x": 26,
+    "y": 321,
+    "w": 308,
+    "h": 16
+   },
+   {
+    "x": 59,
+    "y": 342,
+    "w": 242,
+    "h": 16
+   },
+   {
+    "x": 48,
+    "y": 378,
+    "w": 264,
+    "h": 16
+   },
+   {
+    "x": 60,
+    "y": 399,
+    "w": 240,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": 420,
+    "w": 284,
+    "h": 16
+   },
+   {
+    "x": 148,
+    "y": 441,
+    "w": 64,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 509,
+    "w": 171,
+    "h": 25
+   },
+   {
+    "x": 16,
+    "y": 663,
+    "w": 160,
+    "h": 25
+   },
+   {
+    "x": 16,
+    "y": 1090,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 148,
+    "y": 1162,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 1262,
+    "w": 296,
+    "h": 36
+   },
+   {
+    "x": 68,
+    "y": 1296,
+    "w": 224,
+    "h": 36
+   },
+   {
+    "x": 20,
+    "y": 1355,
+    "w": 320,
+    "h": 16
+   },
+   {
+    "x": 17,
+    "y": 1376,
+    "w": 327,
+    "h": 16
+   },
+   {
+    "x": 17,
+    "y": 1397,
+    "w": 327,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 1418,
+    "w": 328,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": 1439,
+    "w": 309,
+    "h": 16
+   },
+   {
+    "x": 109,
+    "y": 1460,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 57,
+    "y": 1537,
+    "w": 142,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1564,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1641,
+    "w": 160,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1668,
+    "w": 87,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1745,
+    "w": 186,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1772,
+    "w": 77,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1799,
+    "w": 112,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1826,
+    "w": 131,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1903,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1930,
+    "w": 112,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2007,
+    "w": 161,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2034,
+    "w": 160,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2061,
+    "w": 65,
+    "h": 23
+   },
+   {
+    "x": 123,
+    "y": 2174,
+    "w": 93,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2310,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2355,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2399,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2444,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2488,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2533,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 2595,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 46,
+    "y": 2653,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 46,
+    "y": 2717,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 46,
+    "y": 2781,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 2843,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2885,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 46,
+    "y": 2956,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 3071,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3166,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 48,
+    "y": 3329,
+    "w": 136,
+    "h": 23
+   },
+   {
+    "x": 48,
+    "y": 3380,
+    "w": 195,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3648,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 32,
+    "y": 3488,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 138,
+    "y": 3488,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 3534,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 174,
+    "y": 3534,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 3580,
+    "w": 92,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 34,
+    "y": 192,
+    "w": 301,
+    "h": 31
+   },
+   {
+    "x": 106,
+    "y": 228,
+    "w": 158,
+    "h": 31
+   },
+   {
+    "x": 18,
+    "y": 279,
+    "w": 324,
+    "h": 16
+   },
+   {
+    "x": 35,
+    "y": 300,
+    "w": 291,
+    "h": 16
+   },
+   {
+    "x": 26,
+    "y": 321,
+    "w": 308,
+    "h": 16
+   },
+   {
+    "x": 59,
+    "y": 342,
+    "w": 242,
+    "h": 16
+   },
+   {
+    "x": 48,
+    "y": 378,
+    "w": 264,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 399,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 26,
+    "y": 420,
+    "w": 24,
+    "h": 16
+   },
+   {
+    "x": 50,
+    "y": 420,
+    "w": 284,
+    "h": 16
+   },
+   {
+    "x": 148,
+    "y": 441,
+    "w": 64,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 509,
+    "w": 171,
+    "h": 25
+   },
+   {
+    "x": 16,
+    "y": 663,
+    "w": 160,
+    "h": 25
+   },
+   {
+    "x": 16,
+    "y": 1234,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 149,
+    "y": 1314,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 1414,
+    "w": 296,
+    "h": 36
+   },
+   {
+    "x": 68,
+    "y": 1448,
+    "w": 224,
+    "h": 36
+   },
+   {
+    "x": 33,
+    "y": 1493,
+    "w": 293,
+    "h": 19
+   },
+   {
+    "x": 57,
+    "y": 1517,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 31,
+    "y": 1541,
+    "w": 298,
+    "h": 19
+   },
+   {
+    "x": 44,
+    "y": 1565,
+    "w": 272,
+    "h": 19
+   },
+   {
+    "x": 47,
+    "y": 1589,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 29,
+    "y": 1613,
+    "w": 303,
+    "h": 19
+   },
+   {
+    "x": 18,
+    "y": 1637,
+    "w": 325,
+    "h": 19
+   },
+   {
+    "x": 57,
+    "y": 1717,
+    "w": 142,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1744,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1821,
+    "w": 160,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1848,
+    "w": 87,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1925,
+    "w": 186,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1952,
+    "w": 77,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 1979,
+    "w": 112,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2006,
+    "w": 131,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2083,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2110,
+    "w": 112,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2187,
+    "w": 161,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2214,
+    "w": 160,
+    "h": 23
+   },
+   {
+    "x": 57,
+    "y": 2241,
+    "w": 65,
+    "h": 23
+   },
+   {
+    "x": 119,
+    "y": 2354,
+    "w": 93,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2514,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2559,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2603,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2648,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2692,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 2737,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 2799,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 46,
+    "y": 2857,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 46,
+    "y": 2921,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 46,
+    "y": 2985,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 3047,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 40,
+    "y": 3089,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 46,
+    "y": 3160,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 3275,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3370,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 48,
+    "y": 3533,
+    "w": 136,
+    "h": 23
+   },
+   {
+    "x": 48,
+    "y": 3584,
+    "w": 195,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3852,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 32,
+    "y": 3692,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 138,
+    "y": 3692,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 3738,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 174,
+    "y": 3738,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 3784,
+    "w": 92,
+    "h": 16
+   }
+  ]
+ }
+}

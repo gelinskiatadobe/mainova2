@@ -1,0 +1,113 @@
+/*
+ * page-headline — source .module-headline / .module-headline--small (oeb.css):
+ * centred source-sans-bold head, max 960 px, 28 / 48 px.
+ */
+.page-headline {
+  max-width: 760px; /* source .module-imgtext__wrapper column: a long h1 wraps at 760 */
+  margin: 0 auto;
+}
+
+.page-headline.start {
+  max-width: none;
+}
+
+/* variant "wide": a page head above a full-width module (source .module-iframe
+   .module-headline) wraps at the 960 px headline cap, not the 760 px text column */
+.page-headline.wide {
+  max-width: 960px;
+}
+
+.page-headline .page-headline-head :is(h1, h2, h3) {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.page-headline .page-headline-small :is(p, h2, h3, h4) {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px 30px;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+@media (width >= 768px) {
+  .page-headline .page-headline-head :is(h1, h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .page-headline .page-headline-small :is(p, h2, h3, h4) {
+    font-size: 1.75rem;
+  }
+}
+
+/*
+ * variant "start" — source .module-stage-start.module-background--white without an image
+ * (oeb.css .module-stage__contentbox, .module-stage-start .module-stage__headline / __subline):
+ * own white section, no band padding; the box margin carries the vertical space.
+ */
+main > .section.page-headline-container:has(.page-headline.start) {
+  padding: 0;
+  background-color: var(--color-white);
+}
+
+.page-headline.start .page-headline-inner {
+  margin: 0 16px;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.page-headline.start .page-headline-head :is(h1, h2, h3) {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  line-height: 1.75rem;
+}
+
+.page-headline.start .page-headline-small :is(p, h2, h3, h4) {
+  max-width: none;
+  margin: 10px 0;
+  padding: 0;
+  color: var(--color-mainova-newblue);
+  font-family: var(--semi-font-family);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.125rem;
+}
+
+@media (width >= 768px) {
+  .page-headline.start .page-headline-inner {
+    width: 720px;
+    margin: 87px auto;
+    padding: 40px 24px 32px;
+  }
+
+  .page-headline.start .page-headline-head :is(h1, h2, h3) {
+    font-size: 3.25rem;
+    line-height: 3.625rem;
+  }
+
+  .page-headline.start .page-headline-small :is(p, h2, h3, h4) {
+    margin: 10px 0 15px;
+    font-size: 2rem;
+    line-height: 2.375rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .page-headline.start .page-headline-inner {
+    width: 820px;
+    padding: 40px 32px 32px;
+  }
+}

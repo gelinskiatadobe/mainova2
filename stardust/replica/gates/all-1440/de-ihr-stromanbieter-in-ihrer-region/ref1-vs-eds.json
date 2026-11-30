@@ -1,0 +1,258 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-ihr-stromanbieter-in-ihrer-region/ref-1.png",
+  "b": "stardust/replica/gates/all-1440/de-ihr-stromanbieter-in-ihrer-region/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7339,
+    "mode": "overlap"
+  },
+  "heightDelta": 59,
+  "differingPixels": 1598581,
+  "pct": 15.13,
+  "threshold": 10,
+  "pass": false,
+  "diff": "/tmp/reg-ref1-diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 7.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 18.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 37.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 35.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 15.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 31.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 16.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7339,
+      "pct": 19.3
+    }
+  ],
+  "verdict": "unaligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.24,
+    "differingPixels": 238731,
+    "compared": {
+      "width": 1440,
+      "height": 7410,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 859,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1251,
+        "shift": -12,
+        "cumulative": -13
+      },
+      {
+        "y": 1640,
+        "shift": -12,
+        "cumulative": -25
+      },
+      {
+        "y": 1919,
+        "shift": -1,
+        "cumulative": -26
+      },
+      {
+        "y": 2312,
+        "shift": -12,
+        "cumulative": -38
+      },
+      {
+        "y": 2701,
+        "shift": -12,
+        "cumulative": -50
+      },
+      {
+        "y": 3089,
+        "shift": -12,
+        "cumulative": -62
+      },
+      {
+        "y": 4248,
+        "shift": -6,
+        "cumulative": -68
+      },
+      {
+        "y": 4309,
+        "shift": -3,
+        "cumulative": -71
+      },
+      {
+        "y": 6069,
+        "shift": 12,
+        "cumulative": -59
+      }
+    ],
+    "maxOffset": 71,
+    "totalShift": 83,
+    "insertedRows": 12,
+    "deletedRows": 71,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.3,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.6,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.7,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.7,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3,
+        "unaligned": 37.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.3,
+        "unaligned": 35.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.5,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.9,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.7,
+        "unaligned": 31.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.7,
+        "unaligned": 16.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7398,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "/tmp/reg-ref1-diff-aligned.png",
+    "reason": null
+  }
+}

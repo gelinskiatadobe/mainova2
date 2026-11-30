@@ -1,0 +1,438 @@
+/*
+ * request-form — source .introbox (text-align centre, 576 px text column) +
+ * .form-container.container--small (680 px): fields 48 / 60 px high, 16 / 18 px
+ * text, white on the grey band (#f1f0ed on the white band), 24 px apart, 16 px
+ * gutters; submit = red pill 44 px, right-aligned.
+ * Values measured on /de/befundpruefung-zaehlerstaende and
+ * /de/fuer-unternehmen/loesungen/energie-contracting (measure.mjs 1440 / 360).
+ */
+main > .section.request-form-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.request-form-container:has(.request-form.white) {
+  background-color: var(--color-white);
+}
+
+.request-form {
+  --request-form-field-bg: var(--color-white);
+}
+
+.request-form.white {
+  --request-form-field-bg: #f1f0ed;
+}
+
+.request-form .request-form-head {
+  max-width: 576px;
+  margin: 24px auto 0;
+  padding: 16px 0;
+  text-align: center;
+}
+
+.request-form .request-form-icon {
+  line-height: 0;
+}
+
+.request-form .request-form-head .icon {
+  --icon-size: 36px;
+  --icon-fill-color: var(--color-mainova-newblue);
+}
+
+.request-form .request-form-head h2 {
+  margin: 0;
+  padding: 0 0 0 10px;
+  color: var(--color-mainova-blue);
+  font-size: 1.5rem;
+  line-height: 36px;
+}
+
+.request-form .request-form-head :is(h3, h4) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+
+.request-form .request-form-head p {
+  margin: 15px 0 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.request-form .request-form-icon p {
+  margin: 0;
+}
+
+.request-form .request-form-form {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.request-form .request-form-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -8px;
+}
+
+.request-form .request-form-item {
+  width: 100%;
+  padding: 0 8px;
+}
+
+.request-form :is(select, input:not([type="checkbox"]), textarea) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  margin: 0 0 24px;
+  padding: 11px 32px 5px 10px;
+  border: 0;
+  border-radius: 0;
+  background-color: var(--request-form-field-bg);
+  color: var(--color-dove-gray);
+  font-family: var(--body-font-family);
+  font-size: 1rem;
+  line-height: 1.15;
+}
+
+.request-form input:not([type="checkbox"]) {
+  padding: 1px 4px 1px 10px;
+}
+
+.request-form textarea {
+  height: 142px;
+  padding: 20px 4px 2px 10px;
+  font-size: 1rem;
+  line-height: 20px;
+  resize: vertical;
+}
+
+.request-form .request-form-checkbox {
+  display: flex;
+  gap: 7px;
+  align-items: flex-start;
+}
+
+.request-form input[type="checkbox"] {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin: 3px 0 0;
+  accent-color: var(--color-mainova-blue);
+}
+
+.request-form .request-form-checkbox p {
+  margin: 0;
+  color: var(--color-tundora);
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.request-form .request-form-note p {
+  margin: 16px 0 0;
+  color: var(--color-tundora);
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.request-form a:any-link {
+  color: var(--color-mainova-red);
+}
+
+.request-form .request-form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.request-form .request-form-submit {
+  width: 100%;
+  height: 44px;
+  margin: 10px 0 0;
+  padding: 10px 28px;
+  border: 2px solid var(--color-mainova-red);
+  border-radius: 100px;
+  background-color: var(--color-mainova-red);
+  color: var(--color-white);
+  cursor: pointer;
+  font-family: var(--body-font-family);
+  font-size: .875rem;
+  line-height: 21px;
+}
+
+.request-form .request-form-submit-label p {
+  margin: 0;
+}
+
+.request-form .request-form-notice {
+  margin: 16px 0 0;
+  color: var(--color-mainova-blue);
+  font-size: 1rem;
+  text-align: right;
+}
+
+@media (width >= 768px) {
+  .request-form .request-form-w25 {
+    width: 25%;
+  }
+
+  .request-form .request-form-w50 {
+    width: 50%;
+  }
+
+  .request-form .request-form-w75 {
+    width: 75%;
+  }
+
+  .request-form .request-form-head .icon {
+    --icon-size: 56px;
+  }
+
+  .request-form .request-form-head h2 {
+    font-size: 3.25rem;
+    line-height: 78px;
+  }
+
+  .request-form .request-form-head :is(h3, h4) {
+    font-size: 1.5rem;
+  }
+
+  .request-form .request-form-head p {
+    font-size: 1rem;
+  }
+
+  .request-form :is(select, input:not([type="checkbox"])) {
+    height: 60px;
+    font-size: 1.125rem;
+  }
+
+  .request-form .request-form-submit {
+    width: auto;
+  }
+}
+
+/*
+ * Contact form additions (source /de/kontakt form-89282, measure.mjs 1440 / 360):
+ * head arrow link, separators (.form-hr), sub-headlines (.form-headline-h2 / -h3),
+ * radio / checkbox groups (.input-radio), info boxes (.info-box__blue), date and
+ * file fields; rows carrying data-when stay hidden until revealed.
+ */
+.request-form [data-when][hidden] {
+  display: none;
+}
+
+.request-form .request-form-head :is(p.request-form-title, h1) {
+  margin: 0;
+  padding: 0 0 0 10px;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  font-size: 1.5rem;
+  line-height: 36px;
+}
+
+.request-form :is(.request-form-title strong, .request-form-head h1) {
+  font-weight: 400;
+}
+
+.request-form .request-form-head p.request-form-link {
+  display: flex;
+  justify-content: center;
+  line-height: 24px;
+}
+
+
+.request-form .request-form-link .arrow-link {
+  font-size: 1rem;
+  line-height: 24px;
+  text-align: left;
+}
+
+.request-form .request-form-link .icon {
+  --icon-size: 24px;
+}
+
+/* source .introbox__icon: 10 px above the line icon, box = the icon */
+.request-form .request-form-head:has(.request-form-title, h1) .request-form-icon {
+  margin-top: 10px;
+}
+
+.request-form .request-form-head:has(.request-form-title, h1) .request-form-icon .icon {
+  display: block;
+  margin: 0 auto;
+}
+
+.request-form .request-form-hr {
+  height: 2px;
+  margin: 0 0 32px;
+  visibility: hidden;
+}
+
+.request-form .request-form-headline :is(h2, h3) {
+  margin: 32px 0 24px;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.request-form .request-form-headline :is(h4, h5, h6) {
+  margin: 24px 0 16px;
+  color: var(--color-mainova-blue);
+  font-family: var(--semi-font-family);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.request-form .request-form-group {
+  min-width: 0;
+  margin: 0 0 20px;
+  padding: 0 0 10px;
+  border: 0;
+}
+
+.request-form .request-form-option {
+  position: relative;
+  min-height: 28px;
+}
+
+.request-form .request-form-option + .request-form-option {
+  margin-top: 12px;
+}
+
+.request-form .request-form-option input[type] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+}
+
+.request-form .request-form-option label {
+  display: block;
+  position: relative;
+  min-height: 28px;
+  padding: 3px 0 0 31px;
+  color: var(--color-dove-gray);
+  cursor: pointer;
+  font-size: .875rem;
+  line-height: 24px;
+}
+
+.request-form .request-form-option label::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 0;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-alto);
+  border-radius: 100%;
+  background: var(--color-cararra);
+}
+
+.request-form .request-form-option label::after {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 100%;
+  background-color: var(--color-dove-gray);
+  opacity: 0;
+  transform: scale(0);
+  transition: opacity .2s;
+}
+
+.request-form .request-form-checkbox .request-form-option label::before,
+.request-form .request-form-checkbox .request-form-option label::after {
+  border-radius: 0;
+}
+
+.request-form .request-form-option input:checked + label {
+  font-weight: 700;
+}
+
+.request-form .request-form-option input:checked + label::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.request-form .request-form-option input:focus-visible + label::before {
+  outline: 3px solid var(--color-mainova-blue);
+  outline-offset: 3px;
+}
+
+.request-form .request-form-info {
+  margin: 0 0 24px;
+  padding: 24px 16px;
+  border: 2px solid var(--color-mainova-newblue);
+  background-color: var(--color-aqua-haze);
+  font-size: .875rem;
+}
+
+.request-form .request-form-info p {
+  margin: 0 0 8px;
+  font-size: inherit;
+}
+
+.request-form .request-form-info .button-wrapper {
+  margin: 16px 0;
+  text-align: center;
+}
+
+.request-form .request-form-label-date,
+.request-form .request-form-label-file {
+  margin: 0 0 8px;
+  color: var(--color-dove-gray);
+}
+
+.request-form .request-form-label-date p,
+.request-form .request-form-label-file p {
+  margin: 0;
+}
+
+.request-form .request-form-file input[type="file"] {
+  height: auto;
+  padding: 16px 10px;
+}
+
+@media (width >= 768px) {
+  .request-form .request-form-hr {
+    height: 4px;
+    margin: 48px 0;
+    background-color: var(--color-cararra);
+    visibility: visible;
+  }
+
+  .request-form .request-form-head :is(p.request-form-title, h1) {
+    font-size: 3.25rem;
+    line-height: 78px;
+  }
+
+  .request-form .request-form-headline :is(h2, h3) {
+    font-size: 1.75rem;
+  }
+
+  .request-form .request-form-headline :is(h4, h5, h6) {
+    font-size: 1.25rem;
+  }
+
+  .request-form .request-form-group {
+    padding: 0;
+  }
+
+  .request-form .request-form-option label {
+    font-size: 1rem;
+  }
+
+  .request-form .request-form-info {
+    padding: 24px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "a": "stardust/replica/gates/all-360/de-loesungen-energieausweis-erstellen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-loesungen-energieausweis-erstellen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6005,
+    "mode": "overlap"
+  },
+  "heightDelta": -154,
+  "differingPixels": 276051,
+  "pct": 12.77,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-loesungen-energieausweis-erstellen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.83,
+  "textBoxes": 124,
+  "textPixels": 454269,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 32.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 6.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 39.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6005,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.26,
+    "differingPixels": 117399,
+    "compared": {
+      "width": 360,
+      "height": 6199,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 169,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 566,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 943,
+        "shift": -23,
+        "cumulative": -23
+      },
+      {
+        "y": 1515,
+        "shift": -1,
+        "cumulative": -24
+      },
+      {
+        "y": 1861,
+        "shift": 1,
+        "cumulative": -23
+      },
+      {
+        "y": 2484,
+        "shift": 76,
+        "cumulative": 53
+      },
+      {
+        "y": 3143,
+        "shift": -14,
+        "cumulative": 39
+      },
+      {
+        "y": 4167,
+        "shift": 24,
+        "cumulative": 63
+      },
+      {
+        "y": 4384,
+        "shift": 88,
+        "cumulative": 151
+      },
+      {
+        "y": 4524,
+        "shift": 4,
+        "cumulative": 155
+      },
+      {
+        "y": 5606,
+        "shift": -1,
+        "cumulative": 154
+      }
+    ],
+    "maxOffset": 155,
+    "totalShift": 234,
+    "insertedRows": 194,
+    "deletedRows": 40,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.5,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 21.6,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.1,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 21.8,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.5,
+        "unaligned": 32.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.6,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.8,
+        "unaligned": 39.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6005,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-loesungen-energieausweis-erstellen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 60,
+    "totalShift": 234,
+    "pass": false
+  },
+  "reason": "offsets: 11 step(s), 234px total — −1px at y=169, +1px at y=566, −23px at y=943, −1px at y=1515, +1px at y=1861, +76px at y=2484, … 5 more (bound 60px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/energieausweis-erstellen"
+  }
+}

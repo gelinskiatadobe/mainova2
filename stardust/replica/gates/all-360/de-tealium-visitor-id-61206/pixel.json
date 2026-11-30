@@ -1,0 +1,109 @@
+{
+  "a": "stardust/replica/gates/all-360/de-tealium-visitor-id-61206/origin.png",
+  "b": "stardust/replica/gates/all-360/de-tealium-visitor-id-61206/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1700,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 38069,
+  "pct": 6.51,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-tealium-visitor-id-61206/diff.png",
+  "masks": [
+    {
+      "yA": 1212,
+      "h": 76,
+      "yB": 1212
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 12,
+  "textBoxes": 28,
+  "textPixels": 66997,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.3
+    },
+    {
+      "y0": 1500,
+      "y1": 1700,
+      "pct": 4.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.25,
+    "differingPixels": 7282,
+    "compared": {
+      "width": 360,
+      "height": 1624,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 256,
+        "shift": -20,
+        "cumulative": -20
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 20,
+    "insertedRows": 0,
+    "deletedRows": 20,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 1500,
+        "y1": 1720,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-tealium-visitor-id-61206/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 17,
+    "totalShift": 20,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 20px total — −20px at y=256 (bound 17px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.61%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/tealium-visitor-id-61206"
+  }
+}

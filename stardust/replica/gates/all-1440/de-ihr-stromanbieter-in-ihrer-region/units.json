@@ -1,0 +1,1144 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-23T22:04:09.909Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region",
+  "at": "2026-11-23T19:40:57.331Z",
+  "docH": 6146
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/ihr-stromanbieter-in-ihrer-region",
+  "at": "2026-11-23T22:04:09.856Z",
+  "docH": 7327
+ },
+ "results": [
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 16,
+   "edsMatches": 16,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#159388"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:beleuchtetes frankfurt in der nacht: sky",
+       "role": "image",
+       "text": "beleuchtetes frankfurt in der nacht: skyline im hintergrund,",
+       "edsText": "beleuchtetes frankfurt in der nacht: skyline im hintergrund,",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 188,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:frankfurt",
+       "role": "heading",
+       "text": "frankfurt",
+       "edsText": "frankfurt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 36,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#frankfurt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 80,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:in frankfurt zu mainova wechseln",
+       "role": "link",
+       "text": "in frankfurt zu mainova wechseln",
+       "edsText": "in frankfurt zu mainova wechseln",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 237,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 290,
+        "w": 237,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 176,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 290,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 176,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 968,
+       "w": 363,
+       "h": 169
+      },
+      "eds": {
+       "x": 144,
+       "y": 967,
+       "w": 363,
+       "h": 345
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 176
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#159390"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:marktplatz offenbach umringt von bürgerh",
+       "role": "image",
+       "text": "marktplatz offenbach umringt von bürgerhäusern, im hintergru",
+       "edsText": "marktplatz offenbach umringt von bürgerhäusern, im hintergru",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 188,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:offenbach",
+       "role": "heading",
+       "text": "offenbach",
+       "edsText": "offenbach",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 36,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#offenbach",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 80,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:in offenbach zu mainova wechseln",
+       "role": "link",
+       "text": "in offenbach zu mainova wechseln",
+       "edsText": "in offenbach zu mainova wechseln",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 245,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 290,
+        "w": 245,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 176,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 290,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 176,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 539,
+       "y": 968,
+       "w": 363,
+       "h": 169
+      },
+      "eds": {
+       "x": 539,
+       "y": 967,
+       "w": 363,
+       "h": 345
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 176
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#159396"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:drohnenaufnahme der marktkirche in wiesb",
+       "role": "image",
+       "text": "drohnenaufnahme der marktkirche in wiesbaden",
+       "edsText": "drohnenaufnahme der marktkirche in wiesbaden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 188,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:wiesbaden",
+       "role": "heading",
+       "text": "wiesbaden",
+       "edsText": "wiesbaden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 36,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#wiesbaden",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 80,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:in wiesbaden zu mainova wechseln",
+       "role": "link",
+       "text": "in wiesbaden zu mainova wechseln",
+       "edsText": "in wiesbaden zu mainova wechseln",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 249,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 290,
+        "w": 249,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 176,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 290,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 176,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 933,
+       "y": 968,
+       "w": 363,
+       "h": 169
+      },
+      "eds": {
+       "x": 933,
+       "y": 967,
+       "w": 363,
+       "h": 345
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 176
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-trust__item=.awards .awards-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 67,
+        "w": 20,
+        "h": 27
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 120,
+        "h": 145,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -59,
+       "dw": 100,
+       "dh": 118,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 67,
+        "w": 20,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 120,
+        "h": 138,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -59,
+       "dw": 100,
+       "dh": 115,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 492,
+       "y": 4974,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 492,
+       "y": 6155,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 1181,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 0,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -4,
+        "w": 120,
+        "h": 168
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 118,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": -2,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:energiewende award 2026/27: gewinner als",
+       "role": "image",
+       "text": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "edsText": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -4,
+        "w": 120,
+        "h": 160
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 118,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": -2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 660,
+       "y": 4974,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 660,
+       "y": 6155,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 1181,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 32,
+        "w": 120,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 94,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -35,
+       "dw": -26,
+       "dh": 71,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:preissieger mainova siegel von focus mon",
+       "role": "image",
+       "text": "preissieger mainova siegel von focus money",
+       "edsText": "preissieger mainova siegel von focus money",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 32,
+        "w": 120,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 94,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -35,
+       "dw": -26,
+       "dh": 64,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 828,
+       "y": 4974,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 828,
+       "y": 6155,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 1181,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 0,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 2,
+  "off": 13,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 13
+ }
+}

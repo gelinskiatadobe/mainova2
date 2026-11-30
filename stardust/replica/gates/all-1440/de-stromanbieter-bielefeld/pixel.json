@@ -1,0 +1,212 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-stromanbieter-bielefeld/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-stromanbieter-bielefeld/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6369,
+    "mode": "overlap"
+  },
+  "heightDelta": 58,
+  "differingPixels": 1030681,
+  "pct": 11.24,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-stromanbieter-bielefeld/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.55,
+  "textBoxes": 153,
+  "textPixels": 1185189,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 33.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 40.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6369,
+      "pct": 17.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.36,
+    "differingPixels": 125644,
+    "compared": {
+      "width": 1440,
+      "height": 6427,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1048,
+        "shift": -9,
+        "cumulative": -9
+      },
+      {
+        "y": 1911,
+        "shift": -16,
+        "cumulative": -25
+      },
+      {
+        "y": 2640,
+        "shift": -32,
+        "cumulative": -57
+      },
+      {
+        "y": 3952,
+        "shift": -1,
+        "cumulative": -58
+      }
+    ],
+    "maxOffset": 58,
+    "totalShift": 58,
+    "insertedRows": 0,
+    "deletedRows": 58,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.7,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.7,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.4,
+        "unaligned": 33.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 40.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6427,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-stromanbieter-bielefeld/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 64,
+    "totalShift": 58,
+    "pass": true
+  },
+  "reason": null
+}

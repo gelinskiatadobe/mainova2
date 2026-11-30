@@ -1,0 +1,266 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-green-energy-summit-148710/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-green-energy-summit-148710/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8493,
+    "mode": "overlap"
+  },
+  "heightDelta": 117,
+  "differingPixels": 910450,
+  "pct": 29.78,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-green-energy-summit-148710/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 34.92,
+  "textBoxes": 293,
+  "textPixels": 969729,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 29
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 55.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 52.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 42
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 19.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 21.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 8.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 79.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 21.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 15.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 58.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 19.3
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 6.1
+    },
+    {
+      "y0": 8000,
+      "y1": 8493,
+      "pct": 33.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.66,
+    "differingPixels": 144544,
+    "compared": {
+      "width": 360,
+      "height": 8620,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 0,
+        "shift": -105,
+        "cumulative": -105
+      },
+      {
+        "y": 1489,
+        "shift": -22,
+        "cumulative": -127
+      },
+      {
+        "y": 3164,
+        "shift": 5,
+        "cumulative": -122
+      },
+      {
+        "y": 5865,
+        "shift": 5,
+        "cumulative": -117
+      }
+    ],
+    "maxOffset": 127,
+    "totalShift": 137,
+    "insertedRows": 10,
+    "deletedRows": 127,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 21.2,
+        "unaligned": 29
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.2,
+        "unaligned": 55.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 19.4,
+        "unaligned": 21.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.3,
+        "unaligned": 52.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.1,
+        "unaligned": 42
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8.6,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 10.3,
+        "unaligned": 21.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.2,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.8,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.5,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.7,
+        "unaligned": 79.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 2.1,
+        "unaligned": 21.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.6,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.2,
+        "unaligned": 58.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.6,
+        "unaligned": 19.3
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.1,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.3,
+        "unaligned": null
+      },
+      {
+        "y0": 8500,
+        "y1": 8610,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-green-energy-summit-148710/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 86,
+    "totalShift": 137,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 137px total — −105px at y=0, −22px at y=1489, +5px at y=3164, +5px at y=5865 (bound 86px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/green-energy-summit-148710"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-tarife-mainova-aqua-classic/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-tarife-mainova-aqua-classic/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6283,
+    "mode": "overlap"
+  },
+  "heightDelta": 261,
+  "differingPixels": 2496804,
+  "pct": 27.6,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-tarife-mainova-aqua-classic/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.55,
+  "textBoxes": 176,
+  "textPixels": 1044615,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 14.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 51.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 34
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 19.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 40.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 40.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 39.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 42.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 20.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6283,
+      "pct": 30
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.27,
+    "differingPixels": 781179,
+    "compared": {
+      "width": 1440,
+      "height": 6562,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1649,
+        "shift": -140,
+        "cumulative": -140
+      },
+      {
+        "y": 2008,
+        "shift": 8,
+        "cumulative": -132
+      },
+      {
+        "y": 3315,
+        "shift": -105,
+        "cumulative": -237
+      },
+      {
+        "y": 3672,
+        "shift": -13,
+        "cumulative": -250
+      },
+      {
+        "y": 3895,
+        "shift": -21,
+        "cumulative": -271
+      },
+      {
+        "y": 4517,
+        "shift": 10,
+        "cumulative": -261
+      }
+    ],
+    "maxOffset": 271,
+    "totalShift": 297,
+    "insertedRows": 18,
+    "deletedRows": 279,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 14.1,
+        "unaligned": 14.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 10.5,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 31.8,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.6,
+        "unaligned": 51.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.8,
+        "unaligned": 34
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 26,
+        "unaligned": 19.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7.1,
+        "unaligned": 40.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.6,
+        "unaligned": 40.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 5.1,
+        "unaligned": 39.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5,
+        "unaligned": 42.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 20.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.2,
+        "unaligned": null
+      },
+      {
+        "y0": 6500,
+        "y1": 6544,
+        "pct": 2.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-tarife-mainova-aqua-classic/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 297,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 297px total — −140px at y=1649, +8px at y=2008, −105px at y=3315, −13px at y=3672, −21px at y=3895, +10px at y=4517 (bound 65px)"
+}

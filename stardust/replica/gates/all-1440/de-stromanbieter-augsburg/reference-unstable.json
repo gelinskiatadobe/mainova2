@@ -1,0 +1,101 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T14:45:58.061Z",
+  "url": "https://www.mainova.de/de/stromanbieter-augsburg",
+  "width": 1440,
+  "vh": 900,
+  "height": 6089,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 2,
+    "intervals": 2,
+    "chains": 0,
+    "delays": [
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6042,
+    "pct": 8.16,
+    "heightDelta": -47
+  },
+  "captures": 2,
+  "heights": [
+    6089,
+    5946
+  ],
+  "noiseFloor": 12.61,
+  "heightSpread": 143,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 76,
+      "pct": 3.2
+    },
+    {
+      "y": 1412,
+      "h": 76,
+      "pct": 1.1
+    },
+    {
+      "y": 2132,
+      "h": 356,
+      "pct": 27
+    },
+    {
+      "y": 2532,
+      "h": 76,
+      "pct": 14.2
+    },
+    {
+      "y": 2632,
+      "h": 796,
+      "pct": 27.6
+    },
+    {
+      "y": 3452,
+      "h": 1116,
+      "pct": 69.9
+    },
+    {
+      "y": 4592,
+      "h": 1354,
+      "pct": 98.2
+    }
+  ],
+  "variableShare": 64.75,
+  "maskArg": "812:76,1412:76,2132:356,2532:76,2632:796,3452:1116,4592:1354",
+  "stable": false,
+  "reason": "heights 6089 vs 5946",
+  "frozenAt": "2026-11-23T14:46:52.253Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

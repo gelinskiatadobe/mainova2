@@ -1,0 +1,336 @@
+/*
+ * tariff-calculator — source .box.over-stage + .tabs--pill + rate calculator.
+ * Ported from the gated prototype (stardust/prototypes/index.css § Tariff calculator).
+ */
+
+/* over the stage (source .box.over-stage): the block shares the stage section,
+   its wrapper is the grey band the box overlaps from */
+main > .section.stage-container > .tariff-calculator-wrapper {
+  max-width: none;
+  padding: 0 16px;
+  background-color: var(--color-aqua-haze);
+}
+
+.tariff-calculator .tariff-calculator-form {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 928px;
+  margin: 0 auto;
+}
+
+.stage-container .tariff-calculator .tariff-calculator-form {
+  margin-top: -80px;
+}
+
+.tariff-calculator .tariff-calculator-head {
+  display: inline-flex;
+  width: 100%;
+  min-height: 0;
+  padding: 16px;
+  border-radius: 16px 16px 0 0;
+  background: #002c77e0;
+  backdrop-filter: blur(2px);
+  color: var(--color-white);
+}
+
+.tariff-calculator .tariff-calculator-title :is(h1, h2, h3) {
+  color: var(--color-white);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.tariff-calculator .tariff-calculator-body {
+  width: 100%;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--color-white);
+  box-shadow: 0 12px 24px 0 var(--color-botticelli);
+}
+
+.tariff-calculator .tariff-calculator-tabs {
+  display: flex;
+  flex-flow: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tariff-calculator .tariff-calculator-tab {
+  display: inline-flex;
+  flex: 48%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 20px 0;
+  border: 0;
+  border-radius: 8px;
+  background: var(--color-botticelli);
+  color: var(--color-mainova-blue);
+  cursor: pointer;
+  font-family: var(--semi-font-family);
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+}
+
+.tariff-calculator .tariff-calculator-tab p {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.tariff-calculator .tariff-calculator-tab .icon {
+  --icon-fill-color: var(--color-mainova-blue);
+
+  pointer-events: none;
+}
+
+.tariff-calculator .tariff-calculator-tab .tariff-calculator-tab-on {
+  display: none;
+}
+
+.tariff-calculator .tariff-calculator-tab.is-active,
+.tariff-calculator .tariff-calculator-tab:hover {
+  background: var(--color-mainova-blue);
+  color: var(--color-white);
+}
+
+.tariff-calculator .tariff-calculator-tab.is-active .icon,
+.tariff-calculator .tariff-calculator-tab:hover .icon {
+  --icon-fill-color: var(--color-white);
+}
+
+.tariff-calculator .tariff-calculator-tab.is-active {
+  font-family: var(--heading-font-family);
+}
+
+.tariff-calculator .tariff-calculator-tab.is-active .tariff-calculator-tab-on {
+  display: inline-block;
+}
+
+.tariff-calculator .tariff-calculator-tab.is-active p .icon {
+  display: none;
+}
+
+.tariff-calculator .tariff-calculator-panel[hidden] {
+  display: none;
+}
+
+.tariff-calculator .tariff-calculator-row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tariff-calculator .tariff-calculator-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tariff-calculator .tariff-calculator-label {
+  display: block;
+  align-self: flex-start;
+  height: 24px;
+  margin-bottom: 5px;
+  color: var(--color-mineshaft);
+  font-family: var(--body-font-family);
+  font-size: .875rem;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.tariff-calculator .tariff-calculator-label p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.tariff-calculator .tariff-calculator-input {
+  width: 100%;
+  height: 54px;
+  padding: 8px 20px;
+  border: 2px solid var(--color-horizon);
+  border-radius: 8px;
+  background: var(--color-white);
+  color: var(--color-chambray);
+  font-family: var(--body-font-family);
+  font-size: 1rem;
+  line-height: 22px;
+}
+
+.tariff-calculator .tariff-calculator-input::placeholder {
+  color: var(--color-chambray);
+  opacity: 1;
+}
+
+.tariff-calculator .tariff-calculator-input-filled {
+  border-color: var(--color-mainova-blue);
+  color: var(--color-mainova-blue);
+  font-weight: 700;
+}
+
+.tariff-calculator .tariff-calculator-stepper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 54px;
+  border: 1px solid var(--color-silver-chalice);
+  border-radius: 8px;
+  background: var(--color-white);
+}
+
+.tariff-calculator .tariff-calculator-step {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.tariff-calculator .tariff-calculator-step[data-dir="-1"] {
+  left: 0;
+}
+
+.tariff-calculator .tariff-calculator-step[data-dir="1"] {
+  right: 0;
+}
+
+.tariff-calculator .tariff-calculator-step-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-mainova-blue);
+  font-size: 1rem;
+  line-height: 22px;
+}
+
+.tariff-calculator .tariff-calculator-field-stepper .tariff-calculator-label {
+  align-self: stretch;
+}
+
+.tariff-calculator .tariff-calculator-step-icon {
+  --icon-size-width: 30px;
+}
+
+.tariff-calculator .tariff-calculator-submit-btn {
+  width: 100%;
+}
+
+.tariff-calculator .tariff-calculator-submit-btn p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+}
+
+@media (width >= 768px) {
+  .stage-container .tariff-calculator .tariff-calculator-form {
+    margin-top: -220px;
+  }
+
+  .tariff-calculator .tariff-calculator-head {
+    width: auto;
+    min-height: 80px;
+    padding: 24px;
+  }
+
+  .tariff-calculator .tariff-calculator-title :is(h1, h2, h3) {
+    font-size: 1.75rem;
+    line-height: 34px;
+  }
+
+  .tariff-calculator .tariff-calculator-tabs {
+    flex-wrap: nowrap;
+  }
+
+  .tariff-calculator .tariff-calculator-tab {
+    flex: 1;
+  }
+}
+
+@media (width >= 1024px) {
+  .tariff-calculator .tariff-calculator-row {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 24px;
+  }
+
+  .tariff-calculator .tariff-calculator-field-zip {
+    flex: 1 1 207px;
+  }
+
+  .tariff-calculator .tariff-calculator-field-stepper {
+    flex: 1 1 240px;
+  }
+
+  .tariff-calculator .tariff-calculator-field-kwh {
+    flex: 1 1 149px;
+  }
+
+  .tariff-calculator .tariff-calculator-submit {
+    flex: 0 0 auto;
+    margin-left: 1px;
+  }
+
+  .tariff-calculator .tariff-calculator-submit-btn {
+    width: auto;
+  }
+}
+
+/* variant "inline" — standalone box under a centred section head
+   (source .container--white > .module-introbox + form.box) */
+main > .section.tariff-calculator-container:has(.tariff-calculator.inline) {
+  background-color: var(--color-white);
+}
+
+main > .section.tariff-calculator-container:has(.tariff-calculator.inline)
+  > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.tariff-calculator-container:has(.tariff-calculator.inline) .default-content-wrapper :is(h2, h3) {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.tariff-calculator.inline .tariff-calculator-form {
+  margin: 0 16px;
+}
+
+@media (width >= 768px) {
+  .tariff-calculator-container:has(.tariff-calculator.inline) .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .tariff-calculator.inline .tariff-calculator-form {
+    margin: 0 auto;
+  }
+}
+
+/* one product (source calculator without tabs): the tab bar is visually hidden */
+.tariff-calculator.single .tariff-calculator-tabs {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

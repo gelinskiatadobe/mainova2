@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T19:33:13.754Z",
+  "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+  "width": 360,
+  "vh": 900,
+  "height": 7127,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7127,
+    "pct": 3.17,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7127,
+    7127
+  ],
+  "noiseFloor": 3.17,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1072,
+      "h": 276,
+      "pct": 99.5
+    }
+  ],
+  "variableShare": 3.87,
+  "maskArg": "1072:276",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T19:33:52.775Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

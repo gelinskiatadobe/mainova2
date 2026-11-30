@@ -1,0 +1,381 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T18:51:17.475Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-energie-fuer-junge-koepfe",
+      "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "de-fuer-unternehmen-loesungen-energieeffizienz-steigern"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 0,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 3,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-energie-fuer-junge-koepfe",
+      "path": "/de/energie-fuer-junge-koepfe",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 52.28,
+      "textPct": 25.01,
+      "heightDelta": -635,
+      "originH": 3390,
+      "edsH": 4025,
+      "alignedPct": 48.99,
+      "alignedUsed": true,
+      "totalShift": 635,
+      "steps": [
+        {
+          "y": 1651,
+          "shift": 333,
+          "cumulative": 333
+        },
+        {
+          "y": 3390,
+          "shift": 302,
+          "cumulative": 635
+        }
+      ],
+      "offsetBound": 34,
+      "offsetTolerance": 169,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 48.99% (unaligned 52.28%) > 10%",
+        "Δh -635px > 5% of 3390",
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 13,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:77.2%",
+        "500-1000:44.3%",
+        "1500-2000:79%",
+        "2000-2500:15.2%",
+        "2500-3000:96.3%",
+        "3000-3390:39.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "path": "/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.16,
+      "textPct": 30.84,
+      "heightDelta": -142,
+      "originH": 5122,
+      "edsH": 5264,
+      "alignedPct": 6.09,
+      "alignedUsed": true,
+      "totalShift": 256,
+      "steps": [
+        {
+          "y": 0,
+          "shift": -57,
+          "cumulative": -57
+        },
+        {
+          "y": 1093,
+          "shift": 114,
+          "cumulative": 57
+        },
+        {
+          "y": 4166,
+          "shift": 1,
+          "cumulative": 58
+        },
+        {
+          "y": 5007,
+          "shift": 84,
+          "cumulative": 142
+        }
+      ],
+      "offsetBound": 51,
+      "offsetTolerance": 256,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 3 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 256px total, largest step 114px (strict bound 51px, tolerance 256px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 16,
+        "off": 3,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:37.5%",
+        "500-1000:18.7%",
+        "1000-1500:18.4%",
+        "1500-2000:37.6%",
+        "2000-2500:15.6%",
+        "2500-3000:33.1%",
+        "3000-3500:35.5%",
+        "4000-4500:15.5%",
+        "5000-5122:61.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "path": "/de/fuer-unternehmen/loesungen/energieeffizienz-steigern",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.8,
+      "textPct": 12.82,
+      "heightDelta": -90,
+      "originH": 5367,
+      "edsH": 5457,
+      "alignedPct": 5.6,
+      "alignedUsed": true,
+      "totalShift": 92,
+      "steps": [
+        {
+          "y": 916,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 3125,
+          "shift": 5,
+          "cumulative": 4
+        },
+        {
+          "y": 4414,
+          "shift": 2,
+          "cumulative": 6
+        },
+        {
+          "y": 5168,
+          "shift": 84,
+          "cumulative": 90
+        }
+      ],
+      "offsetBound": 54,
+      "offsetTolerance": 268,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 92px total, largest step 84px (strict bound 54px, tolerance 268px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 5,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 24,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:24.7%",
+        "5000-5367:22.6%"
+      ],
+      "error": null
+    }
+  ]
+}

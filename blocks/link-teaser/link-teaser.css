@@ -1,0 +1,203 @@
+/*
+ * link-teaser — source .module-linkteaser (max 1152 px): white cards, 31 % / max 352 px
+ * with 24 px gaps from 1024 px (48 % from 768), padding 32 / 40 / 24 / 40 px, icon
+ * 36 / 50 px, heading 1.5rem / 2.25rem, text .875rem dove-gray.
+ * Values from oeb.css .module-linkteaser*.
+ */
+main > .section.link-teaser-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.link-teaser-container:has(.link-teaser.white) {
+  background-color: var(--color-white);
+}
+
+main > .section.link-teaser-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.link-teaser-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.link-teaser-container .default-content-wrapper p {
+  margin: 14px 0 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.link-teaser {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.link-teaser .link-teaser-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 16px 0 0;
+  padding: 32px;
+  background-color: var(--color-white);
+  text-align: center;
+}
+
+.link-teaser .link-teaser-cta p {
+  margin: 0;
+}
+
+.link-teaser.white .link-teaser-card {
+  background-color: var(--color-aqua-haze);
+}
+
+.link-teaser .link-teaser-icon p {
+  margin: 0;
+  line-height: 0;
+}
+
+.link-teaser .link-teaser-icon .icon {
+  --icon-size: 36px;
+  --icon-fill-color: var(--color-mainova-newblue);
+}
+
+.link-teaser .link-teaser-body {
+  width: 100%;
+}
+
+.link-teaser .link-teaser-body :is(h2, h3, h4) {
+  margin: 0 auto 16px;
+  color: var(--color-mainova-blue);
+  font-size: 1.5rem;
+  line-height: 28px;
+}
+
+.link-teaser .link-teaser-body p {
+  margin: 0;
+  padding: 0;
+  color: var(--color-dove-gray);
+  font-size: .875rem;
+  line-height: 14px;
+}
+
+.link-teaser .link-teaser-body p + p {
+  margin-top: 24px;
+}
+
+@media (width >= 768px) {
+  .link-teaser-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .link-teaser-container .default-content-wrapper p {
+    font-size: 1rem;
+  }
+
+  .link-teaser .link-teaser-card {
+    padding: 40px;
+  }
+}
+
+@media (width >= 768px) {
+  .link-teaser {
+    justify-content: space-evenly;
+  }
+
+  .link-teaser .link-teaser-card {
+    max-width: 48%;
+    margin: 24px 24px 0 0;
+  }
+
+  .link-teaser .link-teaser-card:nth-child(2n) {
+    margin-right: 0;
+  }
+}
+
+@media (width >= 1024px) {
+  .link-teaser {
+    justify-content: normal;
+  }
+
+  .link-teaser .link-teaser-card {
+    width: 31%;
+    max-width: 352px;
+    margin: 32px 24px 0 0;
+    padding: 24px;
+  }
+
+  .link-teaser .link-teaser-card:nth-child(2n) {
+    margin-right: 24px;
+  }
+
+  .link-teaser .link-teaser-card:nth-child(3n) {
+    margin-right: 0;
+  }
+
+  .link-teaser .link-teaser-icon .icon {
+    --icon-size: 50px;
+  }
+
+  .link-teaser .link-teaser-body :is(h2, h3, h4) {
+    margin-bottom: 24px;
+    font-size: 2.25rem;
+    line-height: 40px;
+  }
+
+  .link-teaser .link-teaser-body p {
+    font-weight: 700;
+    line-height: 18px;
+  }
+}
+
+@media (width >= 1240px) {
+  .link-teaser .link-teaser-card {
+    padding: 40px;
+  }
+}
+
+/* button row under the grid (source .module-buttons after the link teasers) */
+.link-teaser .link-teaser-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  margin-top: 30px;
+}
+
+/* described cards (source .module-linkteaser__item-description above the headline,
+   primary button under it; /de/loesungen/beratungsanfrage-energieloesung) */
+.link-teaser .link-teaser-body .link-teaser-eyebrow p {
+  padding: 0 0 12px;
+  color: var(--color-dove-gray);
+  font-size: .875rem;
+  line-height: 14px;
+}
+
+.link-teaser .link-teaser-card-described .link-teaser-body :is(h2, h3, h4) {
+  margin-bottom: 24px;
+}
+
+.link-teaser .link-teaser-card-described .link-teaser-body p.button-wrapper {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .link-teaser .link-teaser-body .link-teaser-eyebrow p {
+    line-height: 18px;
+  }
+}
+
+@media (width >= 1024px) {
+  .link-teaser .link-teaser-card.link-teaser-card-described {
+    padding: 40px;
+  }
+}

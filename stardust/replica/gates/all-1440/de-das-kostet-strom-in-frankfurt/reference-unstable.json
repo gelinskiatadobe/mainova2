@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T14:41:32.628Z",
+  "url": "https://www.mainova.de/de/das-kostet-strom-in-frankfurt",
+  "width": 1440,
+  "vh": 900,
+  "height": 5380,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 2,
+    "intervals": 2,
+    "chains": 0,
+    "delays": [
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5380,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5380,
+    96068
+  ],
+  "noiseFloor": 51.21,
+  "heightSpread": 90688,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 0,
+      "h": 668,
+      "pct": 98.5
+    },
+    {
+      "y": 712,
+      "h": 1196,
+      "pct": 68.1
+    },
+    {
+      "y": 1932,
+      "h": 3448,
+      "pct": 99.8
+    }
+  ],
+  "variableShare": 98.74,
+  "maskArg": "0:668,712:1196,1932:3448",
+  "stable": false,
+  "reason": "heights 5380 vs 96068",
+  "frozenAt": "2026-11-23T14:44:36.334Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

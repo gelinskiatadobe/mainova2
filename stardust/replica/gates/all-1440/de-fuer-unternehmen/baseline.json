@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T17:37:28.351Z",
+  "url": "https://www.mainova.de/de/fuer-unternehmen",
+  "width": 1440,
+  "vh": 900,
+  "height": 7459,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7459,
+    "pct": 0.05,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7459,
+    7459
+  ],
+  "noiseFloor": 3.63,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3272,
+      "h": 676,
+      "pct": 57.8
+    },
+    {
+      "y": 7012,
+      "h": 76,
+      "pct": 6.9
+    }
+  ],
+  "variableShare": 10.08,
+  "maskArg": "3272:676,7012:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T17:38:34.052Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,917 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T01:24:28.297Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+  "at": "2026-11-24T01:24:06.620Z",
+  "docH": 5898
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+  "at": "2026-11-24T01:24:28.228Z",
+  "docH": 5917
+ },
+ "results": [
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#87946"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:ein tablet mit newsletter als content",
+       "role": "image",
+       "text": "ein tablet mit newsletter als content",
+       "edsText": "ein tablet mit newsletter als content",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:newsletter „energy weekly“",
+       "role": "heading",
+       "text": "newsletter „energy weekly“",
+       "edsText": "newsletter „energy weekly“",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#newsletter-energy-weekly",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:die energiemärkte auf einen blick: der e",
+       "role": "text",
+       "text": "die energiemärkte auf einen blick: der energy weekly newslet",
+       "edsText": "die energiemärkte auf einen blick: der energy weekly newslet",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 140
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 140,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:jetzt anmelden",
+       "role": "link",
+       "text": "jetzt anmelden",
+       "edsText": "jetzt anmelden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 436,
+        "w": 138,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 442,
+        "w": 124,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 6,
+       "dw": -14,
+       "dh": 5,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 189,
+       "w": 363,
+       "h": 19,
+       "absY": 3168,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#1"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 442,
+       "w": 24,
+       "h": 24,
+       "absY": 3420,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 704,
+       "y": 3011,
+       "w": 363,
+       "h": 482
+      },
+      "eds": {
+       "x": 704,
+       "y": 2979,
+       "w": 363,
+       "h": 497
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 15
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#65816"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:stromtarife für gewerbe, mittelstand, gr",
+       "role": "image",
+       "text": "stromtarife für gewerbe, mittelstand, großunternehmen und im",
+       "edsText": "stromtarife für gewerbe, mittelstand, großunternehmen und im",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mediathek für unternehmen",
+       "role": "heading",
+       "text": "mediathek für unternehmen",
+       "edsText": "mediathek für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#mediathek-für-unternehmen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:aktuelle themen aus der energiebranche: ",
+       "role": "text",
+       "text": "aktuelle themen aus der energiebranche: co -bepreisung, mark",
+       "edsText": "aktuelle themen aus der energiebranche: co -bepreisung, mark",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 60
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 5,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 280,
+        "y": 289,
+        "w": 6,
+        "h": 13
+       },
+       "eds": {
+        "x": 280,
+        "y": 289,
+        "w": 7,
+        "h": 14,
+        "sel": "sub",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 1,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/0/400",
+        "eds": "12/20/400"
+       }
+      },
+      {
+       "key": "link:kompakte informationen",
+       "role": "link",
+       "text": "kompakte informationen",
+       "edsText": "kompakte informationen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 183,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 366,
+        "w": 183,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 366,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1099,
+       "y": 3011,
+       "w": 363,
+       "h": 482
+      },
+      "eds": {
+       "x": 1099,
+       "y": 2979,
+       "w": 363,
+       "h": 497
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 15
+     },
+     "summary": {
+      "elements": 9,
+      "within": 8,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#25378"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:buehne_fuer_unternehmen_tarife",
+       "role": "image",
+       "text": "buehne_fuer_unternehmen_tarife",
+       "edsText": "buehne_fuer_unternehmen_tarife",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:tarife für unternehmen",
+       "role": "heading",
+       "text": "tarife für unternehmen",
+       "edsText": "tarife für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#tarife-für-unternehmen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:flexibel und bedarfsgerecht: mainova ver",
+       "role": "text",
+       "text": "flexibel und bedarfsgerecht: mainova versorgt unternehmen mi",
+       "edsText": "flexibel und bedarfsgerecht: mainova versorgt unternehmen mi",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 60
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:strom- und erdgas-tarife",
+       "role": "link",
+       "text": "strom- und erdgas-tarife",
+       "edsText": "strom- und erdgas-tarife",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 182,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 362,
+        "w": 182,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 362,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1493,
+       "y": 3011,
+       "w": 363,
+       "h": 482
+      },
+      "eds": {
+       "x": 1493,
+       "y": 2979,
+       "w": 363,
+       "h": 497
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 15
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 21,
+  "off": 2,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 2
+ }
+}

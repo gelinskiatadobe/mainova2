@@ -1,0 +1,171 @@
+/*
+ * duo-light — source .module-teaser-two-col items without --bgblue
+ * (+ .module-introbox head). Values from oeb.css (.module-teaser-two-col*).
+ */
+main > .section.duo-light-container {
+  background-color: var(--color-white);
+}
+
+main > .section.duo-light-container:has(.duo-light.grey) {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.duo-light-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.duo-light-container .default-content-wrapper :is(h2, h3) {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.duo-light-container .default-content-wrapper p {
+  max-width: 960px;
+  margin: 14px auto 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 21px;
+}
+
+.duo-light {
+  margin: 0 -16px;
+}
+
+.duo-light .duo-light-item {
+  margin-bottom: 30px;
+  background-color: var(--color-aqua-haze);
+}
+
+.duo-light.grey .duo-light-item {
+  background-color: var(--color-white);
+}
+
+.duo-light .duo-light-item:last-child {
+  margin-bottom: 0;
+}
+
+.duo-light .duo-light-img {
+  display: block;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.duo-light .duo-light-img picture {
+  display: block;
+}
+
+.duo-light .duo-light-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.duo-light .duo-light-content {
+  padding: 32px 16px;
+}
+
+.duo-light .duo-light-title :is(h2, h3, h4, h5) {
+  margin: 0 0 18px;
+  color: var(--color-mainova-blue);
+  font-family: source-sans-bold, sans-serif;
+  font-size: 1.5625rem;
+  line-height: 1.2;
+}
+
+.duo-light .duo-light-copy {
+  color: var(--color-dove-gray);
+  font-family: Roboto, sans-serif;
+  font-size: .875rem;
+  line-height: 1.4;
+}
+
+.duo-light .duo-light-copy p {
+  margin: 0;
+}
+
+.duo-light .duo-light-copy a:any-link {
+  text-decoration: underline;
+}
+
+.duo-light .duo-light-cta {
+  display: flex;
+  margin-top: 35px;
+}
+
+.duo-light .duo-light-cta p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  main > .section.duo-light-container > .default-content-wrapper {
+    margin-bottom: 30px;
+  }
+
+  .duo-light-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .duo-light-container .default-content-wrapper p {
+    margin-top: 15px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .duo-light {
+    max-width: 1152px;
+    margin: 0 auto;
+  }
+
+  .duo-light .duo-light-row {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .duo-light .duo-light-item {
+    width: 50%;
+    margin: 0 24px 0 0;
+  }
+
+  .duo-light .duo-light-item:last-child {
+    margin-right: 0;
+  }
+
+  .duo-light .duo-light-content {
+    padding: 32px 24px;
+  }
+
+  .duo-light .duo-light-title :is(h2, h3, h4, h5) {
+    font-size: 1.875rem;
+  }
+
+  .duo-light .duo-light-copy {
+    font-size: 1rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .duo-light .duo-light-item {
+    margin-right: 32px;
+  }
+
+  .duo-light .duo-light-content {
+    padding: 32px;
+  }
+
+  .duo-light .duo-light-img img {
+    transition: transform .25s ease-in-out;
+  }
+
+  .duo-light .duo-light-img img:hover {
+    transform: scale(1.1);
+  }
+}

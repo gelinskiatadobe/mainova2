@@ -1,0 +1,494 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T04:11:21.427Z",
+  "tol": 4,
+  "n": 2,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+  "at": "2026-11-23T18:19:59.693Z",
+  "docH": 12157
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+  "at": "2026-11-24T04:11:21.350Z",
+  "docH": 12046
+ },
+ "results": [
+  {
+   "sel": ".module-teaser-two-col__item=.duo .duo-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#142928"
+     },
+     "eds": {
+      "path": "div.duo.block > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "a.duo-img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:blau-weiße geometrische formen auf helle",
+       "role": "image",
+       "text": "blau-weiße geometrische formen auf hellem grund, links ein a",
+       "edsText": "blau-weiße geometrische formen auf hellem grund, links ein a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mainova marktmonitor: bei marktthemen im",
+       "role": "heading",
+       "text": "mainova marktmonitor: bei marktthemen immer up to date",
+       "edsText": "mainova marktmonitor: bei marktthemen immer up to date",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 72
+       },
+       "eds": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 72,
+        "sel": "h3#mainova-marktmonitor-bei-marktthemen-immer-up-to-date",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/700",
+        "eds": "30/36/700"
+       }
+      },
+      {
+       "key": "text:regelmäßige marktreports, live-talks uns",
+       "role": "text",
+       "text": "regelmäßige marktreports, live-talks unserer analysten und p",
+       "edsText": "regelmäßige marktreports, live-talks unserer analysten und p",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 437,
+        "w": 496,
+        "h": 67
+       },
+       "eds": {
+        "x": 32,
+        "y": 437,
+        "w": 496,
+        "h": 67,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "link:bei marktthemen up to date",
+       "role": "link",
+       "text": "bei marktthemen up to date",
+       "edsText": "bei marktthemen up to date",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 539,
+        "w": 235,
+        "h": 44
+       },
+       "eds": {
+        "x": 32,
+        "y": 539,
+        "w": 235,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 10613,
+       "w": 560,
+       "h": 615
+      },
+      "eds": {
+       "x": 144,
+       "y": 10503,
+       "w": 560,
+       "h": 615
+      },
+      "dx": 0,
+      "dy": -110,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#74692"
+     },
+     "eds": {
+      "path": "div.duo.block > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "a.duo-img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:aktuelle veranstaltungen",
+       "role": "heading",
+       "text": "aktuelle veranstaltungen",
+       "edsText": "aktuelle veranstaltungen",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 36
+       },
+       "eds": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 36,
+        "sel": "h3#aktuelle-veranstaltungen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/700",
+        "eds": "30/36/700"
+       }
+      },
+      {
+       "key": "text:tauschen sie sich vor ort auf messen und",
+       "role": "text",
+       "text": "tauschen sie sich vor ort auf messen und veranstaltungen mit",
+       "edsText": "tauschen sie sich vor ort auf messen und veranstaltungen mit",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 401,
+        "w": 496,
+        "h": 67
+       },
+       "eds": {
+        "x": 32,
+        "y": 401,
+        "w": 496,
+        "h": 67,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "link:veranstaltungen",
+       "role": "link",
+       "text": "veranstaltungen",
+       "edsText": "veranstaltungen",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 503,
+        "w": 164,
+        "h": 44
+       },
+       "eds": {
+        "x": 32,
+        "y": 503,
+        "w": 164,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 10613,
+       "w": 560,
+       "h": 615
+      },
+      "eds": {
+       "x": 736,
+       "y": 10503,
+       "w": 560,
+       "h": 615
+      },
+      "dx": 0,
+      "dy": -110,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,182 @@
+{
+  "a": "stardust/replica/gates/all-360/de-ihre-mainova-presse/origin.png",
+  "b": "stardust/replica/gates/all-360/de-ihre-mainova-presse/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4163,
+    "mode": "overlap"
+  },
+  "heightDelta": 79,
+  "differingPixels": 471032,
+  "pct": 31.43,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-ihre-mainova-presse/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 37.71,
+  "textBoxes": 54,
+  "textPixels": 156674,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 14.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 48.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 45.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 49.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 36.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 33
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 6.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 24.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4163,
+      "pct": 12.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.1,
+    "differingPixels": 62659,
+    "compared": {
+      "width": 360,
+      "height": 4244,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 308,
+        "shift": -55,
+        "cumulative": -55
+      },
+      {
+        "y": 519,
+        "shift": 1,
+        "cumulative": -54
+      },
+      {
+        "y": 2769,
+        "shift": -24,
+        "cumulative": -78
+      },
+      {
+        "y": 3843,
+        "shift": -1,
+        "cumulative": -79
+      },
+      {
+        "y": 4043,
+        "shift": 1,
+        "cumulative": -78
+      },
+      {
+        "y": 4201,
+        "shift": -1,
+        "cumulative": -79
+      }
+    ],
+    "maxOffset": 79,
+    "totalShift": 83,
+    "insertedRows": 2,
+    "deletedRows": 81,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 12.8,
+        "unaligned": 14.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.6,
+        "unaligned": 48.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.8,
+        "unaligned": 45.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.4,
+        "unaligned": 49.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.3,
+        "unaligned": 36.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.7,
+        "unaligned": 33
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.8,
+        "unaligned": 24.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4242,
+        "pct": 0.9,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-ihre-mainova-presse/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 42,
+    "totalShift": 83,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 83px total — −55px at y=308, +1px at y=519, −24px at y=2769, −1px at y=3843, +1px at y=4043, −1px at y=4201 (bound 42px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/presse"
+  }
+}

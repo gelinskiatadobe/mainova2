@@ -1,0 +1,10 @@
+{
+  "accepted": [
+    { "probe": "content-diff", "kind": "MISSING BODY", "root": "header", "text": "Mainova Energy Deals:", "reason": "Campaign announcement bar (Varify A/B / rotating, 'bis zum 06.12.'): present in 2 of 6 live observations on 2026-11-23, absent from the frozen pixel reference. Markup kept as shared/announcement.html for activation; not part of the page's stable content." },
+    { "probe": "content-diff", "kind": "MISSING BODY", "root": "header", "text": "Jetzt Angebot berechnen und", "reason": "Campaign announcement bar — see the 'Mainova Energy Deals:' entry." },
+    { "probe": "content-diff", "kind": "MISSING BODY", "root": "header", "text": "bis zum 06.12. 100 € Extrabonus sichern!", "reason": "Campaign announcement bar — see the 'Mainova Energy Deals:' entry." },
+    { "probe": "content-diff", "kind": "MISSING SR-ONLY TEXT", "root": "header", "text": "Schließen", "reason": "Close label of the campaign announcement bar (visually hidden) — see the 'Mainova Energy Deals:' entry; every flyout close keeps its aria-label 'Schließen'." },
+    { "probe": "content-diff", "kind": "MISSING ICON", "root": "header", "text": "zusätzliche informationen verfügbar", "reason": "Tooltip icon of the campaign announcement bar — see the 'Mainova Energy Deals:' entry." },
+    { "probe": "chrome-parity", "kind": "MISSING", "root": "footer", "text": "<p>Kostenfrei aus allen deutschen Fest-", "reason": "Runtime tooltip-library title attribute on the footer tooltip trigger: present in the 360 chrome cache, absent from the 360 content-diff live run (nondeterministic, set by the source's tippy init); the content stays in data-tip and the tooltip bubble." }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "a": "stardust/replica/gates/all-360/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/origin.png",
+  "b": "stardust/replica/gates/all-360/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1927,
+    "mode": "overlap"
+  },
+  "heightDelta": -30,
+  "differingPixels": 74411,
+  "pct": 11.05,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/diff.png",
+  "masks": [
+    {
+      "yA": 832,
+      "h": 56,
+      "yB": 832
+    }
+  ],
+  "maskedRows": 56,
+  "textPct": 16.4,
+  "textBoxes": 42,
+  "textPixels": 121832,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 11.9
+    },
+    {
+      "y0": 1500,
+      "y1": 1927,
+      "pct": 12.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.97,
+    "differingPixels": 40824,
+    "compared": {
+      "width": 360,
+      "height": 1901,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 888,
+        "shift": 30,
+        "cumulative": 30
+      }
+    ],
+    "maxOffset": 30,
+    "totalShift": 30,
+    "insertedRows": 30,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 9,
+        "unaligned": 9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 14.5,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 11.9
+      },
+      {
+        "y0": 1500,
+        "y1": 1927,
+        "pct": 0,
+        "unaligned": 12.9
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 19,
+    "totalShift": 30,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 30px total — +30px at y=888 (bound 19px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.03%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198"
+  }
+}

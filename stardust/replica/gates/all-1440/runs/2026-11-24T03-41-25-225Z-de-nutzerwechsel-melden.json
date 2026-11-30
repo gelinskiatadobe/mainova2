@@ -1,0 +1,307 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-24T03:41:25.225Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-nutzerwechsel-melden",
+      "de-fuer-unternehmen-loesungen-energie-contracting"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 1,
+    "pixelOnlyPass": 2,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+      "path": "/de/fuer-unternehmen/loesungen/energie-contracting",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.41,
+      "textPct": 20.12,
+      "heightDelta": 86,
+      "originH": 9506,
+      "edsH": 9420,
+      "alignedPct": 3.42,
+      "alignedUsed": true,
+      "totalShift": 160,
+      "steps": [
+        {
+          "y": 872,
+          "shift": 5,
+          "cumulative": 5
+        },
+        {
+          "y": 1545,
+          "shift": -1,
+          "cumulative": 4
+        },
+        {
+          "y": 2523,
+          "shift": 10,
+          "cumulative": 14
+        },
+        {
+          "y": 2671,
+          "shift": 6,
+          "cumulative": 20
+        },
+        {
+          "y": 2874,
+          "shift": 15,
+          "cumulative": 35
+        },
+        {
+          "y": 4358,
+          "shift": -100,
+          "cumulative": -65
+        },
+        {
+          "y": 6366,
+          "shift": -9,
+          "cumulative": -74
+        },
+        {
+          "y": 6890,
+          "shift": -12,
+          "cumulative": -86
+        },
+        {
+          "y": 8140,
+          "shift": -1,
+          "cumulative": -87
+        },
+        {
+          "y": 9506,
+          "shift": 1,
+          "cumulative": -86
+        }
+      ],
+      "offsetBound": 95,
+      "offsetTolerance": 475,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 12 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 160px total, largest step 100px (strict bound 95px, tolerance 475px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 12,
+        "off": 12,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 12
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 18 are origin-side: the live page's lazy step icons and article images were unloaded at probe time (origin picture rects 16-24 px = alt-text boxes; the rows below shift with them); the EDS side renders every image. pixel aligned 5.9% (unaligned 17.9%), Δh -214 within the roster offset tolerance, clip 0, content MISSING 0 / HIDDEN 0 (gate 1440 round 2).",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-energie-contracting",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:23.6%",
+        "5500-6000:43.6%",
+        "7000-7500:38.9%",
+        "7500-8000:25.3%",
+        "8000-8500:39.7%",
+        "8500-9000:18.9%",
+        "9000-9420:22.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-nutzerwechsel-melden",
+      "path": "/de/nutzerwechsel-melden",
+      "template": "form",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.4,
+      "textPct": 15.65,
+      "heightDelta": -41,
+      "originH": 5147,
+      "edsH": 5188,
+      "alignedPct": 5.08,
+      "alignedUsed": true,
+      "totalShift": 45,
+      "steps": [
+        {
+          "y": 2872,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 3142,
+          "shift": 9,
+          "cumulative": 18
+        },
+        {
+          "y": 3298,
+          "shift": 24,
+          "cumulative": 42
+        },
+        {
+          "y": 3687,
+          "shift": -1,
+          "cumulative": 41
+        },
+        {
+          "y": 4821,
+          "shift": 1,
+          "cumulative": 42
+        },
+        {
+          "y": 5146,
+          "shift": -1,
+          "cumulative": 41
+        }
+      ],
+      "offsetBound": 51,
+      "offsetTolerance": 257,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-nutzerwechsel-melden",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:15.2%",
+        "500-1000:17.4%",
+        "3500-4000:15.9%",
+        "4000-4500:23.4%",
+        "5000-5147:27.8%"
+      ],
+      "error": null
+    }
+  ]
+}

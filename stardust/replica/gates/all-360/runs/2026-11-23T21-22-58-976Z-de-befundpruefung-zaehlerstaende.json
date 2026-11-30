@@ -1,0 +1,1830 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T21:22:58.975Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "http://localhost:3011",
+    "edsHostOverride": "http://localhost:3011",
+    "only": [
+      "de-befundpruefung-zaehlerstaende",
+      "de-fuer-unternehmen-loesungen-energie-contracting",
+      "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "de-ihre-mainova-politische-positionen",
+      "de-ihre-mainova-ueber-uns",
+      "de-kontakt-servicecenter",
+      "de-loesungen-elektromobilitaet",
+      "de-loesungen-energieausweis-erstellen",
+      "de-loesungen-home-energy-management-system",
+      "de-loesungen-photovoltaik-beratung",
+      "de-mainova-erfahrungen",
+      "de-service-kundenservice-online",
+      "de-tarife-mainova-extrawelt",
+      "de-tarife-waerme",
+      "de-zaehlerstand-mitteilen"
+    ]
+  },
+  "totals": {
+    "pages": 15,
+    "pass": 8,
+    "pixelOnlyPass": 9,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 5,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 2,
+    "unitsNotDeclared": 13,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 9,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 8,
+    "referenceUnstable": 5,
+    "passWithOverrides": 8
+  },
+  "rows": [
+    {
+      "slug": "de-befundpruefung-zaehlerstaende",
+      "path": "/de/befundpruefung-zaehlerstaende",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 24.35,
+      "textPct": 26.7,
+      "heightDelta": -148,
+      "originH": 6546,
+      "edsH": 6694,
+      "alignedPct": 6.69,
+      "alignedUsed": true,
+      "totalShift": 366,
+      "steps": [
+        {
+          "y": 174,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 379,
+          "shift": -17,
+          "cumulative": -18
+        },
+        {
+          "y": 594,
+          "shift": -6,
+          "cumulative": -24
+        },
+        {
+          "y": 1057,
+          "shift": -46,
+          "cumulative": -70
+        },
+        {
+          "y": 1599,
+          "shift": 16,
+          "cumulative": -54
+        },
+        {
+          "y": 1814,
+          "shift": -1,
+          "cumulative": -55
+        },
+        {
+          "y": 2005,
+          "shift": -10,
+          "cumulative": -65
+        },
+        {
+          "y": 2748,
+          "shift": 80,
+          "cumulative": 15
+        },
+        {
+          "y": 3522,
+          "shift": -1,
+          "cumulative": 14
+        },
+        {
+          "y": 3744,
+          "shift": 21,
+          "cumulative": 35
+        },
+        {
+          "y": 3768,
+          "shift": 6,
+          "cumulative": 41
+        },
+        {
+          "y": 3804,
+          "shift": 14,
+          "cumulative": 55
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 327,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 19 step(s), 366px total — −1px at y=174, −17px at y=379, −6px at y=594, −46px at y=1057, +16px at y=1599, −1px at y=1814, … 13 more (bound 65px) — over the roster tolerance 327px",
+        "units off 17 hidden 0 missing 6"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 6,
+        "off": 17,
+        "hidden": 0,
+        "missing": 6,
+        "errors": 0,
+        "requiredOff": 23
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-befundpruefung-zaehlerstaende",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:25.2%",
+        "1000-1500:16.5%",
+        "2000-2500:28%",
+        "4000-4500:58.1%",
+        "4500-5000:56.8%",
+        "5000-5500:31.1%",
+        "6000-6500:38.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+      "path": "/de/fuer-unternehmen/loesungen/energie-contracting",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.77,
+      "textPct": 23.4,
+      "heightDelta": -96,
+      "originH": 12578,
+      "edsH": 12674,
+      "alignedPct": 6.07,
+      "alignedUsed": true,
+      "totalShift": 272,
+      "steps": [
+        {
+          "y": 503,
+          "shift": -10,
+          "cumulative": -10
+        },
+        {
+          "y": 1288,
+          "shift": 5,
+          "cumulative": -5
+        },
+        {
+          "y": 1383,
+          "shift": 18,
+          "cumulative": 13
+        },
+        {
+          "y": 1456,
+          "shift": 6,
+          "cumulative": 19
+        },
+        {
+          "y": 1498,
+          "shift": 6,
+          "cumulative": 25
+        },
+        {
+          "y": 3404,
+          "shift": -36,
+          "cumulative": -11
+        },
+        {
+          "y": 3596,
+          "shift": 1,
+          "cumulative": -10
+        },
+        {
+          "y": 3788,
+          "shift": 9,
+          "cumulative": -1
+        },
+        {
+          "y": 3918,
+          "shift": 12,
+          "cumulative": 11
+        },
+        {
+          "y": 4009,
+          "shift": 6,
+          "cumulative": 17
+        },
+        {
+          "y": 4069,
+          "shift": 6,
+          "cumulative": 23
+        },
+        {
+          "y": 4140,
+          "shift": 12,
+          "cumulative": 35
+        }
+      ],
+      "offsetBound": 126,
+      "offsetTolerance": 628,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 13 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 272px total, largest step 76px (strict bound 126px, tolerance 628px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 25,
+        "off": 13,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 13
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energie-contracting",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:15.6%",
+        "2000-2500:15.3%",
+        "2500-3000:15.2%",
+        "5500-6000:17.4%",
+        "6500-7000:20.9%",
+        "7000-7500:26.4%",
+        "7500-8000:27.8%",
+        "8500-9000:15.7%",
+        "9000-9500:37.3%",
+        "9500-10000:25%",
+        "10000-10500:27.4%",
+        "10500-11000:31.2%",
+        "12000-12500:28.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "path": "/de/ihre-mainova/nachhaltigkeit-bei-mainova",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 38.52,
+      "textPct": 38.14,
+      "heightDelta": -160,
+      "originH": 6702,
+      "edsH": 6862,
+      "alignedPct": 4.9,
+      "alignedUsed": true,
+      "totalShift": 214,
+      "steps": [
+        {
+          "y": 165,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 542,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 596,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 1068,
+          "shift": 20,
+          "cumulative": 29
+        },
+        {
+          "y": 1480,
+          "shift": 1,
+          "cumulative": 30
+        },
+        {
+          "y": 2235,
+          "shift": 35,
+          "cumulative": 65
+        },
+        {
+          "y": 2648,
+          "shift": 1,
+          "cumulative": 66
+        },
+        {
+          "y": 3327,
+          "shift": 16,
+          "cumulative": 82
+        },
+        {
+          "y": 3718,
+          "shift": 7,
+          "cumulative": 89
+        },
+        {
+          "y": 3919,
+          "shift": 96,
+          "cumulative": 185
+        },
+        {
+          "y": 4681,
+          "shift": -1,
+          "cumulative": 184
+        },
+        {
+          "y": 4856,
+          "shift": -1,
+          "cumulative": 183
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 335,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 214px total, largest step 96px (strict bound 67px, tolerance 335px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 292,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 3.09%)",
+      "reference": "stardust/replica/gates/all-360/de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "noiseFloor": 3.09,
+      "variableRows": 292,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:41.9%",
+        "2000-2500:61.4%",
+        "2500-3000:47.2%",
+        "3000-3500:41.6%",
+        "3500-4000:36.1%",
+        "4000-4500:74.9%",
+        "4500-5000:64.5%",
+        "5000-5500:52.9%",
+        "6500-6702:61.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihre-mainova-politische-positionen",
+      "path": "/de/ihre-mainova/politische-positionen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.88,
+      "textPct": 24.63,
+      "heightDelta": -91,
+      "originH": 4618,
+      "edsH": 4709,
+      "alignedPct": 5.63,
+      "alignedUsed": true,
+      "totalShift": 95,
+      "steps": [
+        {
+          "y": 845,
+          "shift": 11,
+          "cumulative": 11
+        },
+        {
+          "y": 878,
+          "shift": 1,
+          "cumulative": 12
+        },
+        {
+          "y": 999,
+          "shift": 9,
+          "cumulative": 21
+        },
+        {
+          "y": 1495,
+          "shift": 36,
+          "cumulative": 57
+        },
+        {
+          "y": 1590,
+          "shift": 11,
+          "cumulative": 68
+        },
+        {
+          "y": 1789,
+          "shift": 6,
+          "cumulative": 74
+        },
+        {
+          "y": 1831,
+          "shift": 6,
+          "cumulative": 80
+        },
+        {
+          "y": 1891,
+          "shift": 6,
+          "cumulative": 86
+        },
+        {
+          "y": 1933,
+          "shift": 6,
+          "cumulative": 92
+        },
+        {
+          "y": 2405,
+          "shift": -1,
+          "cumulative": 91
+        },
+        {
+          "y": 4419,
+          "shift": 1,
+          "cumulative": 92
+        },
+        {
+          "y": 4577,
+          "shift": -1,
+          "cumulative": 91
+        }
+      ],
+      "offsetBound": 46,
+      "offsetTolerance": 230,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 95px total, largest step 36px (strict bound 46px, tolerance 230px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-ihre-mainova-politische-positionen",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:15.7%",
+        "1000-1500:15.5%",
+        "2500-3000:32.3%",
+        "3000-3500:43%",
+        "4000-4500:28.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihre-mainova-ueber-uns",
+      "path": "/de/ihre-mainova/ueber-uns",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 24.56,
+      "textPct": 20.47,
+      "heightDelta": -28,
+      "originH": 5749,
+      "edsH": 5777,
+      "alignedPct": 1.93,
+      "alignedUsed": true,
+      "totalShift": 36,
+      "steps": [
+        {
+          "y": 169,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 564,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 616,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 1168,
+          "shift": 20,
+          "cumulative": 29
+        },
+        {
+          "y": 2681,
+          "shift": 1,
+          "cumulative": 30
+        },
+        {
+          "y": 4243,
+          "shift": -2,
+          "cumulative": 28
+        },
+        {
+          "y": 5549,
+          "shift": -1,
+          "cumulative": 27
+        },
+        {
+          "y": 5710,
+          "shift": 1,
+          "cumulative": 28
+        }
+      ],
+      "offsetBound": 57,
+      "offsetTolerance": 287,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-ihre-mainova-ueber-uns",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:44%",
+        "1500-2000:36.2%",
+        "2000-2500:44.5%",
+        "2500-3000:29.9%",
+        "3000-3500:39.2%",
+        "3500-4000:35.5%",
+        "5500-5749:15.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-kontakt-servicecenter",
+      "path": "/de/kontakt/servicecenter",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.54,
+      "textPct": 20.42,
+      "heightDelta": 33,
+      "originH": 5845,
+      "edsH": 5812,
+      "alignedPct": 8.19,
+      "alignedUsed": true,
+      "totalShift": 123,
+      "steps": [
+        {
+          "y": 174,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 670,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 2947,
+          "shift": 10,
+          "cumulative": 10
+        },
+        {
+          "y": 2980,
+          "shift": 1,
+          "cumulative": 11
+        },
+        {
+          "y": 3020,
+          "shift": 14,
+          "cumulative": 25
+        },
+        {
+          "y": 3327,
+          "shift": 1,
+          "cumulative": 26
+        },
+        {
+          "y": 3728,
+          "shift": -54,
+          "cumulative": -28
+        },
+        {
+          "y": 3911,
+          "shift": 17,
+          "cumulative": -11
+        },
+        {
+          "y": 4313,
+          "shift": -22,
+          "cumulative": -33
+        },
+        {
+          "y": 5645,
+          "shift": -1,
+          "cumulative": -34
+        },
+        {
+          "y": 5806,
+          "shift": 1,
+          "cumulative": -33
+        }
+      ],
+      "offsetBound": 58,
+      "offsetTolerance": 292,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 123px total, largest step 54px (strict bound 58px, tolerance 292px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-kontakt-servicecenter",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:16.3%",
+        "1500-2000:18.7%",
+        "2500-3000:15.9%",
+        "3000-3500:25.2%",
+        "3500-4000:31.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-elektromobilitaet",
+      "path": "/de/loesungen/elektromobilitaet",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 5974 vs 6158 after priming; not frozen (stardust/replica/gates/all-360/de-loesungen-elektromobilitaet/reference-unstable.json)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 5974 vs 6158 after priming; not frozen (stardust/replica/gates/all-360/de-loesungen-elektromobilitaet/reference-unstable.json)"
+    },
+    {
+      "slug": "de-loesungen-energieausweis-erstellen",
+      "path": "/de/loesungen/energieausweis-erstellen",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 6118 vs 6005 after priming; not frozen (stardust/replica/gates/all-360/de-loesungen-energieausweis-erstellen/reference-unstable.json)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 6118 vs 6005 after priming; not frozen (stardust/replica/gates/all-360/de-loesungen-energieausweis-erstellen/reference-unstable.json)"
+    },
+    {
+      "slug": "de-loesungen-home-energy-management-system",
+      "path": "/de/loesungen/home-energy-management-system",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.19,
+      "textPct": 26.84,
+      "heightDelta": -65,
+      "originH": 12336,
+      "edsH": 12401,
+      "alignedPct": 3.54,
+      "alignedUsed": true,
+      "totalShift": 199,
+      "steps": [
+        {
+          "y": 554,
+          "shift": -21,
+          "cumulative": -21
+        },
+        {
+          "y": 693,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 1445,
+          "shift": -6,
+          "cumulative": -26
+        },
+        {
+          "y": 1511,
+          "shift": -15,
+          "cumulative": -41
+        },
+        {
+          "y": 2034,
+          "shift": 20,
+          "cumulative": -21
+        },
+        {
+          "y": 3856,
+          "shift": 36,
+          "cumulative": 15
+        },
+        {
+          "y": 5129,
+          "shift": 1,
+          "cumulative": 16
+        },
+        {
+          "y": 5433,
+          "shift": 16,
+          "cumulative": 32
+        },
+        {
+          "y": 5563,
+          "shift": 9,
+          "cumulative": 41
+        },
+        {
+          "y": 6474,
+          "shift": 5,
+          "cumulative": 46
+        },
+        {
+          "y": 6662,
+          "shift": 29,
+          "cumulative": 75
+        },
+        {
+          "y": 6770,
+          "shift": 7,
+          "cumulative": 82
+        }
+      ],
+      "offsetBound": 123,
+      "offsetTolerance": 616,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 199px total, largest step 36px (strict bound 123px, tolerance 616px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-loesungen-home-energy-management-system",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:31.4%",
+        "500-1000:16.9%",
+        "1000-1500:23.6%",
+        "1500-2000:17.4%",
+        "3000-3500:15.2%",
+        "4000-4500:15.2%",
+        "6000-6500:24%",
+        "6500-7000:23.4%",
+        "7000-7500:42.3%",
+        "7500-8000:31.4%",
+        "9000-9500:18%",
+        "9500-10000:45.2%",
+        "10000-10500:42.4%",
+        "10500-11000:45.9%",
+        "12000-12336:22.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-photovoltaik-beratung",
+      "path": "/de/loesungen/photovoltaik-beratung",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 9127 vs 9147 after priming; not frozen (stardust/replica/gates/all-360/de-loesungen-photovoltaik-beratung/reference-unstable.json)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 9127 vs 9147 after priming; not frozen (stardust/replica/gates/all-360/de-loesungen-photovoltaik-beratung/reference-unstable.json)"
+    },
+    {
+      "slug": "de-mainova-erfahrungen",
+      "path": "/de/mainova-erfahrungen",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "content"
+      ],
+      "unwaived": [
+        "capture",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 6285 vs 5722 after priming; not frozen (stardust/replica/gates/all-360/de-mainova-erfahrungen/reference-unstable.json)",
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 6285 vs 5722 after priming; not frozen (stardust/replica/gates/all-360/de-mainova-erfahrungen/reference-unstable.json)"
+    },
+    {
+      "slug": "de-service-kundenservice-online",
+      "path": "/de/service/kundenservice-online",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 32.2,
+      "textPct": 26.63,
+      "heightDelta": -234,
+      "originH": 11065,
+      "edsH": 11299,
+      "alignedPct": 4.25,
+      "alignedUsed": true,
+      "totalShift": 316,
+      "steps": [
+        {
+          "y": 398,
+          "shift": -13,
+          "cumulative": -13
+        },
+        {
+          "y": 621,
+          "shift": -21,
+          "cumulative": -34
+        },
+        {
+          "y": 759,
+          "shift": 1,
+          "cumulative": -33
+        },
+        {
+          "y": 1111,
+          "shift": -3,
+          "cumulative": -36
+        },
+        {
+          "y": 1424,
+          "shift": 36,
+          "cumulative": 0
+        },
+        {
+          "y": 1489,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1831,
+          "shift": 16,
+          "cumulative": 17
+        },
+        {
+          "y": 1941,
+          "shift": -1,
+          "cumulative": 16
+        },
+        {
+          "y": 2084,
+          "shift": 1,
+          "cumulative": 17
+        },
+        {
+          "y": 2511,
+          "shift": 36,
+          "cumulative": 53
+        },
+        {
+          "y": 3098,
+          "shift": 16,
+          "cumulative": 69
+        },
+        {
+          "y": 3986,
+          "shift": 14,
+          "cumulative": 83
+        }
+      ],
+      "offsetBound": 111,
+      "offsetTolerance": 553,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 316px total, largest step 80px (strict bound 111px, tolerance 553px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 68,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.02%)",
+      "reference": "stardust/replica/gates/all-360/de-service-kundenservice-online",
+      "noiseFloor": 0.02,
+      "variableRows": 68,
+      "hint": null,
+      "hotBands": [
+        "500-1000:20.8%",
+        "2000-2500:22.1%",
+        "2500-3000:50.3%",
+        "3000-3500:48.3%",
+        "4500-5000:24.5%",
+        "5000-5500:60.2%",
+        "5500-6000:64.5%",
+        "6000-6500:44.8%",
+        "6500-7000:37.5%",
+        "7000-7500:32%",
+        "7500-8000:17%",
+        "8000-8500:18.1%",
+        "8500-9000:57.4%",
+        "9000-9500:64.7%",
+        "9500-10000:46.1%",
+        "10500-11000:40.2%",
+        "11000-11065:93.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-tarife-mainova-extrawelt",
+      "path": "/de/tarife/mainova-extrawelt",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.15,
+      "textPct": 18.55,
+      "heightDelta": -53,
+      "originH": 6339,
+      "edsH": 6392,
+      "alignedPct": 4.27,
+      "alignedUsed": true,
+      "totalShift": 201,
+      "steps": [
+        {
+          "y": 457,
+          "shift": 19,
+          "cumulative": 19
+        },
+        {
+          "y": 895,
+          "shift": 10,
+          "cumulative": 29
+        },
+        {
+          "y": 1024,
+          "shift": 4,
+          "cumulative": 33
+        },
+        {
+          "y": 1084,
+          "shift": 6,
+          "cumulative": 39
+        },
+        {
+          "y": 1216,
+          "shift": 6,
+          "cumulative": 45
+        },
+        {
+          "y": 1294,
+          "shift": 6,
+          "cumulative": 51
+        },
+        {
+          "y": 1588,
+          "shift": -45,
+          "cumulative": 6
+        },
+        {
+          "y": 2498,
+          "shift": -7,
+          "cumulative": -1
+        },
+        {
+          "y": 4279,
+          "shift": -22,
+          "cumulative": -23
+        },
+        {
+          "y": 5668,
+          "shift": 76,
+          "cumulative": 53
+        }
+      ],
+      "offsetBound": 63,
+      "offsetTolerance": 316,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 201px total, largest step 76px (strict bound 63px, tolerance 316px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-tarife-mainova-extrawelt",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:16%",
+        "4500-5000:35.7%",
+        "6000-6339:19.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-tarife-waerme",
+      "path": "/de/tarife/waerme",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (none vs Roboto) after priming; not frozen (stardust/replica/gates/all-360/de-tarife-waerme/reference-unstable.json)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (none vs Roboto) after priming; not frozen (stardust/replica/gates/all-360/de-tarife-waerme/reference-unstable.json)"
+    },
+    {
+      "slug": "de-zaehlerstand-mitteilen",
+      "path": "/de/zaehlerstand-mitteilen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.37,
+      "textPct": 22.82,
+      "heightDelta": 44,
+      "originH": 7312,
+      "edsH": 7268,
+      "alignedPct": 7.2,
+      "alignedUsed": true,
+      "totalShift": 304,
+      "steps": [
+        {
+          "y": 741,
+          "shift": 10,
+          "cumulative": 10
+        },
+        {
+          "y": 1053,
+          "shift": 20,
+          "cumulative": 30
+        },
+        {
+          "y": 1189,
+          "shift": 8,
+          "cumulative": 38
+        },
+        {
+          "y": 2550,
+          "shift": -172,
+          "cumulative": -134
+        },
+        {
+          "y": 2786,
+          "shift": -1,
+          "cumulative": -135
+        },
+        {
+          "y": 3526,
+          "shift": 1,
+          "cumulative": -134
+        },
+        {
+          "y": 3614,
+          "shift": 9,
+          "cumulative": -125
+        },
+        {
+          "y": 4025,
+          "shift": 20,
+          "cumulative": -105
+        },
+        {
+          "y": 4161,
+          "shift": 1,
+          "cumulative": -104
+        },
+        {
+          "y": 4248,
+          "shift": 10,
+          "cumulative": -94
+        },
+        {
+          "y": 4680,
+          "shift": 20,
+          "cumulative": -74
+        },
+        {
+          "y": 4843,
+          "shift": 10,
+          "cumulative": -64
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 365,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 304px total, largest step 172px (strict bound 73px, tolerance 365px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-zaehlerstand-mitteilen",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:15.1%",
+        "4000-4500:16.6%",
+        "5000-5500:31.9%",
+        "5500-6000:37.8%",
+        "7000-7268:18.8%"
+      ],
+      "error": null
+    }
+  ]
+}

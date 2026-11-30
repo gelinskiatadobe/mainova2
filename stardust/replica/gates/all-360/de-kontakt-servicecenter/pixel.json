@@ -1,0 +1,240 @@
+{
+  "a": "stardust/replica/gates/all-360/de-kontakt-servicecenter/origin.png",
+  "b": "stardust/replica/gates/all-360/de-kontakt-servicecenter/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5812,
+    "mode": "overlap"
+  },
+  "heightDelta": 33,
+  "differingPixels": 304258,
+  "pct": 14.54,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-kontakt-servicecenter/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.42,
+  "textBoxes": 119,
+  "textPixels": 404860,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 10.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 16.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 18.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 15.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 25.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 31.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 14
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 5.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 12.9
+    },
+    {
+      "y0": 5500,
+      "y1": 5812,
+      "pct": 15
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.19,
+    "differingPixels": 173687,
+    "compared": {
+      "width": 360,
+      "height": 5890,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 174,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 670,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2947,
+        "shift": 10,
+        "cumulative": 10
+      },
+      {
+        "y": 2980,
+        "shift": 1,
+        "cumulative": 11
+      },
+      {
+        "y": 3020,
+        "shift": 14,
+        "cumulative": 25
+      },
+      {
+        "y": 3327,
+        "shift": 1,
+        "cumulative": 26
+      },
+      {
+        "y": 3728,
+        "shift": -54,
+        "cumulative": -28
+      },
+      {
+        "y": 3911,
+        "shift": 17,
+        "cumulative": -11
+      },
+      {
+        "y": 4313,
+        "shift": -22,
+        "cumulative": -33
+      },
+      {
+        "y": 5645,
+        "shift": -1,
+        "cumulative": -34
+      },
+      {
+        "y": 5806,
+        "shift": 1,
+        "cumulative": -33
+      }
+    ],
+    "maxOffset": 34,
+    "totalShift": 123,
+    "insertedRows": 45,
+    "deletedRows": 78,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.9,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.2,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 16.3,
+        "unaligned": 16.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 18.7,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 6.4,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 16.6,
+        "unaligned": 15.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.1,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 15.9,
+        "unaligned": 31.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 6,
+        "unaligned": 14
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.8,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 5500,
+        "y1": 5845,
+        "pct": 0.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-kontakt-servicecenter/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 58,
+    "totalShift": 123,
+    "pass": false
+  },
+  "reason": "offsets: 11 step(s), 123px total — −1px at y=174, +1px at y=670, +10px at y=2947, +1px at y=2980, +14px at y=3020, +1px at y=3327, … 5 more (bound 58px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/kontakt/servicecenter"
+  }
+}

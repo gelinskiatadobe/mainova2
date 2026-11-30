@@ -1,0 +1,298 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-24T05:02:37.739Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-fuer-unternehmen",
+      "de-wohnungswirtschaft-immonews"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen",
+      "path": "/de/fuer-unternehmen",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 46.84,
+      "textPct": 44.54,
+      "heightDelta": 94,
+      "originH": 10026,
+      "edsH": 9932,
+      "alignedPct": 46.84,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 46.84% > 10%",
+        "content MISSING 6 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 6,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 23,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "At the round cap. Origin unstable at 360 (reference-unstable 5801 vs 10208 after priming — the JS Energy-Insights tabs/pager), gated --live-origin: pixel aligned 8.13% (unaligned 33.39%) is within the threshold but the offset map (21 steps, 533 px total) exceeds the roster tolerance 510 px by 23 px; the steps sit in the source-variable JS tabs/pager band and the carousel (instrument: gates/all-360/de-fuer-unternehmen/pixel.json). content MISSING 6 = client-side pager links 1-3/…/7 + 'nächsten Inhalt zeigen' (placeholders, no such pages). Δh 145, clip 0, HIDDEN 0. Decision: rounds accept-residual (gates/de-fuer-unternehmen-360/rounds.json).",
+        "waives": [
+          "pixel",
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:65.7%",
+        "500-1000:43.7%",
+        "1000-1500:73.1%",
+        "1500-2000:83.2%",
+        "2000-2500:73.4%",
+        "2500-3000:71.2%",
+        "3000-3500:78%",
+        "3500-4000:76%",
+        "4000-4500:76.4%",
+        "4500-5000:45%",
+        "5000-5500:15.8%",
+        "5500-6000:28.5%",
+        "6000-6500:36%",
+        "6500-7000:63.4%",
+        "7000-7500:24%",
+        "8000-8500:15.7%",
+        "8500-9000:21.5%",
+        "9500-9932:27.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-immonews",
+      "path": "/de/wohnungswirtschaft/immonews",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 24.43,
+      "textPct": 26.57,
+      "heightDelta": -33,
+      "originH": 7781,
+      "edsH": 7814,
+      "alignedPct": 8.06,
+      "alignedUsed": true,
+      "totalShift": 231,
+      "steps": [
+        {
+          "y": 392,
+          "shift": -65,
+          "cumulative": -65
+        },
+        {
+          "y": 665,
+          "shift": 2,
+          "cumulative": -63
+        },
+        {
+          "y": 882,
+          "shift": 9,
+          "cumulative": -54
+        },
+        {
+          "y": 942,
+          "shift": 20,
+          "cumulative": -34
+        },
+        {
+          "y": 1255,
+          "shift": 2,
+          "cumulative": -32
+        },
+        {
+          "y": 1329,
+          "shift": -11,
+          "cumulative": -43
+        },
+        {
+          "y": 1688,
+          "shift": -1,
+          "cumulative": -44
+        },
+        {
+          "y": 1809,
+          "shift": 2,
+          "cumulative": -42
+        },
+        {
+          "y": 2115,
+          "shift": 30,
+          "cumulative": -12
+        },
+        {
+          "y": 2438,
+          "shift": 2,
+          "cumulative": -10
+        },
+        {
+          "y": 2664,
+          "shift": 9,
+          "cumulative": -1
+        },
+        {
+          "y": 2988,
+          "shift": 2,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 389,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 231px total, largest step 65px (strict bound 78px, tolerance 389px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:32.4%",
+        "500-1000:22.5%",
+        "1000-1500:42.1%",
+        "1500-2000:43.3%",
+        "4000-4500:23.8%",
+        "4500-5000:39.5%",
+        "5000-5500:30.7%",
+        "5500-6000:33.1%",
+        "6000-6500:39.6%",
+        "7500-7781:15.6%"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:57:46.062Z",
+  "url": "https://www.mainova.de/de/wir-freuen-uns-auf-ihr-feedback--148098",
+  "width": 360,
+  "vh": 900,
+  "height": 2302,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2302,
+    "pct": 0.42,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2302,
+    2302
+  ],
+  "noiseFloor": 0.42,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 792,
+      "h": 56,
+      "pct": 2.3
+    },
+    {
+      "y": 1252,
+      "h": 176,
+      "pct": 8.7
+    },
+    {
+      "y": 1552,
+      "h": 56,
+      "pct": 5.7
+    },
+    {
+      "y": 2132,
+      "h": 36,
+      "pct": 6.3
+    }
+  ],
+  "variableShare": 14.07,
+  "maskArg": "792:56,1252:176,1552:56,2132:36",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (Roboto vs none)",
+  "frozenAt": "2026-11-23T23:58:16.403Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

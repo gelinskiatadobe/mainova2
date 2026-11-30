@@ -1,0 +1,17 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.mainova.de/de/ (live side from cache stardust/replica/gates/index-360/chrome-live.json, probed 2026-11-23T09:03:48.120Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 5/5 icons
+  region live:  header — outermost <header>, box 0,0 360×68; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 360×68; selector body > header
+  advisory     REST STATE: 9 live / 9 build text(s) inside panels not shown at rest left out (live: off-canvas 9; build: off-canvas 9) — --strict-names counts them
+
+■ footer: ✓ parity — 23 paired of 23/23 texts, 20/20 icons
+  region live:  footer — outermost <footer>, box 0,5196 360×1424; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,6414 360×1424; selector body > footer
+  advisory     REGION OFFSET: page Δy +1218px (5196→6414) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  🟢 MISSING      "<p>Kostenfrei aus allen deutschen Fest- "  live title "<p>Kostenfrei aus allen deutschen Fest- und Mobi" on <button> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost  — accepted: Runtime tooltip-library title attribute on the footer tooltip trigger: present in the 360 chrome cache, absent from the 360 content-diff live run (nondeterministic, set by the source's tippy init); the content stays in data-tip and the tooltip bubble.
+  advisory     REST STATE: 15 live / 15 build text(s) inside panels not shown at rest left out (live: zero-size clip 15; build: zero-size clip 15) — --strict-names counts them
+
+✓ chrome parity within tolerance, 3 advisory group(s), 1 accepted — run crop-compare (pass bar item 5) to confirm in pixels.

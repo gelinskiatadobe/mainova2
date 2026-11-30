@@ -1,0 +1,279 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-stromanbieter-wiesbaden/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-stromanbieter-wiesbaden/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7546,
+    "mode": "overlap"
+  },
+  "heightDelta": 47,
+  "differingPixels": 1506950,
+  "pct": 13.87,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-stromanbieter-wiesbaden/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 19.95,
+  "textBoxes": 206,
+  "textPixels": 1435085,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 28.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 18.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 34
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 12.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 22.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 18.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 19.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 11.2
+    },
+    {
+      "y0": 7500,
+      "y1": 7546,
+      "pct": 26.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.61,
+    "differingPixels": 175532,
+    "compared": {
+      "width": 1440,
+      "height": 7594,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 986,
+        "shift": -3,
+        "cumulative": -3
+      },
+      {
+        "y": 1077,
+        "shift": -6,
+        "cumulative": -9
+      },
+      {
+        "y": 1115,
+        "shift": -3,
+        "cumulative": -12
+      },
+      {
+        "y": 1851,
+        "shift": -16,
+        "cumulative": -28
+      },
+      {
+        "y": 1971,
+        "shift": -10,
+        "cumulative": -38
+      },
+      {
+        "y": 3441,
+        "shift": -1,
+        "cumulative": -39
+      },
+      {
+        "y": 3731,
+        "shift": -7,
+        "cumulative": -46
+      },
+      {
+        "y": 4698,
+        "shift": -1,
+        "cumulative": -47
+      },
+      {
+        "y": 7267,
+        "shift": 1,
+        "cumulative": -46
+      },
+      {
+        "y": 7592,
+        "shift": -1,
+        "cumulative": -47
+      }
+    ],
+    "maxOffset": 47,
+    "totalShift": 49,
+    "insertedRows": 1,
+    "deletedRows": 48,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.5,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.8,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.6,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.8,
+        "unaligned": 11
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.4,
+        "unaligned": 28.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.9,
+        "unaligned": 18.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 34
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.6,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 22.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.3,
+        "unaligned": 19.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.5,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 7500,
+        "y1": 7593,
+        "pct": 2.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-stromanbieter-wiesbaden/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 76,
+    "totalShift": 49,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-wiesbaden"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T17-55-00-948Z",
+          "at": "2026-11-23T17:55:00.950Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T18-01-46-931Z",
+          "at": "2026-11-23T18:01:46.933Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T18-35-15-412Z",
+          "at": "2026-11-23T18:35:15.413Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T19-09-37-736Z",
+          "at": "2026-11-23T19:09:37.737Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-46-58-590Z",
+          "at": "2026-11-23T20:46:58.592Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.963Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units off 2 = origin lazy blog-teaser image unloaded at probe time (363x16 vs 363x204); pixel 0.57% Δh 0 clip 0 content 0 — override gates/all-1440/overrides.json",
+          "at": "2026-11-23T20:51:34.455Z",
+          "counted": 5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wohnungswirtschaft/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wohnungswirtschaft/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8555,
+    "mode": "overlap"
+  },
+  "heightDelta": 7,
+  "differingPixels": 415492,
+  "pct": 13.49,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.92,
+  "textBoxes": 161,
+  "textPixels": 610965,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 15.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 15.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 15.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 39.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 35
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 11.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 11
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 23.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 7.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 6.8
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 8.6
+    },
+    {
+      "y0": 8500,
+      "y1": 8555,
+      "pct": 2.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.04,
+    "differingPixels": 94353,
+    "compared": {
+      "width": 360,
+      "height": 8613,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 169,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 494,
+        "shift": -20,
+        "cumulative": -21
+      },
+      {
+        "y": 648,
+        "shift": 1,
+        "cumulative": -20
+      },
+      {
+        "y": 702,
+        "shift": 9,
+        "cumulative": -11
+      },
+      {
+        "y": 1182,
+        "shift": -8,
+        "cumulative": -19
+      },
+      {
+        "y": 2533,
+        "shift": 1,
+        "cumulative": -18
+      },
+      {
+        "y": 3016,
+        "shift": -20,
+        "cumulative": -38
+      },
+      {
+        "y": 3705,
+        "shift": 1,
+        "cumulative": -37
+      },
+      {
+        "y": 3811,
+        "shift": 22,
+        "cumulative": -15
+      },
+      {
+        "y": 4248,
+        "shift": 5,
+        "cumulative": -10
+      },
+      {
+        "y": 4308,
+        "shift": 8,
+        "cumulative": -2
+      },
+      {
+        "y": 4624,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 5068,
+        "shift": -1,
+        "cumulative": -2
+      },
+      {
+        "y": 5210,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 5468,
+        "shift": -1,
+        "cumulative": -2
+      },
+      {
+        "y": 5626,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 6349,
+        "shift": -6,
+        "cumulative": -7
+      },
+      {
+        "y": 8362,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 8523,
+        "shift": 1,
+        "cumulative": -7
+      }
+    ],
+    "maxOffset": 38,
+    "totalShift": 109,
+    "insertedRows": 51,
+    "deletedRows": 58,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.8,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.7,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 15.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 8.8,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 15.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.6,
+        "unaligned": 39.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 14.1,
+        "unaligned": 35
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.5,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.4,
+        "unaligned": 11
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.6,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.2,
+        "unaligned": 23.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.5,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.7,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.2,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 8500,
+        "y1": 8562,
+        "pct": 1.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 86,
+    "totalShift": 109,
+    "pass": false
+  },
+  "reason": "offsets: 19 step(s), 109px total — −1px at y=169, −20px at y=494, +1px at y=648, +9px at y=702, −8px at y=1182, +1px at y=2533, … 13 more (bound 86px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft"
+  }
+}

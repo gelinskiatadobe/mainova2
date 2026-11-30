@@ -1,0 +1,136 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T19:03:41.268Z",
+  "url": "https://www.mainova.de/de/loesungen/elektromobilitaet",
+  "width": 1440,
+  "vh": 900,
+  "height": 5185,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5185,
+    "pct": 0.12,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5185,
+    5185
+  ],
+  "noiseFloor": 1.21,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 0,
+      "h": 28,
+      "pct": 9
+    },
+    {
+      "y": 532,
+      "h": 56,
+      "pct": 6
+    },
+    {
+      "y": 1112,
+      "h": 76,
+      "pct": 12.9
+    },
+    {
+      "y": 1212,
+      "h": 56,
+      "pct": 3
+    },
+    {
+      "y": 1552,
+      "h": 76,
+      "pct": 10
+    },
+    {
+      "y": 2192,
+      "h": 216,
+      "pct": 10.1
+    },
+    {
+      "y": 2632,
+      "h": 256,
+      "pct": 10.5
+    },
+    {
+      "y": 3452,
+      "h": 136,
+      "pct": 12.9
+    },
+    {
+      "y": 3932,
+      "h": 196,
+      "pct": 3.5
+    },
+    {
+      "y": 4312,
+      "h": 116,
+      "pct": 2.4
+    },
+    {
+      "y": 4452,
+      "h": 36,
+      "pct": 2.3
+    },
+    {
+      "y": 4852,
+      "h": 196,
+      "pct": 5.3
+    },
+    {
+      "y": 5132,
+      "h": 36,
+      "pct": 7.2
+    }
+  ],
+  "variableShare": 28.54,
+  "maskArg": "0:28,532:56,1112:76,1212:56,1552:76,2192:216,2632:256,3452:136,3932:196,4312:116,4452:36,4852:196,5132:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T19:04:24.742Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

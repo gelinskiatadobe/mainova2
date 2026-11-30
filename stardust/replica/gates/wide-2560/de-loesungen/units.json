@@ -1,0 +1,907 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T01:49:46.735Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/loesungen",
+  "at": "2026-11-24T01:49:25.906Z",
+  "docH": 5249
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/loesungen",
+  "at": "2026-11-24T01:49:46.661Z",
+  "docH": 5219
+ },
+ "results": [
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#20372"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:zwei personen hören einer dritten zu, ma",
+       "role": "image",
+       "text": "zwei personen hören einer dritten zu, mann nickt zustimmend.",
+       "edsText": "zwei personen hören einer dritten zu, mann nickt zustimmend.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:energieberater finden",
+       "role": "heading",
+       "text": "energieberater finden",
+       "edsText": "energieberater finden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#energieberater-finden",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mainova-experten beraten kunden rund um ",
+       "role": "text",
+       "text": "mainova-experten beraten kunden rund um passende tarife, mög",
+       "edsText": "mainova-experten beraten kunden rund um passende tarife, mög",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 60
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:energieberatung",
+       "role": "link",
+       "text": "energieberatung",
+       "edsText": "energieberatung",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 130,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 362,
+        "w": 130,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 362,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 704,
+       "y": 1763,
+       "w": 363,
+       "h": 490
+      },
+      "eds": {
+       "x": 704,
+       "y": 1733,
+       "w": 363,
+       "h": 490
+      },
+      "dx": 0,
+      "dy": -30,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#20400"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:fünf leute sitzen auf einer couch.",
+       "role": "image",
+       "text": "fünf leute sitzen auf einer couch.",
+       "edsText": "fünf leute sitzen auf einer couch.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mainova pulse",
+       "role": "heading",
+       "text": "mainova pulse",
+       "edsText": "mainova pulse",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#mainova-pulse",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mainova pulse ist die neue plattform für",
+       "role": "text",
+       "text": "mainova pulse ist die neue plattform für alle, die mitreden,",
+       "edsText": "mainova pulse ist die neue plattform für alle, die mitreden,",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 284,
+        "w": 323,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:jetzt mitgestalten",
+       "role": "link",
+       "text": "jetzt mitgestalten",
+       "edsText": "jetzt mitgestalten",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 402,
+        "w": 141,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 402,
+        "w": 141,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 402,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 402,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1099,
+       "y": 1763,
+       "w": 363,
+       "h": 490
+      },
+      "eds": {
+       "x": 1099,
+       "y": 1733,
+       "w": 363,
+       "h": 490
+      },
+      "dx": 0,
+      "dy": -30,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#20922"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:mann mit brille schaut auf sein handy wä",
+       "role": "image",
+       "text": "mann mit brille schaut auf sein handy während er seine wasch",
+       "edsText": "mann mit brille schaut auf sein handy während er seine wasch",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:energie sparen kann so einfach sein",
+       "role": "heading",
+       "text": "energie sparen kann so einfach sein",
+       "edsText": "energie sparen kann so einfach sein",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67,
+        "sel": "h3#energie-sparen-kann-so-einfach-sein",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:gewusst wie: bei uns gibt’s viele wertvo",
+       "role": "text",
+       "text": "gewusst wie: bei uns gibt’s viele wertvolle energiespartipps",
+       "edsText": "gewusst wie: bei uns gibt’s viele wertvolle energiespartipps",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:energie sparen im alltag",
+       "role": "link",
+       "text": "energie sparen im alltag",
+       "edsText": "energie sparen im alltag",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 435,
+        "w": 179,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 435,
+        "w": 179,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 435,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 435,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1493,
+       "y": 1763,
+       "w": 363,
+       "h": 490
+      },
+      "eds": {
+       "x": 1493,
+       "y": 1733,
+       "w": 363,
+       "h": 490
+      },
+      "dx": 0,
+      "dy": -30,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 24,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

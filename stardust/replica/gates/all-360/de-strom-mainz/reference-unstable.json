@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T15:30:21.831Z",
+  "url": "https://www.mainova.de/de/strom-mainz",
+  "width": 360,
+  "vh": 900,
+  "height": 8572,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8235,
+    "pct": 24.69,
+    "heightDelta": -337
+  },
+  "captures": 2,
+  "heights": [
+    8572,
+    8493
+  ],
+  "noiseFloor": 32.97,
+  "heightSpread": 79,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 0,
+      "h": 5508,
+      "pct": 99.6
+    },
+    {
+      "y": 5552,
+      "h": 2936,
+      "pct": 100
+    }
+  ],
+  "variableShare": 99.42,
+  "maskArg": "0:5508,5552:2936",
+  "stable": false,
+  "reason": "heights 8572 vs 8493",
+  "frozenAt": "2026-11-23T15:31:06.329Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

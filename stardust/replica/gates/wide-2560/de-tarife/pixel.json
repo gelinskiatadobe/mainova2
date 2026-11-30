@@ -1,0 +1,218 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-tarife/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-tarife/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6995,
+    "mode": "overlap"
+  },
+  "heightDelta": -184,
+  "differingPixels": 2354676,
+  "pct": 13.15,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-tarife/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 48.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 30
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 16.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 30.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 37.1
+    },
+    {
+      "y0": 6500,
+      "y1": 6995,
+      "pct": 17.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.43,
+    "differingPixels": 1001196,
+    "compared": {
+      "width": 2560,
+      "height": 7209,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4221,
+        "shift": 213,
+        "cumulative": 213
+      },
+      {
+        "y": 5067,
+        "shift": -30,
+        "cumulative": 183
+      },
+      {
+        "y": 6995,
+        "shift": 1,
+        "cumulative": 184
+      }
+    ],
+    "maxOffset": 213,
+    "totalShift": 244,
+    "insertedRows": 214,
+    "deletedRows": 30,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 45.2,
+        "unaligned": 48.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 30
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 6.5,
+        "unaligned": 16.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.5,
+        "unaligned": 30.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.9,
+        "unaligned": 37.1
+      },
+      {
+        "y0": 6500,
+        "y1": 6995,
+        "pct": 1.5,
+        "unaligned": 17.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-tarife/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 70,
+    "totalShift": 244,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 244px total — +213px at y=4221, −30px at y=5067, +1px at y=6995 (bound 70px)"
+}

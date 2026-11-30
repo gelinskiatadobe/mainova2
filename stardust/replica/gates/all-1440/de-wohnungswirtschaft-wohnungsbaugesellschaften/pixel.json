@@ -1,0 +1,268 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-wohnungsbaugesellschaften/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-wohnungsbaugesellschaften/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7259,
+    "mode": "overlap"
+  },
+  "heightDelta": 168,
+  "differingPixels": 1987359,
+  "pct": 19.01,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-wohnungsbaugesellschaften/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 28.57,
+  "textBoxes": 200,
+  "textPixels": 1282100,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 12.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 32.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 10.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 8.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 9.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 46.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 36.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 51.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7259,
+      "pct": 31
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.49,
+    "differingPixels": 693657,
+    "compared": {
+      "width": 1440,
+      "height": 7428,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1436,
+        "shift": -36,
+        "cumulative": -36
+      },
+      {
+        "y": 1566,
+        "shift": -8,
+        "cumulative": -44
+      },
+      {
+        "y": 1946,
+        "shift": -8,
+        "cumulative": -52
+      },
+      {
+        "y": 2148,
+        "shift": -30,
+        "cumulative": -82
+      },
+      {
+        "y": 2705,
+        "shift": -30,
+        "cumulative": -112
+      },
+      {
+        "y": 3277,
+        "shift": -30,
+        "cumulative": -142
+      },
+      {
+        "y": 4531,
+        "shift": -16,
+        "cumulative": -158
+      },
+      {
+        "y": 5632,
+        "shift": -10,
+        "cumulative": -168
+      },
+      {
+        "y": 7100,
+        "shift": -1,
+        "cumulative": -169
+      },
+      {
+        "y": 7427,
+        "shift": 1,
+        "cumulative": -168
+      }
+    ],
+    "maxOffset": 169,
+    "totalShift": 170,
+    "insertedRows": 1,
+    "deletedRows": 169,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 12.4,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.8,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 13.3,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.1,
+        "unaligned": 32.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 6.1,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 26.7,
+        "unaligned": 46.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 3.5,
+        "unaligned": 6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 3.1,
+        "unaligned": 36.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1,
+        "unaligned": 51.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.4,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7427,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-wohnungsbaugesellschaften/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 170,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 170px total — −36px at y=1436, −8px at y=1566, −8px at y=1946, −30px at y=2148, −30px at y=2705, −30px at y=3277, … 4 more (bound 74px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/wohnungsbaugesellschaften"
+  }
+}

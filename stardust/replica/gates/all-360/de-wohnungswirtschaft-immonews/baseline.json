@@ -1,0 +1,122 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T21:11:18.544Z",
+  "url": "https://www.mainova.de/de/wohnungswirtschaft/immonews",
+  "width": 360,
+  "vh": 900,
+  "height": 7676,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7676,
+    "pct": 20.18,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7676,
+    7676
+  ],
+  "noiseFloor": 20.32,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 312,
+      "h": 256,
+      "pct": 50.8
+    },
+    {
+      "y": 892,
+      "h": 256,
+      "pct": 86.8
+    },
+    {
+      "y": 1452,
+      "h": 256,
+      "pct": 90.5
+    },
+    {
+      "y": 2092,
+      "h": 256,
+      "pct": 57.2
+    },
+    {
+      "y": 2632,
+      "h": 256,
+      "pct": 77
+    },
+    {
+      "y": 3332,
+      "h": 236,
+      "pct": 89.3
+    },
+    {
+      "y": 3972,
+      "h": 256,
+      "pct": 81.4
+    },
+    {
+      "y": 4632,
+      "h": 256,
+      "pct": 85.9
+    },
+    {
+      "y": 5212,
+      "h": 256,
+      "pct": 89.2
+    },
+    {
+      "y": 5752,
+      "h": 276,
+      "pct": 98.1
+    },
+    {
+      "y": 7172,
+      "h": 76,
+      "pct": 27.6
+    }
+  ],
+  "variableShare": 34.34,
+  "maskArg": "312:256,892:256,1452:256,2092:256,2632:256,3332:236,3972:256,4632:256,5212:256,5752:276,7172:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T21:12:03.458Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

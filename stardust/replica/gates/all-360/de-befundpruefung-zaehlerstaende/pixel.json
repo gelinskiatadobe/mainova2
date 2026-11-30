@@ -1,0 +1,298 @@
+{
+  "a": "stardust/replica/gates/all-360/de-befundpruefung-zaehlerstaende/origin.png",
+  "b": "stardust/replica/gates/all-360/de-befundpruefung-zaehlerstaende/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6546,
+    "mode": "overlap"
+  },
+  "heightDelta": -148,
+  "differingPixels": 573823,
+  "pct": 24.35,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-befundpruefung-zaehlerstaende/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 26.72,
+  "textBoxes": 134,
+  "textPixels": 460064,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 25.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 16.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 14.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 28
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 58.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 56.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 31.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 6.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 38.3
+    },
+    {
+      "y0": 6500,
+      "y1": 6546,
+      "pct": 4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.66,
+    "differingPixels": 163189,
+    "compared": {
+      "width": 360,
+      "height": 6803,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 174,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 379,
+        "shift": -17,
+        "cumulative": -18
+      },
+      {
+        "y": 594,
+        "shift": -6,
+        "cumulative": -24
+      },
+      {
+        "y": 1057,
+        "shift": -46,
+        "cumulative": -70
+      },
+      {
+        "y": 1599,
+        "shift": 16,
+        "cumulative": -54
+      },
+      {
+        "y": 1814,
+        "shift": -1,
+        "cumulative": -55
+      },
+      {
+        "y": 2005,
+        "shift": -10,
+        "cumulative": -65
+      },
+      {
+        "y": 2748,
+        "shift": 80,
+        "cumulative": 15
+      },
+      {
+        "y": 3522,
+        "shift": -1,
+        "cumulative": 14
+      },
+      {
+        "y": 3744,
+        "shift": 21,
+        "cumulative": 35
+      },
+      {
+        "y": 3768,
+        "shift": 6,
+        "cumulative": 41
+      },
+      {
+        "y": 3804,
+        "shift": 14,
+        "cumulative": 55
+      },
+      {
+        "y": 3846,
+        "shift": 14,
+        "cumulative": 69
+      },
+      {
+        "y": 4080,
+        "shift": 89,
+        "cumulative": 158
+      },
+      {
+        "y": 4421,
+        "shift": 16,
+        "cumulative": 174
+      },
+      {
+        "y": 4630,
+        "shift": -14,
+        "cumulative": 160
+      },
+      {
+        "y": 5009,
+        "shift": -12,
+        "cumulative": 148
+      },
+      {
+        "y": 6347,
+        "shift": 1,
+        "cumulative": 149
+      },
+      {
+        "y": 6505,
+        "shift": -1,
+        "cumulative": 148
+      }
+    ],
+    "maxOffset": 174,
+    "totalShift": 366,
+    "insertedRows": 257,
+    "deletedRows": 109,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.3,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 10.6,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.3,
+        "unaligned": 14.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.4,
+        "unaligned": 28
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 14.6,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 12.8,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 19.3,
+        "unaligned": 58.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.1,
+        "unaligned": 56.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.8,
+        "unaligned": 31.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.7,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 38.3
+      },
+      {
+        "y0": 6500,
+        "y1": 6546,
+        "pct": 2.2,
+        "unaligned": 4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-befundpruefung-zaehlerstaende/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 366,
+    "pass": false
+  },
+  "reason": "offsets: 19 step(s), 366px total — −1px at y=174, −17px at y=379, −6px at y=594, −46px at y=1057, +16px at y=1599, −1px at y=1814, … 13 more (bound 65px)"
+}

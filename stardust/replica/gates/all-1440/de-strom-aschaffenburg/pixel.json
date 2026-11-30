@@ -1,0 +1,278 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-strom-aschaffenburg/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-strom-aschaffenburg/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7276,
+    "mode": "overlap"
+  },
+  "heightDelta": -49,
+  "differingPixels": 1378024,
+  "pct": 13.15,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-strom-aschaffenburg/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.79,
+  "textBoxes": 217,
+  "textPixels": 1497635,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 34.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 25.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 10
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 32
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7276,
+      "pct": 19.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.88,
+    "differingPixels": 305750,
+    "compared": {
+      "width": 1440,
+      "height": 7367,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1096,
+        "shift": -9,
+        "cumulative": -9
+      },
+      {
+        "y": 1139,
+        "shift": -3,
+        "cumulative": -12
+      },
+      {
+        "y": 1948,
+        "shift": -16,
+        "cumulative": -28
+      },
+      {
+        "y": 3095,
+        "shift": -1,
+        "cumulative": -29
+      },
+      {
+        "y": 3211,
+        "shift": -10,
+        "cumulative": -39
+      },
+      {
+        "y": 3565,
+        "shift": 88,
+        "cumulative": 49
+      },
+      {
+        "y": 3803,
+        "shift": 1,
+        "cumulative": 50
+      },
+      {
+        "y": 4328,
+        "shift": -1,
+        "cumulative": 49
+      },
+      {
+        "y": 4753,
+        "shift": -1,
+        "cumulative": 48
+      },
+      {
+        "y": 4884,
+        "shift": 1,
+        "cumulative": 49
+      },
+      {
+        "y": 6949,
+        "shift": -1,
+        "cumulative": 48
+      },
+      {
+        "y": 7276,
+        "shift": 1,
+        "cumulative": 49
+      }
+    ],
+    "maxOffset": 50,
+    "totalShift": 133,
+    "insertedRows": 91,
+    "deletedRows": 42,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 6.5,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.6,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 12
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.5,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.1,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 16,
+        "unaligned": 13
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.4,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.1,
+        "unaligned": 34.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 25.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 10
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 32
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7276,
+        "pct": 0.8,
+        "unaligned": 19.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-strom-aschaffenburg/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 73,
+    "totalShift": 133,
+    "pass": false
+  },
+  "reason": "offsets: 12 step(s), 133px total — −9px at y=1096, −3px at y=1139, −16px at y=1948, −1px at y=3095, −10px at y=3211, +88px at y=3565, … 6 more (bound 73px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/strom-aschaffenburg"
+  }
+}

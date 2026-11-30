@@ -1,0 +1,387 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-24T03:39:09.967Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-wohnungswirtschaft",
+      "de-fuer-unternehmen-blog-green-energy-summit-148710",
+      "de-loesungen-energieberater-finden"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 3,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 3,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 3,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+      "path": "/de/fuer-unternehmen/blog/green-energy-summit-148710",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.2,
+      "textPct": 7.59,
+      "heightDelta": -18,
+      "originH": 6628,
+      "edsH": 6646,
+      "alignedPct": 1.82,
+      "alignedUsed": true,
+      "totalShift": 70,
+      "steps": [
+        {
+          "y": 2133,
+          "shift": -9,
+          "cumulative": -9
+        },
+        {
+          "y": 2363,
+          "shift": 9,
+          "cumulative": 0
+        },
+        {
+          "y": 2410,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2795,
+          "shift": 6,
+          "cumulative": 5
+        },
+        {
+          "y": 4316,
+          "shift": -16,
+          "cumulative": -11
+        },
+        {
+          "y": 4836,
+          "shift": 29,
+          "cumulative": 18
+        }
+      ],
+      "offsetBound": 66,
+      "offsetTolerance": 331,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 70px total, largest step 29px (strict bound 66px, tolerance 331px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6500-6628:15.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-energieberater-finden",
+      "path": "/de/loesungen/energieberater-finden",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.37,
+      "textPct": 24.05,
+      "heightDelta": 160,
+      "originH": 5896,
+      "edsH": 5736,
+      "alignedPct": 5.37,
+      "alignedUsed": true,
+      "totalShift": 162,
+      "steps": [
+        {
+          "y": 3145,
+          "shift": -144,
+          "cumulative": -144
+        },
+        {
+          "y": 3581,
+          "shift": -17,
+          "cumulative": -161
+        },
+        {
+          "y": 4636,
+          "shift": 1,
+          "cumulative": -160
+        }
+      ],
+      "offsetBound": 59,
+      "offsetTolerance": 294,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 162px total, largest step 144px (strict bound 59px, tolerance 294px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:44.9%",
+        "4500-5000:43.4%",
+        "5500-5736:33.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft",
+      "path": "/de/wohnungswirtschaft",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 26.65,
+      "textPct": 26.13,
+      "heightDelta": 135,
+      "originH": 6513,
+      "edsH": 6378,
+      "alignedPct": 5.57,
+      "alignedUsed": true,
+      "totalShift": 151,
+      "steps": [
+        {
+          "y": 0,
+          "shift": -57,
+          "cumulative": -57
+        },
+        {
+          "y": 154,
+          "shift": 1,
+          "cumulative": -56
+        },
+        {
+          "y": 2199,
+          "shift": -25,
+          "cumulative": -81
+        },
+        {
+          "y": 2616,
+          "shift": -1,
+          "cumulative": -82
+        },
+        {
+          "y": 2706,
+          "shift": -10,
+          "cumulative": -92
+        },
+        {
+          "y": 3282,
+          "shift": -25,
+          "cumulative": -117
+        },
+        {
+          "y": 3737,
+          "shift": 5,
+          "cumulative": -112
+        },
+        {
+          "y": 4102,
+          "shift": -1,
+          "cumulative": -113
+        },
+        {
+          "y": 4371,
+          "shift": 1,
+          "cumulative": -112
+        },
+        {
+          "y": 4978,
+          "shift": -7,
+          "cumulative": -119
+        },
+        {
+          "y": 5165,
+          "shift": -8,
+          "cumulative": -127
+        },
+        {
+          "y": 5545,
+          "shift": -8,
+          "cumulative": -135
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 325,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 151px total, largest step 57px (strict bound 65px, tolerance 325px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:65.7%",
+        "500-1000:36.8%",
+        "2500-3000:30.5%",
+        "3000-3500:42.4%",
+        "4000-4500:44.4%",
+        "5000-5500:49.2%",
+        "6000-6378:23.2%"
+      ],
+      "error": null
+    }
+  ]
+}

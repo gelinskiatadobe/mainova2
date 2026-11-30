@@ -1,0 +1,112 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T21:01:22.254Z",
+  "url": "https://www.mainova.de/de/service/services-ohne-login",
+  "width": 360,
+  "vh": 900,
+  "height": 7465,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7802,
+    "pct": 27.77,
+    "heightDelta": 337
+  },
+  "captures": 2,
+  "heights": [
+    7465,
+    7802
+  ],
+  "noiseFloor": 27.77,
+  "heightSpread": 337,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 532,
+      "h": 236,
+      "pct": 93.2
+    },
+    {
+      "y": 812,
+      "h": 96,
+      "pct": 11.9
+    },
+    {
+      "y": 1072,
+      "h": 236,
+      "pct": 88.4
+    },
+    {
+      "y": 2612,
+      "h": 236,
+      "pct": 99.9
+    },
+    {
+      "y": 3172,
+      "h": 236,
+      "pct": 97.3
+    },
+    {
+      "y": 3772,
+      "h": 236,
+      "pct": 98.7
+    },
+    {
+      "y": 4272,
+      "h": 236,
+      "pct": 100
+    },
+    {
+      "y": 4872,
+      "h": 276,
+      "pct": 98.9
+    },
+    {
+      "y": 5532,
+      "h": 1933,
+      "pct": 100
+    }
+  ],
+  "variableShare": 49.85,
+  "maskArg": "532:236,812:96,1072:236,2612:236,3172:236,3772:236,4272:236,4872:276,5532:1933",
+  "stable": false,
+  "reason": "heights 7465 vs 7802",
+  "frozenAt": "2026-11-23T21:02:02.370Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

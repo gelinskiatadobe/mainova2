@@ -1,0 +1,215 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-ihre-mainova-nachhaltigkeit-bei-mainova/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-ihre-mainova-nachhaltigkeit-bei-mainova/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5548,
+    "mode": "overlap"
+  },
+  "heightDelta": -204,
+  "differingPixels": 2276181,
+  "pct": 28.49,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-ihre-mainova-nachhaltigkeit-bei-mainova/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 34.33,
+  "textBoxes": 164,
+  "textPixels": 896535,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 11.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 34.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 64.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 30.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 29.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 46.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 32.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 43.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 10.3
+    },
+    {
+      "y0": 5500,
+      "y1": 5548,
+      "pct": 94
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.33,
+    "differingPixels": 442525,
+    "compared": {
+      "width": 1440,
+      "height": 5769,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 803,
+        "shift": 10,
+        "cumulative": 10
+      },
+      {
+        "y": 1227,
+        "shift": 32,
+        "cumulative": 42
+      },
+      {
+        "y": 2082,
+        "shift": 60,
+        "cumulative": 102
+      },
+      {
+        "y": 3341,
+        "shift": 119,
+        "cumulative": 221
+      },
+      {
+        "y": 4131,
+        "shift": -1,
+        "cumulative": 220
+      },
+      {
+        "y": 4197,
+        "shift": -16,
+        "cumulative": 204
+      }
+    ],
+    "maxOffset": 221,
+    "totalShift": 238,
+    "insertedRows": 221,
+    "deletedRows": 17,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.5,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 34.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 11,
+        "unaligned": 64.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.3,
+        "unaligned": 30.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 24.5,
+        "unaligned": 29.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 46.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.7,
+        "unaligned": 32.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 43.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 5500,
+        "y1": 5548,
+        "pct": 0,
+        "unaligned": 94
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-ihre-mainova-nachhaltigkeit-bei-mainova/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 55,
+    "totalShift": 238,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 238px total — +10px at y=803, +32px at y=1227, +60px at y=2082, +119px at y=3341, −1px at y=4131, −16px at y=4197 (bound 55px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/nachhaltigkeit-bei-mainova"
+  }
+}

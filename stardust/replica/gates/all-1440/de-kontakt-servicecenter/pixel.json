@@ -1,0 +1,173 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-kontakt-servicecenter/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-kontakt-servicecenter/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4636,
+    "mode": "overlap"
+  },
+  "heightDelta": 14,
+  "differingPixels": 394128,
+  "pct": 5.9,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-kontakt-servicecenter/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.81,
+  "textBoxes": 122,
+  "textPixels": 683076,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.9
+    },
+    {
+      "y0": 4500,
+      "y1": 4636,
+      "pct": 12.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.05,
+    "differingPixels": 270934,
+    "compared": {
+      "width": 1440,
+      "height": 4650,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2946,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 3481,
+        "shift": -8,
+        "cumulative": -14
+      }
+    ],
+    "maxOffset": 14,
+    "totalShift": 14,
+    "insertedRows": 0,
+    "deletedRows": 14,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.7,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 10.3,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 8.6,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.4,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 4500,
+        "y1": 4650,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-kontakt-servicecenter/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 14,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/kontakt/servicecenter"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "de-ihr-stromanbieter-in-ihrer-region",
+  "type": "listing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "patterns/forms/form, modules/uc34-rate-calculator/uc34-rate-calculator-tracking",
+    "patterns/tabs/tabs",
+    "modules/uc34-rate-calculator/uc34-rate-calculator",
+    "patterns/forms/input",
+    "patterns/forms/input-stepper",
+    "modules/module-floating-navigation/module-floating-navigation",
+    "modules/module-backtotop/module-backtotop"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container--full-width",
+    "container",
+    "container",
+    "container",
+    "container",
+    "container",
+    "container",
+    "container",
+    "floating-navigation"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "55896c60ffc3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Stromanbieter in Ihrer Region – Mainova",
+    "description": null,
+    "canonical": null,
+    "lang": null
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Stromanbieter in Ihrer Region – Mainova",
+    "url": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region"
+  },
+  "migratedAt": "2026-11-23T17:26:20Z",
+  "designMdSha": "6e3935d81524",
+  "designJsonSha": "518176fda2cd",
+  "sourceCurrentSha": "8da6e5fd6ca0",
+  "sourceProposedSha": "7cb0eead8910",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/stromanbieter-berlin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/stromanbieter-berlin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/ihr-stromanbieter-in-ihrer-region/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "de/ihr-stromanbieter-in-ihrer-region/_meta.json",
+  "driverVersion": "1"
+}

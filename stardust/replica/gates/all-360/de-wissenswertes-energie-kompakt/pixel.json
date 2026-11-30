@@ -1,0 +1,380 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wissenswertes-energie-kompakt/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wissenswertes-energie-kompakt/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 12275,
+    "mode": "overlap"
+  },
+  "heightDelta": 33,
+  "differingPixels": 777833,
+  "pct": 17.79,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-wissenswertes-energie-kompakt/diff.png",
+  "masks": [
+    {
+      "yA": 72,
+      "h": 56,
+      "yB": 72
+    },
+    {
+      "yA": 11812,
+      "h": 76,
+      "yB": 11812
+    }
+  ],
+  "maskedRows": 132,
+  "textPct": 17.14,
+  "textBoxes": 212,
+  "textPixels": 872311,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 29.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 15.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 20.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 30.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 13.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 25.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 28.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 25.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 23
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 25.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 29.3
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 27.9
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 22.1
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 19
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 23.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 5.6
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 7
+    },
+    {
+      "y0": 12000,
+      "y1": 12275,
+      "pct": 16.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.03,
+    "differingPixels": 351225,
+    "compared": {
+      "width": 360,
+      "height": 12148,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 523,
+        "shift": 3,
+        "cumulative": 3
+      },
+      {
+        "y": 3961,
+        "shift": -3,
+        "cumulative": 0
+      },
+      {
+        "y": 5629,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 5705,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 5873,
+        "shift": -19,
+        "cumulative": -19
+      },
+      {
+        "y": 9073,
+        "shift": -1,
+        "cumulative": -20
+      },
+      {
+        "y": 9980,
+        "shift": 1,
+        "cumulative": -19
+      },
+      {
+        "y": 10820,
+        "shift": -14,
+        "cumulative": -33
+      }
+    ],
+    "maxOffset": 33,
+    "totalShift": 43,
+    "insertedRows": 5,
+    "deletedRows": 38,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.3,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.7,
+        "unaligned": 7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 23.8,
+        "unaligned": 29.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11.2,
+        "unaligned": 15.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 11.9,
+        "unaligned": 20.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 24.3,
+        "unaligned": 30.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 10.8,
+        "unaligned": 16.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 7.4,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5.4,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 11,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 8.9,
+        "unaligned": 25.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 9.4,
+        "unaligned": 28.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 9.7,
+        "unaligned": 25.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 5.4,
+        "unaligned": 23
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 7.2,
+        "unaligned": 25.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 11.7,
+        "unaligned": 29.3
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 8.8,
+        "unaligned": 27.9
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 4,
+        "unaligned": 22.1
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.5,
+        "unaligned": 19
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 2.9,
+        "unaligned": 23.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0.7,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.3,
+        "unaligned": 7
+      },
+      {
+        "y0": 12000,
+        "y1": 12308,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wissenswertes-energie-kompakt/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 123,
+    "totalShift": 43,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.15%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/energie-kompakt"
+  }
+}

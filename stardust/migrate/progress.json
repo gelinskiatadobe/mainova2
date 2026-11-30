@@ -1,0 +1,105 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "city",
+        "program",
+        "listing",
+        "article",
+        "static",
+        "form"
+      ],
+      "pages": 92,
+      "startedAt": "2026-11-23T10:51:38.930Z",
+      "endedAt": "2026-11-23T10:51:38.930Z",
+      "verdict": "plan: 92 pages, 7 templates, archetype index rendered (A); siblings render per template after its C-archetype unit"
+    },
+    "landing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "archetype": "index",
+      "endedAt": "2026-11-23T13:35:06.151Z",
+      "verdict": "de rendered from the index archetype (duplicate of the home page), delivered at /de/"
+    },
+    "city": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "city"
+      ],
+      "pages": 13,
+      "archetype": "de-stromanbieter-berlin",
+      "startedAt": "2026-11-23T13:53:50.134Z",
+      "endedAt": "2026-11-23T16:37:58.609Z",
+      "verdict": "13 city siblings rendered from the de-stromanbieter-berlin encoder; all 13 delivered and gated (1440 2.88% / 360 2.87% worst)"
+    },
+    "program": {
+      "status": "pending",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 32,
+      "archetype": "de-loesungen-waermepumpe"
+    },
+    "listing": {
+      "status": "running",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "pages": 21,
+      "archetype": "de-service",
+      "startedAt": "2026-11-23T17:05:13.988Z"
+    },
+    "article": {
+      "status": "pending",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 2,
+      "archetype": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238"
+    },
+    "static": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 6,
+      "archetype": "de-impressum",
+      "startedAt": "2026-11-23T17:00:39.465Z",
+      "endedAt": "2026-11-23T17:46:29.371Z",
+      "verdict": "6 static siblings rendered from the de-impressum encoder; all delivered and gated"
+    },
+    "form": {
+      "status": "pending",
+      "kind": "render",
+      "templates": [
+        "form"
+      ],
+      "pages": 10,
+      "archetype": "de-kontakt"
+    },
+    "assets": {
+      "status": "pending",
+      "kind": "assets",
+      "templates": [],
+      "pages": 0
+    },
+    "report": {
+      "status": "pending",
+      "kind": "report",
+      "templates": [],
+      "pages": 0
+    }
+  }
+}

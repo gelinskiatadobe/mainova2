@@ -1,0 +1,284 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energie-contracting/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energie-contracting/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 9622,
+    "mode": "overlap"
+  },
+  "heightDelta": -49,
+  "differingPixels": 2057049,
+  "pct": 8.35,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energie-contracting/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 25.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 32.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 15.7
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 15.8
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 9.3
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2.5
+    },
+    {
+      "y0": 9500,
+      "y1": 9622,
+      "pct": 39.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.18,
+    "differingPixels": 1535080,
+    "compared": {
+      "width": 2560,
+      "height": 9706,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6249,
+        "shift": -23,
+        "cumulative": -23
+      },
+      {
+        "y": 7006,
+        "shift": -12,
+        "cumulative": -35
+      },
+      {
+        "y": 9506,
+        "shift": 84,
+        "cumulative": 49
+      }
+    ],
+    "maxOffset": 49,
+    "totalShift": 119,
+    "insertedRows": 84,
+    "deletedRows": 35,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.8,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.7,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.5,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 8.8,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 25.3,
+        "unaligned": 25.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 36.2,
+        "unaligned": 32.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.5,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.7,
+        "unaligned": 9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.2,
+        "unaligned": 15.7
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.3,
+        "unaligned": 15.8
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.3,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.4,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 9500,
+        "y1": 9622,
+        "pct": 40.8,
+        "unaligned": 39.8
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energie-contracting/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 96,
+    "totalShift": 119,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 119px total — −23px at y=6249, −12px at y=7006, +84px at y=9506 (bound 96px)"
+}

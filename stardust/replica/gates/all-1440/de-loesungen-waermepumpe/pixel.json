@@ -1,0 +1,219 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-loesungen-waermepumpe/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-loesungen-waermepumpe/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7398,
+    "mode": "overlap"
+  },
+  "heightDelta": 16,
+  "differingPixels": 728638,
+  "pct": 6.84,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-loesungen-waermepumpe/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.05,
+  "textBoxes": 194,
+  "textPixels": 1362960,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 17.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 8.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 20.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7398,
+      "pct": 6.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.04,
+    "differingPixels": 111530,
+    "compared": {
+      "width": 1440,
+      "height": 7414,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2686,
+        "shift": -16,
+        "cumulative": -16
+      }
+    ],
+    "maxOffset": 16,
+    "totalShift": 16,
+    "insertedRows": 0,
+    "deletedRows": 16,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4,
+        "unaligned": 4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.6,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 17.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.5,
+        "unaligned": 20.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7414,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-loesungen-waermepumpe/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 16,
+    "pass": true
+  },
+  "reason": null
+}

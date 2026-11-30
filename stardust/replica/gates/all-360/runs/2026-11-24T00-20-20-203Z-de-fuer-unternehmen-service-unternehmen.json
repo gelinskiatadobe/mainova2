@@ -1,0 +1,284 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-24T00:20:20.202Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "de-fuer-unternehmen-service-unternehmen",
+      "de-strom-hannover"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 1,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 1,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen-service-unternehmen",
+      "path": "/de/fuer-unternehmen/service-unternehmen",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.54,
+      "textPct": 7.62,
+      "heightDelta": -76,
+      "originH": 5772,
+      "edsH": 5848,
+      "alignedPct": 3.42,
+      "alignedUsed": true,
+      "totalShift": 102,
+      "steps": [
+        {
+          "y": 167,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 738,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 886,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1194,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 1342,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1604,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 2194,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2352,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 2649,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2808,
+          "shift": 6,
+          "cumulative": 5
+        },
+        {
+          "y": 3041,
+          "shift": -1,
+          "cumulative": 4
+        },
+        {
+          "y": 3184,
+          "shift": 1,
+          "cumulative": 5
+        }
+      ],
+      "offsetBound": 58,
+      "offsetTolerance": 288,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 102px total, largest step 76px (strict bound 58px, tolerance 288px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 21,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 76,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.27%)",
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-service-unternehmen",
+      "noiseFloor": 0.27,
+      "variableRows": 76,
+      "hint": null,
+      "hotBands": [
+        "5500-5772:29.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-strom-hannover",
+      "path": "/de/strom-hannover",
+      "template": "city",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 8786 vs 29132 after priming; not frozen (stardust/replica/gates/all-360/de-strom-hannover/reference-unstable.json)",
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 26,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 3.41% (unaligned 26.88%), Δh 30, clip 0, content MISSING 0 / HIDDEN 0.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 8786 vs 29132 after priming; not frozen (stardust/replica/gates/all-360/de-strom-hannover/reference-unstable.json)"
+    }
+  ]
+}

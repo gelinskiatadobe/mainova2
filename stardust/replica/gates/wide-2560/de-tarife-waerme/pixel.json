@@ -1,0 +1,238 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-tarife-waerme/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-tarife-waerme/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7088,
+    "mode": "overlap"
+  },
+  "heightDelta": 140,
+  "differingPixels": 2864110,
+  "pct": 15.78,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-tarife-waerme/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 15.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 15
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 20.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 27.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 26.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 49.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 29.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7088,
+      "pct": 88
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.1,
+    "differingPixels": 1313787,
+    "compared": {
+      "width": 2560,
+      "height": 7228,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2159,
+        "shift": -113,
+        "cumulative": -113
+      },
+      {
+        "y": 2556,
+        "shift": -16,
+        "cumulative": -129
+      },
+      {
+        "y": 3726,
+        "shift": -1,
+        "cumulative": -130
+      },
+      {
+        "y": 6000,
+        "shift": -10,
+        "cumulative": -140
+      }
+    ],
+    "maxOffset": 140,
+    "totalShift": 140,
+    "insertedRows": 0,
+    "deletedRows": 140,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6.2,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.3,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 24.8,
+        "unaligned": 15.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.1,
+        "unaligned": 15
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.6,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 9.1,
+        "unaligned": 26.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 41.7,
+        "unaligned": 49.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4.2,
+        "unaligned": 29.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.7,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7228,
+        "pct": 0.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-tarife-waerme/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 72,
+    "totalShift": 140,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 140px total — −113px at y=2159, −16px at y=2556, −1px at y=3726, −10px at y=6000 (bound 72px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/tarife/waerme"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "de-das-kostet-strom-in-frankfurt",
+  "type": "city",
+  "renderBranch": "A'",
+  "template": "de-stromanbieter-berlin",
+  "modules": [
+    "stage",
+    "imgtext",
+    "duo",
+    "teaser",
+    "floatnav",
+    "metadata",
+    "tariff-calculator",
+    "facts"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "534598da2521",
+    "footer": "736a7ff44f02",
+    "css": "55896c60ffc3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Stromanbieter Frankfurt: Mainova Strom für jeden Bedarf",
+    "description": "Faire Preise, starker Service: Tarif berechnen und zu Frankfurts führendem Energieversorger wechseln. Jetzt Strom und Gas für Frankfurt entdecken!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Stromanbieter Frankfurt: Mainova Strom für jeden Bedarf",
+    "description": "Faire Preise, starker Service: Tarif berechnen und zu Frankfurts führendem Energieversorger wechseln. Jetzt Strom und Gas für Frankfurt entdecken!",
+    "url": "https://www.mainova.de/de/das-kostet-strom-in-frankfurt"
+  },
+  "migratedAt": "2026-11-23T14:06:40Z",
+  "designMdSha": "6e3935d81524",
+  "designJsonSha": "518176fda2cd",
+  "sourceCurrentSha": "892c90c74887",
+  "sourceProposedSha": "0a39f2d1e5db",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-stromanbieter-berlin",
+  "archetypeSha": "0c4a91f30791",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content/de/das-kostet-strom-in-frankfurt.html encoded verbatim from stardust/current/pages/de-das-kostet-strom-in-frankfurt.html (convert: city encoder); published gate content MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "variance-probe": "stardust/.work/rollout/city/variance.json: content-height deltas only, no style family variance except imgtext inline picture (variant float-left)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 9,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.mainova.de/de/ihre-mainova",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/71952-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/71952-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/71952-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/71952-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihre-mainova/ueber-uns/engagement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/tarife#142728",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/tarife/strom/solarstrom-fuer-mieter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/loesungen/elektromobilitaet/ladestationen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/das-kostet-strom-in-frankfurt/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "de/das-kostet-strom-in-frankfurt/_meta.json",
+  "driverVersion": "1"
+}

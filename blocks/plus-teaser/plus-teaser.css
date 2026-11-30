@@ -1,0 +1,194 @@
+/*
+ * plus-teaser — source .module-teaser-highlight / .module-teaser-grid / .box
+ * (Mainova Plus). Values from oeb.css and source-spec de-service-plus (1440 / 360).
+ */
+main > .section.plus-teaser-container {
+  padding: 0 12px 16px;
+}
+
+main > .section.plus-teaser-container:has(.plus-teaser-plain) {
+  padding: 0 16px 16px;
+}
+
+main > .section.plus-teaser-container > div {
+  max-width: none;
+}
+
+.plus-teaser {
+  --plus-ink: #011230;
+
+  color: var(--plus-ink);
+}
+
+.plus-teaser .plus-teaser-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.plus-teaser .plus-teaser-img {
+  line-height: 0;
+}
+
+.plus-teaser .plus-teaser-img img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.plus-teaser .plus-teaser-box {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: auto;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: -25px;
+  padding: 24px;
+  border-radius: 16px;
+  background-color: #ccd5e4;
+}
+
+.plus-teaser .plus-teaser-img-right .plus-teaser-box {
+  margin: 0 0 -25px;
+}
+
+.plus-teaser .plus-teaser-plain .plus-teaser-box {
+  margin: 0;
+  padding: 12px 8px;
+}
+
+.plus-teaser .plus-teaser-sky .plus-teaser-box { background-color: #99d7ef; }
+.plus-teaser .plus-teaser-mint .plus-teaser-box { background-color: #b5d4ce; }
+.plus-teaser .plus-teaser-lilac .plus-teaser-box { background-color: #c9aed5; }
+.plus-teaser .plus-teaser-rose .plus-teaser-box { background-color: #ffa8a7; }
+
+.plus-teaser :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--plus-ink);
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+.plus-teaser .plus-teaser-box p {
+  margin: 0;
+  color: var(--plus-ink);
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.plus-teaser .plus-teaser-plain :is(h2, h3, h4) + p {
+  margin-top: 8px;
+}
+
+.plus-teaser .plus-teaser-box .button-wrapper {
+  margin-top: 24px;
+}
+
+.plus-teaser a.button:any-link {
+  display: inline-block;
+  margin: 0;
+  padding: 15px 24px;
+  border: 0;
+  border-radius: 27px;
+  background-color: var(--plus-ink);
+  color: var(--color-white);
+  font-family: var(--body-font-family);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.plus-teaser .plus-teaser-link {
+  margin-top: 2px;
+}
+
+.plus-teaser .plus-teaser-link .arrow-link {
+  flex-direction: row-reverse;
+  font-size: 1rem;
+  line-height: normal;
+}
+
+.plus-teaser .plus-teaser-link .arrow-link:any-link,
+.plus-teaser .plus-teaser-link .arrow-link .arrow-link-text {
+  color: var(--plus-ink);
+  text-decoration: underline;
+}
+
+@media (width >= 768px) {
+  .plus-teaser .plus-teaser-img img {
+    border-radius: 32px;
+  }
+
+  .plus-teaser .plus-teaser-box {
+    padding: 48px;
+    border-radius: 32px;
+  }
+
+  .plus-teaser .plus-teaser-plain .plus-teaser-box {
+    padding: 24px;
+  }
+
+  .plus-teaser.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .plus-teaser.grid .plus-teaser-box {
+    margin-top: -50px;
+  }
+
+  .plus-teaser:not(.grid) .plus-teaser-item:not(.plus-teaser-plain) {
+    flex-direction: row;
+  }
+
+  .plus-teaser:not(.grid) .plus-teaser-img {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .plus-teaser:not(.grid) .plus-teaser-img img {
+    height: 380px;
+    aspect-ratio: auto;
+  }
+
+  .plus-teaser:not(.grid) .plus-teaser-item:not(.plus-teaser-plain) .plus-teaser-box {
+    height: 380px;
+    margin: auto 0 auto -48px;
+  }
+
+  .plus-teaser:not(.grid) .plus-teaser-item.plus-teaser-img-right:not(.plus-teaser-plain) .plus-teaser-box {
+    margin: auto -48px auto 0;
+  }
+
+  .plus-teaser :is(h2, h3, h4) {
+    font-size: 3rem;
+    line-height: 1.3;
+  }
+
+  .plus-teaser .plus-teaser-plain :is(h2, h3, h4) + p {
+    margin-top: 16px;
+  }
+
+  .plus-teaser .plus-teaser-box .button-wrapper {
+    margin-top: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  main > .section.plus-teaser-container {
+    padding: 0 16px 16px;
+  }
+
+  .plus-teaser:not(.grid) .plus-teaser-img {
+    flex-basis: 65%;
+    max-width: 65%;
+  }
+
+  .plus-teaser:not(.grid) .plus-teaser-img img,
+  .plus-teaser:not(.grid) .plus-teaser-item:not(.plus-teaser-plain) .plus-teaser-box {
+    height: 546px;
+  }
+}

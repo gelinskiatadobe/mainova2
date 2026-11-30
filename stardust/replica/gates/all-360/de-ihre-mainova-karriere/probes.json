@@ -1,0 +1,69 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-23T23:29:02.559Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 2,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 3,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 76,
+   "textNodes": 143,
+   "controls": 96,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.social-feed-track",
+    "path": "div.social-feed.grey > ul.social-feed-track > li.social-feed-item > a.social-feed-card",
+    "text": "mainovaag18.11.2026erlebe die energie der kabine. 🦅⚽ das au",
+    "cutMin": 288,
+    "cutMax": 288
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 1,
+   "controlClipped": 1,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 107,
+   "textNodes": 179,
+   "controls": 107,
+   "total": 2
+  },
+  "source": "content-presence"
+ }
+}

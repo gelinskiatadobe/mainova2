@@ -1,0 +1,1333 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T16:25:30.310Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-stromanbieter-berlin",
+      "de-das-kostet-strom-in-frankfurt",
+      "de-strom-muenchen",
+      "de-strom-aschaffenburg",
+      "de-stromanbieter-bielefeld",
+      "de-stromanbieter-darmstadt",
+      "de-stromanbieter-leipzig",
+      "de-energieversorger-offenbach",
+      "de-stromanbieter-wiesbaden"
+    ]
+  },
+  "totals": {
+    "pages": 9,
+    "pass": 2,
+    "pixelOnlyPass": 9,
+    "overridePass": 7,
+    "fail": 7,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 7,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 4,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 9
+  },
+  "rows": [
+    {
+      "slug": "de-das-kostet-strom-in-frankfurt",
+      "path": "/de/das-kostet-strom-in-frankfurt",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.66,
+      "textPct": 16.4,
+      "heightDelta": -23,
+      "originH": 6626,
+      "edsH": 6649,
+      "alignedPct": 1.92,
+      "alignedUsed": true,
+      "totalShift": 29,
+      "steps": [
+        {
+          "y": 177,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1924,
+          "shift": 5,
+          "cumulative": 4
+        },
+        {
+          "y": 2682,
+          "shift": 20,
+          "cumulative": 24
+        },
+        {
+          "y": 6227,
+          "shift": -1,
+          "cumulative": 23
+        },
+        {
+          "y": 6427,
+          "shift": 1,
+          "cumulative": 24
+        },
+        {
+          "y": 6585,
+          "shift": -1,
+          "cumulative": 23
+        }
+      ],
+      "offsetBound": 66,
+      "offsetTolerance": 331,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 784,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 9.16%)",
+      "reference": "stardust/replica/gates/all-360/de-das-kostet-strom-in-frankfurt",
+      "noiseFloor": 9.16,
+      "variableRows": 784,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:21.1%",
+        "5000-5500:19.7%",
+        "6000-6500:15.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-energieversorger-offenbach",
+      "path": "/de/energieversorger-offenbach",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.28,
+      "textPct": 18.63,
+      "heightDelta": -10,
+      "originH": 10269,
+      "edsH": 10279,
+      "alignedPct": 1.98,
+      "alignedUsed": true,
+      "totalShift": 102,
+      "steps": [
+        {
+          "y": 169,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 630,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 2053,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2295,
+          "shift": -24,
+          "cumulative": -25
+        },
+        {
+          "y": 2789,
+          "shift": 20,
+          "cumulative": -5
+        },
+        {
+          "y": 2884,
+          "shift": 1,
+          "cumulative": -4
+        },
+        {
+          "y": 3054,
+          "shift": 31,
+          "cumulative": 27
+        },
+        {
+          "y": 4882,
+          "shift": 2,
+          "cumulative": 29
+        },
+        {
+          "y": 5015,
+          "shift": -19,
+          "cumulative": 10
+        },
+        {
+          "y": 8050,
+          "shift": -1,
+          "cumulative": 9
+        },
+        {
+          "y": 9872,
+          "shift": 1,
+          "cumulative": 10
+        }
+      ],
+      "offsetBound": 103,
+      "offsetTolerance": 513,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 20,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 2.37% (unaligned 21.42%), Δh -50, clip 0, content MISSING 0 / HIDDEN 0.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 144,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.18%)",
+      "reference": "stardust/replica/gates/all-360/de-energieversorger-offenbach",
+      "noiseFloor": 0.18,
+      "variableRows": 144,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:22.8%",
+        "4000-4500:23.2%",
+        "4500-5000:26.4%",
+        "5500-6000:16.6%",
+        "6000-6500:26.9%",
+        "6500-7000:21.4%",
+        "7000-7500:15.1%",
+        "7500-8000:21.5%",
+        "8000-8500:17.4%",
+        "8500-9000:15.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-strom-aschaffenburg",
+      "path": "/de/strom-aschaffenburg",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.9,
+      "textPct": 23.69,
+      "heightDelta": 19,
+      "originH": 9711,
+      "edsH": 9692,
+      "alignedPct": 2.87,
+      "alignedUsed": true,
+      "totalShift": 135,
+      "steps": [
+        {
+          "y": 170,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 630,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 954,
+          "shift": -6,
+          "cumulative": -6
+        },
+        {
+          "y": 1062,
+          "shift": -18,
+          "cumulative": -24
+        },
+        {
+          "y": 2458,
+          "shift": -24,
+          "cumulative": -48
+        },
+        {
+          "y": 3464,
+          "shift": -5,
+          "cumulative": -53
+        },
+        {
+          "y": 3857,
+          "shift": -20,
+          "cumulative": -73
+        },
+        {
+          "y": 4654,
+          "shift": 55,
+          "cumulative": -18
+        },
+        {
+          "y": 5445,
+          "shift": -1,
+          "cumulative": -19
+        },
+        {
+          "y": 5599,
+          "shift": 1,
+          "cumulative": -18
+        },
+        {
+          "y": 5917,
+          "shift": -1,
+          "cumulative": -19
+        },
+        {
+          "y": 7406,
+          "shift": 1,
+          "cumulative": -18
+        }
+      ],
+      "offsetBound": 97,
+      "offsetTolerance": 485,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 135px total, largest step 55px (strict bound 97px, tolerance 485px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 10,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 20,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 3.03% (unaligned 12.19%), Δh -21, clip 0, content MISSING 0 / HIDDEN 0.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-strom-aschaffenburg",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:15.4%",
+        "2000-2500:34.7%",
+        "2500-3000:17.7%",
+        "3000-3500:23.8%",
+        "3500-4000:26.1%",
+        "4000-4500:23.6%",
+        "4500-5000:27.2%",
+        "5000-5500:27.1%",
+        "5500-6000:34.8%",
+        "6000-6500:22.9%",
+        "6500-7000:24.5%",
+        "7000-7500:19.3%",
+        "7500-8000:28.3%",
+        "8000-8500:17.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-strom-muenchen",
+      "path": "/de/strom-muenchen",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.48,
+      "textPct": 13.97,
+      "heightDelta": 5,
+      "originH": 6924,
+      "edsH": 6919,
+      "alignedPct": 1.61,
+      "alignedUsed": true,
+      "totalShift": 11,
+      "steps": [
+        {
+          "y": 2655,
+          "shift": -5,
+          "cumulative": -5
+        },
+        {
+          "y": 3663,
+          "shift": -1,
+          "cumulative": -6
+        },
+        {
+          "y": 3817,
+          "shift": 1,
+          "cumulative": -5
+        },
+        {
+          "y": 4111,
+          "shift": -1,
+          "cumulative": -6
+        },
+        {
+          "y": 4273,
+          "shift": 1,
+          "cumulative": -5
+        },
+        {
+          "y": 6724,
+          "shift": -1,
+          "cumulative": -6
+        },
+        {
+          "y": 6885,
+          "shift": 1,
+          "cumulative": -5
+        }
+      ],
+      "offsetBound": 69,
+      "offsetTolerance": 346,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-strom-muenchen",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:18.3%",
+        "5000-5500:15.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-berlin",
+      "path": "/de/stromanbieter-berlin",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.78,
+      "textPct": 7.5,
+      "heightDelta": 0,
+      "originH": 8021,
+      "edsH": 8021,
+      "alignedPct": 0.72,
+      "alignedUsed": true,
+      "totalShift": 14,
+      "steps": [
+        {
+          "y": 171,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1881,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 2294,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2919,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 3443,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 4290,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 4436,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 4747,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 5197,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 5350,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 5655,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 7624,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 401,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 34,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1 is a measurement-model residual: source article 3 copy is <p><span> (probe measures the inline span rect) vs EDS block <p>; same lines. pixel aligned 0.72% (unaligned 2.78%), Δh 0, clip 0, content 0. Decision: rounds accept-residual (gates/de-stromanbieter-berlin-360/rounds.json).",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-stromanbieter-berlin",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-bielefeld",
+      "path": "/de/stromanbieter-bielefeld",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.72,
+      "textPct": 25.44,
+      "heightDelta": 67,
+      "originH": 8587,
+      "edsH": 8520,
+      "alignedPct": 1.63,
+      "alignedUsed": true,
+      "totalShift": 77,
+      "steps": [
+        {
+          "y": 169,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 602,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 944,
+          "shift": -18,
+          "cumulative": -18
+        },
+        {
+          "y": 2065,
+          "shift": -1,
+          "cumulative": -19
+        },
+        {
+          "y": 2390,
+          "shift": -23,
+          "cumulative": -42
+        },
+        {
+          "y": 3203,
+          "shift": -25,
+          "cumulative": -67
+        },
+        {
+          "y": 4914,
+          "shift": 1,
+          "cumulative": -66
+        },
+        {
+          "y": 5060,
+          "shift": -1,
+          "cumulative": -67
+        },
+        {
+          "y": 5371,
+          "shift": 1,
+          "cumulative": -66
+        },
+        {
+          "y": 5538,
+          "shift": -1,
+          "cumulative": -67
+        },
+        {
+          "y": 5816,
+          "shift": 1,
+          "cumulative": -66
+        },
+        {
+          "y": 5954,
+          "shift": -1,
+          "cumulative": -67
+        }
+      ],
+      "offsetBound": 86,
+      "offsetTolerance": 429,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 32,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 1.95% (unaligned 13.42%), Δh 7, clip 0, content MISSING 0 / HIDDEN 0.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-stromanbieter-bielefeld",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:15.1%",
+        "2000-2500:36.7%",
+        "2500-3000:18.4%",
+        "3000-3500:19.2%",
+        "3500-4000:17.3%",
+        "4500-5000:44.1%",
+        "5000-5500:45.7%",
+        "5500-6000:39.2%",
+        "6500-7000:50%",
+        "7000-7500:16.4%",
+        "8000-8500:25.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-darmstadt",
+      "path": "/de/stromanbieter-darmstadt",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.29,
+      "textPct": 13.28,
+      "heightDelta": 3,
+      "originH": 10028,
+      "edsH": 10025,
+      "alignedPct": 2.02,
+      "alignedUsed": true,
+      "totalShift": 107,
+      "steps": [
+        {
+          "y": 288,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2253,
+          "shift": -23,
+          "cumulative": -24
+        },
+        {
+          "y": 2670,
+          "shift": -6,
+          "cumulative": -30
+        },
+        {
+          "y": 2792,
+          "shift": -6,
+          "cumulative": -36
+        },
+        {
+          "y": 2858,
+          "shift": -6,
+          "cumulative": -42
+        },
+        {
+          "y": 2906,
+          "shift": -6,
+          "cumulative": -48
+        },
+        {
+          "y": 2954,
+          "shift": -6,
+          "cumulative": -54
+        },
+        {
+          "y": 3488,
+          "shift": 20,
+          "cumulative": -34
+        },
+        {
+          "y": 3767,
+          "shift": 31,
+          "cumulative": -3
+        },
+        {
+          "y": 7810,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 9629,
+          "shift": -1,
+          "cumulative": -3
+        }
+      ],
+      "offsetBound": 100,
+      "offsetTolerance": 501,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 107px total, largest step 31px (strict bound 100px, tolerance 501px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 20,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 2.41% (unaligned 18.98%), Δh -37, clip 0, content MISSING 0 / HIDDEN 0.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 236,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.6%)",
+      "reference": "stardust/replica/gates/all-360/de-stromanbieter-darmstadt",
+      "noiseFloor": 1.6,
+      "variableRows": 236,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:15.1%",
+        "3000-3500:25.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-leipzig",
+      "path": "/de/stromanbieter-leipzig",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.33,
+      "textPct": 15.45,
+      "heightDelta": 4,
+      "originH": 9127,
+      "edsH": 9123,
+      "alignedPct": 0.75,
+      "alignedUsed": true,
+      "totalShift": 14,
+      "steps": [
+        {
+          "y": 160,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 582,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 2101,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2568,
+          "shift": -3,
+          "cumulative": -4
+        },
+        {
+          "y": 3472,
+          "shift": 1,
+          "cumulative": -3
+        },
+        {
+          "y": 3850,
+          "shift": -1,
+          "cumulative": -4
+        },
+        {
+          "y": 5254,
+          "shift": 1,
+          "cumulative": -3
+        },
+        {
+          "y": 5429,
+          "shift": -1,
+          "cumulative": -4
+        },
+        {
+          "y": 5583,
+          "shift": 1,
+          "cumulative": -3
+        },
+        {
+          "y": 5891,
+          "shift": -1,
+          "cumulative": -4
+        },
+        {
+          "y": 6889,
+          "shift": 1,
+          "cumulative": -3
+        },
+        {
+          "y": 8728,
+          "shift": -1,
+          "cumulative": -4
+        }
+      ],
+      "offsetBound": 91,
+      "offsetTolerance": 456,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 34,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 2.7% (unaligned 19.04%), Δh -56, clip 0, content MISSING 0 / HIDDEN 0.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 112,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.04%)",
+      "reference": "stardust/replica/gates/all-360/de-stromanbieter-leipzig",
+      "noiseFloor": 0.04,
+      "variableRows": 112,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-wiesbaden",
+      "path": "/de/stromanbieter-wiesbaden",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.28,
+      "textPct": 10.17,
+      "heightDelta": 2,
+      "originH": 9667,
+      "edsH": 9665,
+      "alignedPct": 1.25,
+      "alignedUsed": true,
+      "totalShift": 64,
+      "steps": [
+        {
+          "y": 174,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 630,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 897,
+          "shift": -6,
+          "cumulative": -6
+        },
+        {
+          "y": 978,
+          "shift": -6,
+          "cumulative": -12
+        },
+        {
+          "y": 1026,
+          "shift": -6,
+          "cumulative": -18
+        },
+        {
+          "y": 1074,
+          "shift": -6,
+          "cumulative": -24
+        },
+        {
+          "y": 2244,
+          "shift": 28,
+          "cumulative": 4
+        },
+        {
+          "y": 2471,
+          "shift": -1,
+          "cumulative": 3
+        },
+        {
+          "y": 2714,
+          "shift": 1,
+          "cumulative": 4
+        },
+        {
+          "y": 3621,
+          "shift": -1,
+          "cumulative": 3
+        },
+        {
+          "y": 4393,
+          "shift": -5,
+          "cumulative": -2
+        },
+        {
+          "y": 6483,
+          "shift": 1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 97,
+      "offsetTolerance": 483,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 20,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 1.64% (unaligned 20.63%), Δh -58, clip 0, content MISSING 0 / HIDDEN 0.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-stromanbieter-wiesbaden",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:15.2%",
+        "4000-4500:25.6%"
+      ],
+      "error": null
+    }
+  ]
+}

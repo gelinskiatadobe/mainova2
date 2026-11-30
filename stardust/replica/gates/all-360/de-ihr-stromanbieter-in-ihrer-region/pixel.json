@@ -1,0 +1,468 @@
+{
+  "a": "stardust/replica/gates/all-360/de-ihr-stromanbieter-in-ihrer-region/origin.png",
+  "b": "stardust/replica/gates/all-360/de-ihr-stromanbieter-in-ihrer-region/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 11381,
+    "mode": "overlap"
+  },
+  "heightDelta": 233,
+  "differingPixels": 1549667,
+  "pct": 37.82,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-ihr-stromanbieter-in-ihrer-region/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 28.1,
+  "textBoxes": 175,
+  "textPixels": 655805,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 23.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 49
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 45
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 30.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 60.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 63
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 78.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 78
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 80.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 28.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 29.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 19
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 16.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 23.2
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 55.2
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 31.1
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 17.8
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 24.5
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 39.2
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 9.8
+    },
+    {
+      "y0": 11000,
+      "y1": 11381,
+      "pct": 61.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.29,
+    "differingPixels": 179763,
+    "compared": {
+      "width": 360,
+      "height": 11652,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 154,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 693,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 945,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1077,
+        "shift": -10,
+        "cumulative": -11
+      },
+      {
+        "y": 1405,
+        "shift": -9,
+        "cumulative": -20
+      },
+      {
+        "y": 1729,
+        "shift": -10,
+        "cumulative": -30
+      },
+      {
+        "y": 2055,
+        "shift": -10,
+        "cumulative": -40
+      },
+      {
+        "y": 2381,
+        "shift": -10,
+        "cumulative": -50
+      },
+      {
+        "y": 2707,
+        "shift": -10,
+        "cumulative": -60
+      },
+      {
+        "y": 3219,
+        "shift": -1,
+        "cumulative": -61
+      },
+      {
+        "y": 3350,
+        "shift": -10,
+        "cumulative": -71
+      },
+      {
+        "y": 3676,
+        "shift": -10,
+        "cumulative": -81
+      },
+      {
+        "y": 4002,
+        "shift": -10,
+        "cumulative": -91
+      },
+      {
+        "y": 4328,
+        "shift": -10,
+        "cumulative": -101
+      },
+      {
+        "y": 4397,
+        "shift": 1,
+        "cumulative": -100
+      },
+      {
+        "y": 4506,
+        "shift": -1,
+        "cumulative": -101
+      },
+      {
+        "y": 4656,
+        "shift": -9,
+        "cumulative": -110
+      },
+      {
+        "y": 4980,
+        "shift": -10,
+        "cumulative": -120
+      },
+      {
+        "y": 5306,
+        "shift": -10,
+        "cumulative": -130
+      },
+      {
+        "y": 5632,
+        "shift": -10,
+        "cumulative": -140
+      },
+      {
+        "y": 6266,
+        "shift": -107,
+        "cumulative": -247
+      },
+      {
+        "y": 6977,
+        "shift": -1,
+        "cumulative": -248
+      },
+      {
+        "y": 7152,
+        "shift": -6,
+        "cumulative": -254
+      },
+      {
+        "y": 7218,
+        "shift": -6,
+        "cumulative": -260
+      },
+      {
+        "y": 7302,
+        "shift": -6,
+        "cumulative": -266
+      },
+      {
+        "y": 8274,
+        "shift": 1,
+        "cumulative": -265
+      },
+      {
+        "y": 8419,
+        "shift": -1,
+        "cumulative": -266
+      },
+      {
+        "y": 9277,
+        "shift": 1,
+        "cumulative": -265
+      },
+      {
+        "y": 9663,
+        "shift": 33,
+        "cumulative": -232
+      },
+      {
+        "y": 9800,
+        "shift": -1,
+        "cumulative": -233
+      },
+      {
+        "y": 11415,
+        "shift": 1,
+        "cumulative": -232
+      },
+      {
+        "y": 11573,
+        "shift": -1,
+        "cumulative": -233
+      }
+    ],
+    "maxOffset": 266,
+    "totalShift": 309,
+    "insertedRows": 38,
+    "deletedRows": 271,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.1,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.5,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6,
+        "unaligned": 23.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.8,
+        "unaligned": 49
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7.4,
+        "unaligned": 45
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5,
+        "unaligned": 30.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.5,
+        "unaligned": 60.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.5,
+        "unaligned": 63
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 6.2,
+        "unaligned": 78.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.3,
+        "unaligned": 78
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5,
+        "unaligned": 80.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 2.7,
+        "unaligned": 28.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 21.9,
+        "unaligned": 29.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.3,
+        "unaligned": 19
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 5.2,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.4,
+        "unaligned": 23.2
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 1.9,
+        "unaligned": 55.2
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.6,
+        "unaligned": 31.1
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.4,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 8,
+        "unaligned": 24.5
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 1.5,
+        "unaligned": 39.2
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.7,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0.2,
+        "unaligned": null
+      },
+      {
+        "y0": 11500,
+        "y1": 11614,
+        "pct": 0.9,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-ihr-stromanbieter-in-ihrer-region/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 116,
+    "totalShift": 309,
+    "pass": false
+  },
+  "reason": "offsets: 32 step(s), 309px total — −1px at y=154, +1px at y=693, −1px at y=945, −10px at y=1077, −9px at y=1405, −10px at y=1729, … 26 more (bound 116px)"
+}

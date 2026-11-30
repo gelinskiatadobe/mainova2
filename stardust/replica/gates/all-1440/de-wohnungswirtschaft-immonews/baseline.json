@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T19:27:11.755Z",
+  "url": "https://www.mainova.de/de/wohnungswirtschaft/immonews",
+  "width": 1440,
+  "vh": 900,
+  "height": 4319,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4319,
+    "pct": 10.66,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4319,
+    4319
+  ],
+  "noiseFloor": 0.96,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1552,
+      "h": 256,
+      "pct": 20.6
+    },
+    {
+      "y": 3792,
+      "h": 76,
+      "pct": 11.3
+    }
+  ],
+  "variableShare": 7.69,
+  "maskArg": "1552:256,3792:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T19:27:48.976Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

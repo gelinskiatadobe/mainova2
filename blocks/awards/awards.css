@@ -1,0 +1,149 @@
+/*
+ * awards — source .module-trust.visually-hidden-text (+ .module-introbox head).
+ * Ported from the gated prototype (stardust/prototypes/index.css § Trust seals).
+ */
+main > .section.awards-container {
+  background-color: var(--color-white);
+}
+
+main > .section.awards-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.awards-container .default-content-wrapper :is(h2, h3) {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.awards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.awards .awards-item {
+  display: flex;
+  flex: 0 0 max-content;
+  flex-flow: row;
+  align-self: start;
+  gap: 16px;
+}
+
+.awards .awards-item:hover {
+  text-decoration: none;
+}
+
+.awards .awards-img {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  justify-content: center;
+  width: 120px;
+  max-height: 160px;
+}
+
+.awards .awards-img picture {
+  display: block;
+  max-width: 100%;
+}
+
+.awards .awards-img img {
+  display: inline;
+  width: auto;
+  max-width: 120px;
+  height: auto;
+  max-height: 160px;
+  object-fit: contain;
+  vertical-align: baseline;
+}
+
+.awards .awards-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(100%);
+  white-space: nowrap;
+}
+
+.awards .awards-title :is(h2, h3, h4) {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+@media (width >= 768px) {
+  .awards-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .awards {
+    gap: 48px;
+  }
+
+  .awards .awards-item {
+    flex-flow: column;
+    align-self: auto;
+    gap: 24px;
+  }
+
+  .awards .awards-img {
+    align-items: center;
+    justify-content: flex-start;
+    height: 160px;
+  }
+}
+
+/*
+ * variant visible (source .module-trust without .visually-hidden-text, teaser-grid
+ * 1 / 4 / 4 columns, gaps 24 / 48 / 80 px): eyebrow and title shown under the seal.
+ */
+.awards.visible {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.awards.visible .awards-text {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+  color: var(--color-tundora);
+}
+
+.awards.visible .awards-meta p {
+  margin: 0;
+}
+
+.awards.visible .awards-title :is(h2, h3, h4) {
+  margin: 0 0 8px;
+  color: var(--color-mainova-blue);
+}
+
+@media (width >= 768px) {
+  .awards.visible {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 48px;
+  }
+}
+
+@media (width >= 1024px) {
+  .awards.visible {
+    gap: 80px;
+  }
+}

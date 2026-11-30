@@ -1,0 +1,44 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-24T01:53:43.688Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 14,
+   "textNodes": 122,
+   "controls": 71,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#trustedshops-11",
+    "text": "trustedshops",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+    "text": "verifizierte bewertung",
+    "cutMin": 64,
+    "cutMax": 64
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

@@ -1,0 +1,1341 @@
+<!DOCTYPE html><html class="js site_mainova" lang="de-DE" dir="ltr"><head><script type="text/javascript" id="__tealiumGDPRcpPrefsScript">try{(function preferences_prompt(){if(typeof pref_panel=="undefined"){window.pref_panel="default";}if(typeof cpm_reload=="undefined"){window.cpm_reload="false";}if(pref_panel==="detail"){var track_event="cm2";}if(cpm_reload=="true"){console.log("CPM Reload.");}var $el=document.getElementById("pref_submit"),$modal=document.getElementById("__tealiumGDPRcpPrefs"),$closeBtn=$modal.getElementsByClassName("tiq_cm_closebutton")[0],vAnchor=location.hash,$body=$modal.getElementsByClassName("consent_preferences")[0],reg_match=/\d+$/,i;let cm1=document.getElementById('tiq_cpm_panel_1');let cm2=document.getElementById('tiq_cpm_panel_2');let full_submit_button_1=document.getElementById('grant_full_submit');let full_submit_button_2=document.getElementById('grant_full_submit_2');let full_deny_button_1=document.getElementById('deny_full_submit_1');let pre_details=document.getElementById('tiq_cm_details');var closePrompt=function(consent_type){$modal.style.display="none";try{if(vAnchor!==''){jQuery('html,body').animate({scrollTop:jQuery(vAnchor).offset().top},'slow');}}catch(err){console.log(err.message);}try{var inputs=cm2.getElementsByClassName("toggle"),cats={};cats_key=[];if(cm2.style.display=='block'){for(var i=0;i<inputs.length;i++){var obj=inputs[i];cats[obj.id.match(reg_match)[0]]=obj.checked?1:0;cats_key[i]="c"+(i+1)+":"+cats[i+1];}cats_string=cats_key.join('|')+"|ts:"+Date.now()+"|consent:true";console.log(cats_string);onConsentChange(cats_string);}else{if(consent_type==='full'){onConsentChange('c1:1|c2:1|c3:1|c4:1|c5:1|c6:1|c7:1|c8:1|c9:1|c10:1|c11:1|c12:1|c13:1|c14:1|c15:1|ts:'+Date.now()+'|consent:true');}if(consent_type==='deny'){onConsentChange('c1:1|c2:0|c3:0|c4:0|c5:0|c6:0|c7:0|c8:0|c9:0|c10:0|c11:0|c12:0|c13:0|c14:0|c15:0|ts:'+Date.now()+'|consent:true');}}}catch(err){console.log(err.message);}document.body.style.overflow='';document.body.style.height='';if(cpm_reload=="true"){location.reload();}else{utag.view(utag_data);}};full_submit_button_1.addEventListener("click",function(){utag.gdpr.setPreferencesValues({1:1,2:1,3:1,4:1,5:1,6:1,7:1,8:1,9:1,10:1,11:1,12:1,13:1,14:1,15:1});console.log("Event full consent fired (Button1).");closePrompt('full');document.getElementsByClassName("js-pre-skip")[0].focus();});full_submit_button_2.addEventListener("click",function(){utag.gdpr.setPreferencesValues({1:1,2:1,3:1,4:1,5:1,6:1,7:1,8:1,9:1,10:1,11:1,12:1,13:1,14:1,15:1});console.log("Event full consent fired (Button2).");closePrompt('full');document.getElementsByClassName("js-pre-skip")[0].focus();});full_deny_button_1.addEventListener("click",function(){utag.gdpr.setPreferencesValues({1:1,2:0,3:0,4:0,5:0,6:0,7:0,8:0,9:0,10:0,11:0,12:0,13:0,14:0,15:0});console.log("Event full deny fired.");closePrompt('deny');document.getElementsByClassName("js-pre-skip")[0].focus();});pre_details.addEventListener('click',function(){cm1.style.display="none";cm2.style.display="block";utag.gdpr.trapFocus(document.getElementById('tiq_cpm_panel_2'));denyFullSubmit=document.getElementById('pref_submit');if(denyFullSubmit){denyFullSubmit.focus();}const data={event:'display_consent',event_url_full:utag.gdpr.filterUrl(document.location.href),event_category:'panel2',visitor_id:utag.loader.RC('utag_main').v_id,consent_categories:[],'cp.trace_id':(function(){try{return localStorage.getItem('varify_consent_ab')||undefined;}catch(e){return undefined;}})()};navigator.sendBeacon('https://cookieconsent.mainova.de/api/cookie_consent',JSON.stringify(data));});if(pref_panel!=="detail"){cm1.style.display='block';}else{cm1.style.display="none";cm2.style.display="block";window.pref_panel="default";}var callBack=function(){var inputs=cm2.getElementsByClassName("toggle"),cats={};for(var i=0;i<inputs.length;i++){var obj=inputs[i];cats[obj.id.match(reg_match)[0]]=obj.checked?1:0;}action='Funktional: '+cats[2]+', Marketing: '+cats[3];utag.link({'page_name':utag.data['page_name'],'event_category':'consent-manager','event_object':'Partial consent','event_action':action});closePrompt('partial');utag.gdpr.setPreferencesValues(cats);};var consentState=utag.gdpr.getConsentState();if(typeof consentState==="number"){var _state=false;if(consentState===1||consentState===-1){_state=consentState===1;}else{_state=!!utag.gdpr.preferences_prompt.defaultState;}for(i=0;i<15;i++){document.getElementById("toggle_cat"+(i+1)).checked=_state;}}else{for(i=0;i<consentState.length;i++){if(consentState[i].ct!=="1"){continue;}document.getElementById("toggle_cat"+(i+1)).checked=true;}}document.getElementById("toggle_cat"+(1)).checked=true;if(document.addEventListener){$el.addEventListener("click",callBack,false);$closeBtn.addEventListener("click",closePrompt,false);}else if(document.attachEvent){$el.attachEvent("click",callBack);$closeBtn.attachEvent("click",closePrompt);}else{$el.onclick=callBack;$closeBtn.onclick=closePrompt;}}());} catch(e){utag.DB(e)}</script><style type="text/css" id="__tealiumGDPRcpStyle"></style>
+<noscript>
+<meta http-equiv="refresh" content="0;URL=/de/javascript-deaktiviert-100594">
+</noscript>
+<meta charset="UTF-8">
+<title>ImmoNews</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="CoreMedia CMS">
+<meta name="facebook-domain-verification" content="nq1a6adp7usfeepv3pbmzcdqgfkyio">
+<link rel="shortcut icon" href="/resource/blob/20342/f8b1632c8c914a7da1635c0b8140a402/00-seite-fuer-zuhause-home-favicon.ico">
+<link rel="apple-touch-icon" href="/resource/blob/52304/b722181e6646920ce89c8992aa963c5b/favicon-120-data.png" sizes="120x120">
+<link rel="apple-touch-icon" href="/resource/blob/52308/b298869f6b00f128af7b12bddb1055a5/favicon-152-data.png" sizes="152x152">
+<link rel="apple-touch-icon" href="/resource/blob/52306/a0015ba413088dcc735714b123a71285/favicon-180-data.png" sizes="180x180">
+<link rel="canonical" href="https://www.mainova.de/de/wohnungswirtschaft/immonews">
+<meta property="og:locale" content="de_DE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ImmoNews">
+<meta property="og:url" content="https://www.mainova.de/de/wohnungswirtschaft/immonews">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://www.mainova.de/resource/image/160572/landscape_ratio19x10/1200/631/9d35ed2f949362a3e5b647c8c9189810/A2A796B6C77C0B57335D2B31FAEEFB57/buehne-medienabo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="format-detection" content="telephone=no">
+<script type="text/javascript" async="" charset="utf-8" id="utag_105" src="https://www.googletagmanager.com/gtag/js"></script><script src="https://tags.mainova.de/mainova.de/prod/utag.js" type="text/javascript" async=""></script><script>document.documentElement.className = document.documentElement.className.replace(/no-js/g, 'js');</script>
+<script type="text/javascript">
+function getUrlVars() {
+var vars = {};
+var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
+vars[key] = value;
+});
+return vars;
+}
+function getUrlParam(parameter, defaultValue) {
+return window.location.href.indexOf(parameter) > -1 ? getUrlVars()[parameter] : defaultValue;
+}
+</script>
+<script type="text/javascript">
+var utag_data = {
+cc_attributes: "", // etracker Kampagnen-Attribute
+customer_quitting: "", // Kündigungsgefahr beim Nutzer (z.B. Suchfeldeingabe &quot;Kündigen&quot;, etc.)
+customer_region: "", // Gebiet des Kunden (Netzgebiet, Vertriebsgebiet, etc.)
+customer_type1: "Neukunde", // Kundenart (Bestandskunde/Neukunde)
+customer_type2: "", // Kundenart (Privatkunde/Geschäftskunde)
+customer_type3: "", // Dashboard (PUK or BP)
+customer_zip: "", // Postleitzahl des Nutzers/Kunden (z.B. aus Tarifrechner)
+customer_account: "", // Kundennummer
+etracker_accountid: "", // etracker Account-ID wird dynamisch gesetzt (unterschiedliche IDs bei DEV/UAT/PROD)
+event_action: "", // Event-Tracking: Aktion
+event_category: "", // Event-Tracking: Kategorie
+event_object: "", // Event-Tracking: Objekt (z.B. Button, CTA, etc.)
+fb_initiateCheckout: "", // Facebook-Tag: Beginn des Checkout-Prozesses
+fb_viewContent: "", // Facebook-Tag: Tarif angesehen
+first_tariffcalculator: "154532 (/mainova-de-de/energieversorger-offenbach)", // ID und Pfad der zuerst besuchten Tarifrechner-Seite
+last_tariffcalculator: "", // ID und Pfad der zuletzt besuchten Tarifrechner-Seite
+google_conversion_id: "", // Google Conversion ID wird teilweise skriptgesteuert gesetzt
+google_conversion_label: "", // Google Conversion Label wird teilweise dynamisch gesetzt
+intelliad_vz: "", // Intelliad ID wird dynamisch gesetzt
+order_currency: "", // Bestellvorgang: Währung (kWh &gt; EUR)
+order_id: "", // Bestellvorgang: Bestell-/Vorgangsnummer
+order_status: "", // Bestellstatus (lead/sale)
+order_type: "", // Bestellstrecke
+order_total: "", // Angegebener Verbrauchswert in kWh
+order_value: "",
+order_email: "", // E-Mail-Adresse des Bestellers
+promo_code: "",
+content_id: "140170", // Eindeutige Content-ID. Bei Seiten ist content_id = page_id
+page_name: "ImmoNews (/mainova-de-de/wohnungswirtschaft/immonews)", // Name und Pfad des in "content_id" referenzierten Inhalts
+page_id: "140170", // ID der Navigationskontext-Seite
+page_category: "/mainova-de-de/wohnungswirtschaft/immonews", // Pfad der Navigationskontext-Seite
+cms_page_type: "tbd", // Seitentyp nach MRD-23430
+page_type: "Homepage", // Seitentyp, z.B. Homepage, Landing Page, ...
+payment_conditions: "", // Zahlart
+product_id: "",
+product_category: "", // Produktkategorie (Strom/Erdgas/Wasser, etc.)
+product_name: "", // Tarifname (z.B. Novanatur, StromDirekt, etc.)
+product_tarifoption: "", // Tarifoptionen (z.B. Klimaschutzoption, Öko-Option)
+search_results: "", // Enthält die Anzahl der Suchergebnisse einer Site-Search-Anfrage
+search_term: getUrlParam("query", ""), // Enthält den Suchbegriff, der in der Site-Search eingegeben wurde
+wrapper_url: "", //
+order_funnel_step: "", //
+business_case: "",
+uc22_type: "", // Vorgangstyp UC22
+use_case: "",
+funnel_step: ""
+}
+</script>
+<script src="https://tags.mainova.de/mainova.de/prod/utag.sync.js" async=""></script>
+<link href="/resource/themes/mainova/css/oeb-85378-111.css" rel="stylesheet">
+<script type="importmap">
+{
+"imports": {
+"/resource/themes/mainova/js/entry-calculator.js": "/resource/themes/mainova/js/entry-calculator-172346-6.js",
+"/resource/themes/mainova/js/entry-content.js": "/resource/themes/mainova/js/entry-content-172348-6.js",
+"/resource/themes/mainova/js/entry-forms.js": "/resource/themes/mainova/js/entry-forms-172350-5.js",
+"/resource/themes/mainova/js/entry-global.js": "/resource/themes/mainova/js/entry-global-172352-5.js",
+"/resource/themes/mainova/js/entry-nav.js": "/resource/themes/mainova/js/entry-nav-172354-2.js",
+"/resource/themes/mainova/js/entry-portal.js": "/resource/themes/mainova/js/entry-portal-172356-6.js",
+"/resource/themes/mainova/js/entry-search.js": "/resource/themes/mainova/js/entry-search-172358-2.js",
+"/resource/themes/mainova/js/entry-services.js": "/resource/themes/mainova/js/entry-services-172360-5.js",
+"/resource/themes/mainova/js/entry-ui.js": "/resource/themes/mainova/js/entry-ui-172362-5.js",
+"/resource/themes/mainova/js/main-adventcalendar-module.js": "/resource/themes/mainova/js/main-adventcalendar-module-173816-1.js",
+"/resource/themes/mainova/js/main-module.js": "/resource/themes/mainova/js/main-module-172388-2.js",
+"/resource/themes/mainova/js/autoInitBase.js": "/resource/themes/mainova/js/autoInitBase-172334-1.js",
+"/resource/themes/mainova/js/autocomplete.js": "/resource/themes/mainova/js/autocomplete-172336-1.js",
+"/resource/themes/mainova/js/breakpoints.js": "/resource/themes/mainova/js/breakpoints-172338-1.js",
+"/resource/themes/mainova/js/cleanupEvents.js": "/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+"/resource/themes/mainova/js/decode.esm.js": "/resource/themes/mainova/js/decode.esm-172344-1.js",
+"/resource/themes/mainova/js/event.js": "/resource/themes/mainova/js/event-172364-1.js",
+"/resource/themes/mainova/js/flatpickr.js": "/resource/themes/mainova/js/flatpickr-172366-5.js",
+"/resource/themes/mainova/js/form-base.esm.js": "/resource/themes/mainova/js/form-base.esm-172368-4.js",
+"/resource/themes/mainova/js/form.esm.js": "/resource/themes/mainova/js/form.esm-172370-5.js",
+"/resource/themes/mainova/js/helper.js": "/resource/themes/mainova/js/helper-172374-1.js",
+"/resource/themes/mainova/js/highcharts-core.js": "/resource/themes/mainova/js/highcharts-core-172376-5.js",
+"/resource/themes/mainova/js/highcharts-modules.js": "/resource/themes/mainova/js/highcharts-modules-172378-5.js",
+"/resource/themes/mainova/js/highcharts-stock.js": "/resource/themes/mainova/js/highcharts-stock-172380-5.js",
+"/resource/themes/mainova/js/initGlobals.js": "/resource/themes/mainova/js/initGlobals-172382-1.js",
+"/resource/themes/mainova/js/lazyloading.esm.js": "/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+"/resource/themes/mainova/js/main-nav-tab-navigation.esm.js": "/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+"/resource/themes/mainova/js/main-nav.esm.js": "/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+"/resource/themes/mainova/js/modal.esm.js": "/resource/themes/mainova/js/modal.esm-172394-5.js",
+"/resource/themes/mainova/js/module-announcement.esm.js": "/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+"/resource/themes/mainova/js/module-card-stacking.esm.js": "/resource/themes/mainova/js/module-card-stacking.esm-172398-1.js",
+"/resource/themes/mainova/js/onsite-search.esm.js": "/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+"/resource/themes/mainova/js/options.js": "/resource/themes/mainova/js/options-172402-4.js",
+"/resource/themes/mainova/js/preload-helper.js": "/resource/themes/mainova/js/preload-helper-172404-5.js",
+"/resource/themes/mainova/js/rolldown-runtime.js": "/resource/themes/mainova/js/rolldown-runtime-172406-5.js",
+"/resource/themes/mainova/js/uc-preloader.esm.js": "/resource/themes/mainova/js/uc-preloader.esm-172408-1.js",
+"/resource/themes/mainova/js/uc-xhr-search.esm.js": "/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+"/resource/themes/mainova/js/vendor.js": "/resource/themes/mainova/js/vendor-172412-4.js",
+"/resource/themes/mainova/js/video.esm.js": "/resource/themes/mainova/js/video.esm-172414-1.js"
+}
+}
+</script>
+<link rel="preload" as="fetch" crossorigin="anonymous" href="https://ab.mainova.de/v/212"><script src="https://ab.mainova.de/varify.js" id="utag_varify"></script></head><body class="" style="overflow: hidden; height: 100%;"><div id="__tealiumGDPRcpPrefs"><div id="parentDisable" class="parent-disable"></div><div id="tiq_cpm_panel_1" class="tiq_cm tiq_cm1" role="dialog" aria-labelledby="consent-title" style="display: block;">    <div id="tiq_cm1_text" class="text-box">                <p>Gut ist uns nicht gut genug. Wir möchten unsere Energie für ein noch besseres Weberlebnis einsetzen! Um zu verstehen, was Sie bewegt, und um Ihnen die passenden Angebote zuerst anzuzeigen, brauchen wir jetzt Ihre Zustimmung.<br>&nbsp;<br>Zur Erhebung von Nutzungsinformationen setzen wir daher Technologien und Dienste ein. Diese sind entweder für die Seitenfunktion notwendig, oder sie dienen Analyse- bzw. Marketingzwecken. Mit einem Klick auf Zustimmen akzeptieren Sie den Einsatz der nicht erforderlichen Dienste – und dürfen sich künftig auf noch relevantere Informationen freuen. Möchten Sie das nicht, können Sie <a aria-label="detaillierte Einstellungen öffnen" href="#" onclick="document.getElementById('pref_details').click();">hier</a> detaillierte Einstellungen vornehmen oder alle Technologien und Dienste ablehnen. Dies kann allerdings zu einem eingeschränkten Nutzererlebnis führen. Selbstverständlich haben Sie jederzeit die volle Kontrolle über Ihre Daten, denn die Auswahl kann jederzeit geändert werden. Weitere Informationen zur Mainova finden Sie im <a href="/de/impressum" target="_self">Impressum</a> und in den <a href="/de/datenschutz" target="_self">Datenschutzhinweisen</a>.</p>    </div>    <div class="consent__button-wrapper">        <div class="link-box">            <button id="deny_full_submit_1" class="link" aria-label="Ablehnen" style="border:0; outline:none; outline: 0 !important;">                <span class="icon icon-link-boldx-mainovared" aria-hidden="true"></span>                <span>Ablehnen</span>            </button>        </div>        <div class="consent__button-wrapper-content">            <div id="tiq_cm_details">                <button id="pref_details" class="btn btn--secondary" area-label="Einstellungen">                    <span class="btn__text">Einstellungen</span>                </button>            </div>            <div id="grant_full_submit">                <button class="btn btn--primary" aria-label="Akzeptieren und schließen">                    <span class="btn__text">Akzeptieren und schließen</span>                </button>            </div>        </div>    </div></div><div id="tiq_cpm_panel_2" class="tiq_cm tiq_cm2" role="dialog" aria-labelledby="details-title">    <div class="tiq_cm2_content-wrapper">        <div class="tiq_cm_xbutton" style="float: right;">            <button id="cmp_back_button" class="btn btn--secondary" onclick="utag.gdpr.exitConsentBanner()" aria-label="Consent Banner schließen">                <span class="btn__text">Zurück</span>            </button>        </div>        <h3 id="details-title" class="module-headline--small">Einstellungen für Ihr Nutzungserlebnis verwalten</h3>        <p class="intro">Sie können jederzeit die Einstellungen für die genutzten Cookies und Dienste individuell anpassen, indem Sie auf den jeweiligen Link klicken. Wir unterscheiden zwischen vier Zwecken von Cookies und Diensten:</p>        <div class="cm-table" role="group" aria-label="Consent Preferences">            <div class="cm-table-row">                <div class="cm-table-toggle-row">                    <h4 class="cm-table-category" id="category-analytics">Erforderlich (nicht deaktivierbar)</h4>                    <div class="form-item input-switch">                        <label for="toggle_cat1">                            <input id="toggle_cat1" class="toggle" checked="" disabled="" type="checkbox" aria-label="Erforderlich (nicht deaktivierbar)" aria-describedby="desc-analytics">                            <span class="slider" aria-hidden="true"></span>                        </label>                    </div>                </div>                <div class="cm-table-description" id="desc-analytics">Erforderliche Cookies und Dienste sind für das ordnungsgemäße Funktionieren der Website notwendig. Ohne diese kann unsere Website nicht wie vorgesehen genutzt werden. Dies gilt insbesondere für Betrieb, Stabilität, Sicherheit und Weiterentwicklung unseres Angebots sowie zu Abrechnungszwecken gegenüber unseren Dienstleistern. Diese Form der Sicherung der Website dient daher auch Ihren Interessen. Erforderliche Cookies und Dienste können daher nicht deaktiviert werden.</div>            </div>            <div class="cm-table-row">                <div class="cm-table-toggle-row">                    <h4 class="cm-table-category" id="category-search">Live-Beratung/Chatbot</h4>                    <div class="form-item input-switch">                        <label for="toggle_cat4">                            <input id="toggle_cat4" class="toggle" type="checkbox" aria-label="Live-Beratung/Chatbot" aria-describedby="desc-search" onfocus="this.scrollIntoView({ behavior: 'smooth', block: 'center' })">                            <span class="slider" aria-hidden="true"></span>                        </label>                    </div>                </div>                <div class="cm-table-description" id="desc-search">Soweit Sie unseren Chat nutzen, willigen Sie ein, dass Ihre Daten (Chatverlauf, Dauer, technische Daten, Standortinformationen etc.) durch uns verarbeitet werden. Die Daten werden zur Durchführung und Dokumentation der Chatberatung, Optimierung des Kundenerlebnisses und Cybersicherheit verarbeitet.</div>            </div>            <div class="cm-table-row">                <div class="cm-table-toggle-row">                    <h4 class="cm-table-category" id="category-affiliates">Funktional/Statistik</h4>                    <div class="form-item input-switch">                        <label for="toggle_cat2">                            <input id="toggle_cat2" class="toggle" type="checkbox" aria-label="Funktional/Statistik" aria-describedby="desc-affiliates" onfocus="this.scrollIntoView({ behavior: 'smooth', block: 'center' })">                            <span class="slider" aria-hidden="true"></span>                        </label>                    </div>                </div>                <div class="cm-table-description" id="desc-affiliates">Mithilfe dieser Cookies und Dienste messen wir den Datenverkehr und die Funktionalität unserer Websites, um Design bzw. Inhalte zu testen, Schwachstellen zu analysieren, Optimierungsmaßnahmen auszuarbeiten und damit Ihr Benutzererlebnis ständig zu verbessern. Funktionale Cookies und Dienste ermöglichen angeforderte Funktionen wie das Abspielen von Videos.</div>            </div>            <div class="cm-table-row">                <div class="cm-table-toggle-row">                    <h4 class="cm-table-category" id="category-display-ads">Marketing</h4>                    <div class="form-item input-switch">                        <label for="toggle_cat3">                            <input id="toggle_cat3" class="toggle" type="checkbox" aria-label="Marketing" aria-describedby="desc-display-ads" onfocus="this.scrollIntoView({ behavior: 'smooth', block: 'center' })">                            <span class="slider" aria-hidden="true"></span>                        </label>                    </div>                </div>                <div class="cm-table-description" id="desc-display-ads">Lesen und sehen, was wirklich begeistert! Beim Browsen im Internet wird Ihnen Werbung angezeigt. Mithilfe von Cookies und Diensten der Kategorie Marketing erzeugt diese einen wirklichen Mehrwert für Sie. Denn Marketing-Cookies und -Dienste werden speziell eingesetzt, um Ihnen individuelle werbliche Inhalte zielgerichtet und auf Ihre Interessen zugeschnitten präsentieren zu können.<br>&nbsp;<br>Sie ermöglichen es uns, Werbebotschaften für Sie relevanter zu machen. Durch Retargeting-Technologien können wir Ihren ermittelten Interessen entsprechende Mainova-Inhalte auch auf anderen von Ihnen besuchten Webseiten präsentieren. Hierbei werden Ihr Browser und Endgerät eindeutig identifiziert. Wir setzen Dienstleister in Drittländern (z.B. USA) ein, die kein mit der EU vergleichbares Datenschutzniveau aufweisen. Sofern personenbezogene Daten in diese übermittelt werden, besteht das Risiko, dass diese Daten von Behörden erfasst und analysiert werden und Ihre Betroffenenrechte ggf. nicht vollumfänglich durchgesetzt werden können. Ihre Einwilligung erstreckt sich auch auf die Datenübermittlung an diese Dienstleister und kann jederzeit widerrufen werden.</div>            </div>            <div style="display:none" aria-hidden="true">                <input type="checkbox" class="toggle" id="toggle_cat5">                <input type="checkbox" class="toggle" id="toggle_cat6">                <input type="checkbox" class="toggle" id="toggle_cat7">                <input type="checkbox" class="toggle" id="toggle_cat8">                <input type="checkbox" class="toggle" id="toggle_cat9">                <input type="checkbox" class="toggle" id="toggle_cat10">                <input type="checkbox" class="toggle" id="toggle_cat11">                <input type="checkbox" class="toggle" id="toggle_cat12">                <input type="checkbox" class="toggle" id="toggle_cat13">                <input type="checkbox" class="toggle" id="toggle_cat14">                <input type="checkbox" class="toggle" id="toggle_cat15">            </div>        </div>        <div id="tiq_cm2_footer" class="tiq_cm2_footer">                        <div>                <button id="grant_full_submit_2" class="btn btn--primary">                    <span class="btn__text">Alle akzeptieren</span>                </button>            </div>        </div>    </div></div></div>
+<button class="js-pre-skip visually-hidden">label.aria.preskip</button>
+<a href="#main-content" class="skip" style="float: left;">Zum Seiteninhalt springen</a>
+<header>
+<script type="text/javascript">
+(function (a, b, c, d) {
+a = 'https://tags.mainova.de/mainova.de/prod/utag.js';
+b = document;
+c = 'script';
+d = b.createElement(c);
+d.src = a;
+d.type = 'text/java' + c;
+d.async = true;
+a = b.getElementsByTagName(c)[0];
+a.parentNode.insertBefore(d, a);
+})();
+</script>
+<nav class="portal-nav" aria-label="Portal Navigation">
+<ul class="portal-nav__list">
+<li>
+<a href="/de" target="_self" class="portal-nav__element" data-event-object="20342|00_Seite_Für Zuhause_Home">
+<span>Für Zuhause</span>
+</a>
+</li>
+<li>
+<a href="/de/fuer-unternehmen" target="_self" class="portal-nav__element" data-event-object="24428|00_Für Unternehmen Startseite">
+<span>Für Unternehmen</span>
+</a>
+</li>
+<li>
+<a href="/de/wohnungswirtschaft" target="_self" class="portal-nav__element portal-nav__element--active" data-event-object="164658|00_WoWi_DP_Seite">
+<span>Für die Wohnungswirtschaft</span>
+</a>
+</li>
+<li>
+<a href="/de/ihre-mainova" target="_self" class="portal-nav__element" data-event-object="24430|00_Ihre Mainova_Seite">
+<span>Über Mainova</span>
+</a>
+</li>
+<li>
+<a href="/de/karriere-verteiler" target="_self" class="portal-nav__element" data-event-object="135274|Karriere-Verteiler">
+<span>Karriere</span>
+</a>
+</li>
+</ul> </nav>
+<nav class="main-nav auto-init" aria-label="Main Navigation" data-module="modules/main-nav/main-nav" data-esm-initialized="true">
+<div class="main-nav__wrapper">
+<div class="main-nav__logo-placeholder hide-mobile"></div>
+<a href="/de" class="main-nav__logo">
+<img src="/resource/crblob/100574/224e25bf80e7a932c8f1cb892d2f5988/mainova-logo-2-svg-data.svg" alt="Mainova (Link zur Startseite)">
+</a>
+<div class="nav-container">
+<div class="main-nav__mobile">
+<div class="main-nav__mobile-header hide-desktop hide-tablet">
+<a href="/de" class="main-nav__logo">
+<img src="/resource/crblob/120464/75e2a8b263cb91a17769cf492f5147bd/mainova-logo-2-blue-svg-data.svg" alt="">
+</a>
+<button class="main-nav__flyout-close" aria-label="Schließen">
+<span class="icon icon--color-mainova-red icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+</div>
+<ul class="portal-nav__list">
+<li>
+<a href="/de" target="_self" class="portal-nav__element" data-event-object="20342|00_Seite_Für Zuhause_Home">
+<span>Für Zuhause</span>
+</a>
+</li>
+<li>
+<a href="/de/fuer-unternehmen" target="_self" class="portal-nav__element" data-event-object="24428|00_Für Unternehmen Startseite">
+<span>Für Unternehmen</span>
+</a>
+</li>
+<li>
+<a href="/de/wohnungswirtschaft" target="_self" class="portal-nav__element portal-nav__element--active" data-event-object="164658|00_WoWi_DP_Seite">
+<span>Für die Wohnungswirtschaft</span>
+</a>
+</li>
+<li>
+<a href="/de/ihre-mainova" target="_self" class="portal-nav__element" data-event-object="24430|00_Ihre Mainova_Seite">
+<span>Über Mainova</span>
+</a>
+</li>
+<li>
+<a href="/de/karriere-verteiler" target="_self" class="portal-nav__element" data-event-object="135274|Karriere-Verteiler">
+<span>Karriere</span>
+</a>
+</li>
+</ul>
+<ul class="main-nav__list" role="tablist">
+<li aria-expanded="false">
+<a href="/de/wohnungswirtschaft/hausverwaltungen" class="main-nav__element" aria-haspopup="false" aria-expanded="false">
+<span>Hausverwaltungen</span>
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+</a> </li>
+<li aria-expanded="false">
+<a href="/de/wohnungswirtschaft/wohnungsbaugesellschaften" class="main-nav__element" aria-haspopup="false" aria-expanded="false">
+<span>Wohnungsbau­gesellschaften</span>
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+</a> </li>
+<li aria-expanded="false">
+<a href="/de/wohnungswirtschaft/bautraeger-immobilienentwickler" class="main-nav__element" aria-haspopup="false" aria-expanded="false">
+<span>Bauträger</span>
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+</a> </li>
+</ul> </div>
+<ul class="main-nav__meta">
+<li>
+<button class="meta__element meta__element-my-mainova ">
+<span class="icon icon--color-mainova-blue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="benutzer_outline"><path d="M21.58 19.91c-.33-3.74-2.45-7.09-5.69-8.99a5.416 5.416 0 0 0 1.52-3.75 5.46 5.46 0 1 0-2.86 4.78 9.84 9.84 0 0 1 5.54 8.13c.02.17-.04.33-.15.45-.13.14-.31.22-.5.22H4.55c-.19 0-.37-.08-.5-.22a.577.577 0 0 1-.15-.45c.25-2.57 1.42-4.95 3.29-6.73.29-.29.29-.77 0-1.06a.75.75 0 0 0-1-.05 12.196 12.196 0 0 0-3.77 7.67c-.07.59.12 1.18.52 1.62.41.46 1 .72 1.62.72h14.88c.62 0 1.21-.26 1.62-.72.4-.44.59-1.03.52-1.62ZM7.98 7.17c-.02-2.19 1.75-3.98 3.94-4s3.98 1.75 4 3.94a3.973 3.973 0 0 1-3.94 4h-.03a3.96 3.96 0 0 1-3.97-3.94Z"></path></svg>
+</span>
+<span class="element-my-mainova" data-label-key="label.my-mainova.headline">OnlineService</span> </button>
+<ul class="main-nav__flyout main-nav__flyout--inactive">
+<li>
+<div class="main-nav__mobile-header hide-desktop hide-tablet">
+<a href="/de" class="main-nav__logo">
+<img src="/resource/crblob/120464/75e2a8b263cb91a17769cf492f5147bd/mainova-logo-2-blue-svg-data.svg" alt="">
+</a>
+<button class="main-nav__flyout-close" aria-label="Schließen">
+<span class="icon icon--color-mainova-red icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+</div>
+<div class="main-nav__flyout-content">
+<button class="main-nav__flyout-close hide-mobile" aria-label="Schließen">
+<span class="icon icon--color-mainova-red icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+<div class="main-nav__flyout-navigation">
+<div class="main-nav__flyout-navigation-headline">Meistgenutzte Services</div>
+<div class="main-nav__flyout-navigation-anchor-list">
+<a href="/de/onlineservice/uc03/zaehlerstand" target="_self" class="main-nav__flyout-navigation-anchor" data-event-object="28102|Zählerstandserfassung Action">
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="zaehler_outline"><path d="M20.15 8.75c.41 0 .75-.33.75-.75v-.9c0-1.52-1.23-2.75-2.75-2.75H5.85C4.33 4.35 3.1 5.58 3.1 7.1v9.8c0 1.52 1.23 2.75 2.75 2.75h12.3c1.52 0 2.75-1.23 2.75-2.75V11c0-.41-.34-.75-.75-.75s-.75.34-.75.75v5.9c0 .69-.56 1.25-1.25 1.25H5.85c-.69 0-1.25-.56-1.25-1.25V7.1c0-.69.56-1.25 1.25-1.25h12.3c.69 0 1.25.56 1.25 1.25V8c0 .41.34.75.75.75Zm-2.49 2.23V8.01c0-.41-.34-.75-.75-.75H7.09c-.41 0-.75.34-.75.75v2.97c0 .41.34.75.75.75h9.82c.41 0 .75-.34.75-.75Zm-6.41-.75H7.84V8.76h3.41v1.47Zm4.91 0h-3.41V8.76h3.41v1.47ZM12 12.77c-.41 0-.75.34-.75.75v2.84c0 .41.34.75.75.75s.75-.34.75-.75v-.67h1.71c.41 0 .75-.34.75-.75s-.34-.75-.75-.75h-1.71v-.67c0-.41-.34-.75-.75-.75Z"></path></svg>
+</span>
+Zählerstand eingeben
+</a><a href="/de/onlineservice/uc01/ihre-abschlagsplaene" target="_self" class="main-nav__flyout-navigation-anchor" data-event-object="71866|Link Abschlagsplan ändern">
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="abschlag_outline"><path d="M16.91 3.05h-.26v-.61c0-.41-.34-.75-.75-.75s-.75.34-.75.75v.61H8.92v-.61c0-.41-.34-.75-.75-.75s-.75.34-.75.75v.61h-.27a2.86 2.86 0 0 0-2.86 2.86V16.9c0 .41.34.75.75.75s.75-.34.75-.75V5.91c0-.75.61-1.36 1.36-1.36h.27v.61c0 .41.34.75.75.75s.75-.34.75-.75v-.61h6.23v.61c0 .41.34.75.75.75s.75-.34.75-.75v-.61h.26c.75 0 1.36.61 1.36 1.36v14.01c0 .75-.61 1.36-1.36 1.36H7.14c-.75 0-1.36-.61-1.36-1.36 0-.41-.34-.75-.75-.75s-.75.34-.75.75a2.86 2.86 0 0 0 2.86 2.86h9.77a2.86 2.86 0 0 0 2.86-2.86V5.91a2.86 2.86 0 0 0-2.86-2.86ZM7.74 14.44c0 .41.34.75.75.75h.44a3.92 3.92 0 0 0 3.57 2.78 3.66 3.66 0 0 0 3.1-1.8c.22-.35.12-.81-.23-1.04s-.81-.12-1.04.23c-.38.66-1.07 1.08-1.83 1.12a2.26 2.26 0 0 1-1.93-1.28h1.93c.41 0 .75-.34.75-.75s-.34-.75-.75-.75h-2.36v-.48h2.35c.41 0 .75-.34.75-.75s-.34-.75-.75-.75h-1.93a2.26 2.26 0 0 1 1.93-1.28c.76.03 1.45.45 1.83 1.11.22.35.69.45 1.04.22.35-.22.45-.69.23-1.04a3.682 3.682 0 0 0-3.1-1.8 3.92 3.92 0 0 0-3.57 2.78h-.44c-.41 0-.75.34-.75.75s.34.75.75.75h.16v.48h-.16c-.41 0-.75.33-.75.74Z"></path></svg>
+</span>
+Abschlag ändern
+</a><a href="/de/onlineservice/uc21/dokumente" target="_self" class="main-nav__flyout-navigation-anchor" data-event-object="71872|Link Rechnungen">
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="dokument-kopieren_outline"><path d="M6.42 13.55h7.41c.41 0 .75-.34.75-.75s-.34-.75-.75-.75H6.42c-.41 0-.75.34-.75.75s.34.75.75.75Zm0 3h7.41c.41 0 .75-.34.75-.75s-.34-.75-.75-.75H6.42c-.41 0-.75.34-.75.75s.34.75.75.75ZM18.1 3.68h-.52v-.53c0-1.37-1.11-2.47-2.48-2.47H8.69c-.2 0-.39.08-.53.23L2.88 6.28a.75.75 0 0 0 .53 1.28h3.55c1.37 0 2.47-1.11 2.47-2.47V2.2h5.66c.54 0 .98.44.98.98v13.93c0 .54-.44.98-.98.98H5.14c-.54 0-.98-.44-.98-.98V9.82c0-.41-.34-.75-.75-.75s-.75.34-.75.75v7.29c0 1.37 1.11 2.47 2.48 2.48h.52v.53c0 1.37 1.11 2.47 2.48 2.48h9.96c1.37 0 2.47-1.11 2.48-2.48V6.16a2.48 2.48 0 0 0-2.48-2.48ZM6.97 6.05H5.21l2.73-2.79v1.81c0 .54-.44.97-.97.98Zm12.11 14.04c0 .54-.44.98-.98.98H8.14c-.54 0-.98-.44-.98-.98v-.53h7.94c1.37 0 2.47-1.11 2.48-2.48V5.18h.52c.54 0 .98.44.98.98v13.93Z"></path></svg>
+</span>
+Meine Rechnungen
+</a><a href="/de/onlineservice/uc28/meine-kundendaten" target="_self" class="main-nav__flyout-navigation-anchor" data-event-object="71868|Link Kundendaten verwalten">
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="benutzer_outline"><path d="M21.58 19.91c-.33-3.74-2.45-7.09-5.69-8.99a5.416 5.416 0 0 0 1.52-3.75 5.46 5.46 0 1 0-2.86 4.78 9.84 9.84 0 0 1 5.54 8.13c.02.17-.04.33-.15.45-.13.14-.31.22-.5.22H4.55c-.19 0-.37-.08-.5-.22a.577.577 0 0 1-.15-.45c.25-2.57 1.42-4.95 3.29-6.73.29-.29.29-.77 0-1.06a.75.75 0 0 0-1-.05 12.196 12.196 0 0 0-3.77 7.67c-.07.59.12 1.18.52 1.62.41.46 1 .72 1.62.72h14.88c.62 0 1.21-.26 1.62-.72.4-.44.59-1.03.52-1.62ZM7.98 7.17c-.02-2.19 1.75-3.98 3.94-4s3.98 1.75 4 3.94a3.973 3.973 0 0 1-3.94 4h-.03a3.96 3.96 0 0 1-3.97-3.94Z"></path></svg>
+</span>
+Meine Kundendaten
+</a> </div>
+<a href="/de/onlineservice/uc50-1/zaehlerstand-erfassen" class="link " target="_self" data-event-object="41666|ZSEOL Identifikations-Action">
+<span class="icon icon--color-mainova-red">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span data-label-key="Zählerstand bequem ohne Login erfassen">Zählerstand bequem ohne Login erfassen</span>
+</a>
+<hr>
+<div class="main-nav__flyout-navigation-headline">Mainova OnlineService kennenlernen</div>
+<div class="main-nav__flyout-navigation-anchor-list">
+<a href="/de/wissenswertes/faq/erklaervideo-zum-onlineservice-63536" class="link " target="_self" data-event-object="63536|07_Video_FAQ">
+<span class="icon icon--color-mainova-red">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Erklärvideo zum OnlineService</span>
+</a>
+</div>
+</div>
+<div class="main-nav__flyout--light">
+<div class="main-nav__flyout-headline">
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="benutzer_outline"><path d="M21.58 19.91c-.33-3.74-2.45-7.09-5.69-8.99a5.416 5.416 0 0 0 1.52-3.75 5.46 5.46 0 1 0-2.86 4.78 9.84 9.84 0 0 1 5.54 8.13c.02.17-.04.33-.15.45-.13.14-.31.22-.5.22H4.55c-.19 0-.37-.08-.5-.22a.577.577 0 0 1-.15-.45c.25-2.57 1.42-4.95 3.29-6.73.29-.29.29-.77 0-1.06a.75.75 0 0 0-1-.05 12.196 12.196 0 0 0-3.77 7.67c-.07.59.12 1.18.52 1.62.41.46 1 .72 1.62.72h14.88c.62 0 1.21-.26 1.62-.72.4-.44.59-1.03.52-1.62ZM7.98 7.17c-.02-2.19 1.75-3.98 3.94-4s3.98 1.75 4 3.94a3.973 3.973 0 0 1-3.94 4h-.03a3.96 3.96 0 0 1-3.97-3.94Z"></path></svg>
+</span>
+<!-- label.my-mainova.headline -->OnlineService </div>
+<div class="main-nav__flyout-subheadline">
+<p>Kundenservice rund um die Uhr</p> </div>
+<div class="main-nav__flyout-button">
+<a href="/de/onlineservice/login" class="btn btn--loader btn--primary " target="_self" data-event-object="26516|Login Action">
+<span class="btn__text">Jetzt einloggen</span>
+</a>
+</div>
+<div class="main-nav__flyout-anchor">
+<a href="/de/onlineservice/uc10-1/registrierung" class="link " target="_self" data-event-object="28312|Registrierung">
+<span class="icon icon--color-mainova-red">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Kostenfrei registrieren</span>
+</a>
+<a href="/de/onlineservice/uc12-1/zugangsdaten-anfordern" class="link " target="_self" data-event-object="28366|Zugangsdaten anfordern">
+<span class="icon icon--color-mainova-red">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span> Zugangsdaten vergessen?</span>
+</a>
+</div>
+</div>
+</div>
+</li>
+</ul> </li>
+<li>
+<button class="meta__element" aria-label="Kontakt">
+<span class="icon icon--color-mainova-blue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="kontakt_outline"><path d="M7.75 12.22c-1.03 0-1.87-.84-1.87-1.87 0-1.03.84-1.87 1.87-1.87 1.03 0 1.87.84 1.87 1.87 0 1.03-.84 1.87-1.87 1.87Zm0-2.24c-.2 0-.37.16-.37.37s.16.37.37.37c.2 0 .37-.16.37-.37 0-.2-.17-.37-.37-.37Zm8.72 2.24c-1.03 0-1.87-.84-1.87-1.87 0-1.03.84-1.87 1.87-1.87 1.03 0 1.87.84 1.87 1.87 0 1.03-.84 1.87-1.87 1.87Zm0-2.24a.37.37 0 1 0 0 .74c.2 0 .37-.16.37-.37 0-.2-.17-.37-.37-.37Zm-4.36 2.24c-1.03 0-1.87-.84-1.87-1.87 0-1.03.84-1.87 1.87-1.87 1.03 0 1.87.84 1.87 1.87 0 1.03-.84 1.87-1.87 1.87Zm0-2.24a.37.37 0 1 0 0 .74c.2 0 .37-.16.37-.37 0-.2-.17-.37-.37-.37ZM8.09 21.62c-.41 0-.75-.34-.75-.75v-3.5a5.718 5.718 0 0 1-4.55-5.73V8.18C2.71 5.06 5.18 2.46 8.3 2.37h7.55c3.14.06 5.64 2.65 5.58 5.79v3.48a5.67 5.67 0 0 1-5.51 5.81h-.81c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h.81c2.3-.09 4.09-2.02 4.01-4.31V8.18c.08-2.3-1.72-4.22-4.01-4.31H8.3C6 3.96 4.21 5.89 4.29 8.18v3.46a4.175 4.175 0 0 0 3.84 4.31c.4.02.72.35.72.75v2.31l2.73-2.83c.29-.3.76-.31 1.06-.02.3.29.31.76.02 1.06l-4.02 4.17c-.14.14-.34.23-.54.23Z"></path></svg>
+</span>
+</button>
+<ul class="main-nav__flyout main-nav__flyout-white main-nav__flyout--inactive">
+<li>
+<div class="main-nav__mobile-header hide-desktop hide-tablet">
+<a href="/de" class="main-nav__logo">
+<img src="/resource/crblob/120464/75e2a8b263cb91a17769cf492f5147bd/mainova-logo-2-blue-svg-data.svg" alt="">
+</a>
+<button class="main-nav__flyout-close" aria-label="Schließen">
+<span class="icon icon--color-mainova-red icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+</div>
+<div class="main-nav__flyout-content">
+<button class="main-nav__flyout-close hide-mobile" aria-label="Schließen">
+<span class="icon icon--color-mainova-red icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+<div class="main-nav__flyout-full--light">
+<div class="main_nav__contact-intro">
+<div class="main-nav__flyout-headline"><p>Kundenservice</p></div>
+<div class="main-nav__flyout-copytext">
+<p>Wir stehen Ihnen für Fragen und weiterführende Informationen gerne zur Verfügung.&nbsp;</p> </div>
+</div>
+<div class="main-nav__contact-wrapper">
+<div class="module-contact-simple__wrapper">
+<div class="module-contact-simple__box-wrapper">
+<span class="module-contact-simple__box-headline">Privatkunden</span>
+<div class="module-contact__box-wrapper--row" data-nosnippet="">
+<span class="icon icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="telefon-kontakt_outline"><path d="M18.36 20.72c-3.14 0-6.26-1.81-7.46-2.58-2.02-1.29-3.73-3-5.02-5.03a16.673 16.673 0 0 1-2.57-7.26c-.12-1.29.82-2.44 2.11-2.56H8.04c.99.04 1.85.67 2.18 1.61l.08.16c1.14 2.11 1.16 3.73.07 4.82L9.35 10.9a.751.751 0 0 1-1.06-1.06L9.3 8.83c.57-.57.47-1.57-.33-3.05l-.11-.21c-.28-.57-.45-.77-.83-.77H5.52a.89.89 0 0 0-.54.3c-.14.17-.21.4-.19.62.25 2.35 1.05 4.61 2.34 6.59 1.17 1.84 2.73 3.4 4.57 4.57 1.96 1.37 4.26 2.18 6.65 2.34.22 0 .44-.09.59-.25.16-.16.25-.38.25-.61v-2.4c0-.42-.24-.6-.82-.88l-.15-.07c-.53-.27-2.31-1.1-3.06-.34l-1.02 1.02c-.24.24-.61.29-.9.12-1.22-.69-2.32-1.57-3.25-2.62-.28-.31-.25-.78.06-1.06s.78-.25 1.06.06c.69.78 1.5 1.46 2.38 2.02l.6-.6c1.38-1.38 3.6-.55 4.81.06l.13.06c.96.33 1.62 1.22 1.66 2.23v2.4c0 1.3-1.04 2.35-2.34 2.36Z"></path></svg>
+</span>
+<div class="module-contact__row-content">
+<div class="module-contact__row-headline"><!-- Interessenten -->Interessenten</div>
+<div class="module-contact__row-number">
+<a href="tel:06980088077" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': 'tel:06980088077', 'event_name': 'click.action'});">069 80088077</a>
+<button class="btn-tooltip js-tooltip" type="button" data-tippy-content=" &lt;p&gt;Mo - Fr: 9:00 - 18:00 Uhr&lt;/p&gt;&lt;p&gt;&lt;a class=&quot;link-arrow-red&quot; href=&quot;/de/rueckrufwunsch-nkh&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Jetzt Rückruf vereinbaren&lt;/a&gt;&lt;/p&gt;" aria-expanded="false">
+<span class="icon icon-tooltip"></span>
+<span class="visually-hidden" data-label-key="label.aria.additionalInfo">Zusätzliche Informationen verfügbar</span> </button>
+</div>
+</div>
+</div>
+<div class="module-contact__box-wrapper--row" data-nosnippet="">
+<span class="icon icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="telefon-kontakt_outline"><path d="M18.36 20.72c-3.14 0-6.26-1.81-7.46-2.58-2.02-1.29-3.73-3-5.02-5.03a16.673 16.673 0 0 1-2.57-7.26c-.12-1.29.82-2.44 2.11-2.56H8.04c.99.04 1.85.67 2.18 1.61l.08.16c1.14 2.11 1.16 3.73.07 4.82L9.35 10.9a.751.751 0 0 1-1.06-1.06L9.3 8.83c.57-.57.47-1.57-.33-3.05l-.11-.21c-.28-.57-.45-.77-.83-.77H5.52a.89.89 0 0 0-.54.3c-.14.17-.21.4-.19.62.25 2.35 1.05 4.61 2.34 6.59 1.17 1.84 2.73 3.4 4.57 4.57 1.96 1.37 4.26 2.18 6.65 2.34.22 0 .44-.09.59-.25.16-.16.25-.38.25-.61v-2.4c0-.42-.24-.6-.82-.88l-.15-.07c-.53-.27-2.31-1.1-3.06-.34l-1.02 1.02c-.24.24-.61.29-.9.12-1.22-.69-2.32-1.57-3.25-2.62-.28-.31-.25-.78.06-1.06s.78-.25 1.06.06c.69.78 1.5 1.46 2.38 2.02l.6-.6c1.38-1.38 3.6-.55 4.81.06l.13.06c.96.33 1.62 1.22 1.66 2.23v2.4c0 1.3-1.04 2.35-2.34 2.36Z"></path></svg>
+</span>
+<div class="module-contact__row-content">
+<div class="module-contact__row-headline"><!-- Bestandskunden -->Bestandskunden</div>
+<div class="module-contact__row-number">
+<a href="tel:069800880000" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': 'tel:069800880000', 'event_name': 'click.action'});">069 800880000 </a>
+<button class="btn-tooltip js-tooltip" type="button" data-tippy-content=" &lt;p&gt;&lt;strong&gt;Mo - Fr: 8:00 - 18:00 Uhr&lt;br/&gt;Sa: 9:00 - 14:00 Uhr&lt;/strong&gt;&lt;br/&gt;&nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sie haben eine 5-stellige Service-Pin? &lt;/strong&gt;&lt;br/&gt;Dann halten Sie diese bitte bei Anrufen bereit, um sich im telefonischen Kontakt mit uns schnell und sicher authenti­fizieren zu können.&lt;/p&gt;&lt;p&gt;Die Service-Pin können Sie im &lt;a href=&quot;/de/onlineservice/uc09/persoenliche-daten&quot; target=&quot;_self&quot;&gt;OnlineService&lt;/a&gt;&nbsp;einsehen und ändern.&nbsp;&lt;/p&gt;" aria-expanded="false">
+<span class="icon icon-tooltip"></span>
+<span class="visually-hidden" data-label-key="label.aria.additionalInfo">Zusätzliche Informationen verfügbar</span> </button>
+</div>
+<div class="waiting-time">
+<div class="waiting-time-box">
+<a href="/de/service/services-ohne-login/chatbot" class=" link--blue " target="_self" data-event-object="123032|00_Seite Chatbot" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': '123032|00_Seite Chatbot', 'event_name': 'click.action'});">
+<span class="icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span data-label-key="label.serviceChat">Jetzt Service-Chat nutzen</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="module-contact__box-wrapper--row" data-nosnippet="">
+<span class="icon icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="dokument_outline"><path d="M16.98 2.56h-6.41c-.2 0-.39.08-.53.22L4.77 8.15a.75.75 0 0 0 .53 1.28h3.55c1.37 0 2.47-1.11 2.48-2.47V4.07h5.66c.54 0 .98.44.98.97v13.94c0 .54-.44.98-.98.98H7.02c-.54 0-.98-.44-.98-.98v-7.29c0-.41-.34-.75-.75-.75s-.75.34-.75.75v7.29c0 1.37 1.11 2.47 2.48 2.48h9.96c1.37 0 2.47-1.11 2.48-2.48V5.03c0-1.37-1.11-2.47-2.48-2.48ZM8.84 7.93H7.08l2.73-2.79v1.81c0 .54-.44.97-.97.98Zm-.55 7.5h7.41c.41 0 .75-.34.75-.75s-.34-.75-.75-.75H8.29c-.41 0-.75.34-.75.75s.34.75.75.75Zm0 3h7.41c.41 0 .75-.34.75-.75s-.34-.75-.75-.75H8.29c-.41 0-.75.34-.75.75s.34.75.75.75Z"></path></svg>
+</span>
+<div class="module-contact__row-content">
+<div class="module-contact__row-headline"><!-- Zählerstand übermitteln -->Zählerstand übermitteln</div>
+<div class="module-contact__row-number">
+<a href="tel:08000004263" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': 'tel:08000004263', 'event_name': 'click.action'});">0800 0004263</a>
+<button class="btn-tooltip js-tooltip" type="button" data-tippy-content=" &lt;p&gt;Kostenfrei aus allen deutschen Fest- und Mobilfunknetzen. Bitte halten Sie hierfür Ihre Kundennummer bereit.&lt;/p&gt;" aria-expanded="false">
+<span class="icon icon-tooltip"></span>
+<span class="visually-hidden" data-label-key="label.aria.additionalInfo">Zusätzliche Informationen verfügbar</span> </button>
+</div>
+</div>
+</div>
+</div><div class="module-contact-simple__box-wrapper">
+<span class="module-contact-simple__box-headline">Geschäftskunden</span>
+<div class="module-contact__box-wrapper--row" data-nosnippet="">
+<span class="icon icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="telefon-kontakt_outline"><path d="M18.36 20.72c-3.14 0-6.26-1.81-7.46-2.58-2.02-1.29-3.73-3-5.02-5.03a16.673 16.673 0 0 1-2.57-7.26c-.12-1.29.82-2.44 2.11-2.56H8.04c.99.04 1.85.67 2.18 1.61l.08.16c1.14 2.11 1.16 3.73.07 4.82L9.35 10.9a.751.751 0 0 1-1.06-1.06L9.3 8.83c.57-.57.47-1.57-.33-3.05l-.11-.21c-.28-.57-.45-.77-.83-.77H5.52a.89.89 0 0 0-.54.3c-.14.17-.21.4-.19.62.25 2.35 1.05 4.61 2.34 6.59 1.17 1.84 2.73 3.4 4.57 4.57 1.96 1.37 4.26 2.18 6.65 2.34.22 0 .44-.09.59-.25.16-.16.25-.38.25-.61v-2.4c0-.42-.24-.6-.82-.88l-.15-.07c-.53-.27-2.31-1.1-3.06-.34l-1.02 1.02c-.24.24-.61.29-.9.12-1.22-.69-2.32-1.57-3.25-2.62-.28-.31-.25-.78.06-1.06s.78-.25 1.06.06c.69.78 1.5 1.46 2.38 2.02l.6-.6c1.38-1.38 3.6-.55 4.81.06l.13.06c.96.33 1.62 1.22 1.66 2.23v2.4c0 1.3-1.04 2.35-2.34 2.36Z"></path></svg>
+</span>
+<div class="module-contact__row-content">
+<div class="module-contact__row-headline"><!-- label.phone -->Telefon</div>
+<div class="module-contact__row-number">
+<a href="tel:08005533388" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': 'tel:08005533388', 'event_name': 'click.action'});">0800 5533388</a>
+<button class="btn-tooltip js-tooltip" type="button" data-tippy-content=" &lt;p&gt;Mo - Fr: 8:00 - 18:00 Uhr&lt;br/&gt;kostenfrei aus dem deutschen Fest- und Mobilfunknetz&lt;/p&gt;" aria-expanded="false">
+<span class="icon icon-tooltip"></span>
+<span class="visually-hidden" data-label-key="label.aria.additionalInfo">Zusätzliche Informationen verfügbar</span> </button>
+</div>
+</div>
+</div>
+</div><div class="module-contact-simple__box-wrapper">
+<span class="module-contact-simple__box-headline">Kontakt bei Notfällen</span>
+<div class="module-contact__box-wrapper--row" data-nosnippet="">
+<span class="icon icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="telefon-kontakt_outline"><path d="M18.36 20.72c-3.14 0-6.26-1.81-7.46-2.58-2.02-1.29-3.73-3-5.02-5.03a16.673 16.673 0 0 1-2.57-7.26c-.12-1.29.82-2.44 2.11-2.56H8.04c.99.04 1.85.67 2.18 1.61l.08.16c1.14 2.11 1.16 3.73.07 4.82L9.35 10.9a.751.751 0 0 1-1.06-1.06L9.3 8.83c.57-.57.47-1.57-.33-3.05l-.11-.21c-.28-.57-.45-.77-.83-.77H5.52a.89.89 0 0 0-.54.3c-.14.17-.21.4-.19.62.25 2.35 1.05 4.61 2.34 6.59 1.17 1.84 2.73 3.4 4.57 4.57 1.96 1.37 4.26 2.18 6.65 2.34.22 0 .44-.09.59-.25.16-.16.25-.38.25-.61v-2.4c0-.42-.24-.6-.82-.88l-.15-.07c-.53-.27-2.31-1.1-3.06-.34l-1.02 1.02c-.24.24-.61.29-.9.12-1.22-.69-2.32-1.57-3.25-2.62-.28-.31-.25-.78.06-1.06s.78-.25 1.06.06c.69.78 1.5 1.46 2.38 2.02l.6-.6c1.38-1.38 3.6-.55 4.81.06l.13.06c.96.33 1.62 1.22 1.66 2.23v2.4c0 1.3-1.04 2.35-2.34 2.36Z"></path></svg>
+</span>
+<div class="module-contact__row-content">
+<div class="module-contact__row-headline"><!-- label.phone -->Telefon</div>
+<div class="module-contact__row-number">
+<a href="tel:06921388110" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': 'tel:06921388110', 'event_name': 'click.action'});">069 213 - 88110</a>
+</div>
+</div>
+</div>
+</div>
+<div class="module-contact-simple__box-wrapper">
+<span class="module-contact-simple__box-headline">Services</span>
+<div class="module-contact__anchor">
+<a href="/de/onlineservice/uc50-1/zaehlerstand-erfassen" class=" " target="_self" data-event-object="41666|ZSEOL Identifikations-Action" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': '41666|ZSEOL Identifikations-Action', 'event_name': 'click.action'});">
+<span class="icon icon--color-mainova-newblue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Zählerstand erfassen</span>
+</a>
+</div>
+<div class="module-contact__anchor">
+<a href="/de/onlineservice/login" class=" " target="_self" data-event-object="26516|Login Action" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': '26516|Login Action', 'event_name': 'click.action'});">
+<span class="icon icon--color-mainova-newblue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>OnlineService Login</span>
+</a>
+</div>
+<div class="module-contact__anchor">
+<a href="/de/wissenswertes/faq" class=" " target="_self" data-event-object="20694|00_FAQs" onclick="utag.link({'event_category': 'Flyout Kontakt', 'event_object': '20694|00_FAQs', 'event_name': 'click.action'});">
+<span class="icon icon--color-mainova-newblue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>FAQ &amp; Hilfecenter</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+</ul> </li>
+<li>
+<button class="meta__element" aria-label="Suche">
+<span class="icon icon--color-mainova-blue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="suche_outline"><path d="M9.05 15.04c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6Zm0-10.49c-2.49 0-4.5 2.01-4.5 4.5s2.01 4.5 4.5 4.5 4.5-2.01 4.5-4.5-2.01-4.5-4.5-4.5Zm10.4 15.65a.75.75 0 0 1-.53-.22l-4.59-4.59c-.29-.29-.29-.77 0-1.06s.77-.29 1.06 0l4.59 4.59a.75.75 0 0 1-.53 1.28Z"></path></svg>
+</span>
+</button>
+<ul class="main-nav__flyout main-nav__flyout-white main-nav__flyout--inactive">
+<li>
+<div class="main-nav__mobile-header hide-desktop hide-tablet">
+<a href="/de" class="main-nav__logo">
+<img src="/resource/crblob/120464/75e2a8b263cb91a17769cf492f5147bd/mainova-logo-2-blue-svg-data.svg" alt="">
+</a>
+<button class="main-nav__flyout-close" aria-label="Schließen">
+<span class="icon icon--color-mainova-red icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+</div>
+<div class="main-nav__flyout-content">
+<button class="main-nav__flyout-close hide-mobile" aria-label="Schließen">
+<span class="icon icon--color-mainova-red icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+<div class="main-nav__flyout-full--light auto-init" data-module="modules/onsite-search/onsite-search" data-options="{
+&quot;suggestionEndpoint&quot;: &quot;/de/service/suggest/28028?query=&quot;,
+&quot;lastQuery&quot;: &quot;&quot;,
+&quot;maxItemsAutocomplete&quot;: 10,
+&quot;searchUrl&quot;:&quot;/de/suche&quot;
+}" data-esm-initialized="true">
+<div class="main-nav__flyout-search-wrapper">
+<form class="main-nav__search-wrapper" id="form-flyout-search" action="/de/suche">
+<div class="input-search__wrapper js-search-input" style="position: relative;">
+<label for="search-nav"><!-- label.fullTextSearch -->Suche</label>
+<input class="input-search" id="search-nav" placeholder="Suche" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="autocomplete_38219" data-search-events-attached="1">
+<span class="input-search-delete js-search-delete" data-search-events-attached="1">
+<span class="icon icon--color-white" style="--icon-size: 36px;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</span>
+<ul role="listbox" id="autocomplete_38219" class="autocomplete-suggestions" hidden=""></ul><span aria-live="polite" aria-atomic="true" style="position: absolute; width: 1px; height: 1px; padding: 0px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border: 0px;"></span></div>
+<button class="btn-search js-search-button" title="" aria-label="Suche" data-search-events-attached="1">
+<span class="icon icon--color-white" style="--icon-size: 34px;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="suche_outline"><path d="M9.05 15.04c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6Zm0-10.49c-2.49 0-4.5 2.01-4.5 4.5s2.01 4.5 4.5 4.5 4.5-2.01 4.5-4.5-2.01-4.5-4.5-4.5Zm10.4 15.65a.75.75 0 0 1-.53-.22l-4.59-4.59c-.29-.29-.29-.77 0-1.06s.77-.29 1.06 0l4.59 4.59a.75.75 0 0 1-.53 1.28Z"></path></svg>
+</span>
+</button>
+</form>
+<div class="main-nav__button-wrapper">
+<a href="/de/suche?query=" class="btn btn--secondary btn--loader js-last-search hidden">
+<span class="btn__text ">Ihre letzte Suche</span>
+</a> </div>
+</div>
+</div>
+</div>
+</li>
+</ul> </li>
+</ul>
+</div>
+<a href="#" class="main-nav__menu">
+<span class="icon icon--color-mainova-blue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="burgermenue_outline"><path d="M17.35 8.86H6.64c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h10.71c.41 0 .75.34.75.75s-.34.75-.75.75Zm0 3.89H6.64c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h10.71c.41 0 .75.34.75.75s-.34.75-.75.75Zm0 3.89H6.64c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h10.71c.41 0 .75.34.75.75s-.34.75-.75.75Z"></path></svg>
+</span>
+</a>
+</div>
+</nav><div class="main-nav--backdrop"></div>
+<div class="main-nav__logo-wrapper hide-mobile">
+<a href="/de" class="main-nav__logo">
+<img src="/resource/crblob/100574/224e25bf80e7a932c8f1cb892d2f5988/mainova-logo-2-svg-data.svg" alt="Mainova (Link zur Startseite)">
+</a>
+</div> </header>
+<main class="main-content" id="main-content">
+<div id="140174" class="container container--white">
+<div class="module-introbox">
+<h1 class="module-headline">ImmoNews</h1>
+</div>
+</div>
+<div class="container container--white container-collapse-padding">
+<div class="news-events-search-box auto-init" data-module="modules/module-news-events/module-news" data-options="{
+&quot;contentEndpoint&quot;: &quot;/de/filterlist/blog/ajax/140170/140174/0/2&quot;,
+&quot;sortFallback&quot;: &quot;&quot;,
+&quot;lastQuery&quot;: &quot;&quot;,
+&quot;tracking&quot;: true,
+&quot;preloader&quot;: &quot;Ansicht wird geladen&quot;
+}" data-esm-initialized="true">
+<div class="filter__search-wrapper">
+<div class="input-search__wrapper js-search-input">
+<label for="search" data-label-key="label.query.default">Suche</label>
+<input type="text" class="input-search" id="search" placeholder="Suche" value="" data-search-events-attached="1">
+<span class="input-search-delete js-search-delete" data-search-events-attached="1">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</span>
+</div>
+<a href="#" class="btn-search js-search-button" title="" aria-label="Suche" data-search-events-attached="1">
+<span class="icon icon--color-white" style="--icon-size: 34px;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="suche_outline"><path d="M9.05 15.04c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6Zm0-10.49c-2.49 0-4.5 2.01-4.5 4.5s2.01 4.5 4.5 4.5 4.5-2.01 4.5-4.5-2.01-4.5-4.5-4.5Zm10.4 15.65a.75.75 0 0 1-.53-.22l-4.59-4.59c-.29-.29-.29-.77 0-1.06s.77-.29 1.06 0l4.59 4.59a.75.75 0 0 1-.53 1.28Z"></path></svg>
+</span>
+</a>
+</div>
+<div class="news-events-search__container js-xhr-container">
+<div class="news-events-search">
+<div class="filter-wrapper">
+</div>
+<div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/aus-der-praxis-sprachbarrieren-ueberwinden-mit-ki-170876">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/170888/landscape_ratio3x2/320/213/61ed6280f08d276698c89cf89985348c/2B9B09AFB0009E89D09B0A4F6C887914/bild-immonews-gwh-digital-anwendung.avif 1x, /resource/image/170888/landscape_ratio3x2/640/426/a45ca460b3dcabc81719c0f23af8563e/5F5DA6BFC5692BAF5A17C32DD3E51774/bild-immonews-gwh-digital-anwendung.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/170888/landscape_ratio3x2/320/213/e948ddaa71e140a4564286506996b57d/29096BB3BF83E421E4EA177CED54D0CF/bild-immonews-gwh-digital-anwendung.webp 1x, /resource/image/170888/landscape_ratio3x2/640/426/c8fc06dadb5e7406374389a731ae3f45/9795DF676B51CC042499BF3608E3418A/bild-immonews-gwh-digital-anwendung.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/170888/landscape_ratio3x2/320/213/141c24abea371fb54ec2d11e03e2958d/8EDB9442B2199CE1791160986BD596C8/bild-immonews-gwh-digital-anwendung.jpg 1x, /resource/image/170888/landscape_ratio3x2/640/426/e7bb159670a4dd0e4e75f91cfd5c4ea3/B46F995D5CA8610BDCF420D89EE7DD32/bild-immonews-gwh-digital-anwendung.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/170888/landscape_ratio3x2/722/481/87b21271d3cafccc50af89ae12cf3f15/9C47A4F3FCBE14C326DA33C8448F253C/bild-immonews-gwh-digital-anwendung.avif 1x, /resource/image/170888/landscape_ratio3x2/1444/962/30e39c69fab7e9b864f411ab4e6265f6/346AB878DF366B6718B3CABA3FCA58EB/bild-immonews-gwh-digital-anwendung.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/170888/landscape_ratio3x2/722/481/504054ca8cef4f1d945616ef0383b00a/57C31EE268E91DEA0A643C2D81695BA9/bild-immonews-gwh-digital-anwendung.webp 1x, /resource/image/170888/landscape_ratio3x2/1444/962/9c5b1c701405c68392f8c28b355494a9/0892627AA69C68379D2978B0F282DDA9/bild-immonews-gwh-digital-anwendung.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/170888/landscape_ratio3x2/722/481/8852cc8ca62c7713e01d185d5e96cd7e/6DB2137FAC224A4DF9D36E0DB38E9419/bild-immonews-gwh-digital-anwendung.jpg 1x, /resource/image/170888/landscape_ratio3x2/1444/962/8347a2b23bed2c1849c19f46d2dd6c99/2AECDC9D292712416B8EC19CBCF3C5EE/bild-immonews-gwh-digital-anwendung.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/170888/landscape_ratio3x2/451/300/d30efce193ee3929daff7d5506a7e7ff/CFE9E57F5A4AF68D3E5C13967737CD0F/bild-immonews-gwh-digital-anwendung.avif 1x, /resource/image/170888/landscape_ratio3x2/902/601/e47b484ed8aefe67918135a2ebf3fdd2/1132589EC6177447C579FA30CC70DBEA/bild-immonews-gwh-digital-anwendung.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/170888/landscape_ratio3x2/451/300/47e7d84751f6e472db0abf1c4f710990/46A0298F4E49946F02B40F727CB654B8/bild-immonews-gwh-digital-anwendung.webp 1x, /resource/image/170888/landscape_ratio3x2/902/601/ae534f5662eaa6e9a1a48983eb24677c/C4773C9C7CC434E39138BEE5C60C6F2A/bild-immonews-gwh-digital-anwendung.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/170888/landscape_ratio3x2/451/300/992cce4082e19bff62eabb9c61554b26/0213412707EA87F00D02CBC1DD6F4CC0/bild-immonews-gwh-digital-anwendung.jpg 1x, /resource/image/170888/landscape_ratio3x2/902/601/a961975afdf1b5f4ac4e3a1f6d8abdfa/23397DF5F658B8BEB3AC9680197FDD8B/bild-immonews-gwh-digital-anwendung.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/170888/landscape_ratio3x2/291/194/6db3e752e1ef8414285370362ed6b5b7/B3AB04CAC38BB34DD6549E23BFEE10B0/bild-immonews-gwh-digital-anwendung.avif 1x, /resource/image/170888/landscape_ratio3x2/582/388/d7ad88fa6fd7dd806831c71f6a0a844/804210E6323D68C337A4EB2E11384F0F/bild-immonews-gwh-digital-anwendung.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/170888/landscape_ratio3x2/291/194/e36707ea6893f50cba605c4daeed6bed/ACD4A6333D98E4B61EA7D8BAD9FFDD29/bild-immonews-gwh-digital-anwendung.webp 1x, /resource/image/170888/landscape_ratio3x2/582/388/236c200b7d286f0099836d152a84e78f/5C7228CBC830289417C271452A303994/bild-immonews-gwh-digital-anwendung.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/170888/landscape_ratio3x2/291/194/4033b791e1d3a4893fd17cfe295d5332/DD422BC13CF35BFB987E42224D6F6F9F/bild-immonews-gwh-digital-anwendung.jpg 1x, /resource/image/170888/landscape_ratio3x2/582/388/5106446d16e679bf07d9454ea47b45e2/32603F36C6C4BA865D785EB7CC5E1CCB/bild-immonews-gwh-digital-anwendung.jpg 2x">
+<img alt="Blick auf die Anwendung QRLingo" data-title="© GWH digital" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/170888/landscape_ratio3x2/722/481/8852cc8ca62c7713e01d185d5e96cd7e/6DB2137FAC224A4DF9D36E0DB38E9419/bild-immonews-gwh-digital-anwendung.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">Aus der Praxis: Sprachbarrieren überwinden mit KI</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>10.08.2026 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Sprachbarrieren in der Mieterkommunikation gehören für viele Wohnungsunternehmen zum Alltag. Im zweiten Teil unserer Serie zu KI in der&nbsp;Immobilienbranche zeigt ein Beispiel der Frankfurter Wohnungsgesellschaft GWH, wie&nbsp;sich dieses Problem mit KI und QR-Codes deutlich reduzieren lässt. Die einfache, aber wirkungsvolle IT-Lösung QRLingo sorgt dabei für positive Effekte im operativen Geschäft.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/kuenstliche-intelligenz-in-der-wohnungs-und-immobilienwirtschaft-162082">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/162078/landscape_ratio3x2/320/213/8593963be7dd9e83a6346b28b27227a3/E205E85843BE6F095BCD2BD50C1B2088/bild-immonews-ki.avif 1x, /resource/image/162078/landscape_ratio3x2/640/426/248a6ac4557c5f15f19bb603bfea782c/244A8E1FB91F9174E787219E59E3E07D/bild-immonews-ki.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/162078/landscape_ratio3x2/320/213/fec9068875bc55ba3a49a816df75e90f/BB37DC71C98AA8E3E2FEA9D203D83F80/bild-immonews-ki.webp 1x, /resource/image/162078/landscape_ratio3x2/640/426/f83c95ad959deceacc5def6f2133397a/D57D99F766D98BB4B515D9429249FF84/bild-immonews-ki.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/162078/landscape_ratio3x2/320/213/d3fd52f34a03ba29100dc6002d36cefd/061DC014EA9C5B28E3D6E5EF90C4DAFC/bild-immonews-ki.jpg 1x, /resource/image/162078/landscape_ratio3x2/640/426/3a59d1e57b7da51f69f16f780bba96ff/A3FD736CB0EA6D466AD003C5EB6B7DC1/bild-immonews-ki.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/162078/landscape_ratio3x2/722/481/f787295c6b5ece740ba804270f4ced98/4FE03273553B50E2CF16F7FEC37992A3/bild-immonews-ki.avif 1x, /resource/image/162078/landscape_ratio3x2/1444/962/30a967929f589d345da72d0da1a10e5c/96B648C5E39F45EF09ECE3AF2BAC9A52/bild-immonews-ki.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/162078/landscape_ratio3x2/722/481/382f2c349dfe65c5fbd8f12758971a88/47DA41CE3561672585FE13E2068E8165/bild-immonews-ki.webp 1x, /resource/image/162078/landscape_ratio3x2/1444/962/87f90863116df0056e5438457a16ec09/267C69089EE9C6CA1C35FC52CA4C9558/bild-immonews-ki.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/162078/landscape_ratio3x2/722/481/5d5240e4b3c9e7a1212e8a6240e1a245/89196FADAD3A0390FA1A73B9C923095D/bild-immonews-ki.jpg 1x, /resource/image/162078/landscape_ratio3x2/1444/962/643066f04a917491dd7168fbd7b21ecf/0D0F8A100F9BB2568CEA388C7137E7EE/bild-immonews-ki.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/162078/landscape_ratio3x2/451/300/9757e6000309c478b2b31b7672739a6a/BD4E503EC2307DF1C3C0F07B01FFE2B4/bild-immonews-ki.avif 1x, /resource/image/162078/landscape_ratio3x2/902/601/ebbf42fba8db2a5e92ee9d72ba1bd79b/B1222F1224560CDD2FDB019491F08275/bild-immonews-ki.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/162078/landscape_ratio3x2/451/300/ce5bc12152215e9bf034f886975d0307/9156DB49CEAB19F6F7D779A09CA3C48A/bild-immonews-ki.webp 1x, /resource/image/162078/landscape_ratio3x2/902/601/20e2ae4a6091cf334e947d9d2591fbe4/21AEFE0A54A343F580F195F084C302E6/bild-immonews-ki.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/162078/landscape_ratio3x2/451/300/c6951dfb2e64705c222545cd8af57995/4F664808A22862A169B3AD88F1BBAA8E/bild-immonews-ki.jpg 1x, /resource/image/162078/landscape_ratio3x2/902/601/cf710b1de900fd183bcc0c82821fcae/811A309CD4B35634ADD73309904E62F5/bild-immonews-ki.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/162078/landscape_ratio3x2/291/194/a1937fba62fea89231a06c3f17473f98/92A411380D7466989B686E24AA9C386D/bild-immonews-ki.avif 1x, /resource/image/162078/landscape_ratio3x2/582/388/96e0e81c451b086d7355a3fa1d2b48e3/92CC9B029987CE425606397CBC147296/bild-immonews-ki.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/162078/landscape_ratio3x2/291/194/1da5e4ddaf686f0cf51c395cff1f893d/67818F25475ECED018649DB5753C2D5A/bild-immonews-ki.webp 1x, /resource/image/162078/landscape_ratio3x2/582/388/16860e5b5924c3eb3414d6a36f054c20/D809A743EC87E03F445D58714E240F6B/bild-immonews-ki.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/162078/landscape_ratio3x2/291/194/ef7d0b5cb42cf5e9712ee9537ea578a8/53B56683DD9D9A3B816EAF55A64B9E33/bild-immonews-ki.jpg 1x, /resource/image/162078/landscape_ratio3x2/582/388/69e819ac15c084881bebc3d90ed74556/EBF1ECA59DA3AAA2F4E64BC62840D6FC/bild-immonews-ki.jpg 2x">
+<img alt="Hände am Laptop" data-title="© www.adobestock.com - Tania" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/162078/landscape_ratio3x2/722/481/5d5240e4b3c9e7a1212e8a6240e1a245/89196FADAD3A0390FA1A73B9C923095D/bild-immonews-ki.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">Künstliche Intelligenz in der Wohnungs- und Immobilienwirtschaft</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>11.12.2025 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>KI hat den Sprung von der technologischen Vision zur praktischen Anwendung längst vollzogen – auch in der Wohnungs- und Immobilienwirtschaft. Die Potenziale sind enorm, doch ein Realitätscheck bleibt weiterhin unerlässlich.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/10-jahre-erfolgreiche-zusammenarbeit-156596">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/156594/landscape_ratio3x2/320/213/b30a5b528fb9317c3ae0a234c6bf031f/191F995712E73E34EECD94A0506EBA31/bild-immonews-immonetzwerk-jubilaeum.avif 1x, /resource/image/156594/landscape_ratio3x2/640/426/e12c7301e98953c5fb432deb9697067d/55AE257DEBA34B63C6A49F7C457957AD/bild-immonews-immonetzwerk-jubilaeum.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/156594/landscape_ratio3x2/320/213/3a3e2f00fa8d65e107277614fe037789/23D6289C250B537AB3167A5E5677A393/bild-immonews-immonetzwerk-jubilaeum.webp 1x, /resource/image/156594/landscape_ratio3x2/640/426/8db063845d219a96523f5d913062ce13/C2D8AF56B3C0CA65AE05E0416C1997BE/bild-immonews-immonetzwerk-jubilaeum.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/156594/landscape_ratio3x2/320/213/b7b1f59ec75a48e9faeff2527a3d0ff8/6BDE69EB90D31782D6C444EC0921089C/bild-immonews-immonetzwerk-jubilaeum.jpg 1x, /resource/image/156594/landscape_ratio3x2/640/426/1f09d6d7717f88d27272a063010db35/0FC0C562827A2CBB5784D1BB91BB22C6/bild-immonews-immonetzwerk-jubilaeum.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/156594/landscape_ratio3x2/722/481/295cdb48e08aa09e15f7a32f1191c683/5991630048C8EB49203DCA7DC207D2F4/bild-immonews-immonetzwerk-jubilaeum.avif 1x, /resource/image/156594/landscape_ratio3x2/1444/962/3f31418a9c88d42f3378bb9f9c05644d/DD7B3F1C04EBD8C35B3DA20E2CF97F46/bild-immonews-immonetzwerk-jubilaeum.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/156594/landscape_ratio3x2/722/481/c09e9d853712b28699d84f41c2ccbab/EC20F015BEAA3F369650064C35EC07E5/bild-immonews-immonetzwerk-jubilaeum.webp 1x, /resource/image/156594/landscape_ratio3x2/1444/962/d6eb0570f56c9726db443c4eb0cc618a/47E964279E3DABB45D8F080AF3AA4708/bild-immonews-immonetzwerk-jubilaeum.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/156594/landscape_ratio3x2/722/481/637d280f417723a48c9cb3370b4bfdbd/72108E1B09CCE5891E095B4693F6CB4E/bild-immonews-immonetzwerk-jubilaeum.jpg 1x, /resource/image/156594/landscape_ratio3x2/1444/962/594b2a98aa2c5ab0892fa19c2e29dcb6/A84F86A1963BAAACFB599F144C282741/bild-immonews-immonetzwerk-jubilaeum.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/156594/landscape_ratio3x2/451/300/17cc9d0ce906a2d175eb72e87f7c69a5/B47520DD4C7067AD58307AB749B30772/bild-immonews-immonetzwerk-jubilaeum.avif 1x, /resource/image/156594/landscape_ratio3x2/902/601/adac37c3154b13221efa48159543284a/BBC92C9984BCFF07CB3E849B9EC530E5/bild-immonews-immonetzwerk-jubilaeum.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/156594/landscape_ratio3x2/451/300/ec6d8ea8ccce305624d7e5c8a9bf3efe/0758A616F37F3AAE9BE5AD3DC17D416A/bild-immonews-immonetzwerk-jubilaeum.webp 1x, /resource/image/156594/landscape_ratio3x2/902/601/5cf487239d3f538db8d852846c56c67d/6287ED3A0F0C9A81D06DA68B619352E9/bild-immonews-immonetzwerk-jubilaeum.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/156594/landscape_ratio3x2/451/300/6138085a96fd70bd801d7d51b88057e1/8E74DC7FDB4527F78ECEECBE60437CBF/bild-immonews-immonetzwerk-jubilaeum.jpg 1x, /resource/image/156594/landscape_ratio3x2/902/601/1d124d78524f89e192175035cef32bd0/0E61486E810368907F5F8D51225DE2E7/bild-immonews-immonetzwerk-jubilaeum.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/156594/landscape_ratio3x2/291/194/b7199cecfa85351749a0d212ad8add55/9BC4EC4972E3F39B7F018221A0BFE00F/bild-immonews-immonetzwerk-jubilaeum.avif 1x, /resource/image/156594/landscape_ratio3x2/582/388/b2eb0d97ea177254d78ec06fd731f748/7DEE31CA43C8CCAC687C2688AFE35C26/bild-immonews-immonetzwerk-jubilaeum.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/156594/landscape_ratio3x2/291/194/4adb4c4eec3c3d6ae7b22e63d8a85eb4/1784F9EAF1EB98C270AA7CAC2A4491D6/bild-immonews-immonetzwerk-jubilaeum.webp 1x, /resource/image/156594/landscape_ratio3x2/582/388/593654ecb481e4845280362eac48b6ba/42F02BF72056C103FCD87C66FE2B9829/bild-immonews-immonetzwerk-jubilaeum.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/156594/landscape_ratio3x2/291/194/7184ff434d34a5a81d6afd2ae5178ef6/AE535A2F23F8767FF013582838DC6E10/bild-immonews-immonetzwerk-jubilaeum.jpg 1x, /resource/image/156594/landscape_ratio3x2/582/388/76940fb5e3255ccab29e5624ecbc5df/FF46C381BC6BE5BB615038A34B67B3CC/bild-immonews-immonetzwerk-jubilaeum.jpg 2x">
+<img alt="Teilnehmer des Netzwerktreffens vor dem Kraftwerk" data-title="© Mainova" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/156594/landscape_ratio3x2/722/481/637d280f417723a48c9cb3370b4bfdbd/72108E1B09CCE5891E095B4693F6CB4E/bild-immonews-immonetzwerk-jubilaeum.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">10 Jahre erfolgreiche Zusammenarbeit</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>12.09.2025 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Ein intensiver Austausch von Unternehmen der regionalen Wohnungswirtschaft untereinander plus Fortbildung und Inspiration – das ist das Erfolgsrezept des ImmoNetzwerks Frankfurt Rhein-Main. Der 2015 von Mainova initiierte Zusammenschluss war die erste Kooperation dieser Art zwischen einem Energieversorger und Immobilienunternehmen in Deutschland. Zahlreiche Projekte für mehr Energieeffizienz wurden in den vergangenen zehn Jahren umgesetzt.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/kurz-interview-erfahrungen-mit-dem-mieterstrom-modell-151144">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/152478/landscape_ratio3x2/320/213/e7f5b7457eb00650e7532a1d4a569d80/B2DA3A137A2203E12496126C37A2F5D7/bild-ina-grunwald.avif 1x, /resource/image/152478/landscape_ratio3x2/640/426/d8f2edb64470ff2d68a2bf0871bdaf23/62DD943AB7EFE65DFCADCA7931BD5DB7/bild-ina-grunwald.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/152478/landscape_ratio3x2/320/213/c7e3ca099a845f916decbbb9db3fcedf/A0A5A8C2A9C5F002BC3AAD6654A79C10/bild-ina-grunwald.webp 1x, /resource/image/152478/landscape_ratio3x2/640/426/2d421906abc3ecceb54b93a9d749e13b/16F474BF02F65D8688DD95726AF35592/bild-ina-grunwald.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/152478/landscape_ratio3x2/320/213/e0537533e9388eb5c61b23522748fbce/89A813216C09BF85EA404D8BBFA2B2D6/bild-ina-grunwald.jpg 1x, /resource/image/152478/landscape_ratio3x2/640/426/5d4a8e1f81c0d8f6306c06986a56f32c/C4CADAB41FAF2E40D898ADFC9E5983AD/bild-ina-grunwald.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/152478/landscape_ratio3x2/722/481/f642415114863cbef91157d9b35c5a96/EE87E2F10D7B6888DB04A0A353A45FDF/bild-ina-grunwald.avif 1x, /resource/image/152478/landscape_ratio3x2/1444/962/771c48f1ca6ac8fc2f5ac631bfcf9d7b/A089D1BA8556437D8F996F9A192A090E/bild-ina-grunwald.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/152478/landscape_ratio3x2/722/481/b55d457f8fcd6b8c88cf0a2d5c5f1b83/A6A62C0E105506481F485BD95AFBD213/bild-ina-grunwald.webp 1x, /resource/image/152478/landscape_ratio3x2/1444/962/c3f7d1180f8f7125f15cc34a5f94d545/FA922EBF9F81228D3209DEDE7CA31BF7/bild-ina-grunwald.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/152478/landscape_ratio3x2/722/481/7716030821fd6ce2aeb20061680728d/7FABA4F8596EBF03B0F964F20DDB0FA1/bild-ina-grunwald.jpg 1x, /resource/image/152478/landscape_ratio3x2/1444/962/7a6cfe3719259b7cec8ccd68ef3a6d7b/6390264DF18325F248B4E94571245CEF/bild-ina-grunwald.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/152478/landscape_ratio3x2/451/300/4fdd8715549b3b69c4e0cbfb67ee7583/D3C420C784710E01A98BA3CD57FD4ED8/bild-ina-grunwald.avif 1x, /resource/image/152478/landscape_ratio3x2/902/601/cddf92ea473b9d09b2212d719aa149e1/E58113FCE60299E138F83DB333FD03A9/bild-ina-grunwald.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/152478/landscape_ratio3x2/451/300/89ec541d65934119357103965b921e1/CFB18DF360BCCA6AF7A36D1EF5CFAFE9/bild-ina-grunwald.webp 1x, /resource/image/152478/landscape_ratio3x2/902/601/c4964e5f1c5bc3de0e4c9e316620bffb/6B15C92A3A97F5544D99A11821DB8EA6/bild-ina-grunwald.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/152478/landscape_ratio3x2/451/300/7fae0d7647490575d142b38d38f2d275/2E38E28D0BE550E9BA638E6EE3EFE314/bild-ina-grunwald.jpg 1x, /resource/image/152478/landscape_ratio3x2/902/601/8c9b69b9e449df55a4fad2f80750439/F795F11F8D1698472E72E4120AEB022A/bild-ina-grunwald.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/152478/landscape_ratio3x2/291/194/c89c4c2240648b0172fd0a81dbbc195f/38EB7E3635FD7CE2A370F96CBDD7C8D3/bild-ina-grunwald.avif 1x, /resource/image/152478/landscape_ratio3x2/582/388/883d0fd1437f7b5191e2a5d5e9773067/6263BC82DDA168524BB49D4C09041AB6/bild-ina-grunwald.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/152478/landscape_ratio3x2/291/194/28d500763a89a1b21bb36b3a9aa32ee3/24C49EFC98F2430B3EEAAFF5A1E6A064/bild-ina-grunwald.webp 1x, /resource/image/152478/landscape_ratio3x2/582/388/86b70dc13d67235fc38e4fd1f2e0d253/1C5E95E4A233922BDF75838A11F6F596/bild-ina-grunwald.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/152478/landscape_ratio3x2/291/194/d6e1500766ed5882071057ddf72cce3/0EDBEAD6823206B7D58A5FF1F998AE34/bild-ina-grunwald.jpg 1x, /resource/image/152478/landscape_ratio3x2/582/388/5bbe3cdb7ebcb6f8478091abd0f43fdf/08DE9AB2844DD6533BB7461A6D34464C/bild-ina-grunwald.jpg 2x">
+<img alt="Portraitaufnahme von Ina Grunwald mit hellem Shirt und blauer Jacke" data-title="© Mainova" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/152478/landscape_ratio3x2/722/481/7716030821fd6ce2aeb20061680728d/7FABA4F8596EBF03B0F964F20DDB0FA1/bild-ina-grunwald.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">Kurz-Interview: Erfahrungen mit dem Mieterstrom-Modell</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>02.07.2025 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Auch kleinere Mieterstromprojekte tragen zum Klimaschutz bei.&nbsp;<br>Die Polizeisiedlungsgenossenschaft hat&nbsp;sich bereits 2023 für das Mieterstrom­-Modell&nbsp; entschieden und einen Rahmenvertrag mit Mainova abgeschlossen, mit dem inzwischen mehrere Anlagen umgesetzt wurden.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/ab-6-juni-2025-neue-meldefristen-bei-ein-und-auszug-151192">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/151226/landscape_ratio3x2/320/213/964c874f015a917f6fe3f060ee53e019/32ECC84281191B3BB9B48FAB219CB88B/bild-immonews-lieferantenwechsel.avif 1x, /resource/image/151226/landscape_ratio3x2/640/426/743952a5be0742162f2235e3622f87ea/8B578221F47EB9F32CA50EC69B53BB98/bild-immonews-lieferantenwechsel.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/151226/landscape_ratio3x2/320/213/2eabfe682049af7abfa038fe6e2a41d5/F8A43D84610B96BAE7407E645BED5BE3/bild-immonews-lieferantenwechsel.webp 1x, /resource/image/151226/landscape_ratio3x2/640/426/81c726fd03482895db8f7e533869e5a3/A996679AD9B2F81405C02AF72BA8F701/bild-immonews-lieferantenwechsel.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/151226/landscape_ratio3x2/320/213/3321f5659ef85457191ab3e6d3bb1324/8624000286B71866183533A36E3D325B/bild-immonews-lieferantenwechsel.jpg 1x, /resource/image/151226/landscape_ratio3x2/640/426/395d2d9953b7f0334f9ec111e7d8b4c0/2EE9A4A92228195521245054F5B53080/bild-immonews-lieferantenwechsel.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/151226/landscape_ratio3x2/722/481/510dea2c70cb0c52043131f61357118b/E8D55B2AB3D7799FEA0CFE0C3E67A4EE/bild-immonews-lieferantenwechsel.avif 1x, /resource/image/151226/landscape_ratio3x2/1444/962/28e21011f562f05eef56922828a278fc/74C590C05903E013675A452623EBA9CD/bild-immonews-lieferantenwechsel.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/151226/landscape_ratio3x2/722/481/bc2b183247c09d599810b4cd327414ef/9B623A7B6920A8B5A796C369AF4139F1/bild-immonews-lieferantenwechsel.webp 1x, /resource/image/151226/landscape_ratio3x2/1444/962/74063d5212c34b47981d2c71ad3fa845/0E78B0CCF1A104BD8A940AAFAADC3905/bild-immonews-lieferantenwechsel.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/151226/landscape_ratio3x2/722/481/60cf2a4e7fd27c1bcf7f306b1368daa9/0757EAB43074E0BFE1B8678C20D74B5A/bild-immonews-lieferantenwechsel.jpg 1x, /resource/image/151226/landscape_ratio3x2/1444/962/16d80838698342ed9ab1866c3b516713/2F5B4D110B0AD2BB58DBC9F7212751ED/bild-immonews-lieferantenwechsel.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/151226/landscape_ratio3x2/451/300/5ba0775d2cf7cb12f23da127ff8e9ec6/FD53190CE4D59FE30ED165835CE10B92/bild-immonews-lieferantenwechsel.avif 1x, /resource/image/151226/landscape_ratio3x2/902/601/707bdcccd3c2e0f6375586685b47c2d2/C69633AA80561EDADB1A4C01E104CA83/bild-immonews-lieferantenwechsel.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/151226/landscape_ratio3x2/451/300/c9fa10d96171e8a23cede4bdbcfc462c/D5D92345A6C43CC713C03C2CB654A3B0/bild-immonews-lieferantenwechsel.webp 1x, /resource/image/151226/landscape_ratio3x2/902/601/95cdcf038827190a2db930156fe18bb3/7B87F1ADAAF2DA3BA307772DCBEA17CE/bild-immonews-lieferantenwechsel.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/151226/landscape_ratio3x2/451/300/b4e4ce7a0dbe8195930ddea46a177104/37F3D34AC401A1B6B785F173CE752CD5/bild-immonews-lieferantenwechsel.jpg 1x, /resource/image/151226/landscape_ratio3x2/902/601/eab11ce6b68d2e162b8c2842fa25eb1f/0305895BCE38D14AC81BC463B376EADF/bild-immonews-lieferantenwechsel.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/151226/landscape_ratio3x2/291/194/2b14af64e76d869f6ce9cde342a57fce/75A0B9324AEABC896C4DCA2B68E30429/bild-immonews-lieferantenwechsel.avif 1x, /resource/image/151226/landscape_ratio3x2/582/388/cf13f7f6f0afdb72c300616c43aaa9db/010D4335DA2634E602C71EF44004B952/bild-immonews-lieferantenwechsel.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/151226/landscape_ratio3x2/291/194/4e4b1de8b060b1cef541932060f78bdd/60C5CDAE85BE5D24B09A066B98DD3929/bild-immonews-lieferantenwechsel.webp 1x, /resource/image/151226/landscape_ratio3x2/582/388/ef3a70c277ebcf6108716f46700e06e9/FFCD2923D94233DB71EBE0ED7DE71F83/bild-immonews-lieferantenwechsel.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/151226/landscape_ratio3x2/291/194/652f59c0d7b03fd84925f4a36e194719/A9B9C47C99FF524D0E1A2566B25B8D1D/bild-immonews-lieferantenwechsel.jpg 1x, /resource/image/151226/landscape_ratio3x2/582/388/5bd4e810c3811d57eaf6848185d78087/179925BFA7F3579939F4DE372F3A52F2/bild-immonews-lieferantenwechsel.jpg 2x">
+<img alt="Vermieterin reicht neuem Mieter die Hand, daneben steht die neue Mieterin" data-title="© www.istock.com - Diamond Dogs" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/151226/landscape_ratio3x2/722/481/60cf2a4e7fd27c1bcf7f306b1368daa9/0757EAB43074E0BFE1B8678C20D74B5A/bild-immonews-lieferantenwechsel.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">Ab 6. Juni 2025: Neue Meldefristen bei Ein- und Auszug</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>21.05.2025 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Die Bundesnetzagentur schreibt mit Wirkung zum 06.06. vor, wie Verteilnetzbetreiber künftig bei Einzugsmeldungen verfahren dürfen. Ziel ist eine Vereinfachung, die bisherige Sonderregelung für kleinere Verbrauchsstellen entfällt ersatzlos. Die Regelung betrifft insbesondere Eigentümer und Hausverwaltungen, da bei Mieterwechseln oder Neuvermietungen eine rückwirkende Meldung ab 06.06. nicht mehr möglich ist. Eine rechtzeitige Kommunikation mit dem Versorger – idealerweise unter Angabe der MaLo-ID und Zählernummer sowie des Zählerstands – wird daher unerlässlich.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/aktuelle-foerderprogramme-modernisierungen-zeitnah-angehen--148166">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/148170/landscape_ratio3x2/320/213/6316ddfe0ea212d35662836eeee842bc/3C65CED981CF58A8A3138D83B079A042/bild-immonews-foerderungen-wowi.avif 1x, /resource/image/148170/landscape_ratio3x2/640/426/6410ca4fb4890b17c5a69d192c04ce6c/E7D1321B878DD560D5C8A1A0BA138297/bild-immonews-foerderungen-wowi.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/148170/landscape_ratio3x2/320/213/c8a97822ea06e2eedeb1e28a1960ab7a/B15330DB40216985FD36181E56D97CA4/bild-immonews-foerderungen-wowi.webp 1x, /resource/image/148170/landscape_ratio3x2/640/426/4f36ca7611fbd257937a833f04b1856f/509C968662DE9BBF4E015427D91883EF/bild-immonews-foerderungen-wowi.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/148170/landscape_ratio3x2/320/213/c22306353ad594a2ff070551b4a43065/6D64F88ACDCEA0A75E51CFC5D3324363/bild-immonews-foerderungen-wowi.jpg 1x, /resource/image/148170/landscape_ratio3x2/640/426/7647547a3eb5fd4a4dd76efa6c0b471d/ACD0FA7AEC58C4D4942EAF3BEB5358F1/bild-immonews-foerderungen-wowi.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/148170/landscape_ratio3x2/722/481/236241f5143f07c48458c96ed23eaef1/DA92B4D96C94353D9298889A82DFD275/bild-immonews-foerderungen-wowi.avif 1x, /resource/image/148170/landscape_ratio3x2/1444/962/ae535e0452e88a3d4f2f48d5c735781b/A136E8205FC0B71A722746923F167266/bild-immonews-foerderungen-wowi.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/148170/landscape_ratio3x2/722/481/202d06ac44ee6bc8b205a24c48b43940/CDB58BEA0AA0579806605272DCD63AD2/bild-immonews-foerderungen-wowi.webp 1x, /resource/image/148170/landscape_ratio3x2/1444/962/53cc28ae2bb949989b026cf053e1ae21/2284FC24DC7EA1F3EE1ACCAB57E7680B/bild-immonews-foerderungen-wowi.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/148170/landscape_ratio3x2/722/481/7d20f2aa7ef2260d0bf15f2929ab59cc/7F34D888AA72E9FA6A148221F448F937/bild-immonews-foerderungen-wowi.jpg 1x, /resource/image/148170/landscape_ratio3x2/1444/962/d4c338d15545b578ed242aee81a6951c/011C09D07D23A43BC56AE3DA4DF1FADC/bild-immonews-foerderungen-wowi.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/148170/landscape_ratio3x2/451/300/7a9d57902d45f5846d3f603a138f0387/57B442664DB59A66B9FCC350D683872E/bild-immonews-foerderungen-wowi.avif 1x, /resource/image/148170/landscape_ratio3x2/902/601/85f99aec56024cd831f83d5c63d9b84e/FA4BD9D62B85AE3F2A37157D06FA06F6/bild-immonews-foerderungen-wowi.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/148170/landscape_ratio3x2/451/300/16e0743ec7e87d78decfcc9514c62869/E76A9ACED0F4618D8652DEAE485D4298/bild-immonews-foerderungen-wowi.webp 1x, /resource/image/148170/landscape_ratio3x2/902/601/dbfcfc527a61a890fd7d6d9d2e576b5b/555E9385A825145A14E22DE1BA7A0BF8/bild-immonews-foerderungen-wowi.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/148170/landscape_ratio3x2/451/300/a5743dfa5d364129d211e125cd021931/18F4A39251B07FC533FBE74109DED350/bild-immonews-foerderungen-wowi.jpg 1x, /resource/image/148170/landscape_ratio3x2/902/601/4c1e6da28bde3bff4c03d394e8dfd5ab/65614E68704803E32EF22FF6EB96D05E/bild-immonews-foerderungen-wowi.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/148170/landscape_ratio3x2/291/194/2170b16b7d3d73343f963082c8831cae/E8B15BE2429B3F68E0CF0492E96D17B3/bild-immonews-foerderungen-wowi.avif 1x, /resource/image/148170/landscape_ratio3x2/582/388/d0c8cc9fee197bc878dbe7bd64d0bdff/B3A6CDB29D61097600F8072C4492FEDB/bild-immonews-foerderungen-wowi.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/148170/landscape_ratio3x2/291/194/8dbe7ae1396f641b1b8a975b9f2ca9be/A4F24B75B03D9DC6095868499F2056E0/bild-immonews-foerderungen-wowi.webp 1x, /resource/image/148170/landscape_ratio3x2/582/388/e90de0dcb8a151381b7ea98f217aad94/A7ACA259090DA08018389B25DD149660/bild-immonews-foerderungen-wowi.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/148170/landscape_ratio3x2/291/194/ac365c4852bf987a579aae6ed95c4336/41AA34319359A002CAB6B725C0A66506/bild-immonews-foerderungen-wowi.jpg 1x, /resource/image/148170/landscape_ratio3x2/582/388/38b44a912ffca63cc3b195ee770e6b42/ECD3F6D81BF13860F18A2C2406B19324/bild-immonews-foerderungen-wowi.jpg 2x">
+<img alt="Sabine Kunkel und Sofia Caliendo, Energie­Effizienz­Expertinnen bei der ABGnova" data-title="© Mainova" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/148170/landscape_ratio3x2/722/481/7d20f2aa7ef2260d0bf15f2929ab59cc/7F34D888AA72E9FA6A148221F448F937/bild-immonews-foerderungen-wowi.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">Aktuelle Förderprogramme - „Modernisierungen zeitnah angehen“</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>22.02.2025 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Noch sind die Fördertöpfe im Rahmen der Bundesförderung effiziente Gebäude (BEG) gut gefüllt. Immobilienunternehmen, die ein mindestens fünf Jahre altes Gebäude modernisieren wollen, können davon direkt profitieren. Die Energieeffizienz Expertinnen Sabine Kunkel und Sofia Caliendo des Mainova Tochterunternehmens ABGnova geben im Interview einen Überblick. Beide sind speziell für Einzelmaßnahmen, Effizienzhäuser und die Energieberatung für Gebäude zugelassen.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/-gefragt-sind-erneuerbare-energien-konzepte--140252">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/140256/landscape_ratio3x2/320/213/339dd52ab3b14f62880c349068ae9aaf/895E1EFDB979EE9F722F9E33465A87C3/bild-immonews-jan-ackenhausen.avif 1x, /resource/image/140256/landscape_ratio3x2/640/426/efe68df2cb77460d34a40fa38f057429/43FA93E047C41B7893A1EBACFE086BC8/bild-immonews-jan-ackenhausen.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/140256/landscape_ratio3x2/320/213/6654912354a4efb2cb2c80a925dc9a86/8E6A4DB671297B1F3A511D561CB1F639/bild-immonews-jan-ackenhausen.webp 1x, /resource/image/140256/landscape_ratio3x2/640/426/5610ea8fbca815e143d3ec61fa9b9b31/C37CB5A3A6C404092F32CF516FBB3100/bild-immonews-jan-ackenhausen.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/140256/landscape_ratio3x2/320/213/2fd7f15d5fab60914c90d0bd6ba2b294/B8B5CB843CFD2C9B2E14BF9A84D3A476/bild-immonews-jan-ackenhausen.jpg 1x, /resource/image/140256/landscape_ratio3x2/640/426/81c53f769419052417869b4e22b54bb4/D4E7B0FA709FECC9D42BD1FC4F6D8BC3/bild-immonews-jan-ackenhausen.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/140256/landscape_ratio3x2/722/481/1b2e7b6181a96492f8e3453496675eec/95E70C06F0A8BBD608AAA7CFC1723E46/bild-immonews-jan-ackenhausen.avif 1x, /resource/image/140256/landscape_ratio3x2/1444/962/e2d1f6497082c0c37abbcd1e284f45ea/E630C1823555FAA23724038F088C4C75/bild-immonews-jan-ackenhausen.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/140256/landscape_ratio3x2/722/481/2397193669df5adea00e75f2573c8cd1/0986A11029737A36A6CAD1CBD098C8E3/bild-immonews-jan-ackenhausen.webp 1x, /resource/image/140256/landscape_ratio3x2/1444/962/569486f6af50ebe8fb07b5007385a09/B3F28AEF1CAB80FE6DD0DB1FCA9F1BCE/bild-immonews-jan-ackenhausen.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/140256/landscape_ratio3x2/722/481/3db1bbcfcd0a3c37eaff32fca3023db5/3CBF024DD311013A76D78E45A601664A/bild-immonews-jan-ackenhausen.jpg 1x, /resource/image/140256/landscape_ratio3x2/1444/962/79bd703ad20afbe2e59f0ecd4249c78a/A5C3E9F19089D1FFFFA5F192685839F3/bild-immonews-jan-ackenhausen.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/140256/landscape_ratio3x2/451/300/aaf51d01bac9e83209d31d51632923ec/CE3544177E96CAAE9BD95F093EA07790/bild-immonews-jan-ackenhausen.avif 1x, /resource/image/140256/landscape_ratio3x2/902/601/cd24ff3f80050d4357e282aeca2ee929/59C97E590369BB4C97F1336214C2BA05/bild-immonews-jan-ackenhausen.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/140256/landscape_ratio3x2/451/300/f2faa1210872d72f8ee55a69dd2cc6cd/E6957A5FC48C265D4982026B1C1C96E2/bild-immonews-jan-ackenhausen.webp 1x, /resource/image/140256/landscape_ratio3x2/902/601/c0dc9847040309bde28b6f574cc5109e/E95191265E47220336385498E1DEB9D4/bild-immonews-jan-ackenhausen.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/140256/landscape_ratio3x2/451/300/be795372f74d60bdbcf95e3a0073f739/83326FD2AE863CE60EC3FCF249D305E4/bild-immonews-jan-ackenhausen.jpg 1x, /resource/image/140256/landscape_ratio3x2/902/601/84fb2d8a663a26de2111d4f871bb6a3a/684868BC9AE12416AD33C5D8F13F51B7/bild-immonews-jan-ackenhausen.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/140256/landscape_ratio3x2/291/194/d328bb71bbf8e35c94fd6b4aa9334715/63D057C46E345E279AD4EAAB969A3940/bild-immonews-jan-ackenhausen.avif 1x, /resource/image/140256/landscape_ratio3x2/582/388/5c4c9f40009c9d71c814f387ac560421/D8EB80587C5CA2A895CA6D4C3DF0D9F7/bild-immonews-jan-ackenhausen.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/140256/landscape_ratio3x2/291/194/fff06aaddf555b75763d091dd2dfa037/364188C692DFF7D470A66ACB4CE1D0B4/bild-immonews-jan-ackenhausen.webp 1x, /resource/image/140256/landscape_ratio3x2/582/388/e31747fdc9271bace99e155d60bfb5d5/3F89035B5F9E835D9F5CB620F0D5824F/bild-immonews-jan-ackenhausen.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/140256/landscape_ratio3x2/291/194/3e19d74b995e0efbfdc766fc8d9e7ab1/7F7A9C66C651D4E8ED3249BABAEF9043/bild-immonews-jan-ackenhausen.jpg 1x, /resource/image/140256/landscape_ratio3x2/582/388/aa9a47d92362d6ab977532e08c41b5a8/6BC26ABB2C5723DA8303E5E78F0BE398/bild-immonews-jan-ackenhausen.jpg 2x">
+<img alt="Mainova Mitarbeiter Jan Ackenhausen" data-title="© Jan Ackenhausen" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/140256/landscape_ratio3x2/722/481/3db1bbcfcd0a3c37eaff32fca3023db5/3CBF024DD311013A76D78E45A601664A/bild-immonews-jan-ackenhausen.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">„Gefragt sind Erneuerbare- Energien-Konzepte“</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>28.10.2024 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Spätestens durch die Neuregelungen im Gebäudeenergiegesetz (GEG) sind Wärmepumpen in aller Munde. Hinzu kommen Fragen zur künftigen Dekarbonisierung von Bestandsimmobilien, bei denen Hybrid-Heizsystemen mit Wärmepumpen-Beteiligung eine wichtige Rolle zukommt. Jan Ackenhausen, Senior Projektentwickler Wärme und Contracting bei der Mainova AG, beantwortet im Interview die wichtigsten Fragen zu Dekarbonisierungslösungen mit Mainova Wärmepumpen und Hybrid-Ansätzen.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/effiziente-heizanlagen-mit-heatral-140632">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/140768/landscape_ratio3x2/320/213/b1f6e80e2dd1279f161b1fa131390143/E14005B48EB76F891D07583A3EF005F7/blogbild-heatral.avif 1x, /resource/image/140768/landscape_ratio3x2/640/426/4eb779353b9f3b31f62c126915fd638/1927A717EB1FE6A92AAF8A0BE2AE2555/blogbild-heatral.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/140768/landscape_ratio3x2/320/213/76a95faa48ba3156ff28fb47b852471/27C5CD476F1A8A212EF3D52AB5BEC407/blogbild-heatral.webp 1x, /resource/image/140768/landscape_ratio3x2/640/426/a9013029ab2f5eab079174bc782f2bb5/753AAE3466B7959F65C5648319327167/blogbild-heatral.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/140768/landscape_ratio3x2/320/213/a4486c1f75261143397bb7833525fa15/68950759FB3EA0E92138444FAB17D38C/blogbild-heatral.jpg 1x, /resource/image/140768/landscape_ratio3x2/640/426/62ad0f2f05cef27ac4185ba39c8d132a/46C106BCC8F8275AEBC3E244A272064E/blogbild-heatral.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/140768/landscape_ratio3x2/722/481/c65d96bf44cd14e795eb509f5213517e/C0CD2752BD38821990D6B8CA210DBC94/blogbild-heatral.avif 1x, /resource/image/140768/landscape_ratio3x2/1444/962/50cd6ea2f4cd9b7749524b597b314fb2/87153B02556D567356D1C141F5C4D145/blogbild-heatral.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/140768/landscape_ratio3x2/722/481/d507d202d7e0589a220309371631440/79E1510952FE3A57A8E3947B4C50A723/blogbild-heatral.webp 1x, /resource/image/140768/landscape_ratio3x2/1444/962/c7ab941db840f41da25c3acd5437ee77/12ADE0DDA7E419BFA2714365E5B3CEBD/blogbild-heatral.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/140768/landscape_ratio3x2/722/481/fd4808ec78949cd6077e65cdb133a8cc/F6E450A581C11C10E62C034BECBDF92F/blogbild-heatral.jpg 1x, /resource/image/140768/landscape_ratio3x2/1444/962/2157b4d27930d81494f160ab5dba13ce/C421F1D337EC0386F8AE75EF4993B843/blogbild-heatral.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/140768/landscape_ratio3x2/451/300/43c6491519d852f0dfaa95d4eeecaa7c/09E27DDE7FF12691C10674AB81DE4962/blogbild-heatral.avif 1x, /resource/image/140768/landscape_ratio3x2/902/601/e4b5d3d0a6d8734edf8c2a1626505291/C6B19B383365C9475A6FEBCFCAF21217/blogbild-heatral.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/140768/landscape_ratio3x2/451/300/df2b2c53e1dc5e6543f2ec680d8a485f/293D5AD458CE15C9318885DAA8EA307D/blogbild-heatral.webp 1x, /resource/image/140768/landscape_ratio3x2/902/601/a46f0544bf748abca817e380312f2c17/50D36D84ED6BAC305D87BCC91F2E0D8E/blogbild-heatral.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/140768/landscape_ratio3x2/451/300/1932abc6d8128f21f7b6db3936bcee03/A46F5DD59BE9BE24196CDCB4FF8633BD/blogbild-heatral.jpg 1x, /resource/image/140768/landscape_ratio3x2/902/601/97f185d5e79ce266623d09924d07b219/A6A24D979DB1B7DA5CF22AF016B721A5/blogbild-heatral.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/140768/landscape_ratio3x2/291/194/5cac99af1845023b45acd16db407ea65/FA01550EE5E564754AF7AC7BEF3A9221/blogbild-heatral.avif 1x, /resource/image/140768/landscape_ratio3x2/582/388/30f6a05fec7d849b2a72c5353df238ac/E5DCFDFAB43644CE79D5B8A2E60DCE71/blogbild-heatral.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/140768/landscape_ratio3x2/291/194/287344336da35e2aa6078f7d6b205ddb/0338E6B2BD83CA28D5989EFBAF9FA732/blogbild-heatral.webp 1x, /resource/image/140768/landscape_ratio3x2/582/388/dea683116c863ae3e704756d0be14c4a/4B0174AB255B0D14095A0632231353A0/blogbild-heatral.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/140768/landscape_ratio3x2/291/194/aec9dff564f662448e4fbe6ace804722/5510E5078AFAC731730281213768C6AF/blogbild-heatral.jpg 1x, /resource/image/140768/landscape_ratio3x2/582/388/d9f07b7cd8d37d395a6ffeda81beaff6/F620B5F14EB5CD3EB148CC5691AA1980/blogbild-heatral.jpg 2x">
+<img alt="Heizungsmonteur steht mit einem Tablet vor einer Heizungsanlage" data-title="© www.istock.com/Smederevac" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/140768/landscape_ratio3x2/722/481/fd4808ec78949cd6077e65cdb133a8cc/F6E450A581C11C10E62C034BECBDF92F/blogbild-heatral.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">Smartes Energiemonitoring mit Heatral</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>17.10.2024 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Die meisten Heizzentralen werden immer noch analog betrieben. Wegen der mangelnden Kontrollmöglichkeiten kann dies schnell zu Funktionsstörungen, einem ineffizienten Betrieb und steigenden Kosten führen. Mit dem smarten Energiemonitoring Heatral lassen sich technische Anlagen digital überwachen, besser steuern und effizienter fahren. Das spart Energie sowie Kosten und schont das Klima.&nbsp;</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div><div class="news-events-article">
+<a href="/de/wohnungswirtschaft/immonews/vor-dem-heizungseinbau-beachten-geg-beratungspflicht-bei-neuen-fossilen-heizungen-140182">
+<div class="module-article module-article-oneitem">
+<div class="module-article__wrapper">
+<div class="module-article__item">
+<div class="module-article__item-image">
+<!-- ImageType: filterListItem -->
+<picture>
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/134492/landscape_ratio3x2/320/213/984c178128bbcb5b591de3060210fb00/3378592161300E5620BEC28CB2761C9D/bild-webinar-geg.avif 1x, /resource/image/134492/landscape_ratio3x2/640/426/f64c9834659b18ac05d9e72c536931f6/50C5AA8C4D57C0DC3C0A771739B5CCAA/bild-webinar-geg.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/134492/landscape_ratio3x2/320/213/244bca9d71fa125f03fbe918b237491b/5F016CB3A48B4CB6DBC6D854ED8B06D1/bild-webinar-geg.webp 1x, /resource/image/134492/landscape_ratio3x2/640/426/d82d9640a10140c3a6d6688017d6e2ce/34DEA1B12BD3C075D236C094A4350F16/bild-webinar-geg.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/134492/landscape_ratio3x2/320/213/46349925aadd86551043d20f6fd269ca/DFB0905D5E896956C21EC53161447E91/bild-webinar-geg.jpg 1x, /resource/image/134492/landscape_ratio3x2/640/426/2e8e6254f925a234e6b7d06f2cfb8f7d/A7547C5D539F80C41ADC3480441DDE3E/bild-webinar-geg.jpg 2x">
+<source type="image/avif" media="(min-width: 480px)" srcset="/resource/image/134492/landscape_ratio3x2/722/481/5b7d99da9b15c77f426fa205576b3c02/C513ACC8DDEB280ACC128A7675A2DC0D/bild-webinar-geg.avif 1x, /resource/image/134492/landscape_ratio3x2/1444/962/9ae9c68fe4baf8483d1304be75c824e/0619A37BF07B8057C9524C3218C8C7A8/bild-webinar-geg.avif 2x">
+<source type="image/webp" media="(min-width: 480px)" srcset="/resource/image/134492/landscape_ratio3x2/722/481/13861d7a5dafa1ed21d4ca920feb8a6d/4DBDBD1A2A0FEE337B98241A25AFE9D3/bild-webinar-geg.webp 1x, /resource/image/134492/landscape_ratio3x2/1444/962/8406bb8a0e639680e1956e78d3b5b3c6/E4D0D96CCA49B903C4F2B8F31FC784C8/bild-webinar-geg.webp 2x">
+<source type="image/jpeg" media="(min-width: 480px)" srcset="/resource/image/134492/landscape_ratio3x2/722/481/4d7b02907451610443e7be5804787362/44D2029A42353513267ED22776468964/bild-webinar-geg.jpg 1x, /resource/image/134492/landscape_ratio3x2/1444/962/3454033ed74b90c35bddc72a26af73cf/CB525077FBC2EFCC627974F4E2515EFE/bild-webinar-geg.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/134492/landscape_ratio3x2/451/300/395406acadc78e1f293d16388f69edfa/74B6AA8887AD66F28AF96D9C01E4602F/bild-webinar-geg.avif 1x, /resource/image/134492/landscape_ratio3x2/902/601/19f84ea4046ba90672addb130ef91821/1C7EFED72EE9D0F9E029849096B9F6B1/bild-webinar-geg.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/134492/landscape_ratio3x2/451/300/258b1b04e2567bc178f4afeff7968b64/5DA43BACDD4309982A8B5090FE6A97A3/bild-webinar-geg.webp 1x, /resource/image/134492/landscape_ratio3x2/902/601/667e07a2963f4480f18fdd81b63c07eb/D58F91196BBC3CECF3B94AB76CE47D3B/bild-webinar-geg.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/134492/landscape_ratio3x2/451/300/e2d2ccdf17697d911d8152c79297b727/0CC67E86C27799DCB7D726A30E7EB815/bild-webinar-geg.jpg 1x, /resource/image/134492/landscape_ratio3x2/902/601/5290a61992db8397e89398584b2c716e/0DC0BF43F536530650E139EA51C72C36/bild-webinar-geg.jpg 2x">
+<source type="image/avif" media="(min-width: 1px)" srcset="/resource/image/134492/landscape_ratio3x2/291/194/463db5f767676d74d9654c4285266cfd/D1F1C19AE6D4AA384B6F48952AD33441/bild-webinar-geg.avif 1x, /resource/image/134492/landscape_ratio3x2/582/388/19d555db60ccd14f71d0b50c324a2b74/B065950B21F1AD99B89ECFB7392253D7/bild-webinar-geg.avif 2x">
+<source type="image/webp" media="(min-width: 1px)" srcset="/resource/image/134492/landscape_ratio3x2/291/194/3d49c8201782a7da91a2a3a56355e2b3/5A042B2126B4C8E3003B11093EBD0EB1/bild-webinar-geg.webp 1x, /resource/image/134492/landscape_ratio3x2/582/388/b73601ee7c80ad45b43548fd1a32eb26/DAF2A177A44B227C58666F25D81FA2E5/bild-webinar-geg.webp 2x">
+<source type="image/jpeg" media="(min-width: 1px)" srcset="/resource/image/134492/landscape_ratio3x2/291/194/ed6051c920b2fb9ca61e325acd84d29a/8A3D67F0C486AFCAC2A23A33CCFF4AD8/bild-webinar-geg.jpg 1x, /resource/image/134492/landscape_ratio3x2/582/388/2ed59d6ca9bfdbb1d2474196a55c8e04/A8C4F14C74626F3B4E4928D6ED0543AB/bild-webinar-geg.jpg 2x">
+<img alt="Taschenrechner und Zettel mit Aufschrift &quot;Gebäudeenergiegesetz&quot;" data-title="© stock.adobe.com/Racamani" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/134492/landscape_ratio3x2/722/481/4d7b02907451610443e7be5804787362/44D2029A42353513267ED22776468964/bild-webinar-geg.jpg" data-lazy-callback-bound="true">
+</picture> </div>
+<div class="module-article__item-wrapper">
+<h2 class="module-article__item-headline">GEG-Beratungspflicht bei neuen fossilen Heizungen</h2>
+<div class="module-article__item-separator"></div>
+<div class="module-article__date">
+<p>30.09.2024 | Archiv</p>
+</div>
+<div class="module-article__item-text text-box">
+<p>Wer eine Heizungsanlage einbauen möchte, die mit festen, flüssigen oder gasförmigen Brennstoffen betrieben wird, ist seit dem 1. Januar 2024 verpflichtet, sich vorher fachkundig beraten zu lassen.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+</div> </div>
+</div>
+</div><div id="61106" class="container container-collapse-padding container--white">
+<div class="module-teaser">
+<div class="module-teaser__item">
+<div class="module-teaser__item-image module-teaser__item-wrapper--bglightblue">
+<a href="/de/fuer-unternehmen/blog" target="_self" data-event-object="61106|00_Blog_Übersichtsseite" onclick="utag.link({'event_category': 'Teaser Highlight', 'event_object': '61106|00_Blog_Übersichtsseite', 'event_name': 'click.action'});">
+<!-- ImageType: teaser -->
+<picture>
+<source type="image/avif" media="(min-width: 1024px)" srcset="/resource/image/64412/landscape_ratio3x2/601/400/c6a151a9102d1fcdfecb005645580fcf/35332E712DA7DF97334A131A31DC7B75/bild-teaser-blogseite.avif 1x, /resource/image/64412/landscape_ratio3x2/1202/801/2e60663420d99df00ba9146df5e87f2e/3F8B66B5EDD25884C75EAD801DD816DA/bild-teaser-blogseite.avif 2x">
+<source type="image/webp" media="(min-width: 1024px)" srcset="/resource/image/64412/landscape_ratio3x2/601/400/d73323625fc68240fd734f30a5a2c1b5/BA64C1D56A6958AED047312E8D19BA95/bild-teaser-blogseite.webp 1x, /resource/image/64412/landscape_ratio3x2/1202/801/118bc4a70e830823b0a591d0fec77c1c/2C22EEA170AB70288B269C1BCEDA30C3/bild-teaser-blogseite.webp 2x">
+<source type="image/jpeg" media="(min-width: 1024px)" srcset="/resource/image/64412/landscape_ratio3x2/601/400/65d0db998b0417b96dbd604df815fdb8/9953FE77B94EB4820A4A616ED2C544F5/bild-teaser-blogseite.jpg 1x, /resource/image/64412/landscape_ratio3x2/1202/801/241eced52ef1470915014dba7a366852/325E40F8B63B3724F8DEA34478A14327/bild-teaser-blogseite.jpg 2x">
+<source type="image/avif" media="(min-width: 768px)" srcset="/resource/image/64412/landscape_ratio3x2/672/448/3435049fd2ed2ec2a61e32af8a674f64/36477FE5D7BEC5B491D39917EBE93C58/bild-teaser-blogseite.avif 1x, /resource/image/64412/landscape_ratio3x2/1344/896/46a332624c9ae8b9292ff32451ad5dda/BE3F2B5C080006B50D207895E926DAFC/bild-teaser-blogseite.avif 2x">
+<source type="image/webp" media="(min-width: 768px)" srcset="/resource/image/64412/landscape_ratio3x2/672/448/ce17ed2b5aa0c807de98c68f693e4e14/9F58C12A6B9484A92817FACBA33E8E49/bild-teaser-blogseite.webp 1x, /resource/image/64412/landscape_ratio3x2/1344/896/ac47c2c65b81afc9dabc80407badbd05/E46E930987C25AC98A69AB08E5C913FF/bild-teaser-blogseite.webp 2x">
+<source type="image/jpeg" media="(min-width: 768px)" srcset="/resource/image/64412/landscape_ratio3x2/672/448/8c6788f3887fd7775acadb6e0c3e1321/8316B20D9F8CBD51FD2BB0BBD046A28B/bild-teaser-blogseite.jpg 1x, /resource/image/64412/landscape_ratio3x2/1344/896/d86f3af4b8799c13b25598321d0a685f/778ACEC648296016AA367F85EE7799AC/bild-teaser-blogseite.jpg 2x">
+<source type="image/avif" media="(min-width: 320px)" srcset="/resource/image/64412/landscape_ratio3x2/738/492/dec79b48ded6f2a7117e3f3aedca25b5/08D4241E2C3B91F75EE24763BAB91C21/bild-teaser-blogseite.avif 1x, /resource/image/64412/landscape_ratio3x2/1476/984/514aad13b6a63d8edab9158a83f06f06/E784B078E23F126D031132E48E88CFE2/bild-teaser-blogseite.avif 2x">
+<source type="image/webp" media="(min-width: 320px)" srcset="/resource/image/64412/landscape_ratio3x2/738/492/49a1e8e61ea1272f0b333b5da44ca921/F782D496BCB4B9E1C010D8B1CE7E076A/bild-teaser-blogseite.webp 1x, /resource/image/64412/landscape_ratio3x2/1476/984/c7ff0a424d3d83c7845bf43cf71a8317/685FD153699821EA23992A1CC6C5ADCD/bild-teaser-blogseite.webp 2x">
+<source type="image/jpeg" media="(min-width: 320px)" srcset="/resource/image/64412/landscape_ratio3x2/738/492/367f043d4bd916cdc6558251ca84b2a6/6217677ACFFCB8303E97C33B62E529D1/bild-teaser-blogseite.jpg 1x, /resource/image/64412/landscape_ratio3x2/1476/984/59bc5299003081973008a0f27970d0d7/B1BC466BCE74EC1686DD626699867AF6/bild-teaser-blogseite.jpg 2x">
+<img alt="bild_teaser_blogseite" data-title="" class="image-ratio " style="--custom-image-ratio:3/2;" loading="lazy" src="/resource/image/64412/landscape_ratio3x2/601/400/65d0db998b0417b96dbd604df815fdb8/9953FE77B94EB4820A4A616ED2C544F5/bild-teaser-blogseite.jpg" data-lazy-callback-bound="true">
+</picture> </a>
+</div>
+<div class="module-teaser__item-wrapper module-teaser__item-wrapper--bgdarkblue">
+<div class="module-teaser__item-content">
+<h2 class="module-teaser__item-headline">Geschäftskunden Blog</h2>
+<div class="module-teaser__item-text text-box">
+<p>Kompakt informiert:&nbsp;Wissenswertes zur Energieversorgung in Unternehmen!</p> </div>
+</div>
+<span class="module-article__item-link">
+<a href="/de/fuer-unternehmen/blog" class="btn btn--loader btn--secondary-on-dark " target="_self" data-event-object="61106|00_Blog_Übersichtsseite" onclick="utag.link({'event_category': 'Teaser Highlight', 'event_object': '61106|00_Blog_Übersichtsseite', 'event_name': 'click.action'});">
+<span class="btn__text">Energieversorgung im Blick</span>
+</a>
+</span>
+</div>
+</div>
+</div>
+</div><div class="floating-navigation auto-init" data-module="modules/module-floating-navigation/module-floating-navigation" data-esm-initialized="true">
+<div class="floating-navigation__background"></div>
+<div class="floating-navigation__main">
+<div class="backtotop auto-init hidden" data-module="modules/module-backtotop/module-backtotop" data-esm-initialized="true">
+<button type="button" class="btn btn--backtotop">
+<span class="visually-hidden" data-label-key="label.backToTop">label.backToTop</span>
+<span class="icon icon--color-mainova-blue icon--size-medium">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="pfeil-oben_outline"><path d="M16.44 10.68a.75.75 0 0 1-.53-.22L12 6.55l-3.91 3.91c-.29.29-.77.29-1.06 0a.754.754 0 0 1 0-1.06l4.44-4.44c.29-.29.77-.29 1.06 0l4.44 4.44a.75.75 0 0 1-.53 1.28ZM12 19.26c-.41 0-.75-.34-.75-.75V9.25c0-.41.34-.75.75-.75s.75.34.75.75v9.26c0 .41-.34.75-.75.75Z"></path></svg>
+</span>
+</button>
+</div>
+</div>
+</div> </main>
+<footer>
+<div class="footer-nav">
+<div class="footer-nav__wrapper">
+<nav class="footer-nav__list">
+<ul>
+<li>
+<a href="/de" class="link-footer link-footer--white " target="_self" data-event-object="20342|00_Seite_Für Zuhause_Home">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Für Zuhause</span>
+</a> </li>
+<li>
+<a href="/de/fuer-unternehmen" class="link-footer link-footer--white " target="_self" data-event-object="24428|00_Für Unternehmen Startseite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Für Unternehmen</span>
+</a> </li>
+<li>
+<a href="/de/ihre-mainova" class="link-footer link-footer--white " target="_self" data-event-object="24430|00_Ihre Mainova_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Über Mainova</span>
+</a> </li>
+<li>
+<a href="/de/ihre-mainova/karriere" class="link-footer link-footer--white " target="_self" data-event-object="25368|00_Karriere_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Karriere</span>
+</a> </li>
+<li>
+<a href="/de/ihre-mainova/ueber-uns/investor-relations" class="link-footer link-footer--white " target="_self" data-event-object="24958|00_Seite_Investor_Relations">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Investor Relations </span>
+</a> </li>
+<li>
+<a href="/de/ihre-mainova/presse" class="link-footer link-footer--white " target="_self" data-event-object="25360|00_Seite Presse">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Presse</span>
+</a> </li>
+</ul>
+</nav>
+<div class="footer-nav_box-wrapper">
+<div class="footer-nav__box">
+<div class="footer-nav__box-box-wrapper">
+<span class="footer-headline">Kundenservice</span>
+<div class="footer-nav__box-content">
+<div class="footer-nav__button">
+<a href="/de/onlineservice/dashboard" class="btn btn--loader btn--tertiary-on-dark " target="_self" data-event-object="74468|Button Dashboard">
+<span class="btn__text">OnlineService</span>
+</a>
+</div>
+<div class="footer-nav__button">
+<a href="/de/wissenswertes/faq" class="btn btn--loader btn--tertiary-on-dark " target="_self" data-event-object="74466|Button Hilfecenter">
+<span class="btn__text">FAQ &amp; Hilfecenter</span>
+</a>
+</div>
+<div class="footer-nav__button">
+<a href="/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login" class="btn btn--loader btn--tertiary-on-dark " target="_self" data-event-object="95070|Button Zählerstand">
+<span class="btn__text">Zählerstand erfassen</span>
+</a>
+</div>
+</div>
+</div> </div>
+<div class="footer-nav__box">
+<div class="footer-nav__box-box-wrapper">
+<span class="footer-headline">Zählerstand übermitteln:</span>
+<div class="footer-nav__box-content">
+<span class="footer-nav__box-link-wrapper">
+<a class="footer-nav__tel-link" href="tel:08000004263">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="telefon-kontakt_outline"><path d="M18.36 20.72c-3.14 0-6.26-1.81-7.46-2.58-2.02-1.29-3.73-3-5.02-5.03a16.673 16.673 0 0 1-2.57-7.26c-.12-1.29.82-2.44 2.11-2.56H8.04c.99.04 1.85.67 2.18 1.61l.08.16c1.14 2.11 1.16 3.73.07 4.82L9.35 10.9a.751.751 0 0 1-1.06-1.06L9.3 8.83c.57-.57.47-1.57-.33-3.05l-.11-.21c-.28-.57-.45-.77-.83-.77H5.52a.89.89 0 0 0-.54.3c-.14.17-.21.4-.19.62.25 2.35 1.05 4.61 2.34 6.59 1.17 1.84 2.73 3.4 4.57 4.57 1.96 1.37 4.26 2.18 6.65 2.34.22 0 .44-.09.59-.25.16-.16.25-.38.25-.61v-2.4c0-.42-.24-.6-.82-.88l-.15-.07c-.53-.27-2.31-1.1-3.06-.34l-1.02 1.02c-.24.24-.61.29-.9.12-1.22-.69-2.32-1.57-3.25-2.62-.28-.31-.25-.78.06-1.06s.78-.25 1.06.06c.69.78 1.5 1.46 2.38 2.02l.6-.6c1.38-1.38 3.6-.55 4.81.06l.13.06c.96.33 1.62 1.22 1.66 2.23v2.4c0 1.3-1.04 2.35-2.34 2.36Z"></path></svg>
+</span>
+0800 0004263
+</a>
+<button class="btn-tooltip js-tooltip" type="button" data-tippy-content=" &lt;p&gt;Kostenfrei aus allen deutschen Fest- und Mobilfunknetzen. Bitte halten Sie Ihre Kundennummer und Ihre Zählernummer bereit.&lt;/p&gt;" aria-expanded="false">
+<span class="icon icon-tooltip-on-dark"></span>
+<span class="visually-hidden" data-label-key="label.aria.additionalInfo">Zusätzliche Informationen verfügbar</span> </button>
+</span>
+</div>
+</div><div class="footer-nav__box-box-wrapper">
+<span class="footer-headline"></span>
+<div class="footer-nav__box-content">
+<div class="footer-nav__button">
+<a href="/de/service/weitere-angebote/mainova-newsletter" class="btn btn--loader btn--tertiary-on-dark " target="_self" data-event-object="109450|Button Newsletter">
+<span class="btn__text">Mainova Newsletter</span>
+</a>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</div><div class="footer-info">
+<hr class="footer-divide">
+<div class="footer-info__wrapper">
+<div class="footer-info__social">
+<span class="footer-headline">Folgen Sie uns auf</span>
+<div class="footer-info__socialbox">
+<a href="https://www.facebook.com/MainovaAG" target="_blank" aria-label="Mainova auf Facebook">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="facebook_misc"><path fill-rule="evenodd" d="M13.485 21.337h-3.99v-9.37H7.5V8.74h1.994V6.8c0-2.634 1.126-4.201 4.325-4.201h2.663v3.23h-1.665c-1.245 0-1.327.45-1.327 1.293l-.006 1.616H16.5l-.353 3.228h-2.663z" clip-rule="evenodd"></path></svg>
+</span>
+</a>
+<a href="https://twitter.com/MainovaService" target="_blank" aria-label="Mainova auf X">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="x_misc"><path d="m3.044 3.6 6.95 9.292L3 20.447h1.574l6.123-6.614 4.947 6.614H21l-7.34-9.815L20.168 3.6h-1.574l-5.639 6.092L8.4 3.6zm2.315 1.16h2.46l10.866 14.528h-2.46z"></path></svg>
+</span>
+</a>
+<a href="https://www.youtube.com/mainova" target="_blank" aria-label="Mainova auf YouTube">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="youtube_misc"><path fill-rule="evenodd" d="M20.364 14.856V9.05s0-2.799-2.82-2.799H6.819S4 6.25 4 9.049v5.807s0 2.8 2.819 2.8h10.725s2.82 0 2.82-2.8m-5.005-2.895-5.357 3.122V8.837z" clip-rule="evenodd"></path></svg>
+</span>
+</a>
+<a href="https://www.instagram.com/mainovaag/" target="_blank" aria-label="Mainova auf Instagram">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="instagram_misc"><path fill-rule="evenodd" d="M12 4.614c2.402 0 2.687.01 3.636.052.878.04 1.354.186 1.671.309.42.162.72.357 1.035.67s.51.612.673 1.03c.123.316.27.79.31 1.664.043.945.053 1.229.053 3.621s-.01 2.677-.053 3.622c-.04.873-.186 1.348-.31 1.664a2.8 2.8 0 0 1-.673 1.03 2.8 2.8 0 0 1-1.035.67c-.317.123-.793.269-1.671.309-.949.043-1.233.052-3.637.052s-2.688-.01-3.637-.052c-.877-.04-1.354-.186-1.67-.309a2.8 2.8 0 0 1-1.036-.67 2.8 2.8 0 0 1-.673-1.03c-.123-.316-.27-.79-.31-1.664-.043-.945-.052-1.229-.052-3.622s.009-2.676.052-3.62c.04-.874.187-1.349.31-1.665.163-.418.359-.716.673-1.03a2.8 2.8 0 0 1 1.035-.67c.317-.123.794-.269 1.671-.309.95-.043 1.234-.052 3.637-.052M12.923 3c1.62.003 1.963.016 2.786.053.958.044 1.612.195 2.185.417a4.4 4.4 0 0 1 1.594 1.033c.5.499.808.998 1.038 1.588.222.57.374 1.221.418 2.175l.017.39.008.181c.018.506.026 1 .029 2.173v1.901c-.004 1.588-.017 1.93-.054 2.744-.044.954-.196 1.605-.418 2.175a4.4 4.4 0 0 1-1.038 1.588c-.5.498-1.003.804-1.594 1.033-.573.222-1.227.373-2.185.417-.206.01-.382.017-.555.023l-.173.007c-.494.016-1.042.022-2.267.023h-1.431a73 73 0 0 1-2.268-.023l-.173-.007-.554-.023c-.958-.044-1.613-.195-2.185-.417a4.4 4.4 0 0 1-1.594-1.033 4.4 4.4 0 0 1-1.038-1.588c-.223-.57-.375-1.221-.419-2.175-.037-.814-.05-1.156-.053-2.744V11.01a58 58 0 0 1 .029-2.173l.007-.18.017-.391c.044-.954.196-1.605.419-2.175A4.4 4.4 0 0 1 4.51 4.503 4.4 4.4 0 0 1 6.104 3.47c.572-.222 1.227-.373 2.185-.417.822-.037 1.165-.05 2.785-.053zm-.907 4.373c-2.554 0-4.625 2.062-4.625 4.605s2.07 4.605 4.625 4.605c2.554 0 4.625-2.061 4.625-4.605 0-2.543-2.07-4.605-4.625-4.605m0 1.616a2.996 2.996 0 0 1 3.002 2.99c0 1.65-1.344 2.989-3.002 2.989a2.996 2.996 0 0 1-3.002-2.99c0-1.65 1.344-2.989 3.002-2.989m4.768-2.896a1.07 1.07 0 0 0-1.072 1.067c0 .589.48 1.067 1.072 1.067a1.07 1.07 0 0 0 1.071-1.067c0-.59-.48-1.067-1.071-1.067" clip-rule="evenodd"></path></svg>
+</span>
+</a>
+<a href="https://www.tiktok.com/@mainovaag" target="_blank" aria-label="Mainova auf TikTok">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="tiktok_misc"><path d="M12.395 3.014c.983-.014 1.959-.007 2.935-.014c.035 1.218 .526 2.319 1.315 3.129h0c.845 .762 1.952 1.253 3.164 1.343h.014v3.025c-1.149-.028-2.229-.291-3.198-.748l.048 .021c-.471-.228-.865-.457-1.246-.72l.035 .021c-.007 2.188 .007 4.382-.014 6.563c-.062 1.115-.429 2.125-1.025 2.977l.014-.021c-.99 1.419-2.596 2.354-4.424 2.409h-.007c-.076 0-.159 0-.249 0c-1.038 0-2.008-.291-2.838-.789l.021 .014c-1.502-.907-2.541-2.458-2.735-4.258v-.028c-.021-.374-.028-.748-.007-1.115c.291-2.866 2.7-5.088 5.622-5.088c.325 0 .651 .028 .962 .083h-.035c.014 1.108-.028 2.215-.028 3.323c-.256-.09-.547-.145-.852-.145c-1.122 0-2.077 .72-2.43 1.717v.021c-.083 .256-.132 .554-.132 .858c0 .125 .007 .249 .021 .367v-.014c.201 1.225 1.253 2.153 2.52 2.153c.035 0 .069 0 .111 0h0c.879-.028 1.641-.498 2.07-1.198v-.014c.166-.222 .277-.492 .312-.789h0c.076-1.35 .048-2.686 .055-4.029c.007-3.025-.007-6.037 .014-9.055h0Z"></path></svg>
+</span>
+</a>
+<a href="https://www.linkedin.com/company/mainovaag" target="_blank" aria-label="Mainova auf LinkedIn">
+<span class="icon icon--color-white">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="linkedin_misc"><path fill-rule="evenodd" d="M4.407 9.107H7.55v10.817H4.407zm1.491-1.354h-.023C4.738 7.753 4 6.927 4 5.88 4 4.811 4.76 4 5.92 4s1.872.809 1.895 1.876c0 1.047-.736 1.877-1.917 1.877m14.227 12.173h-3.564v-5.6c0-1.465-.557-2.464-1.783-2.464-.938 0-1.459.674-1.702 1.325-.09.233-.077.558-.077.885v5.854H9.47s.045-9.918 0-10.82h3.53v1.698c.209-.742 1.337-1.801 3.138-1.801 2.233 0 3.988 1.557 3.988 4.906z" clip-rule="evenodd"></path></svg>
+</span>
+</a>
+</div>
+</div>
+<div class="footer-info__buttons">
+<span class="footer-headline">Mainova App</span>
+<div class="footer-nav__button">
+<a href="https://play.google.com/store/apps/details?id=de.mainova.mainova.app" class="img-link " target="_blank" data-event-object="90412|Link Play Store">
+<picture>
+<source type="image/avif" srcset="/img/raw/90406/de16e8773b4fc92e0a177ad69c39e76b/A4EDDE66695FBAFDFF7D86BE858DA32D/logo-play-store.avif">
+<source type="image/webp" srcset="/img/raw/90406/de16e8773b4fc92e0a177ad69c39e76b/0B624BB39E6532F4D72ADCD87590DAEC/logo-play-store.webp">
+<source type="image/png" srcset="/resource/blob/90406/de16e8773b4fc92e0a177ad69c39e76b/logo-play-store-data.png">
+<img src="/resource/blob/90406/de16e8773b4fc92e0a177ad69c39e76b/logo-play-store-data.png" alt="android" data-title="" class="image-ratio" style="--custom-image-ratio:432/128;">
+</picture> </a>
+<a href="https://apps.apple.com/de/app/mainova-app/id1590992330" class="img-link " target="_blank" data-event-object="90410|Link Apple Store">
+<picture>
+<source type="image/avif" srcset="/img/raw/90408/369be46f6cd51f3901e7cc602ffbb27f/20BC2A8D6D647D74A11E2C495CF4F2E1/logo-apple-store.avif">
+<source type="image/webp" srcset="/img/raw/90408/369be46f6cd51f3901e7cc602ffbb27f/707C3F6019D6693877EFA5C9EC1C8FA0/logo-apple-store.webp">
+<source type="image/png" srcset="/resource/blob/90408/369be46f6cd51f3901e7cc602ffbb27f/logo-apple-store-data.png">
+<img src="/resource/blob/90408/369be46f6cd51f3901e7cc602ffbb27f/logo-apple-store-data.png" alt="apple" data-title="" class="image-ratio" style="--custom-image-ratio:432/128;">
+</picture> </a>
+</div>
+</div>
+</div>
+<hr class="footer-divide">
+<div class="footer-info__wrapper footer-info__wrapper--small">
+<div class="footer-info__gateway footer-info__collapse">
+<span class="footer-headline">Tarife &amp; Angebote</span>
+<input id="gateway-toggle" class="footer-info__input-toggle" type="checkbox">
+<label for="gateway-toggle" class="footer-info__label-toggle">
+<span class="toggle__icon"></span>
+<span>Tarife &amp; Angebote</span>
+</label>
+<nav class="footer-info__gateway--list footer-info__collapse-content">
+<ul>
+<li>
+<a href="/de/tarife/strom" class="link-footer link-footer--white " target="_self" data-event-object="26838|00 Für Zuhause Tarife Strom Verteilerseite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Strom für Zuhause</span>
+</a> </li>
+<li>
+<a href="/de/tarife/erdgas" class="link-footer link-footer--white " target="_self" data-event-object="26840|00 Für Zuhause Tarife Erdgas Verteilerseite PK">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Erdgas für Zuhause</span>
+</a> </li>
+<li>
+<a href="/de/loesungen/elektromobilitaet" class="link-footer link-footer--white " target="_self" data-event-object="80500|00_Elektromobilität_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Elektromobilität</span>
+</a> </li>
+<li>
+<a href="/de/loesungen/energieausweis-erstellen" class="link-footer link-footer--white " target="_self" data-event-object="20920|00_Energieausweis erstellen_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Energieausweis erstellen</span>
+</a> </li>
+<li>
+<a href="/de/ihr-stromanbieter-in-ihrer-region" class="link-footer link-footer--white " target="_self" data-event-object="159374|00_Stromanbieter in Ihrer Region_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Stromanbieter in Ihrer Region</span>
+</a> </li>
+</ul>
+</nav>
+</div>
+<div class="footer-info__topics footer-info__collapse">
+<span class="footer-headline">Services &amp; Informationen</span>
+<input id="topics-toggle" class="footer-info__input-toggle" type="checkbox">
+<label for="topics-toggle" class="footer-info__label-toggle footer-info__topic-toggle">
+<span class="toggle__icon"></span>
+<span>Services &amp; Informationen</span>
+</label>
+<nav class="footer-info__collapse-content">
+<ul class="footer-info__topics--list">
+<li>
+<a href="/de/wissenswertes/podcast" class="link-footer link-footer--white " target="_self" data-event-object="71616|00_Podcast_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Podcast</span>
+</a> </li>
+<li>
+<a href="/de/service/services-ohne-login/umzugshilfe" class="link-footer link-footer--white " target="_self" data-event-object="20390|00_Umzugshilfe_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Umzugsmeldung</span>
+</a> </li>
+<li>
+<a href="/de/wissenswertes/ratgeber/strom-gas-anmelden" class="link-footer link-footer--white " target="_self" data-event-object="70240|00_PUK_Service_Strom_anmelden_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Stromanbieter wechseln</span>
+</a> </li>
+<li>
+<a href="/de/service/weitere-angebote/freundschaftswerbung" class="link-footer link-footer--white " target="_self" data-event-object="30908|01 Seite Freunde werben">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Freunde werben</span>
+</a> </li>
+<li>
+<a href="/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick" class="link-footer link-footer--white " target="_self" data-event-object="24444|00_Stromkennzeichnung">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Stromkennzeichnung</span>
+</a> </li>
+</ul>
+<ul class="footer-info__topics--list">
+<li>
+<a href="/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen" class="link-footer link-footer--white " target="_self" data-event-object="30064|00_Seite_Versorgungsbedingungen">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Aktuelle Versorgungsbedingungen</span>
+</a> </li>
+<li>
+<a href="/de/service/services-ohne-login/notruf" class="link-footer link-footer--white " target="_self" data-event-object="34858|00_Seite_Notruf_Stoerungen">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Notruf und Kontakt bei Störungen</span>
+</a> </li>
+<li>
+<a href="/de/ihre-mainova/ueber-uns/profil/servicequalitaet" class="link-footer link-footer--white " target="_self" data-event-object="20392|00_Servicequalität_Seite">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Servicequalität</span>
+</a> </li>
+<li>
+<a href="/de/service/services-ohne-login/chatbot" class="link-footer link-footer--white " target="_self" data-event-object="123032|00_Seite Chatbot">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Service Chat</span>
+</a> </li>
+<li>
+<a href="https://www.mainova.de/de/ihre-mainova/ueber-uns/profil/compliance" class="link-footer link-footer--white " target="_blank" data-event-object="140770|Footer_Hinweis-Beschwerdeverfahren">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Hinweisgeber-/Beschwerdeverfahren</span>
+</a> </li>
+</ul>
+</nav>
+</div>
+</div>
+</div><div class="footer-about">
+<div class="footer-about__wrapper">
+<div class="copyright">© 2026 Mainova AG</div>
+<nav class="footer-about__nav">
+<ul class="footer-about__nav--list">
+<li class="footer-about__element">
+<a href="/de/impressum" class="link-footer link-footer--mainovablue " target="_self" data-event-object="24384|Impressum">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Impressum</span>
+</a>
+</li>
+<li class="footer-about__element">
+<a href="/de/datenschutz" class="link-footer link-footer--mainovablue " target="_self" data-event-object="24360|Datenschutz">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Datenschutz</span>
+</a>
+</li>
+<li class="footer-about__element">
+<a href="/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz" class="link-footer link-footer--mainovablue " target="_self" data-event-object="170764|00 Kündigungsformular Seite Footer">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Vertrag kündigen</span>
+</a>
+</li>
+<li class="footer-about__element">
+<strong>
+<a href="/de/service/services-ohne-login/widerrufsformular" class="link-footer link-footer--mainovablue " target="_self" data-event-object="167786|00_Seite Widerrufsformular">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>● Vertrag widerrufen ●</span>
+</a>
+</strong>
+</li>
+<li class="footer-about__element">
+<a href="/de/barrierefreiheit" class="link-footer link-footer--mainovablue " target="_self" data-event-object="152122|Barrierefreiheitserklärung">
+<span class="icon icon--color-mainova-newblue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="navigation-rechts_outline"><path d="m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02Z"></path></svg>
+</span>
+<span>Barrierefreiheit</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div></footer>
+<div class="modal" role="dialog" aria-modal="true">
+<div class="modal-inner">
+<button class="modal-close" aria-label="Modal schließen">
+<span class="icon icon--color-mainova-red">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-icon-name="schliessen-gross_outline"><path d="m13.07 12.01 4.1-4.03c.3-.29.31-.76.03-1.06a.755.755 0 0 0-1.06-.03l-.02.02-4.11 4.04-4.08-4.08c-.29-.29-.77-.29-1.06 0s-.29.77 0 1.06L10.94 12l-4.11 4.03c-.3.29-.31.76-.03 1.06.29.3.76.31 1.06.03l.02-.02 4.11-4.04 4.08 4.08c.29.29.77.29 1.06 0s.29-.77 0-1.06l-4.07-4.06Z"></path></svg>
+</span>
+</button>
+<div class="modal-content"></div>
+</div>
+</div>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "BreadcrumbList",
+"itemListElement": [{
+"@type": "ListItem",
+"position": 1,
+"name": "Für die Wohnungswirtschaft",
+"item": "https://www.mainova.de/de/wohnungswirtschaft"
+},{
+"@type": "ListItem",
+"position": 2,
+"name": "ImmoNews"
+}]
+}
+</script>
+<link href="/resource/themes/mainova/css/print-29094-25.css" rel="stylesheet">
+<script src="/resource/themes/mainova/js/main-module-172388-2.js" type="module"></script>
+<script type="text/javascript" src="/resources/js/jquery-3.5.1.min.js"></script></body></html>

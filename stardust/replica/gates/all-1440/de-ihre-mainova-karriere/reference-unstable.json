@@ -1,0 +1,142 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T20:24:53.748Z",
+  "url": "https://www.mainova.de/de/ihre-mainova/karriere",
+  "width": 1440,
+  "vh": 900,
+  "height": 7681,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7738,
+    "pct": 26.22,
+    "heightDelta": 57
+  },
+  "captures": 2,
+  "heights": [
+    7681,
+    7681
+  ],
+  "noiseFloor": 0.9,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 532,
+      "h": 56,
+      "pct": 4.2
+    },
+    {
+      "y": 852,
+      "h": 56,
+      "pct": 10.4
+    },
+    {
+      "y": 932,
+      "h": 196,
+      "pct": 10.7
+    },
+    {
+      "y": 2472,
+      "h": 76,
+      "pct": 13.8
+    },
+    {
+      "y": 3092,
+      "h": 136,
+      "pct": 9.2
+    },
+    {
+      "y": 3512,
+      "h": 56,
+      "pct": 3.2
+    },
+    {
+      "y": 3932,
+      "h": 96,
+      "pct": 5.5
+    },
+    {
+      "y": 4352,
+      "h": 156,
+      "pct": 6.3
+    },
+    {
+      "y": 4772,
+      "h": 36,
+      "pct": 1.7
+    },
+    {
+      "y": 4832,
+      "h": 56,
+      "pct": 6.7
+    },
+    {
+      "y": 5552,
+      "h": 196,
+      "pct": 10.5
+    },
+    {
+      "y": 6152,
+      "h": 56,
+      "pct": 4.4
+    },
+    {
+      "y": 6232,
+      "h": 436,
+      "pct": 7.6
+    },
+    {
+      "y": 7332,
+      "h": 216,
+      "pct": 5.4
+    },
+    {
+      "y": 7612,
+      "h": 56,
+      "pct": 3.1
+    }
+  ],
+  "variableShare": 24.48,
+  "maskArg": "532:56,852:56,932:196,2472:76,3092:136,3512:56,3932:96,4352:156,4772:36,4832:56,5552:196,6152:56,6232:436,7332:216,7612:56",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (none vs Roboto)",
+  "frozenAt": "2026-11-23T20:25:48.332Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

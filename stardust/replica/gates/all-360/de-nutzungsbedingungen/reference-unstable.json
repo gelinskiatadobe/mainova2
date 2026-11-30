@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T17:35:50.880Z",
+  "url": "https://www.mainova.de/de/nutzungsbedingungen",
+  "width": 360,
+  "vh": 900,
+  "height": 2982,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2982,
+    "pct": 0.3,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2982,
+    2982
+  ],
+  "noiseFloor": 0.3,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1932,
+      "h": 176,
+      "pct": 8.4
+    },
+    {
+      "y": 2232,
+      "h": 56,
+      "pct": 6.9
+    },
+    {
+      "y": 2812,
+      "h": 36,
+      "pct": 6.3
+    }
+  ],
+  "variableShare": 8.99,
+  "maskArg": "1932:176,2232:56,2812:36",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (Roboto vs none)",
+  "frozenAt": "2026-11-23T17:36:25.845Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,113 @@
+/*
+ * video — source .module-video (max 880 px, centred): poster at .9 opacity on black,
+ * round white play button (clamp(50px, 14cqw, 90px)), caption below.
+ * Values from oeb.css .module-video*, .module-video__play.
+ */
+main > .section.video-container {
+  background-color: var(--color-white);
+}
+
+main > .section.video-container:has(.video.grey) {
+  background-color: var(--color-aqua-haze);
+}
+
+/* section head (source .module-video h2: centred, 1.75rem / 2.75rem from 1024) */
+main > .section.video-container > .default-content-wrapper {
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.video-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 30px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.video {
+  position: relative;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.video .video-player {
+  position: relative;
+  display: block;
+  container-type: inline-size;
+  background-color: var(--color-black, #000);
+  cursor: pointer;
+}
+
+.video .video-player picture,
+.video .video-player img {
+  display: block;
+  width: 100%;
+  height: auto;
+  line-height: 0;
+  opacity: .9;
+}
+
+.video .video-player iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video .video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(50px, 14cqw, 90px);
+  height: clamp(50px, 14cqw, 90px);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-white);
+  box-shadow: 0 0 24px 5px #33333380;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition: box-shadow .25s;
+}
+
+.video .video-player:hover .video-play {
+  box-shadow: none;
+}
+
+.video .video-play-icon {
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  width: 0;
+  height: 0;
+  border-width: clamp(9px, 2.4cqw, 15px) 0 clamp(9px, 2.4cqw, 15px) clamp(15px, 4cqw, 25px);
+  border-style: solid;
+  border-color: transparent transparent transparent var(--color-mainova-blue);
+  transform: translate(-50%, -50%);
+}
+
+.video .video-player.is-playing .video-play {
+  display: none;
+}
+
+.video .video-caption p {
+  margin: 22px 0 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+@media (width >= 768px) {
+  .video .video-caption p {
+    margin-top: 30px;
+    font-size: 1rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .video-container .default-content-wrapper :is(h2, h3) {
+    font-size: 2.75rem;
+  }
+}

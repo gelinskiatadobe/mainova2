@@ -1,0 +1,63 @@
+/*
+ * band — section band marker. Values from oeb.css (.container--grey,
+ * .container--white, .container-collapse-padding).
+ */
+.band {
+  display: none;
+}
+
+/* the band marker outranks a block's own section background
+   (e.g. the inline tariff calculator's white band, source /de/fuer-unternehmen) */
+main > .section.band-container.band-grey:has(> .band-wrapper .band) {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.band-container.band-white:has(> .band-wrapper .band) {
+  background-color: var(--color-white);
+}
+
+main > .section.band-container.band-collapse {
+  padding-top: 0;
+  padding-bottom: 20px;
+}
+
+@media (width >= 768px) {
+  main > .section.band-container.band-collapse {
+    padding-bottom: 60px;
+  }
+}
+
+/* default-content-only band section (source container with a lone .module-introbox) */
+main > .section.band-only > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+  text-align: center;
+}
+
+main > .section.band-only > .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+main > .section.band-only > .default-content-wrapper p {
+  margin: 14px auto 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 21px;
+}
+
+@media (width >= 768px) {
+  main > .section.band-only > .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  main > .section.band-only > .default-content-wrapper p {
+    margin-top: 15px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+}

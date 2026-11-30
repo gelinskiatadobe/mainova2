@@ -1,0 +1,2536 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T04:18:22.339Z",
+  "tol": 4,
+  "n": 10,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+  "at": "2026-11-23T13:57:07.258Z",
+  "docH": 7089
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/waermepumpe",
+  "at": "2026-11-24T04:18:22.281Z",
+  "docH": 7398
+ },
+ "results": [
+  {
+   "sel": ".module-step-teaser=.steps .steps-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-steps.module-steps-horizontal > div.module-steps-horizontal__wrapper > div#117356"
+     },
+     "eds": {
+      "path": "div.steps.block > div.steps-list > div.steps-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 187,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 115,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:grafik von blauen beschriebenen blättern",
+       "role": "image",
+       "text": "grafik von blauen beschriebenen blättern und einen stift in ",
+       "edsText": "grafik von blauen beschriebenen blättern und einen stift in ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 180,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 108,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:kontaktformular",
+       "role": "heading",
+       "text": "kontaktformular",
+       "edsText": "kontaktformular",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 92,
+        "w": 320,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 207,
+        "w": 320,
+        "h": 32,
+        "sel": "h3#kontaktformular",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 115,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/32/700",
+        "eds": "28/32/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.step-bubble#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": -18,
+        "y": 120,
+        "w": 80,
+        "h": 80
+       },
+       "eds": {
+        "x": -18,
+        "y": 120,
+        "w": 80,
+        "h": 80,
+        "sel": "div.steps-bubble",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:1",
+       "role": "text",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 133,
+        "w": 18,
+        "h": 54
+       },
+       "eds": {
+        "x": 13,
+        "y": 133,
+        "w": 18,
+        "h": 54,
+        "sel": "span.steps-count",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/400",
+        "eds": "36/54/400"
+       }
+      },
+      {
+       "key": "text:rufen sie das kontaktformular auf und pr",
+       "role": "text",
+       "text": "rufen sie das kontaktformular auf und prüfen sie, ob das ang",
+       "edsText": "rufen sie das kontaktformular auf und prüfen sie, ob das ang",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 320,
+        "h": 168
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 320,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 115,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:jetzt beratung anfragen!",
+       "role": "link",
+       "text": "jetzt beratung anfragen!",
+       "edsText": "jetzt beratung anfragen!",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 140,
+        "w": 153,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 255,
+        "w": 153,
+        "h": 16,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 115,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 171,
+       "y": 1766,
+       "w": 320,
+       "h": 365
+      },
+      "eds": {
+       "x": 176,
+       "y": 1766,
+       "w": 320,
+       "h": 480
+      },
+      "dx": 5,
+      "dy": 0,
+      "dw": 0,
+      "dh": 115
+     },
+     "summary": {
+      "elements": 7,
+      "within": 2,
+      "off": 2,
+      "displaced": 3,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-steps.module-steps-horizontal > div.module-steps-horizontal__wrapper > div#117358"
+     },
+     "eds": {
+      "path": "div.steps.block > div.steps-list > div.steps-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 187,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 139,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:blaue sprechblase in weißem kreis auf gr",
+       "role": "image",
+       "text": "blaue sprechblase in weißem kreis auf grauem hintergrund",
+       "edsText": "blaue sprechblase in weißem kreis auf grauem hintergrund",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 180,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 132,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:beratung & angebot",
+       "role": "heading",
+       "text": "beratung & angebot",
+       "edsText": "beratung & angebot",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 68,
+        "w": 320,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 207,
+        "w": 320,
+        "h": 32,
+        "sel": "h3#beratung--angebot",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 139,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/32/700",
+        "eds": "28/32/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:je nach wohnort wird sich der zuständige",
+       "role": "text",
+       "text": "je nach wohnort wird sich der zuständige fachpartner persönl",
+       "edsText": "je nach wohnort wird sich der zuständige fachpartner persönl",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 320,
+        "h": 147
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 320,
+        "h": 147,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 139,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.step-bubble#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": -18,
+        "y": 120,
+        "w": 80,
+        "h": 80
+       },
+       "eds": {
+        "x": -18,
+        "y": 120,
+        "w": 80,
+        "h": 80,
+        "sel": "div.steps-bubble",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 133,
+        "w": 18,
+        "h": 54
+       },
+       "eds": {
+        "x": 13,
+        "y": 133,
+        "w": 18,
+        "h": 54,
+        "sel": "span.steps-count",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/400",
+        "eds": "36/54/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 555,
+       "y": 1766,
+       "w": 320,
+       "h": 320
+      },
+      "eds": {
+       "x": 560,
+       "y": 1766,
+       "w": 320,
+       "h": 459
+      },
+      "dx": 5,
+      "dy": 0,
+      "dw": 0,
+      "dh": 139
+     },
+     "summary": {
+      "elements": 6,
+      "within": 2,
+      "off": 2,
+      "displaced": 2,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-steps.module-steps-horizontal > div.module-steps-horizontal__wrapper > div#117360"
+     },
+     "eds": {
+      "path": "div.steps.block > div.steps-list > div.steps-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 187,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 139,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:blaue hände in weißem kreis auf grauem h",
+       "role": "image",
+       "text": "blaue hände in weißem kreis auf grauem hintergrund",
+       "edsText": "blaue hände in weißem kreis auf grauem hintergrund",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 180,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 132,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:gut zu wissen",
+       "role": "heading",
+       "text": "gut zu wissen",
+       "edsText": "gut zu wissen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 68,
+        "w": 320,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 207,
+        "w": 320,
+        "h": 32,
+        "sel": "h3#gut-zu-wissen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 139,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/32/700",
+        "eds": "28/32/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:seit 2024 müssen sich neue wärmepumpen v",
+       "role": "text",
+       "text": "seit 2024 müssen sich neue wärmepumpen vom netzbetreiber ste",
+       "edsText": "seit 2024 müssen sich neue wärmepumpen vom netzbetreiber ste",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 114,
+        "w": 320,
+        "h": 150
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 320,
+        "h": 150,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 139,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.step-bubble#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": -18,
+        "y": 120,
+        "w": 80,
+        "h": 80
+       },
+       "eds": {
+        "x": -18,
+        "y": 120,
+        "w": 80,
+        "h": 80,
+        "sel": "div.steps-bubble",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:3",
+       "role": "text",
+       "text": "3",
+       "edsText": "3",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 133,
+        "w": 18,
+        "h": 54
+       },
+       "eds": {
+        "x": 13,
+        "y": 133,
+        "w": 18,
+        "h": 54,
+        "sel": "span.steps-count",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/400",
+        "eds": "36/54/400"
+       }
+      },
+      {
+       "key": "link:wärmestromtarif",
+       "role": "link",
+       "text": "wärmestromtarif",
+       "edsText": "wärmestromtarif",
+       "byPosition": false,
+       "origin": {
+        "x": 157,
+        "y": 242,
+        "w": 149,
+        "h": 19
+       },
+       "eds": {
+        "x": 157,
+        "y": 381,
+        "w": 149,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 139,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 939,
+       "y": 1766,
+       "w": 320,
+       "h": 323
+      },
+      "eds": {
+       "x": 944,
+       "y": 1766,
+       "w": 320,
+       "h": 462
+      },
+      "dx": 5,
+      "dy": 0,
+      "dw": 0,
+      "dh": 139
+     },
+     "summary": {
+      "elements": 7,
+      "within": 2,
+      "off": 2,
+      "displaced": 3,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-accordion .collapsible-item=.faq-tabs .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 10,
+   "edsMatches": 10,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#168082"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wer ist mein vertragspartner für die wär",
+       "role": "button",
+       "text": "wer ist mein vertragspartner für die wärmepumpenlösung?",
+       "edsText": "wer ist mein vertragspartner für die wärmepumpenlösung?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 3778,
+       "w": 922,
+       "h": 66
+      },
+      "eds": {
+       "x": 259,
+       "y": 3877,
+       "w": 922,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#135170"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:was muss ich vor der planung meines vorh",
+       "role": "button",
+       "text": "was muss ich vor der planung meines vorhabens beachten?",
+       "edsText": "was muss ich vor der planung meines vorhabens beachten?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 3876,
+       "w": 922,
+       "h": 66
+      },
+      "eds": {
+       "x": 259,
+       "y": 3975,
+       "w": 922,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#133836"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wie effizient sind wärmepumpen? wie hoch",
+       "role": "button",
+       "text": "wie effizient sind wärmepumpen? wie hoch ist ihr verbrauch?",
+       "edsText": "wie effizient sind wärmepumpen? wie hoch ist ihr verbrauch?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 3974,
+       "w": 922,
+       "h": 66
+      },
+      "eds": {
+       "x": 259,
+       "y": 4073,
+       "w": 922,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#133832"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:was sind die vorteile einer luft-wasser-",
+       "role": "button",
+       "text": "was sind die vorteile einer luft-wasser-wärmepumpe?",
+       "edsText": "was sind die vorteile einer luft-wasser-wärmepumpe?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 4072,
+       "w": 922,
+       "h": 66
+      },
+      "eds": {
+       "x": 259,
+       "y": 4171,
+       "w": 922,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#133834"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wie hoch sind die investitionskosten?",
+       "role": "button",
+       "text": "wie hoch sind die investitionskosten?",
+       "edsText": "wie hoch sind die investitionskosten?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 4170,
+       "w": 922,
+       "h": 66
+      },
+      "eds": {
+       "x": 259,
+       "y": 4269,
+       "w": 922,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#135162"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:bis zu welcher maximalen außentemperatur",
+       "role": "button",
+       "text": "bis zu welcher maximalen außentemperatur funktioniert eine l",
+       "edsText": "bis zu welcher maximalen außentemperatur funktioniert eine l",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 62
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 62,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 49,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 49,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 4268,
+       "w": 922,
+       "h": 96
+      },
+      "eds": {
+       "x": 259,
+       "y": 4367,
+       "w": 922,
+       "h": 96
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#133840"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:gibt es bei mainova einen stromtarif spe",
+       "role": "button",
+       "text": "gibt es bei mainova einen stromtarif speziell für wärmepumpe",
+       "edsText": "gibt es bei mainova einen stromtarif speziell für wärmepumpe",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 4397,
+       "w": 922,
+       "h": 66
+      },
+      "eds": {
+       "x": 259,
+       "y": 4496,
+       "w": 922,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#135164"
+     },
+     "eds": {
+      "path": "div#faq-tabs-1-0-panel > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:brauche ich einen extra stromzähler für ",
+       "role": "button",
+       "text": "brauche ich einen extra stromzähler für die wärmepumpe?",
+       "edsText": "brauche ich einen extra stromzähler für die wärmepumpe?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 922,
+        "h": 32,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 882,
+        "y": 34,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 259,
+       "y": 4495,
+       "w": 922,
+       "h": 100
+      },
+      "eds": {
+       "x": 259,
+       "y": 4594,
+       "w": 922,
+       "h": 100
+      },
+      "dx": 0,
+      "dy": 99,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#93218"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 267,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 96,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 267,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 96,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:photovoltaikanlage auf einem dach",
+       "role": "image",
+       "text": "photovoltaikanlage auf einem dach",
+       "edsText": "photovoltaikanlage auf einem dach",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 267,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 96,
+       "dh": 188,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:photovoltaik für zu hause",
+       "role": "heading",
+       "text": "photovoltaik für zu hause",
+       "edsText": "photovoltaik für zu hause",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 36,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#photovoltaik-für-zu-hause",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 80,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:es gibt viele gute gründe, strom selbst ",
+       "role": "text",
+       "text": "es gibt viele gute gründe, strom selbst zu erzeugen: leistun",
+       "edsText": "es gibt viele gute gründe, strom selbst zu erzeugen: leistun",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 96,
+        "w": 321,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 186,
+       "dw": 5,
+       "dh": 4,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:pv-strom selbst erzeugen",
+       "role": "link",
+       "text": "pv-strom selbst erzeugen",
+       "edsText": "pv-strom selbst erzeugen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 189,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 189,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 5829,
+       "w": 363,
+       "h": 249
+      },
+      "eds": {
+       "x": 144,
+       "y": 5949,
+       "w": 363,
+       "h": 437
+      },
+      "dx": 0,
+      "dy": 120,
+      "dw": 0,
+      "dh": 188
+     },
+     "summary": {
+      "elements": 8,
+      "within": 0,
+      "off": 4,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#80502"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 223,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 140,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 223,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 140,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:mainova-wallbox-buehne-neu",
+       "role": "image",
+       "text": "mainova-wallbox-buehne-neu",
+       "edsText": "mainova-wallbox-buehne-neu",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 223,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 140,
+       "dh": 188,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:zu hause laden",
+       "role": "heading",
+       "text": "zu hause laden",
+       "edsText": "zu hause laden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 36,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#zu-hause-laden",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 80,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:jetzt in die elektromobilität starten: ü",
+       "role": "text",
+       "text": "jetzt in die elektromobilität starten: über unseren partner ",
+       "edsText": "jetzt in die elektromobilität starten: über unseren partner ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 94,
+        "w": 326,
+        "h": 80
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:private ladestation",
+       "role": "link",
+       "text": "private ladestation",
+       "edsText": "private ladestation",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 148,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 148,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 539,
+       "y": 5829,
+       "w": 363,
+       "h": 249
+      },
+      "eds": {
+       "x": 539,
+       "y": 5949,
+       "w": 363,
+       "h": 437
+      },
+      "dx": 0,
+      "dy": 120,
+      "dw": 0,
+      "dh": 188
+     },
+     "summary": {
+      "elements": 8,
+      "within": 0,
+      "off": 3,
+      "displaced": 5,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#20496"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -10,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 199,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:ein weißes elektroauto wird an einer lad",
+       "role": "image",
+       "text": "ein weißes elektroauto wird an einer ladestation von mainova",
+       "edsText": "ein weißes elektroauto wird an einer ladestation von mainova",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 188,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:unterwegs aufladen",
+       "role": "heading",
+       "text": "unterwegs aufladen",
+       "edsText": "unterwegs aufladen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 36,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3#unterwegs-aufladen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 80,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:schnell zur nächsten ladesäule: mit der ",
+       "role": "text",
+       "text": "schnell zur nächsten ladesäule: mit der shell recharge-app l",
+       "edsText": "schnell zur nächsten ladesäule: mit der shell recharge-app l",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 94,
+        "w": 326,
+        "h": 80
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:öffentliche ladesäulen",
+       "role": "link",
+       "text": "öffentliche ladesäulen",
+       "edsText": "öffentliche ladesäulen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 171,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 171,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 188,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span",
+       "text": "jetzt informieren und eine praktische kurzanleitung fürs öff",
+       "boxed": false,
+       "x": 0,
+       "y": 136,
+       "w": 318,
+       "h": 36,
+       "absY": 5964,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:jetzt informieren und eine praktische ku"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 933,
+       "y": 5829,
+       "w": 363,
+       "h": 249
+      },
+      "eds": {
+       "x": 933,
+       "y": 5949,
+       "w": 363,
+       "h": 437
+      },
+      "dx": 0,
+      "dy": 120,
+      "dw": 0,
+      "dh": 188
+     },
+     "summary": {
+      "elements": 9,
+      "within": 0,
+      "off": 2,
+      "displaced": 6,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 14,
+  "within": 22,
+  "off": 15,
+  "hidden": 0,
+  "missing": 1,
+  "errors": 0,
+  "requiredOff": 16
+ }
+}

@@ -1,0 +1,204 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T18:18:10.452Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+      "path": "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.84,
+      "textPct": 22.97,
+      "heightDelta": 18,
+      "originH": 13469,
+      "edsH": 13451,
+      "alignedPct": 2.21,
+      "alignedUsed": true,
+      "totalShift": 206,
+      "steps": [
+        {
+          "y": 801,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 1568,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 2129,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 2633,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 3635,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 4141,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 4317,
+          "shift": -72,
+          "cumulative": -75
+        },
+        {
+          "y": 4983,
+          "shift": 1,
+          "cumulative": -74
+        },
+        {
+          "y": 5398,
+          "shift": -1,
+          "cumulative": -75
+        },
+        {
+          "y": 7360,
+          "shift": -1,
+          "cumulative": -76
+        },
+        {
+          "y": 9740,
+          "shift": -20,
+          "cumulative": -96
+        },
+        {
+          "y": 10582,
+          "shift": 14,
+          "cumulative": -82
+        }
+      ],
+      "offsetBound": 135,
+      "offsetTolerance": 673,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 206px total, largest step 76px (strict bound 135px, tolerance 673px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:43.8%",
+        "7000-7500:38.3%",
+        "7500-8000:17%",
+        "8000-8500:40.2%",
+        "8500-9000:34.1%",
+        "9000-9500:26.5%",
+        "9500-10000:48.7%",
+        "10500-11000:18.6%",
+        "11000-11500:36.2%",
+        "11500-12000:60.8%",
+        "12000-12500:25.2%"
+      ],
+      "error": null
+    }
+  ]
+}

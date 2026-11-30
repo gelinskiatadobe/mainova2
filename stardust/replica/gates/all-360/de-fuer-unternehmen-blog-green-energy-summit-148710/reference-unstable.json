@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:03:05.320Z",
+  "url": "https://www.mainova.de/de/fuer-unternehmen/blog/green-energy-summit-148710",
+  "width": 360,
+  "vh": 900,
+  "height": 8486,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8590,
+    "pct": 28.53,
+    "heightDelta": 104
+  },
+  "captures": 2,
+  "heights": [
+    8486,
+    8068
+  ],
+  "noiseFloor": 19.21,
+  "heightSpread": 418,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1712,
+      "h": 256,
+      "pct": 90.3
+    },
+    {
+      "y": 4972,
+      "h": 3096,
+      "pct": 100
+    }
+  ],
+  "variableShare": 41.55,
+  "maskArg": "1712:256,4972:3096",
+  "stable": false,
+  "reason": "heights 8486 vs 8068",
+  "frozenAt": "2026-11-23T23:03:59.339Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

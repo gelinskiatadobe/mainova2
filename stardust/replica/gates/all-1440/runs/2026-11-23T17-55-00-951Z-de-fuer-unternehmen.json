@@ -1,0 +1,1051 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T17:55:00.950Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-fuer-unternehmen",
+      "de-fuer-unternehmen-blog",
+      "de-fuer-unternehmen-loesungen",
+      "de-fuer-unternehmen-service-unternehmen",
+      "de-ihr-stromanbieter-in-ihrer-region",
+      "de-ihre-mainova",
+      "de-ihre-mainova-presse",
+      "de-loesungen",
+      "de-service-plus",
+      "de-service-services-ohne-login"
+    ]
+  },
+  "totals": {
+    "pages": 10,
+    "pass": 0,
+    "pixelOnlyPass": 4,
+    "overridePass": 0,
+    "fail": 6,
+    "error": 4,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 3,
+    "failUnits": 10,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 1,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 4,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen",
+      "path": "/de/fuer-unternehmen",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.4,
+      "textPct": 26.2,
+      "heightDelta": 261,
+      "originH": 7459,
+      "edsH": 7198,
+      "alignedPct": 11.86,
+      "alignedUsed": true,
+      "totalShift": 437,
+      "steps": [
+        {
+          "y": 899,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1352,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 2546,
+          "shift": -2,
+          "cumulative": -4
+        },
+        {
+          "y": 3968,
+          "shift": -332,
+          "cumulative": -336
+        },
+        {
+          "y": 4723,
+          "shift": -1,
+          "cumulative": -337
+        },
+        {
+          "y": 5022,
+          "shift": -6,
+          "cumulative": -343
+        },
+        {
+          "y": 5382,
+          "shift": -6,
+          "cumulative": -349
+        },
+        {
+          "y": 5551,
+          "shift": 1,
+          "cumulative": -348
+        },
+        {
+          "y": 7349,
+          "shift": 87,
+          "cumulative": -261
+        }
+      ],
+      "offsetBound": 75,
+      "offsetTolerance": 372,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 11.86% (unaligned 23.4%) > 10%",
+        "content MISSING 12 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 3 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-article__item=.blog-teaser .blog-teaser-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 12,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 11,
+        "hiddenButtons": 0,
+        "findings": 35,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 752,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 3.63%)",
+      "reference": "stardust/replica/gates/all-1440/de-fuer-unternehmen",
+      "noiseFloor": 3.63,
+      "variableRows": 752,
+      "hint": null,
+      "hotBands": [
+        "0-500:23.3%",
+        "3000-3500:29.7%",
+        "4000-4500:19.2%",
+        "4500-5000:44.2%",
+        "5000-5500:45.8%",
+        "6000-6500:51.9%",
+        "6500-7000:21.1%",
+        "7000-7198:39%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog",
+      "path": "/de/fuer-unternehmen/blog",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: 56.94% of the rows differ between captures (bar 50%) after priming; not frozen (stardust/replica/gates/all-1440/de-fuer-unternehmen-blog/reference-unstable.json)",
+        "content MISSING 16 / HIDDEN 0",
+        "units off 9 hidden 0 missing 12 — 2 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-trust__item=.awards .awards-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 16,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 8,
+        "hiddenButtons": 0,
+        "findings": 47,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 0,
+        "off": 9,
+        "hidden": 0,
+        "missing": 12,
+        "errors": 2,
+        "requiredOff": 21
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: 56.94% of the rows differ between captures (bar 50%) after priming; not frozen (stardust/replica/gates/all-1440/de-fuer-unternehmen-blog/reference-unstable.json)"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen",
+      "path": "/de/fuer-unternehmen/loesungen",
+      "template": "listing",
+      "origin": "crawl-fullpage",
+      "originAsymmetric": true,
+      "eds": "stitch-live",
+      "pct": 24.1,
+      "textPct": 31.49,
+      "heightDelta": -90,
+      "originH": 4619,
+      "edsH": 4709,
+      "alignedPct": 20.78,
+      "alignedUsed": true,
+      "totalShift": 96,
+      "steps": [
+        {
+          "y": 1513,
+          "shift": 7,
+          "cumulative": 7
+        },
+        {
+          "y": 3148,
+          "shift": -3,
+          "cumulative": 4
+        },
+        {
+          "y": 3666,
+          "shift": 2,
+          "cumulative": 6
+        },
+        {
+          "y": 4420,
+          "shift": 84,
+          "cumulative": 90
+        }
+      ],
+      "offsetBound": 46,
+      "offsetTolerance": 230,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 20.78% (unaligned 24.1%) > 10%",
+        "content MISSING 4 / HIDDEN 0",
+        "units off 1 hidden 0 missing 0 — 2 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-trust__item=.awards .awards-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 14,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 24,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:82%",
+        "500-1000:70.6%",
+        "2000-2500:15.9%",
+        "4500-4619:63.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-service-unternehmen",
+      "path": "/de/fuer-unternehmen/service-unternehmen",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.71,
+      "textPct": 5.94,
+      "heightDelta": -55,
+      "originH": 3968,
+      "edsH": 4023,
+      "alignedPct": 3.76,
+      "alignedUsed": true,
+      "totalShift": 113,
+      "steps": [
+        {
+          "y": 2705,
+          "shift": -15,
+          "cumulative": -15
+        },
+        {
+          "y": 2776,
+          "shift": -10,
+          "cumulative": -25
+        },
+        {
+          "y": 3092,
+          "shift": -4,
+          "cumulative": -29
+        },
+        {
+          "y": 3517,
+          "shift": 29,
+          "cumulative": 0
+        },
+        {
+          "y": 3717,
+          "shift": 55,
+          "cumulative": 55
+        }
+      ],
+      "offsetBound": 40,
+      "offsetTolerance": 198,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0 — 2 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-trust__item=.awards .awards-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 113px total, largest step 55px (strict bound 40px, tolerance 198px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 48,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 76,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.07%)",
+      "reference": "stardust/replica/gates/all-1440/de-fuer-unternehmen-service-unternehmen",
+      "noiseFloor": 0.07,
+      "variableRows": 76,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:23.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihr-stromanbieter-in-ihrer-region",
+      "path": "/de/ihr-stromanbieter-in-ihrer-region",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 7398 vs 6146 after priming; not frozen (stardust/replica/gates/all-1440/de-ihr-stromanbieter-in-ihrer-region/reference-unstable.json)",
+        "units off 9 hidden 0 missing 0 — 1 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 31,
+        "off": 9,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 9
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 7398 vs 6146 after priming; not frozen (stardust/replica/gates/all-1440/de-ihr-stromanbieter-in-ihrer-region/reference-unstable.json)"
+    },
+    {
+      "slug": "de-ihre-mainova",
+      "path": "/de/ihre-mainova",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.95,
+      "textPct": 17.11,
+      "heightDelta": 12,
+      "originH": 4734,
+      "edsH": 4722,
+      "alignedPct": 0.83,
+      "alignedUsed": true,
+      "totalShift": 12,
+      "steps": [
+        {
+          "y": 1374,
+          "shift": -12,
+          "cumulative": -12
+        }
+      ],
+      "offsetBound": 47,
+      "offsetTolerance": 236,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-trust__item=.awards .awards-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 48,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-ihre-mainova",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:17.4%",
+        "3000-3500:15.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihre-mainova-presse",
+      "path": "/de/ihre-mainova/presse",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 3307 vs 2944 after priming; not frozen (stardust/replica/gates/all-1440/de-ihre-mainova-presse/reference-unstable.json)",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-trust__item=.awards .awards-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 3307 vs 2944 after priming; not frozen (stardust/replica/gates/all-1440/de-ihre-mainova-presse/reference-unstable.json)"
+    },
+    {
+      "slug": "de-loesungen",
+      "path": "/de/loesungen",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 5096 vs 5153 after priming; not frozen (stardust/replica/gates/all-1440/de-loesungen/reference-unstable.json)",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-trust__item=.awards .awards-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 40,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 5096 vs 5153 after priming; not frozen (stardust/replica/gates/all-1440/de-loesungen/reference-unstable.json)"
+    },
+    {
+      "slug": "de-service-plus",
+      "path": "/de/service/plus",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.23,
+      "textPct": 12.27,
+      "heightDelta": 81,
+      "originH": 4064,
+      "edsH": 3983,
+      "alignedPct": 3.7,
+      "alignedUsed": true,
+      "totalShift": 83,
+      "steps": [
+        {
+          "y": 2242,
+          "shift": -15,
+          "cumulative": -15
+        },
+        {
+          "y": 2313,
+          "shift": -66,
+          "cumulative": -81
+        },
+        {
+          "y": 3737,
+          "shift": -1,
+          "cumulative": -82
+        },
+        {
+          "y": 4064,
+          "shift": 1,
+          "cumulative": -81
+        }
+      ],
+      "offsetBound": 41,
+      "offsetTolerance": 203,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 3 selector error(s): .module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item — no visible unit on the origin side (0 / 0 DOM matches); .module-article__item=.blog-teaser .blog-teaser-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 83px total, largest step 66px (strict bound 41px, tolerance 203px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 76,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.06%)",
+      "reference": "stardust/replica/gates/all-1440/de-service-plus",
+      "noiseFloor": 0.06,
+      "variableRows": 76,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:49.3%",
+        "3000-3500:22.9%",
+        "3500-3983:17.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-service-services-ohne-login",
+      "path": "/de/service/services-ohne-login",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.91,
+      "textPct": 16.01,
+      "heightDelta": 37,
+      "originH": 5547,
+      "edsH": 5510,
+      "alignedPct": 0.86,
+      "alignedUsed": true,
+      "totalShift": 37,
+      "steps": [
+        {
+          "y": 1565,
+          "shift": -37,
+          "cumulative": -37
+        }
+      ],
+      "offsetBound": 55,
+      "offsetTolerance": 277,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0 — 1 selector error(s): .module-trust__item=.awards .awards-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 51,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-service-services-ohne-login",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:37%",
+        "2500-3000:28.7%",
+        "3000-3500:23.7%",
+        "3500-4000:22.7%",
+        "4000-4500:32.8%"
+      ],
+      "error": null
+    }
+  ]
+}

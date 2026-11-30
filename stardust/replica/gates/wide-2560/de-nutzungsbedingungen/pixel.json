@@ -1,0 +1,118 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-nutzungsbedingungen/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-nutzungsbedingungen/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2296,
+    "mode": "overlap"
+  },
+  "heightDelta": -22,
+  "differingPixels": 251298,
+  "pct": 4.28,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-nutzungsbedingungen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2296,
+      "pct": 9.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.22,
+    "differingPixels": 72575,
+    "compared": {
+      "width": 2560,
+      "height": 2318,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 356,
+        "shift": 6,
+        "cumulative": 6
+      },
+      {
+        "y": 744,
+        "shift": 16,
+        "cumulative": 22
+      }
+    ],
+    "maxOffset": 22,
+    "totalShift": 22,
+    "insertedRows": 22,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.5,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2296,
+        "pct": 0,
+        "unaligned": 9.1
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-nutzungsbedingungen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 23,
+    "totalShift": 22,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/nutzungsbedingungen"
+  }
+}

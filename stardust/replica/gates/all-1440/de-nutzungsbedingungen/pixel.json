@@ -1,0 +1,120 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-nutzungsbedingungen/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-nutzungsbedingungen/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2296,
+    "mode": "overlap"
+  },
+  "heightDelta": -22,
+  "differingPixels": 188373,
+  "pct": 5.89,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-nutzungsbedingungen/diff.png",
+  "masks": [
+    {
+      "yA": 812,
+      "h": 76,
+      "yB": 812
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 9.06,
+  "textBoxes": 86,
+  "textPixels": 538707,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2296,
+      "pct": 10.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.02,
+    "differingPixels": 65328,
+    "compared": {
+      "width": 1440,
+      "height": 2242,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 888,
+        "shift": 22,
+        "cumulative": 22
+      }
+    ],
+    "maxOffset": 22,
+    "totalShift": 22,
+    "insertedRows": 22,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.9,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2296,
+        "pct": 0,
+        "unaligned": 10.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-nutzungsbedingungen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 23,
+    "totalShift": 22,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.07%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/nutzungsbedingungen"
+  }
+}

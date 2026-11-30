@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "compare-1",
+          "at": "2026-11-23T10:14:25.841Z",
+          "verdict": "fail",
+          "kind": "first"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "compare-1",
+          "at": "2026-11-23T11:32:45.050Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "compare-2",
+          "at": "2026-11-23T12:01:25.093Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "compare-3",
+          "at": "2026-11-23T12:33:05.131Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "4 header-contract error(s) classed (3 instrument, 1 accept-residual) in stardust/chrome/header-decisions.json",
+          "at": "2026-11-24T06:22:07.013Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

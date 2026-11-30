@@ -1,0 +1,342 @@
+{
+  "a": "stardust/replica/gates/all-360/de-stromanbieter-darmstadt/origin.png",
+  "b": "stardust/replica/gates/all-360/de-stromanbieter-darmstadt/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 10025,
+    "mode": "overlap"
+  },
+  "heightDelta": 3,
+  "differingPixels": 292136,
+  "pct": 8.29,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-stromanbieter-darmstadt/diff.png",
+  "masks": [
+    {
+      "yA": 52,
+      "h": 236,
+      "yB": 52
+    }
+  ],
+  "maskedRows": 236,
+  "textPct": 18.24,
+  "textBoxes": 222,
+  "textPixels": 846115,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 15.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 25.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 5.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 13.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 13.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 7.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 9.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 7.4
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 6.2
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.6
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 5.1
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 5.5
+    },
+    {
+      "y0": 10000,
+      "y1": 10025,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.02,
+    "differingPixels": 71427,
+    "compared": {
+      "width": 360,
+      "height": 9844,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 288,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2253,
+        "shift": -23,
+        "cumulative": -24
+      },
+      {
+        "y": 2670,
+        "shift": -6,
+        "cumulative": -30
+      },
+      {
+        "y": 2792,
+        "shift": -6,
+        "cumulative": -36
+      },
+      {
+        "y": 2858,
+        "shift": -6,
+        "cumulative": -42
+      },
+      {
+        "y": 2906,
+        "shift": -6,
+        "cumulative": -48
+      },
+      {
+        "y": 2954,
+        "shift": -6,
+        "cumulative": -54
+      },
+      {
+        "y": 3488,
+        "shift": 20,
+        "cumulative": -34
+      },
+      {
+        "y": 3767,
+        "shift": 31,
+        "cumulative": -3
+      },
+      {
+        "y": 7810,
+        "shift": 1,
+        "cumulative": -2
+      },
+      {
+        "y": 9629,
+        "shift": -1,
+        "cumulative": -3
+      }
+    ],
+    "maxOffset": 54,
+    "totalShift": 107,
+    "insertedRows": 52,
+    "deletedRows": 55,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.2,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.9,
+        "unaligned": 11.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8.7,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 9.8,
+        "unaligned": 25.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 10.2,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.1,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.2,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.6,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.8,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 10000,
+        "y1": 10028,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-stromanbieter-darmstadt/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 100,
+    "totalShift": 107,
+    "pass": false
+  },
+  "reason": "offsets: 11 step(s), 107px total — −1px at y=288, −23px at y=2253, −6px at y=2670, −6px at y=2792, −6px at y=2858, −6px at y=2906, … 5 more (bound 100px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.6%)"
+}

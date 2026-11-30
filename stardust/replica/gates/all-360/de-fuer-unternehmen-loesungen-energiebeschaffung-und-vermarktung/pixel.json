@@ -1,0 +1,289 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7328,
+    "mode": "overlap"
+  },
+  "heightDelta": 34,
+  "differingPixels": 518121,
+  "pct": 19.64,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.39,
+  "textBoxes": 122,
+  "textPixels": 478248,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 22.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 28.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 43.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 30.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 27.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 27.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 13.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 13
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 10.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 23
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 7.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 13.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7328,
+      "pct": 14.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.95,
+    "differingPixels": 105247,
+    "compared": {
+      "width": 360,
+      "height": 7401,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 165,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 435,
+        "shift": -34,
+        "cumulative": -35
+      },
+      {
+        "y": 684,
+        "shift": 1,
+        "cumulative": -34
+      },
+      {
+        "y": 1180,
+        "shift": 29,
+        "cumulative": -5
+      },
+      {
+        "y": 1365,
+        "shift": 1,
+        "cumulative": -4
+      },
+      {
+        "y": 1756,
+        "shift": -14,
+        "cumulative": -18
+      },
+      {
+        "y": 2889,
+        "shift": -1,
+        "cumulative": -19
+      },
+      {
+        "y": 3047,
+        "shift": 1,
+        "cumulative": -18
+      },
+      {
+        "y": 3255,
+        "shift": -3,
+        "cumulative": -21
+      },
+      {
+        "y": 3546,
+        "shift": 5,
+        "cumulative": -16
+      },
+      {
+        "y": 3783,
+        "shift": -1,
+        "cumulative": -17
+      },
+      {
+        "y": 5639,
+        "shift": -18,
+        "cumulative": -35
+      },
+      {
+        "y": 6965,
+        "shift": 1,
+        "cumulative": -34
+      },
+      {
+        "y": 7162,
+        "shift": -1,
+        "cumulative": -35
+      },
+      {
+        "y": 7323,
+        "shift": 1,
+        "cumulative": -34
+      }
+    ],
+    "maxOffset": 35,
+    "totalShift": 112,
+    "insertedRows": 39,
+    "deletedRows": 73,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.6,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.4,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 14.5,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3,
+        "unaligned": 28.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.8,
+        "unaligned": 43.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.5,
+        "unaligned": 30.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.2,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.2,
+        "unaligned": 27.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.8,
+        "unaligned": 13
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4.8,
+        "unaligned": 10.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 7.6,
+        "unaligned": 23
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.5,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7362,
+        "pct": 0.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 112,
+    "pass": false
+  },
+  "reason": "offsets: 15 step(s), 112px total — −1px at y=165, −34px at y=435, +1px at y=684, +29px at y=1180, +1px at y=1365, −14px at y=1756, … 9 more (bound 74px)"
+}

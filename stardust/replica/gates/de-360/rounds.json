@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T13-33-52-903Z",
+          "at": "2026-11-23T13:33:52.903Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-24T00-08-16-115Z",
+          "at": "2026-11-24T00:08:16.115Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-01-02-658Z",
+          "at": "2026-11-24T04:01:02.658Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-48-19-768Z",
+          "at": "2026-11-24T04:48:19.768Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "de serves the same document as index; pixel aligned 1.19% Δh 2 clip 0 content 0; units off 5 = <span> vs <p> inline rects (Δw 6-11, Δh 4) and one origin blog-teaser image unloaded at probe time (origin 185x16 vs eds 328x185) — residual classes accepted on index (gates/index-360/rounds.json); blocks unchanged",
+          "at": "2026-11-23T13:34:05.499Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

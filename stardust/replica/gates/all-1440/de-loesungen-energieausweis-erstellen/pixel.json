@@ -1,0 +1,226 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-loesungen-energieausweis-erstellen/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-loesungen-energieausweis-erstellen/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5044,
+    "mode": "overlap"
+  },
+  "heightDelta": -7,
+  "differingPixels": 278089,
+  "pct": 4.58,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-loesungen-energieausweis-erstellen/diff.png",
+  "masks": [
+    {
+      "yA": 3992,
+      "h": 36,
+      "yB": 3992
+    },
+    {
+      "yA": 4072,
+      "h": 36,
+      "yB": 4072
+    },
+    {
+      "yA": 4132,
+      "h": 256,
+      "yB": 4132
+    },
+    {
+      "yA": 4432,
+      "h": 196,
+      "yB": 4432
+    },
+    {
+      "yA": 4652,
+      "h": 36,
+      "yB": 4652
+    },
+    {
+      "yA": 4712,
+      "h": 196,
+      "yB": 4712
+    },
+    {
+      "yA": 4952,
+      "h": 76,
+      "yB": 4952
+    }
+  ],
+  "maskedRows": 832,
+  "textPct": 17.29,
+  "textBoxes": 117,
+  "textPixels": 738737,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5044,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.03,
+    "differingPixels": 184513,
+    "compared": {
+      "width": 1440,
+      "height": 4235,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 845,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 3673,
+        "shift": 16,
+        "cumulative": 0
+      },
+      {
+        "y": 5044,
+        "shift": 7,
+        "cumulative": 7
+      }
+    ],
+    "maxOffset": 16,
+    "totalShift": 39,
+    "insertedRows": 23,
+    "deletedRows": 16,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.4,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.4,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7.6,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.4,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5,
+        "unaligned": 2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5044,
+        "pct": 30.4,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-loesungen-energieausweis-erstellen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 50,
+    "totalShift": 39,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.32%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/energieausweis-erstellen"
+  }
+}

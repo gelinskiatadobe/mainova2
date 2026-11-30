@@ -1,0 +1,102 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T21:11:25.969Z",
+  "url": "https://www.mainova.de/de/mainova-erfahrungen",
+  "width": 360,
+  "vh": 900,
+  "height": 6285,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6285,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6285,
+    5722
+  ],
+  "noiseFloor": 22.44,
+  "heightSpread": 563,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 96,
+      "pct": 12.3
+    },
+    {
+      "y": 1012,
+      "h": 536,
+      "pct": 23.1
+    },
+    {
+      "y": 1572,
+      "h": 256,
+      "pct": 20
+    },
+    {
+      "y": 1852,
+      "h": 276,
+      "pct": 74.2
+    },
+    {
+      "y": 2172,
+      "h": 1296,
+      "pct": 83.7
+    },
+    {
+      "y": 3492,
+      "h": 396,
+      "pct": 23
+    },
+    {
+      "y": 3912,
+      "h": 1810,
+      "pct": 100
+    }
+  ],
+  "variableShare": 81.54,
+  "maskArg": "812:96,1012:536,1572:256,1852:276,2172:1296,3492:396,3912:1810",
+  "stable": false,
+  "reason": "heights 6285 vs 5722",
+  "frozenAt": "2026-11-23T21:12:14.504Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

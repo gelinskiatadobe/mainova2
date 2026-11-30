@@ -1,0 +1,1177 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T19:50:14.912Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-befundpruefung-zaehlerstaende",
+      "de-energie-fuer-junge-koepfe",
+      "de-fernwaerme-stellenangebote",
+      "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "de-fuer-unternehmen-loesungen-energie-contracting",
+      "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+      "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "de-fuer-unternehmen-loesungen-referenzen",
+      "de-fuer-unternehmen-tarife"
+    ]
+  },
+  "totals": {
+    "pages": 10,
+    "pass": 2,
+    "pixelOnlyPass": 4,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 5,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 7,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 4,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 4,
+    "referenceUnstable": 5,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "de-befundpruefung-zaehlerstaende",
+      "path": "/de/befundpruefung-zaehlerstaende",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (Roboto vs none) after priming; not frozen (stardust/replica/gates/all-360/de-befundpruefung-zaehlerstaende/reference-unstable.json)",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 17 hidden 0 missing 6"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 6,
+        "off": 17,
+        "hidden": 0,
+        "missing": 6,
+        "errors": 0,
+        "requiredOff": 23
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (Roboto vs none) after priming; not frozen (stardust/replica/gates/all-360/de-befundpruefung-zaehlerstaende/reference-unstable.json)"
+    },
+    {
+      "slug": "de-energie-fuer-junge-koepfe",
+      "path": "/de/energie-fuer-junge-koepfe",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 4275 vs 3647 after priming; not frozen (stardust/replica/gates/all-360/de-energie-fuer-junge-koepfe/reference-unstable.json)",
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 11,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 4275 vs 3647 after priming; not frozen (stardust/replica/gates/all-360/de-energie-fuer-junge-koepfe/reference-unstable.json)"
+    },
+    {
+      "slug": "de-fernwaerme-stellenangebote",
+      "path": "/de/fernwaerme-stellenangebote",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 9682 vs 9761 after priming; not frozen (stardust/replica/gates/all-360/de-fernwaerme-stellenangebote/reference-unstable.json)",
+        "units off 4 hidden 0 missing 2"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 4,
+        "off": 4,
+        "hidden": 0,
+        "missing": 2,
+        "errors": 0,
+        "requiredOff": 6
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 9682 vs 9761 after priming; not frozen (stardust/replica/gates/all-360/de-fernwaerme-stellenangebote/reference-unstable.json)"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "path": "/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 25.65,
+      "textPct": 22.81,
+      "heightDelta": -145,
+      "originH": 7127,
+      "edsH": 7272,
+      "alignedPct": 4.45,
+      "alignedUsed": true,
+      "totalShift": 159,
+      "steps": [
+        {
+          "y": 161,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1348,
+          "shift": 31,
+          "cumulative": 30
+        },
+        {
+          "y": 1784,
+          "shift": -1,
+          "cumulative": 29
+        },
+        {
+          "y": 1924,
+          "shift": 1,
+          "cumulative": 30
+        },
+        {
+          "y": 2198,
+          "shift": -1,
+          "cumulative": 29
+        },
+        {
+          "y": 2340,
+          "shift": 1,
+          "cumulative": 30
+        },
+        {
+          "y": 3978,
+          "shift": -1,
+          "cumulative": 29
+        },
+        {
+          "y": 4120,
+          "shift": 1,
+          "cumulative": 30
+        },
+        {
+          "y": 4417,
+          "shift": -1,
+          "cumulative": 29
+        },
+        {
+          "y": 4576,
+          "shift": 6,
+          "cumulative": 35
+        },
+        {
+          "y": 4809,
+          "shift": -1,
+          "cumulative": 34
+        },
+        {
+          "y": 4952,
+          "shift": 1,
+          "cumulative": 35
+        }
+      ],
+      "offsetBound": 71,
+      "offsetTolerance": 356,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 159px total, largest step 76px (strict bound 71px, tolerance 356px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 21,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 276,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 3.17%)",
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "noiseFloor": 3.17,
+      "variableRows": 276,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:44.2%",
+        "2000-2500:34.4%",
+        "2500-3000:37.7%",
+        "3000-3500:35.8%",
+        "3500-4000:32.5%",
+        "4000-4500:34.9%",
+        "4500-5000:37.7%",
+        "5500-6000:20%",
+        "6500-7000:30.4%",
+        "7000-7127:36%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+      "path": "/de/fuer-unternehmen/loesungen/energie-contracting",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 40.51,
+      "textPct": 32.5,
+      "heightDelta": -1167,
+      "originH": 11507,
+      "edsH": 12674,
+      "alignedPct": 40.34,
+      "alignedUsed": true,
+      "totalShift": 1167,
+      "steps": [
+        {
+          "y": 7646,
+          "shift": 309,
+          "cumulative": 309
+        },
+        {
+          "y": 8679,
+          "shift": 36,
+          "cumulative": 345
+        },
+        {
+          "y": 9817,
+          "shift": 25,
+          "cumulative": 370
+        },
+        {
+          "y": 11507,
+          "shift": 797,
+          "cumulative": 1167
+        }
+      ],
+      "offsetBound": 115,
+      "offsetTolerance": 575,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 40.34% (unaligned 40.51%) > 10%",
+        "Δh -1167px > 5% of 11507",
+        "units off 19 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 19,
+        "off": 19,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 19
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energie-contracting",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:15.6%",
+        "1500-2000:15.7%",
+        "2000-2500:23.9%",
+        "2500-3000:22.7%",
+        "5500-6000:21.4%",
+        "6500-7000:94%",
+        "7000-7500:59.2%",
+        "7500-8000:34.3%",
+        "8000-8500:76.7%",
+        "8500-9000:85.1%",
+        "9000-9500:75.4%",
+        "9500-10000:58.9%",
+        "10000-10500:90%",
+        "10500-11000:92.4%",
+        "11000-11500:87.5%",
+        "11500-11507:100%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+      "path": "/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 9268 vs 9163 after priming; not frozen (stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energie-selbst-erzeugen/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 21,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 9268 vs 9163 after priming; not frozen (stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energie-selbst-erzeugen/reference-unstable.json)"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "path": "/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.03,
+      "textPct": 24.11,
+      "heightDelta": -97,
+      "originH": 7362,
+      "edsH": 7459,
+      "alignedPct": 5.19,
+      "alignedUsed": true,
+      "totalShift": 207,
+      "steps": [
+        {
+          "y": 165,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 435,
+          "shift": -34,
+          "cumulative": -35
+        },
+        {
+          "y": 684,
+          "shift": 1,
+          "cumulative": -34
+        },
+        {
+          "y": 1180,
+          "shift": 29,
+          "cumulative": -5
+        },
+        {
+          "y": 1365,
+          "shift": 1,
+          "cumulative": -4
+        },
+        {
+          "y": 1756,
+          "shift": -14,
+          "cumulative": -18
+        },
+        {
+          "y": 2889,
+          "shift": -1,
+          "cumulative": -19
+        },
+        {
+          "y": 3047,
+          "shift": 1,
+          "cumulative": -18
+        },
+        {
+          "y": 3255,
+          "shift": -3,
+          "cumulative": -21
+        },
+        {
+          "y": 3546,
+          "shift": 5,
+          "cumulative": -16
+        },
+        {
+          "y": 3783,
+          "shift": -1,
+          "cumulative": -17
+        },
+        {
+          "y": 5657,
+          "shift": 37,
+          "cumulative": 20
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 368,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 207px total, largest step 76px (strict bound 74px, tolerance 368px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 5,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 16,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:22.4%",
+        "1500-2000:28.5%",
+        "2000-2500:43.5%",
+        "2500-3000:30.4%",
+        "3000-3500:27.5%",
+        "3500-4000:27.2%",
+        "5500-6000:19.2%",
+        "7000-7362:29.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "path": "/de/fuer-unternehmen/loesungen/energieeffizienz-steigern",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.63,
+      "textPct": 21.66,
+      "heightDelta": -115,
+      "originH": 8053,
+      "edsH": 8168,
+      "alignedPct": 3.2,
+      "alignedUsed": true,
+      "totalShift": 177,
+      "steps": [
+        {
+          "y": 177,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 425,
+          "shift": -20,
+          "cumulative": -21
+        },
+        {
+          "y": 780,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 1083,
+          "shift": -1,
+          "cumulative": -21
+        },
+        {
+          "y": 1226,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 1474,
+          "shift": -1,
+          "cumulative": -21
+        },
+        {
+          "y": 1622,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 1871,
+          "shift": -1,
+          "cumulative": -21
+        },
+        {
+          "y": 2038,
+          "shift": 6,
+          "cumulative": -15
+        },
+        {
+          "y": 2303,
+          "shift": -1,
+          "cumulative": -16
+        },
+        {
+          "y": 2557,
+          "shift": 1,
+          "cumulative": -15
+        },
+        {
+          "y": 2695,
+          "shift": -1,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 81,
+      "offsetTolerance": 402,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 177px total, largest step 76px (strict bound 81px, tolerance 402px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 19,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 196,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.04%)",
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "noiseFloor": 0.04,
+      "variableRows": 196,
+      "hint": null,
+      "hotBands": [
+        "500-1000:21.3%",
+        "1000-1500:37.5%",
+        "1500-2000:33.8%",
+        "2500-3000:33.7%",
+        "3000-3500:20.7%",
+        "7500-8000:32.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-referenzen",
+      "path": "/de/fuer-unternehmen/loesungen/referenzen",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 6727 vs 6747 after priming; not frozen (stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-referenzen/reference-unstable.json)",
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 19,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 6727 vs 6747 after priming; not frozen (stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-referenzen/reference-unstable.json)"
+    },
+    {
+      "slug": "de-fuer-unternehmen-tarife",
+      "path": "/de/fuer-unternehmen/tarife",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.01,
+      "textPct": 22.09,
+      "heightDelta": -65,
+      "originH": 5388,
+      "edsH": 5453,
+      "alignedPct": 2.91,
+      "alignedUsed": true,
+      "totalShift": 93,
+      "steps": [
+        {
+          "y": 169,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 637,
+          "shift": -10,
+          "cumulative": -11
+        },
+        {
+          "y": 1357,
+          "shift": -1,
+          "cumulative": -12
+        },
+        {
+          "y": 1877,
+          "shift": 1,
+          "cumulative": -11
+        },
+        {
+          "y": 2287,
+          "shift": -1,
+          "cumulative": -12
+        },
+        {
+          "y": 2741,
+          "shift": 1,
+          "cumulative": -11
+        },
+        {
+          "y": 4718,
+          "shift": 76,
+          "cumulative": 65
+        },
+        {
+          "y": 5188,
+          "shift": -1,
+          "cumulative": 64
+        },
+        {
+          "y": 5349,
+          "shift": 1,
+          "cumulative": 65
+        }
+      ],
+      "offsetBound": 54,
+      "offsetTolerance": 269,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 93px total, largest step 76px (strict bound 54px, tolerance 269px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 36,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-tarife",
+      "noiseFloor": 0.01,
+      "variableRows": 36,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:26.8%",
+        "1500-2000:36.9%",
+        "2000-2500:18.2%",
+        "2500-3000:27.5%",
+        "3000-3500:19.5%",
+        "3500-4000:15.3%",
+        "5000-5388:21.1%"
+      ],
+      "error": null
+    }
+  ]
+}

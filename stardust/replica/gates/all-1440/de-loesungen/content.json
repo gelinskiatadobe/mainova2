@@ -1,0 +1,5592 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-23T22:53:08.517Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/loesungen",
+  "at": "2026-11-23T22:52:48.300Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5096,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/loesungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element.portal-nav__element--active",
+    "x": 694,
+    "y": 0,
+    "w": 78,
+    "h": 32,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 798,
+    "y": 0,
+    "w": 109,
+    "h": 32,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 932,
+    "y": 0,
+    "w": 177,
+    "h": 32,
+    "text": "für die wohnungswirtschaft",
+    "href": "/de/wohnungswirtschaft"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 1134,
+    "y": 0,
+    "w": 87,
+    "h": 32,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 1246,
+    "y": 0,
+    "w": 50,
+    "h": 32,
+    "text": "karriere",
+    "href": "/de/karriere-verteiler"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "text": "tarife"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "label": "trigger",
+    "value": "tarife",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element.main-nav__element--active",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "text": "lösungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element.main-nav__element--active",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "label": "trigger",
+    "value": "lösungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "text": "service"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "label": "trigger",
+    "value": "service",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "label": "trigger",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element.meta__element-my-mainova",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "text": "onlineservice"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "kontakt"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "suche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div.main-nav__logo-wrapper.hide-mobile > a.main-nav__logo",
+    "x": 144,
+    "y": 0,
+    "w": 176,
+    "h": 72,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav__logo-wrapper.hide-mobile > a.main-nav__logo > img",
+    "x": 160,
+    "y": 16,
+    "w": 144,
+    "h": 40,
+    "text": "mainova (link zur startseite)",
+    "file": "mainova-logo-2-svg-data"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage__image > picture > img.image-ratio",
+    "x": -110,
+    "y": 69,
+    "w": 1661,
+    "h": 615,
+    "text": "lösungen für privatkunden",
+    "file": "buehne-fuer-zuhause-loesungen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage.module-stage-start > div.module-stage__contentbox.module-stage__contentbox--bgblue > h1.module-stage__headline",
+    "x": 532,
+    "y": 439,
+    "w": 407,
+    "h": 28,
+    "level": 1,
+    "text": "smarte lösungen für ihr zuhause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage__contentbox.module-stage__contentbox--bgblue > div.text-box > p",
+    "x": 496,
+    "y": 503,
+    "w": 480,
+    "h": 80,
+    "text": "Smarte Ladelösungen für Elektroautos oder eine Solaranlage für Sonnenstrom vom e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-linkteaser > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 715,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "unsere energielösungen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#142498 > div.module-linkteaser__item-wrapper > span.module-linkteaser__item-description",
+    "x": 184,
+    "y": 885,
+    "w": 272,
+    "h": 30,
+    "text": "eMobility-Ladelösungen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#142498 > div.module-linkteaser__item-wrapper > h3.module-linkteaser__item-headline",
+    "x": 184,
+    "y": 915,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "elektroauto laden zu hause"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-linkteaser__item-wrapper > span.module-linkteaser__item-link > a.btn.btn--loader",
+    "x": 258,
+    "y": 1019,
+    "w": 125,
+    "h": 44,
+    "text": "wallboxen",
+    "href": "/de/loesungen/elektromobilitaet/wallbox-kaufen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#27328 > div.module-linkteaser__item-wrapper > span.module-linkteaser__item-description",
+    "x": 560,
+    "y": 885,
+    "w": 272,
+    "h": 30,
+    "text": "Strom vom eigenen Dach"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#27328 > div.module-linkteaser__item-wrapper > h3.module-linkteaser__item-headline",
+    "x": 560,
+    "y": 915,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "photovoltaik für zu hause"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-linkteaser__item-wrapper > span.module-linkteaser__item-link > a.btn.btn--loader",
+    "x": 604,
+    "y": 1019,
+    "w": 183,
+    "h": 44,
+    "text": "pv-strom erzeugen",
+    "href": "/de/loesungen/photovoltaik-beratung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#27330 > div.module-linkteaser__item-wrapper > span.module-linkteaser__item-description",
+    "x": 936,
+    "y": 885,
+    "w": 272,
+    "h": 30,
+    "text": "Standorte und Ladeanleitung"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#27330 > div.module-linkteaser__item-wrapper > h3.module-linkteaser__item-headline",
+    "x": 936,
+    "y": 915,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "elektroauto laden unterwegs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-linkteaser__item-wrapper > span.module-linkteaser__item-link > a.btn.btn--loader",
+    "x": 961,
+    "y": 1019,
+    "w": 223,
+    "h": 44,
+    "text": "öffentliche ladestationen",
+    "href": "/de/loesungen/elektromobilitaet/ladestationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#27332 > div.module-linkteaser__item-wrapper > span.module-linkteaser__item-description",
+    "x": 184,
+    "y": 1175,
+    "w": 272,
+    "h": 30,
+    "text": "Online-Erstellung leichtgemacht"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#27332 > div.module-linkteaser__item-wrapper > h3.module-linkteaser__item-headline",
+    "x": 184,
+    "y": 1205,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "energieausweis erstellen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-linkteaser__item-wrapper > span.module-linkteaser__item-link > a.btn.btn--loader",
+    "x": 241,
+    "y": 1309,
+    "w": 159,
+    "h": 44,
+    "text": "energieausweis",
+    "href": "/de/loesungen/energieausweis-erstellen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#136546 > div.module-linkteaser__item-wrapper > span.module-linkteaser__item-description",
+    "x": 560,
+    "y": 1175,
+    "w": 272,
+    "h": 30,
+    "text": "Die passende Lösung für Ihr Zuhause"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#136546 > div.module-linkteaser__item-wrapper > h3.module-linkteaser__item-headline",
+    "x": 560,
+    "y": 1205,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "heizen mit wärmepumpe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-linkteaser__item-wrapper > span.module-linkteaser__item-link > a.btn.btn--loader",
+    "x": 622,
+    "y": 1309,
+    "w": 148,
+    "h": 44,
+    "text": "wärmepumpe",
+    "href": "/de/loesungen/waermepumpe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article.module-article-threeitems > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 1513,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "weitere serviceangebote für sie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#20372 > div.module-article__item-image > a",
+    "x": 144,
+    "y": 1799,
+    "w": 363,
+    "h": 19,
+    "text": "zwei personen hören einer dritten zu, mann nickt zustimmend.",
+    "href": "/de/loesungen/energieberater-finden"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 1610,
+    "w": 363,
+    "h": 204,
+    "text": "zwei personen hören einer dritten zu, mann nickt zustimmend.",
+    "file": "buehne-energieberatung"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#20372 > div.module-article__item-wrapper > h3.module-article__item-headline",
+    "x": 144,
+    "y": 1834,
+    "w": 363,
+    "h": 34,
+    "level": 3,
+    "text": "energieberater finden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > div.module-article__item-text.text-box > p",
+    "x": 144,
+    "y": 1892,
+    "w": 326,
+    "h": 60,
+    "text": "Mainova-Experten beraten Kunden rund um passende Tarife, Möglichkeiten zur Senku"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > span.module-article__item-link > a.link",
+    "x": 144,
+    "y": 1972,
+    "w": 130,
+    "h": 24,
+    "text": "energieberatung",
+    "href": "/de/loesungen/energieberater-finden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#20400 > div.module-article__item-image > a",
+    "x": 539,
+    "y": 1799,
+    "w": 363,
+    "h": 19,
+    "text": "fünf leute sitzen auf einer couch.",
+    "href": "/de/service/weitere-angebote/mainova-pulse"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 539,
+    "y": 1610,
+    "w": 363,
+    "h": 204,
+    "text": "fünf leute sitzen auf einer couch.",
+    "file": "buehne-mainova-pulse"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#20400 > div.module-article__item-wrapper > h3.module-article__item-headline",
+    "x": 539,
+    "y": 1834,
+    "w": 363,
+    "h": 34,
+    "level": 3,
+    "text": "mainova pulse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-text.text-box > p > span",
+    "x": 539,
+    "y": 1894,
+    "w": 323,
+    "h": 96,
+    "text": "Mainova Pulse ist die neue Plattform für alle, die mitreden, mitgestalten und mi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > span.module-article__item-link > a.link",
+    "x": 539,
+    "y": 2012,
+    "w": 141,
+    "h": 24,
+    "text": "jetzt mitgestalten",
+    "href": "/de/service/weitere-angebote/mainova-pulse"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#20922 > div.module-article__item-image > a",
+    "x": 933,
+    "y": 1799,
+    "w": 363,
+    "h": 19,
+    "text": "mann mit brille schaut auf sein handy während er seine waschmaschine bedient.",
+    "href": "/de/wissenswertes/ratgeber/energiesparen"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 933,
+    "y": 1610,
+    "w": 363,
+    "h": 204,
+    "text": "mann mit brille schaut auf sein handy während er seine wasch",
+    "file": "bild-buehne-energiesparen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#20922 > div.module-article__item-wrapper > h3.module-article__item-headline",
+    "x": 933,
+    "y": 1834,
+    "w": 363,
+    "h": 67,
+    "level": 3,
+    "text": "energie sparen kann so einfach sein"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > div.module-article__item-text.text-box > p",
+    "x": 933,
+    "y": 1925,
+    "w": 326,
+    "h": 100,
+    "text": "Gewusst wie: Bei uns gibt’s viele wertvolle Energiespartipps fürs Kochen, Wasche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > span.module-article__item-link > a.link",
+    "x": 933,
+    "y": 2045,
+    "w": 179,
+    "h": 24,
+    "text": "energie sparen im alltag",
+    "href": "/de/wissenswertes/ratgeber/energiesparen"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 2178,
+    "w": 576,
+    "h": 384,
+    "text": "personengruppe in einem raum versammelt, stellt fragen an ei",
+    "file": "buehne-faq"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > div.module-teaser__item-content > h2.module-teaser__item-headline",
+    "x": 752,
+    "y": 2252,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "fragen zur energieversorgung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-content > div.module-teaser__item-text.text-box > p",
+    "x": 752,
+    "y": 2304,
+    "w": 512,
+    "h": 48,
+    "text": "Im Bereich „Wissenswertes“ haben wir Antworten auf FAQ – häufig gestellte Fragen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > span.module-article__item-link > a.btn.btn--loader",
+    "x": 752,
+    "y": 2444,
+    "w": 231,
+    "h": 44,
+    "text": "faq zur energieversorgung",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article.module-article-twoitems > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 2640,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "immer up to date"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#74058 > div.module-article__item-image > a",
+    "x": 144,
+    "y": 3038,
+    "w": 560,
+    "h": 19,
+    "text": "eine person in einem roten pullover benutzt ein tablet in einem raum mit großen ",
+    "href": "/de/wissenswertes/privatkunden-blog"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 2738,
+    "w": 560,
+    "h": 315,
+    "text": "eine person in einem roten pullover benutzt ein tablet in ei",
+    "file": "bild-blog-privatkunden"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#74058 > div.module-article__item-wrapper > h3.module-article__item-headline",
+    "x": 144,
+    "y": 3073,
+    "w": 560,
+    "h": 34,
+    "level": 3,
+    "text": "mainova blog"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > div.module-article__item-text.text-box > p",
+    "x": 144,
+    "y": 3131,
+    "w": 504,
+    "h": 40,
+    "text": "Hier geht schnell ein Licht auf! In unserem Blog beleuchten wir regelmäßig spann"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > span.module-article__item-link > a.link",
+    "x": 144,
+    "y": 3191,
+    "w": 211,
+    "h": 24,
+    "text": "energie von a bis z verstehen",
+    "href": "/de/wissenswertes/privatkunden-blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#75770 > div.module-article__item-image > a",
+    "x": 736,
+    "y": 3038,
+    "w": 560,
+    "h": 19,
+    "text": "ein mann hält sein tablet in der hand und hört einen podcast.",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 736,
+    "y": 2738,
+    "w": 560,
+    "h": 315,
+    "text": "ein mann hält sein tablet in der hand und hört einen podcast",
+    "file": "buehne-podcast-energiesparen-startseite"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#75770 > div.module-article__item-wrapper > h3.module-article__item-headline",
+    "x": 736,
+    "y": 3073,
+    "w": 560,
+    "h": 34,
+    "level": 3,
+    "text": "podcast „energieimpulse“"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > div.module-article__item-text.text-box > p",
+    "x": 736,
+    "y": 3131,
+    "w": 504,
+    "h": 40,
+    "text": "Der Name ist Programm: Unser Podcast liefert Impulse zu aktuellen Energiethemen,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-article__item-wrapper > span.module-article__item-link > a.link",
+    "x": 736,
+    "y": 3191,
+    "w": 133,
+    "h": 24,
+    "text": "hören sie selbst!",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 3324,
+    "w": 576,
+    "h": 384,
+    "text": "mann sitzt hinter der kamera und dreht eine filmszene",
+    "file": "buehne-energie-kompakt-mit-gba"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > div.module-teaser__item-content > h2.module-teaser__item-headline",
+    "x": 752,
+    "y": 3398,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "mainova energie kompakt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-content > div.module-teaser__item-text.text-box > p",
+    "x": 752,
+    "y": 3450,
+    "w": 512,
+    "h": 72,
+    "text": "Energie für vollen Durchblick! In unseren Videos schauen wir in die Energiezukun"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > span.module-article__item-link > a.btn.btn--loader",
+    "x": 752,
+    "y": 3590,
+    "w": 244,
+    "h": 44,
+    "text": "energie kompakt: alle videos",
+    "href": "/de/wissenswertes/energie-kompakt"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact > div.module-introbox > h2.module-headline",
+    "x": 345,
+    "y": 3786,
+    "w": 750,
+    "h": 68,
+    "level": 2,
+    "text": "wir sind persönlich für sie da"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-introbox > div.module-introbox--text.text-box > p",
+    "x": 345,
+    "y": 3869,
+    "w": 750,
+    "h": 24,
+    "text": "Sie haben Fragen zu Produkten und Bestellungen? Wir beraten Sie gerne:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__box-wrapper--row > div.module-contact__row-content > div.module-contact__row-headline",
+    "x": 713,
+    "y": 3957,
+    "w": 156,
+    "h": 24,
+    "text": "Telefon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__row-content > div.module-contact__row-number > a",
+    "x": 713,
+    "y": 3981,
+    "w": 129,
+    "h": 30,
+    "text": "069 80088077",
+    "href": "06980088077"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__row-content > div.module-contact__row-number > button.btn-tooltip.js-tooltip",
+    "x": 845,
+    "y": 3981,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__row-content > div.module-contact__row-number > button.btn-tooltip.js-tooltip",
+    "x": 845,
+    "y": 3981,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact-person__wrapper > div.module-contact-person__content-wrapper > a.btn.btn--loader",
+    "x": 671,
+    "y": 4027,
+    "w": 163,
+    "h": 44,
+    "text": "kontaktformular",
+    "href": "/de/kontakt"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4188,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4233,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4277,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4322,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4366,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4411,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 605,
+    "y": 4186,
+    "w": 300,
+    "h": 24,
+    "text": "Kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 4230,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 4294,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 4358,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 905,
+    "y": 4186,
+    "w": 300,
+    "h": 24,
+    "text": "Zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > a.footer-nav__tel-link",
+    "x": 905,
+    "y": 4226,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > button.btn-tooltip.js-tooltip",
+    "x": 1040,
+    "y": 4226,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > button.btn-tooltip.js-tooltip",
+    "x": 1040,
+    "y": 4226,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 905,
+    "y": 4285,
+    "w": 185,
+    "h": 44,
+    "text": "mainova newsletter",
+    "href": "/de/service/weitere-angebote/mainova-newsletter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__social > span.footer-headline",
+    "x": 144,
+    "y": 4540,
+    "w": 461,
+    "h": 24,
+    "text": "Folgen Sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 140,
+    "y": 4580,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf facebook",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 188,
+    "y": 4580,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf x",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 236,
+    "y": 4580,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf youtube",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 284,
+    "y": 4580,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf instagram",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 332,
+    "y": 4580,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf tiktok",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 380,
+    "y": 4580,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf linkedin",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__buttons > span.footer-headline",
+    "x": 605,
+    "y": 4540,
+    "w": 691,
+    "h": 24,
+    "text": "Mainova App"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 605,
+    "y": 4583,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 605,
+    "y": 4583,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "logo-play-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 743,
+    "y": 4583,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 743,
+    "y": 4583,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "logo-apple-store"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper.footer-info__wrapper--small > div.footer-info__gateway.footer-info__collapse > span.footer-headline",
+    "x": 144,
+    "y": 4713,
+    "w": 441,
+    "h": 24,
+    "text": "Tarife & Angebote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4765,
+    "w": 140,
+    "h": 24,
+    "text": "strom für zuhause",
+    "href": "/de/tarife/strom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4807,
+    "w": 145,
+    "h": 24,
+    "text": "erdgas für zuhause",
+    "href": "/de/tarife/erdgas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4849,
+    "w": 122,
+    "h": 24,
+    "text": "elektromobilität",
+    "href": "/de/loesungen/elektromobilitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4891,
+    "w": 178,
+    "h": 24,
+    "text": "energieausweis erstellen",
+    "href": "/de/loesungen/energieausweis-erstellen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 4933,
+    "w": 205,
+    "h": 24,
+    "text": "stromanbieter in ihrer region",
+    "href": "/de/ihr-stromanbieter-in-ihrer-region"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper.footer-info__wrapper--small > div.footer-info__topics.footer-info__collapse > span.footer-headline",
+    "x": 605,
+    "y": 4713,
+    "w": 691,
+    "h": 24,
+    "text": "Services & Informationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 4765,
+    "w": 75,
+    "h": 24,
+    "text": "podcast",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 4807,
+    "w": 129,
+    "h": 24,
+    "text": "umzugsmeldung",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 4849,
+    "w": 175,
+    "h": 24,
+    "text": "stromanbieter wechseln",
+    "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 4891,
+    "w": 124,
+    "h": 24,
+    "text": "freunde werben",
+    "href": "/de/service/weitere-angebote/freundschaftswerbung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 4933,
+    "w": 155,
+    "h": 24,
+    "text": "stromkennzeichnung",
+    "href": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 4765,
+    "w": 237,
+    "h": 24,
+    "text": "aktuelle versorgungsbedingungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 4807,
+    "w": 232,
+    "h": 24,
+    "text": "notruf und kontakt bei störungen",
+    "href": "/de/service/services-ohne-login/notruf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 4849,
+    "w": 116,
+    "h": 24,
+    "text": "servicequalität",
+    "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 4891,
+    "w": 102,
+    "h": 24,
+    "text": "service chat",
+    "href": "/de/service/services-ohne-login/chatbot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 4933,
+    "w": 254,
+    "h": 24,
+    "text": "hinweisgeber-/beschwerdeverfahren",
+    "href": "/de/ihre-mainova/ueber-uns/profil/compliance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-about > div.footer-about__wrapper > div.copyright",
+    "x": 144,
+    "y": 5048,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 591,
+    "y": 5042,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 710,
+    "y": 5042,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 836,
+    "y": 5042,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.footer-about__element > strong > a.link-footer.link-footer--mainovablue",
+    "x": 990,
+    "y": 5042,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 1180,
+    "y": 5042,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 5,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 95,
+    "controls": 74,
+    "total": 5
+   },
+   "groups": [
+    {
+     "kind": "CONTROL CLIPPED",
+     "advisory": false,
+     "n": 5,
+     "clipper": "div.module-article__item-image",
+     "path": "div.module-article__wrapper > div#20372 > div.module-article__item-image > a",
+     "text": "",
+     "cutMin": 4,
+     "cutMax": 4
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/loesungen",
+  "at": "2026-11-23T22:53:08.429Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5066,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/loesungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link.is-active",
+    "x": 694,
+    "y": 0,
+    "w": 78,
+    "h": 32,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 798,
+    "y": 0,
+    "w": 109,
+    "h": 32,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 932,
+    "y": 0,
+    "w": 177,
+    "h": 32,
+    "text": "für die wohnungswirtschaft",
+    "href": "/de/wohnungswirtschaft"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 1134,
+    "y": 0,
+    "w": 87,
+    "h": 32,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 1246,
+    "y": 0,
+    "w": 50,
+    "h": 32,
+    "text": "karriere",
+    "href": "/de/karriere-verteiler"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "text": "tarife"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "label": "trigger",
+    "value": "tarife",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "text": "lösungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "label": "trigger",
+    "value": "lösungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "text": "service"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "label": "trigger",
+    "value": "service",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "label": "trigger",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "text": "onlineservice"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "label": "trigger",
+    "value": "onlineservice",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "suche"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "label": "suche",
+    "value": "suche",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.main-nav-logo-wrap > a.main-nav-logo",
+    "x": 144,
+    "y": 0,
+    "w": 176,
+    "h": 72,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo-wrap > a.main-nav-logo > img",
+    "x": 160,
+    "y": 16,
+    "w": 144,
+    "h": 40,
+    "text": "",
+    "file": "mainova-logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-media-wide > picture > img",
+    "x": -110,
+    "y": 68,
+    "w": 1661,
+    "h": 615,
+    "text": "lösungen für privatkunden",
+    "file": "media_10a50901f9ae0928c07b877fbf18f43e03"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box > div.stage-box-title > h1#smarte-lösungen-für-ihr-zuhause",
+    "x": 532,
+    "y": 439,
+    "w": 407,
+    "h": 28,
+    "level": 1,
+    "text": "smarte lösungen für ihr zuhause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box > div.stage-box-text > p",
+    "x": 496,
+    "y": 503,
+    "w": 480,
+    "h": 80,
+    "text": "Smarte Ladelösungen für Elektroautos oder eine Solaranlage für Sonnenstrom vom e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.link-teaser-container > div.default-content-wrapper > h2#unsere-energielösungen",
+    "x": 240,
+    "y": 715,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "unsere energielösungen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > div.link-teaser-eyebrow > p",
+    "x": 184,
+    "y": 855,
+    "w": 272,
+    "h": 30,
+    "text": "eMobility-Ladelösungen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-card.link-teaser-card-described > div.link-teaser-body > h3#elektroauto-laden-zu-hause",
+    "x": 184,
+    "y": 885,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "elektroauto laden zu hause"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > p.button-wrapper > a.button.primary",
+    "x": 258,
+    "y": 989,
+    "w": 125,
+    "h": 44,
+    "text": "wallboxen",
+    "href": "/de/loesungen/elektromobilitaet/wallbox-kaufen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > div.link-teaser-eyebrow > p",
+    "x": 560,
+    "y": 855,
+    "w": 272,
+    "h": 30,
+    "text": "Strom vom eigenen Dach"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-card.link-teaser-card-described > div.link-teaser-body > h3#photovoltaik-für-zu-hause",
+    "x": 560,
+    "y": 885,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "photovoltaik für zu hause"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > p.button-wrapper > a.button.primary",
+    "x": 604,
+    "y": 989,
+    "w": 183,
+    "h": 44,
+    "text": "pv-strom erzeugen",
+    "href": "/de/loesungen/photovoltaik-beratung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > div.link-teaser-eyebrow > p",
+    "x": 936,
+    "y": 855,
+    "w": 272,
+    "h": 30,
+    "text": "Standorte und Ladeanleitung"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-card.link-teaser-card-described > div.link-teaser-body > h3#elektroauto-laden-unterwegs",
+    "x": 936,
+    "y": 885,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "elektroauto laden unterwegs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > p.button-wrapper > a.button.primary",
+    "x": 961,
+    "y": 989,
+    "w": 223,
+    "h": 44,
+    "text": "öffentliche ladestationen",
+    "href": "/de/loesungen/elektromobilitaet/ladestationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > div.link-teaser-eyebrow > p",
+    "x": 184,
+    "y": 1145,
+    "w": 272,
+    "h": 30,
+    "text": "Online-Erstellung leichtgemacht"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-card.link-teaser-card-described > div.link-teaser-body > h3#energieausweis-erstellen",
+    "x": 184,
+    "y": 1175,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "energieausweis erstellen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > p.button-wrapper > a.button.primary",
+    "x": 241,
+    "y": 1279,
+    "w": 159,
+    "h": 44,
+    "text": "energieausweis",
+    "href": "/de/loesungen/energieausweis-erstellen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > div.link-teaser-eyebrow > p",
+    "x": 560,
+    "y": 1145,
+    "w": 272,
+    "h": 30,
+    "text": "Die passende Lösung für Ihr Zuhause"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-card.link-teaser-card-described > div.link-teaser-body > h3#heizen-mit-wärmepumpe",
+    "x": 560,
+    "y": 1175,
+    "w": 272,
+    "h": 80,
+    "level": 3,
+    "text": "heizen mit wärmepumpe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-teaser-body > p.button-wrapper > a.button.primary",
+    "x": 622,
+    "y": 1279,
+    "w": 148,
+    "h": 44,
+    "text": "wärmepumpe",
+    "href": "/de/loesungen/waermepumpe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.blog-teaser-container > div.default-content-wrapper > h2#weitere-serviceangebote-für-sie",
+    "x": 240,
+    "y": 1483,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "weitere serviceangebote für sie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.blog-teaser-item > div.blog-teaser-img > a",
+    "x": 144,
+    "y": 1769,
+    "w": 363,
+    "h": 19,
+    "text": "zwei personen hören einer dritten zu, mann nickt zustimmend.",
+    "href": "/de/loesungen/energieberater-finden"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 144,
+    "y": 1580,
+    "w": 363,
+    "h": 204,
+    "text": "zwei personen hören einer dritten zu, mann nickt zustimmend.",
+    "file": "media_1f8a0b058f3de291c29375abcda3e685ee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-title > h3#energieberater-finden",
+    "x": 144,
+    "y": 1804,
+    "w": 363,
+    "h": 34,
+    "level": 3,
+    "text": "energieberater finden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-text > p",
+    "x": 144,
+    "y": 1862,
+    "w": 326,
+    "h": 60,
+    "text": "Mainova-Experten beraten Kunden rund um passende Tarife, Möglichkeiten zur Senku"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-link > p > a.arrow-link",
+    "x": 144,
+    "y": 1942,
+    "w": 130,
+    "h": 24,
+    "text": "energieberatung",
+    "href": "/de/loesungen/energieberater-finden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.blog-teaser-item > div.blog-teaser-img > a",
+    "x": 539,
+    "y": 1769,
+    "w": 363,
+    "h": 19,
+    "text": "fünf leute sitzen auf einer couch.",
+    "href": "/de/service/weitere-angebote/mainova-pulse"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 539,
+    "y": 1580,
+    "w": 363,
+    "h": 204,
+    "text": "fünf leute sitzen auf einer couch.",
+    "file": "media_1a4211c314c976f087fd397c6c67ca6595"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-title > h3#mainova-pulse",
+    "x": 539,
+    "y": 1804,
+    "w": 363,
+    "h": 34,
+    "level": 3,
+    "text": "mainova pulse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-text > p",
+    "x": 539,
+    "y": 1862,
+    "w": 326,
+    "h": 100,
+    "text": "Mainova Pulse ist die neue Plattform für alle, die mitreden, mitgestalten und mi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-link > p > a.arrow-link",
+    "x": 539,
+    "y": 1982,
+    "w": 141,
+    "h": 24,
+    "text": "jetzt mitgestalten",
+    "href": "/de/service/weitere-angebote/mainova-pulse"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.blog-teaser-item > div.blog-teaser-img > a",
+    "x": 933,
+    "y": 1769,
+    "w": 363,
+    "h": 19,
+    "text": "mann mit brille schaut auf sein handy während er seine waschmaschine bedient.",
+    "href": "/de/wissenswertes/ratgeber/energiesparen"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 933,
+    "y": 1580,
+    "w": 363,
+    "h": 204,
+    "text": "mann mit brille schaut auf sein handy während er seine wasch",
+    "file": "media_12f4f3b9167a92ecaca7bd3dddc5b8cc46"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-title > h3#energie-sparen-kann-so-einfach-sein",
+    "x": 933,
+    "y": 1804,
+    "w": 363,
+    "h": 67,
+    "level": 3,
+    "text": "energie sparen kann so einfach sein"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-text > p",
+    "x": 933,
+    "y": 1895,
+    "w": 326,
+    "h": 100,
+    "text": "Gewusst wie: Bei uns gibt’s viele wertvolle Energiespartipps fürs Kochen, Wasche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-link > p > a.arrow-link",
+    "x": 933,
+    "y": 2015,
+    "w": 179,
+    "h": 24,
+    "text": "energie sparen im alltag",
+    "href": "/de/wissenswertes/ratgeber/energiesparen"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 144,
+    "y": 2148,
+    "w": 576,
+    "h": 384,
+    "text": "personengruppe in einem raum versammelt, stellt fragen an ei",
+    "file": "media_1e544a460fc3a93779a84d61702f872aa4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#fragen-zur-energieversorgung",
+    "x": 752,
+    "y": 2222,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "fragen zur energieversorgung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-text > p",
+    "x": 752,
+    "y": 2274,
+    "w": 512,
+    "h": 48,
+    "text": "Im Bereich „Wissenswertes“ haben wir Antworten auf FAQ – häufig gestellte Fragen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-cta > p.button-wrapper > a.button.secondary",
+    "x": 752,
+    "y": 2414,
+    "w": 231,
+    "h": 44,
+    "text": "faq zur energieversorgung",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.blog-teaser-container > div.default-content-wrapper > h2#immer-up-to-date",
+    "x": 240,
+    "y": 2610,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "immer up to date"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.blog-teaser-item > div.blog-teaser-img > a",
+    "x": 144,
+    "y": 3008,
+    "w": 560,
+    "h": 19,
+    "text": "eine person in einem roten pullover benutzt ein tablet in einem raum mit großen ",
+    "href": "/de/wissenswertes/privatkunden-blog"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 144,
+    "y": 2708,
+    "w": 560,
+    "h": 315,
+    "text": "eine person in einem roten pullover benutzt ein tablet in ei",
+    "file": "media_13cf280de935bb524eddf84143df43b633"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-title > h3#mainova-blog",
+    "x": 144,
+    "y": 3043,
+    "w": 560,
+    "h": 34,
+    "level": 3,
+    "text": "mainova blog"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-text > p",
+    "x": 144,
+    "y": 3101,
+    "w": 504,
+    "h": 40,
+    "text": "Hier geht schnell ein Licht auf! In unserem Blog beleuchten wir regelmäßig spann"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-link > p > a.arrow-link",
+    "x": 144,
+    "y": 3161,
+    "w": 211,
+    "h": 24,
+    "text": "energie von a bis z verstehen",
+    "href": "/de/wissenswertes/privatkunden-blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.blog-teaser-item > div.blog-teaser-img > a",
+    "x": 736,
+    "y": 3008,
+    "w": 560,
+    "h": 19,
+    "text": "ein mann hält sein tablet in der hand und hört einen podcast.",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 736,
+    "y": 2708,
+    "w": 560,
+    "h": 315,
+    "text": "ein mann hält sein tablet in der hand und hört einen podcast",
+    "file": "media_1776115557691fa2c3de663787983cdd0c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-title > h3#podcast-energieimpulse",
+    "x": 736,
+    "y": 3043,
+    "w": 560,
+    "h": 34,
+    "level": 3,
+    "text": "podcast „energieimpulse“"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-body > div.blog-teaser-text > p",
+    "x": 736,
+    "y": 3101,
+    "w": 504,
+    "h": 40,
+    "text": "Der Name ist Programm: Unser Podcast liefert Impulse zu aktuellen Energiethemen,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-teaser-link > p > a.arrow-link",
+    "x": 736,
+    "y": 3161,
+    "w": 133,
+    "h": 24,
+    "text": "hören sie selbst!",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 144,
+    "y": 3294,
+    "w": 576,
+    "h": 384,
+    "text": "mann sitzt hinter der kamera und dreht eine filmszene",
+    "file": "media_1ae6654a5021df07b8bf08218c9063b987"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#mainova-energie-kompakt",
+    "x": 752,
+    "y": 3368,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "mainova energie kompakt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-text > p",
+    "x": 752,
+    "y": 3420,
+    "w": 512,
+    "h": 72,
+    "text": "Energie für vollen Durchblick! In unseren Videos schauen wir in die Energiezukun"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-cta > p.button-wrapper > a.button.secondary",
+    "x": 752,
+    "y": 3560,
+    "w": 244,
+    "h": 44,
+    "text": "energie kompakt: alle videos",
+    "href": "/de/wissenswertes/energie-kompakt"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.contact-person-container > div.default-content-wrapper > h2#wir-sind-persönlich-für-sie-da",
+    "x": 345,
+    "y": 3756,
+    "w": 750,
+    "h": 68,
+    "level": 2,
+    "text": "wir sind persönlich für sie da"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.contact-person-container > div.default-content-wrapper > p",
+    "x": 345,
+    "y": 3839,
+    "w": 750,
+    "h": 24,
+    "text": "Sie haben Fragen zu Produkten und Bestellungen? Wir beraten Sie gerne:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-row-content > div.contact-person-label > p",
+    "x": 727,
+    "y": 3903,
+    "w": 101,
+    "h": 24,
+    "text": "Telefon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-value > p > a",
+    "x": 727,
+    "y": 3931,
+    "w": 77,
+    "h": 14,
+    "text": "069 80088077",
+    "href": "06980088077"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-value > p > button.tip",
+    "x": 804,
+    "y": 3927,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-value > p > button.tip",
+    "x": 804,
+    "y": 3927,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-cta > p.button-wrapper > a.button.secondary",
+    "x": 685,
+    "y": 3967,
+    "w": 163,
+    "h": 44,
+    "text": "kontaktformular",
+    "href": "/de/kontakt"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 4158,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 4203,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 4247,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 4292,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 4336,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 4381,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#kundenservice",
+    "x": 605,
+    "y": 4156,
+    "w": 300,
+    "h": 24,
+    "level": 3,
+    "text": "kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 4200,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 4264,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 4328,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#zählerstand-übermitteln",
+    "x": 905,
+    "y": 4156,
+    "w": 300,
+    "h": 24,
+    "level": 3,
+    "text": "zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > a.site-footer-tel-link",
+    "x": 905,
+    "y": 4196,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 1040,
+    "y": 4196,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 1040,
+    "y": 4196,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 905,
+    "y": 4255,
+    "w": 185,
+    "h": 44,
+    "text": "mainova newsletter",
+    "href": "/de/service/weitere-angebote/mainova-newsletter"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-social > h3#folgen-sie-uns-auf",
+    "x": 144,
+    "y": 4510,
+    "w": 461,
+    "h": 24,
+    "level": 3,
+    "text": "folgen sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 140,
+    "y": 4550,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 188,
+    "y": 4550,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 236,
+    "y": 4550,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 284,
+    "y": 4550,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 332,
+    "y": 4550,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 380,
+    "y": 4550,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-apps > h3#mainova-app",
+    "x": 605,
+    "y": 4510,
+    "w": 691,
+    "h": 24,
+    "level": 3,
+    "text": "mainova app"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 605,
+    "y": 4553,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 605,
+    "y": 4553,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "media_12547d118299efb71c7d714c0f6ce8456a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 743,
+    "y": 4553,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 743,
+    "y": 4553,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "media_18151d63dd6c9fee2a2471e16c7052731a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-gateway > h3#tarife--angebote",
+    "x": 144,
+    "y": 4683,
+    "w": 441,
+    "h": 24,
+    "level": 3,
+    "text": "tarife & angebote"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-collapse.site-footer-collapse-gateway > h3#tarife--angebote > span.site-footer-toggle-text",
+    "x": 144,
+    "y": 4683,
+    "w": 441,
+    "h": 24,
+    "text": "Tarife & Angebote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 4735,
+    "w": 140,
+    "h": 24,
+    "text": "strom für zuhause",
+    "href": "/de/tarife/strom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 4777,
+    "w": 145,
+    "h": 24,
+    "text": "erdgas für zuhause",
+    "href": "/de/tarife/erdgas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 4819,
+    "w": 122,
+    "h": 24,
+    "text": "elektromobilität",
+    "href": "/de/loesungen/elektromobilitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 4861,
+    "w": 178,
+    "h": 24,
+    "text": "energieausweis erstellen",
+    "href": "/de/loesungen/energieausweis-erstellen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 4903,
+    "w": 205,
+    "h": 24,
+    "text": "stromanbieter in ihrer region",
+    "href": "/de/ihr-stromanbieter-in-ihrer-region"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-topics > h3#services--informationen",
+    "x": 605,
+    "y": 4683,
+    "w": 691,
+    "h": 24,
+    "level": 3,
+    "text": "services & informationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-collapse.site-footer-collapse-topics > h3#services--informationen > span.site-footer-toggle-text",
+    "x": 605,
+    "y": 4683,
+    "w": 691,
+    "h": 24,
+    "text": "Services & Informationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 4735,
+    "w": 75,
+    "h": 24,
+    "text": "podcast",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 4777,
+    "w": 129,
+    "h": 24,
+    "text": "umzugsmeldung",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 4819,
+    "w": 175,
+    "h": 24,
+    "text": "stromanbieter wechseln",
+    "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 4861,
+    "w": 124,
+    "h": 24,
+    "text": "freunde werben",
+    "href": "/de/service/weitere-angebote/freundschaftswerbung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 4903,
+    "w": 155,
+    "h": 24,
+    "text": "stromkennzeichnung",
+    "href": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 4735,
+    "w": 237,
+    "h": 24,
+    "text": "aktuelle versorgungsbedingungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 4777,
+    "w": 232,
+    "h": 24,
+    "text": "notruf und kontakt bei störungen",
+    "href": "/de/service/services-ohne-login/notruf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 4819,
+    "w": 116,
+    "h": 24,
+    "text": "servicequalität",
+    "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 4861,
+    "w": 102,
+    "h": 24,
+    "text": "service chat",
+    "href": "/de/service/services-ohne-login/chatbot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 4903,
+    "w": 254,
+    "h": 24,
+    "text": "hinweisgeber-/beschwerdeverfahren",
+    "href": "/de/ihre-mainova/ueber-uns/profil/compliance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-about > div.site-footer-wrap.site-footer-wrap-about > p.site-footer-copyright",
+    "x": 144,
+    "y": 5018,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 591,
+    "y": 5012,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 710,
+    "y": 5012,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 836,
+    "y": 5012,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > strong > a.footer-link.footer-link-blue",
+    "x": 990,
+    "y": 5012,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 1180,
+    "y": 5012,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 95,
+    "controls": 74,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "smarte lösungen für ihr zuhause",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "unsere energielösungen",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "elektroauto laden zu hause",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "photovoltaik für zu hause",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "elektroauto laden unterwegs",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "energieausweis erstellen",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "heizen mit wärmepumpe",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "weitere serviceangebote für sie",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "energieberater finden",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "mainova pulse",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "energie sparen kann so einfach sein",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "fragen zur energieversorgung",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "immer up to date",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "mainova blog",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "podcast „energieimpulse“",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "mainova energie kompakt",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "wir sind persönlich für sie da",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 1,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 694,
+    "y": 8,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 798,
+    "y": 8,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 932,
+    "y": 8,
+    "w": 177,
+    "h": 16
+   },
+   {
+    "x": 1134,
+    "y": 8,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 8,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 598,
+    "y": 48,
+    "w": 61,
+    "h": 31
+   },
+   {
+    "x": 683,
+    "y": 48,
+    "w": 102,
+    "h": 31
+   },
+   {
+    "x": 808,
+    "y": 48,
+    "w": 78,
+    "h": 31
+   },
+   {
+    "x": 910,
+    "y": 48,
+    "w": 156,
+    "h": 31
+   },
+   {
+    "x": 1143,
+    "y": 56,
+    "w": 73,
+    "h": 15
+   },
+   {
+    "x": 532,
+    "y": 435,
+    "w": 407,
+    "h": 36
+   },
+   {
+    "x": 509,
+    "y": 503,
+    "w": 454,
+    "h": 19
+   },
+   {
+    "x": 506,
+    "y": 523,
+    "w": 460,
+    "h": 19
+   },
+   {
+    "x": 512,
+    "y": 543,
+    "w": 448,
+    "h": 19
+   },
+   {
+    "x": 563,
+    "y": 563,
+    "w": 346,
+    "h": 19
+   },
+   {
+    "x": 464,
+    "y": 713,
+    "w": 513,
+    "h": 60
+   },
+   {
+    "x": 244,
+    "y": 886,
+    "w": 152,
+    "h": 16
+   },
+   {
+    "x": 226,
+    "y": 912,
+    "w": 187,
+    "h": 45
+   },
+   {
+    "x": 201,
+    "y": 952,
+    "w": 238,
+    "h": 45
+   },
+   {
+    "x": 288,
+    "y": 1032,
+    "w": 65,
+    "h": 16
+   },
+   {
+    "x": 617,
+    "y": 886,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 567,
+    "y": 912,
+    "w": 259,
+    "h": 45
+   },
+   {
+    "x": 625,
+    "y": 952,
+    "w": 142,
+    "h": 45
+   },
+   {
+    "x": 634,
+    "y": 1032,
+    "w": 123,
+    "h": 16
+   },
+   {
+    "x": 981,
+    "y": 886,
+    "w": 182,
+    "h": 16
+   },
+   {
+    "x": 978,
+    "y": 912,
+    "w": 187,
+    "h": 45
+   },
+   {
+    "x": 940,
+    "y": 952,
+    "w": 265,
+    "h": 45
+   },
+   {
+    "x": 991,
+    "y": 1032,
+    "w": 163,
+    "h": 16
+   },
+   {
+    "x": 219,
+    "y": 1176,
+    "w": 203,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 1202,
+    "w": 248,
+    "h": 45
+   },
+   {
+    "x": 250,
+    "y": 1242,
+    "w": 140,
+    "h": 45
+   },
+   {
+    "x": 271,
+    "y": 1322,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 579,
+    "y": 1176,
+    "w": 234,
+    "h": 16
+   },
+   {
+    "x": 611,
+    "y": 1202,
+    "w": 170,
+    "h": 45
+   },
+   {
+    "x": 585,
+    "y": 1242,
+    "w": 223,
+    "h": 45
+   },
+   {
+    "x": 652,
+    "y": 1322,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 384,
+    "y": 1511,
+    "w": 672,
+    "h": 60
+   },
+   {
+    "x": 144,
+    "y": 1832,
+    "w": 270,
+    "h": 36
+   },
+   {
+    "x": 144,
+    "y": 1894,
+    "w": 268,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 1914,
+    "w": 299,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 1934,
+    "w": 312,
+    "h": 16
+   },
+   {
+    "x": 172,
+    "y": 1975,
+    "w": 102,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1832,
+    "w": 177,
+    "h": 36
+   },
+   {
+    "x": 539,
+    "y": 1894,
+    "w": 299,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1914,
+    "w": 312,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1934,
+    "w": 315,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1954,
+    "w": 323,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1974,
+    "w": 319,
+    "h": 16
+   },
+   {
+    "x": 567,
+    "y": 2015,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1832,
+    "w": 285,
+    "h": 36
+   },
+   {
+    "x": 933,
+    "y": 1866,
+    "w": 147,
+    "h": 36
+   },
+   {
+    "x": 933,
+    "y": 1927,
+    "w": 260,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1947,
+    "w": 308,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1967,
+    "w": 269,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1987,
+    "w": 316,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 2007,
+    "w": 152,
+    "h": 16
+   },
+   {
+    "x": 961,
+    "y": 2049,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 752,
+    "y": 2250,
+    "w": 475,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 2306,
+    "w": 473,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2330,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 2458,
+    "w": 171,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 2638,
+    "w": 363,
+    "h": 60
+   },
+   {
+    "x": 144,
+    "y": 3071,
+    "w": 165,
+    "h": 36
+   },
+   {
+    "x": 144,
+    "y": 3133,
+    "w": 460,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 3153,
+    "w": 408,
+    "h": 16
+   },
+   {
+    "x": 172,
+    "y": 3194,
+    "w": 183,
+    "h": 16
+   },
+   {
+    "x": 736,
+    "y": 3071,
+    "w": 326,
+    "h": 36
+   },
+   {
+    "x": 736,
+    "y": 3133,
+    "w": 419,
+    "h": 16
+   },
+   {
+    "x": 736,
+    "y": 3153,
+    "w": 242,
+    "h": 16
+   },
+   {
+    "x": 764,
+    "y": 3194,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 752,
+    "y": 3396,
+    "w": 413,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 3452,
+    "w": 468,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 3476,
+    "w": 430,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 3500,
+    "w": 442,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 3603,
+    "w": 184,
+    "h": 16
+   },
+   {
+    "x": 414,
+    "y": 3784,
+    "w": 612,
+    "h": 60
+   },
+   {
+    "x": 463,
+    "y": 3871,
+    "w": 514,
+    "h": 19
+   },
+   {
+    "x": 713,
+    "y": 3959,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 713,
+    "y": 3984,
+    "w": 129,
+    "h": 24
+   },
+   {
+    "x": 701,
+    "y": 4041,
+    "w": 103,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4190,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4235,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4279,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4324,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4368,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4413,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 4186,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 635,
+    "y": 4244,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 4308,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 4372,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 905,
+    "y": 4186,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 929,
+    "y": 4228,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 935,
+    "y": 4299,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 4540,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 4540,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 144,
+    "y": 4713,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4769,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4811,
+    "w": 121,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4853,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4895,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4937,
+    "w": 181,
+    "h": 16
+   },
+   {
+    "x": 605,
+    "y": 4713,
+    "w": 201,
+    "h": 23
+   },
+   {
+    "x": 629,
+    "y": 4769,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4811,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4853,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4895,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4937,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4769,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4811,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4853,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4895,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4937,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 5050,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 615,
+    "y": 5046,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 734,
+    "y": 5046,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 860,
+    "y": 5046,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 1014,
+    "y": 5046,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 1204,
+    "y": 5046,
+    "w": 92,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 694,
+    "y": 8,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 798,
+    "y": 8,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 932,
+    "y": 8,
+    "w": 177,
+    "h": 16
+   },
+   {
+    "x": 1134,
+    "y": 8,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 8,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 598,
+    "y": 48,
+    "w": 61,
+    "h": 31
+   },
+   {
+    "x": 683,
+    "y": 48,
+    "w": 102,
+    "h": 31
+   },
+   {
+    "x": 808,
+    "y": 48,
+    "w": 78,
+    "h": 31
+   },
+   {
+    "x": 910,
+    "y": 48,
+    "w": 156,
+    "h": 31
+   },
+   {
+    "x": 1143,
+    "y": 56,
+    "w": 73,
+    "h": 15
+   },
+   {
+    "x": 532,
+    "y": 435,
+    "w": 407,
+    "h": 36
+   },
+   {
+    "x": 509,
+    "y": 503,
+    "w": 454,
+    "h": 19
+   },
+   {
+    "x": 506,
+    "y": 523,
+    "w": 460,
+    "h": 19
+   },
+   {
+    "x": 512,
+    "y": 543,
+    "w": 448,
+    "h": 19
+   },
+   {
+    "x": 563,
+    "y": 563,
+    "w": 346,
+    "h": 19
+   },
+   {
+    "x": 464,
+    "y": 713,
+    "w": 513,
+    "h": 60
+   },
+   {
+    "x": 244,
+    "y": 856,
+    "w": 152,
+    "h": 16
+   },
+   {
+    "x": 226,
+    "y": 882,
+    "w": 187,
+    "h": 45
+   },
+   {
+    "x": 201,
+    "y": 922,
+    "w": 238,
+    "h": 45
+   },
+   {
+    "x": 288,
+    "y": 1002,
+    "w": 65,
+    "h": 16
+   },
+   {
+    "x": 617,
+    "y": 856,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 567,
+    "y": 882,
+    "w": 259,
+    "h": 45
+   },
+   {
+    "x": 625,
+    "y": 922,
+    "w": 142,
+    "h": 45
+   },
+   {
+    "x": 634,
+    "y": 1002,
+    "w": 123,
+    "h": 16
+   },
+   {
+    "x": 981,
+    "y": 856,
+    "w": 182,
+    "h": 16
+   },
+   {
+    "x": 978,
+    "y": 882,
+    "w": 187,
+    "h": 45
+   },
+   {
+    "x": 940,
+    "y": 922,
+    "w": 265,
+    "h": 45
+   },
+   {
+    "x": 991,
+    "y": 1002,
+    "w": 163,
+    "h": 16
+   },
+   {
+    "x": 219,
+    "y": 1146,
+    "w": 203,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 1172,
+    "w": 248,
+    "h": 45
+   },
+   {
+    "x": 250,
+    "y": 1212,
+    "w": 140,
+    "h": 45
+   },
+   {
+    "x": 271,
+    "y": 1292,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 579,
+    "y": 1146,
+    "w": 234,
+    "h": 16
+   },
+   {
+    "x": 611,
+    "y": 1172,
+    "w": 170,
+    "h": 45
+   },
+   {
+    "x": 585,
+    "y": 1212,
+    "w": 223,
+    "h": 45
+   },
+   {
+    "x": 652,
+    "y": 1292,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 384,
+    "y": 1481,
+    "w": 672,
+    "h": 60
+   },
+   {
+    "x": 144,
+    "y": 1802,
+    "w": 270,
+    "h": 36
+   },
+   {
+    "x": 144,
+    "y": 1864,
+    "w": 268,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 1884,
+    "w": 299,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 1904,
+    "w": 312,
+    "h": 16
+   },
+   {
+    "x": 172,
+    "y": 1945,
+    "w": 102,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1802,
+    "w": 177,
+    "h": 36
+   },
+   {
+    "x": 539,
+    "y": 1864,
+    "w": 299,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1884,
+    "w": 312,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1904,
+    "w": 315,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1924,
+    "w": 323,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 1944,
+    "w": 319,
+    "h": 16
+   },
+   {
+    "x": 567,
+    "y": 1985,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1802,
+    "w": 285,
+    "h": 36
+   },
+   {
+    "x": 933,
+    "y": 1836,
+    "w": 147,
+    "h": 36
+   },
+   {
+    "x": 933,
+    "y": 1897,
+    "w": 260,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1917,
+    "w": 308,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1937,
+    "w": 269,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1957,
+    "w": 316,
+    "h": 16
+   },
+   {
+    "x": 933,
+    "y": 1977,
+    "w": 152,
+    "h": 16
+   },
+   {
+    "x": 961,
+    "y": 2019,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 752,
+    "y": 2220,
+    "w": 475,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 2276,
+    "w": 473,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2300,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 2428,
+    "w": 171,
+    "h": 16
+   },
+   {
+    "x": 539,
+    "y": 2608,
+    "w": 363,
+    "h": 60
+   },
+   {
+    "x": 144,
+    "y": 3041,
+    "w": 165,
+    "h": 36
+   },
+   {
+    "x": 144,
+    "y": 3103,
+    "w": 460,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 3123,
+    "w": 408,
+    "h": 16
+   },
+   {
+    "x": 172,
+    "y": 3164,
+    "w": 183,
+    "h": 16
+   },
+   {
+    "x": 736,
+    "y": 3041,
+    "w": 326,
+    "h": 36
+   },
+   {
+    "x": 736,
+    "y": 3103,
+    "w": 419,
+    "h": 16
+   },
+   {
+    "x": 736,
+    "y": 3123,
+    "w": 242,
+    "h": 16
+   },
+   {
+    "x": 764,
+    "y": 3164,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 752,
+    "y": 3366,
+    "w": 413,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 3422,
+    "w": 468,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 3446,
+    "w": 430,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 3470,
+    "w": 442,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 3573,
+    "w": 184,
+    "h": 16
+   },
+   {
+    "x": 414,
+    "y": 3754,
+    "w": 612,
+    "h": 60
+   },
+   {
+    "x": 463,
+    "y": 3841,
+    "w": 514,
+    "h": 19
+   },
+   {
+    "x": 727,
+    "y": 3905,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 727,
+    "y": 3931,
+    "w": 77,
+    "h": 14
+   },
+   {
+    "x": 715,
+    "y": 3981,
+    "w": 103,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4160,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4205,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4249,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4294,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4338,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4383,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 4156,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 635,
+    "y": 4214,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 4278,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 4342,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 905,
+    "y": 4156,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 929,
+    "y": 4198,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 935,
+    "y": 4269,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 4510,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 4510,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 144,
+    "y": 4683,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 4739,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4781,
+    "w": 121,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4823,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4865,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 4907,
+    "w": 181,
+    "h": 16
+   },
+   {
+    "x": 605,
+    "y": 4683,
+    "w": 201,
+    "h": 23
+   },
+   {
+    "x": 629,
+    "y": 4739,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4781,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4823,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4865,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 4907,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4739,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4781,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4823,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4865,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 4907,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 5020,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 615,
+    "y": 5016,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 734,
+    "y": 5016,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 860,
+    "y": 5016,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 1014,
+    "y": 5016,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 1204,
+    "y": 5016,
+    "w": 92,
+    "h": 16
+   }
+  ]
+ }
+}

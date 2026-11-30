@@ -1,0 +1,7028 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-23T22:59:09.620Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/tarife/waerme",
+  "at": "2026-11-23T22:58:46.864Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7150,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/tarife/waerme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element.portal-nav__element--active",
+    "x": 694,
+    "y": 0,
+    "w": 78,
+    "h": 32,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 798,
+    "y": 0,
+    "w": 109,
+    "h": 32,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 932,
+    "y": 0,
+    "w": 177,
+    "h": 32,
+    "text": "für die wohnungswirtschaft",
+    "href": "/de/wohnungswirtschaft"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 1134,
+    "y": 0,
+    "w": 87,
+    "h": 32,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 1246,
+    "y": 0,
+    "w": 50,
+    "h": 32,
+    "text": "karriere",
+    "href": "/de/karriere-verteiler"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element.main-nav__element--active",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "text": "tarife"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element.main-nav__element--active",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "label": "trigger",
+    "value": "tarife",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "text": "lösungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "label": "trigger",
+    "value": "lösungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "text": "service"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "label": "trigger",
+    "value": "service",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "label": "trigger",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element.meta__element-my-mainova",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "text": "onlineservice"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "kontakt"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "suche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div.main-nav__logo-wrapper.hide-mobile > a.main-nav__logo",
+    "x": 144,
+    "y": 0,
+    "w": 176,
+    "h": 72,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav__logo-wrapper.hide-mobile > a.main-nav__logo > img",
+    "x": 160,
+    "y": 16,
+    "w": 144,
+    "h": 40,
+    "text": "mainova (link zur startseite)",
+    "file": "mainova-logo-2-svg-data"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage__image > picture > img.image-ratio",
+    "x": -110,
+    "y": 69,
+    "w": 1661,
+    "h": 615,
+    "text": "mainova wärme classic – fernwärme für frankfurt",
+    "file": "buehne-waerme-komp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage.module-stage-start > div.module-stage__contentbox.module-stage__contentbox--bgblue > h1.module-stage__headline",
+    "x": 342,
+    "y": 520,
+    "w": 756,
+    "h": 116,
+    "level": 1,
+    "text": "mainova fernwärme für zu hause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage.module-stage-start > div.module-stage__contentbox.module-stage__contentbox--bgblue > p.module-stage__subline",
+    "x": 342,
+    "y": 646,
+    "w": 756,
+    "h": 100,
+    "text": "Mainova Wärme Classic: für Ihre komfortable Wärmeversorgung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.check.rte--list > li > span",
+    "x": 517,
+    "y": 792,
+    "w": 440,
+    "h": 24,
+    "text": "Gebrauchsfertige Wärme aus zentraler Erzeugung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.check.rte--list > li > span",
+    "x": 552,
+    "y": 843,
+    "w": 370,
+    "h": 24,
+    "text": "Zuverlässige Versorgung zum fairen Preis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.check.rte--list > li > span",
+    "x": 468,
+    "y": 894,
+    "w": 537,
+    "h": 52,
+    "text": "Für Kunden und Kundinnen mit Anschluss an das Frankfurter Fernwärmenetz"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#145526 > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 1134,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "wo ist fernwärme verfügbar?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-introbox > div.module-introbox--text.text-box > p",
+    "x": 240,
+    "y": 1218,
+    "w": 960,
+    "h": 72,
+    "text": "Planen Sie einen Neubau oder eine Modernisierung Ihrer Heizungsanlage? Mit dem V"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-introbox--text.text-box > p > a",
+    "x": 949,
+    "y": 1268,
+    "w": 29,
+    "h": 19,
+    "text": "faq",
+    "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-input > div.form-label-wrapper > label",
+    "x": 280,
+    "y": 1354,
+    "w": 25,
+    "h": 24,
+    "text": "PLZ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-input > div.form-label-wrapper > label",
+    "x": 563,
+    "y": 1354,
+    "w": 41,
+    "h": 24,
+    "text": "Straße"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-item.form-select > div.form-input > select#street",
+    "x": 563,
+    "y": 1383,
+    "w": 259,
+    "h": 54,
+    "label": "straße",
+    "value": "straße",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-input > div.form-label-wrapper > label",
+    "x": 846,
+    "y": 1354,
+    "w": 18,
+    "h": 24,
+    "text": "Nr."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rate-calculator.auto-init > div.rate-calculator__wrapper > button.btn.btn--loader",
+    "x": 958,
+    "y": 1382,
+    "w": 202,
+    "h": 54,
+    "text": "verfügbarkeit prüfen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#153126 > div.module-imgtext__wrapper > h2.module-headline",
+    "x": 340,
+    "y": 1581,
+    "w": 760,
+    "h": 183,
+    "level": 2,
+    "text": "zukunftssichere wärmeversorgung, einfach gemacht"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-imgtext > div.text-box.text-align-left > p",
+    "x": 340,
+    "y": 1779,
+    "w": 760,
+    "h": 240,
+    "text": "Im Tarif Mainova Wärme Classic beziehen Kunden und Kundinnen gebrauchsfertige Wä"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 2155,
+    "w": 576,
+    "h": 384,
+    "text": "mainova wärme classic – fernwärme für frankfurt",
+    "file": "buehne-waerme-komp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > div.module-teaser__item-content > h2.module-teaser__item-headline",
+    "x": 752,
+    "y": 2211,
+    "w": 512,
+    "h": 84,
+    "level": 2,
+    "text": "anschlussleistung für fernwärme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-text.text-box > p > span",
+    "x": 752,
+    "y": 2307,
+    "w": 494,
+    "h": 91,
+    "text": "Eine Überprüfung der Anschlussleistung zahlt sich aus: Ist sie optimal dimension"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > span.module-article__item-link > a.btn.btn--loader",
+    "x": 752,
+    "y": 2439,
+    "w": 220,
+    "h": 44,
+    "text": "anschlussleistung prüfen",
+    "href": "/de/tarife/waerme/anschlussleistung-fuer-fernwaerme"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-container > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 2635,
+    "w": 960,
+    "h": 125,
+    "level": 2,
+    "text": "mainova wärme classic: preisblätter und downloads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#25950 > button#collapsibletrigger1",
+    "x": 259,
+    "y": 2825,
+    "w": 922,
+    "h": 32,
+    "text": "preisblätter mainova wärme classic"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#25950 > button#collapsibletrigger1",
+    "x": 259,
+    "y": 2825,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "preisblätter mainova wärme classic",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#89970 > button#collapsibletrigger2",
+    "x": 259,
+    "y": 2923,
+    "w": 922,
+    "h": 32,
+    "text": "verbrauchsinformation und energiemix (inkl. netzverluste)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#89970 > button#collapsibletrigger2",
+    "x": 259,
+    "y": 2923,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "verbrauchsinformation und energiemix (inkl. netzverluste)",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#75098 > button#collapsibletrigger3",
+    "x": 259,
+    "y": 3021,
+    "w": 922,
+    "h": 32,
+    "text": "zertifikate und bescheinigungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#75098 > button#collapsibletrigger3",
+    "x": 259,
+    "y": 3021,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "zertifikate und bescheinigungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#98452 > button#collapsibletrigger4",
+    "x": 259,
+    "y": 3119,
+    "w": 922,
+    "h": 32,
+    "text": "wärmelieferbedingungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#98452 > button#collapsibletrigger4",
+    "x": 259,
+    "y": 3119,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wärmelieferbedingungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#153850 > button#collapsibletrigger5",
+    "x": 259,
+    "y": 3217,
+    "w": 922,
+    "h": 32,
+    "text": "technische anschlussbedingungen (tab) für wärme - dampf"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#153850 > button#collapsibletrigger5",
+    "x": 259,
+    "y": 3217,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "technische anschlussbedingungen (tab) für wärme - dampf",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#153852 > button#collapsibletrigger6",
+    "x": 259,
+    "y": 3315,
+    "w": 922,
+    "h": 32,
+    "text": "technische anschlussbedingungen (tab) für wärme - heizwasser"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#153852 > button#collapsibletrigger6",
+    "x": 259,
+    "y": 3315,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "technische anschlussbedingungen (tab) für wärme - heizwasser",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#140050 > button#collapsibletrigger7",
+    "x": 259,
+    "y": 3413,
+    "w": 922,
+    "h": 32,
+    "text": "avb fernwärmev und ergänzende bedingungen der mainova ag"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#140050 > button#collapsibletrigger7",
+    "x": 259,
+    "y": 3413,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "avb fernwärmev und ergänzende bedingungen der mainova ag",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#34348 > button#collapsibletrigger8",
+    "x": 259,
+    "y": 3511,
+    "w": 922,
+    "h": 32,
+    "text": "preisarchiv fernwärme classic"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#34348 > button#collapsibletrigger8",
+    "x": 259,
+    "y": 3511,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "preisarchiv fernwärme classic",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#24610 > div.module-teaser-two-col__image > a",
+    "x": 144,
+    "y": 3721,
+    "w": 560,
+    "h": 315,
+    "text": "frankfurt skyline am abend mit lichtern",
+    "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 3721,
+    "w": 560,
+    "h": 315,
+    "text": "frankfurt skyline am abend mit lichtern",
+    "file": "buehne-fernwaerme-frankfurt"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#24610 > div.module-teaser-two-col__content > h3.module-teaser-two-col__headline",
+    "x": 176,
+    "y": 4068,
+    "w": 496,
+    "h": 36,
+    "level": 3,
+    "text": "fernwärme für frankfurt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser-two-col__content > div.module-teaser-two-col__copytext.text-box > p",
+    "x": 176,
+    "y": 4122,
+    "w": 496,
+    "h": 112,
+    "text": "Zuverlässig und wartungsarm: Antworten auf Ihre Fragen rund um Fernwärme haben w"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser-two-col__content > div.module-teaser-two-col__cta > a.btn.btn--loader",
+    "x": 176,
+    "y": 4269,
+    "w": 188,
+    "h": 44,
+    "text": "wärme für frankfurt",
+    "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#148714 > div.module-teaser-two-col__image > a",
+    "x": 736,
+    "y": 3721,
+    "w": 560,
+    "h": 315,
+    "text": "paar sitzt an einem holztisch und schaut gemeinsam auf einen laptop, umgeben von",
+    "href": "/de/wissenswertes/ratgeber/preisfakten/fernwaerme-kosten"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 736,
+    "y": 3721,
+    "w": 560,
+    "h": 315,
+    "text": "paar sitzt an einem holztisch und schaut gemeinsam auf einen",
+    "file": "buehne-freundschaftswerbung-neu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#148714 > div.module-teaser-two-col__content > h3.module-teaser-two-col__headline",
+    "x": 768,
+    "y": 4068,
+    "w": 496,
+    "h": 36,
+    "level": 3,
+    "text": "der fernwärmepreis im detail"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser-two-col__copytext.text-box > p > span",
+    "x": 768,
+    "y": 4123,
+    "w": 483,
+    "h": 86,
+    "text": "Fernwärme ist eine zukunftssichere Alternative zur klassischen Gas- oder Ölheizu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser-two-col__content > div.module-teaser-two-col__cta > a.btn.btn--loader",
+    "x": 768,
+    "y": 4246,
+    "w": 269,
+    "h": 44,
+    "text": "fernwärmekosten einfach erklärt",
+    "href": "/de/wissenswertes/ratgeber/preisfakten/fernwaerme-kosten"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact > div.module-introbox > h2.module-headline",
+    "x": 345,
+    "y": 4465,
+    "w": 750,
+    "h": 125,
+    "level": 2,
+    "text": "mainova fernwärme: ihre serviceline"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__box-wrapper--row > div.module-contact__row-content > div.module-contact__row-headline",
+    "x": 569,
+    "y": 4644,
+    "w": 240,
+    "h": 24,
+    "text": "Telefon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__row-content > div.module-contact__row-number > a",
+    "x": 569,
+    "y": 4668,
+    "w": 129,
+    "h": 30,
+    "text": "069 80088023",
+    "href": "06980088023"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__row-content > div.module-contact__row-number > button.btn-tooltip.js-tooltip",
+    "x": 701,
+    "y": 4668,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__row-content > div.module-contact__row-number > button.btn-tooltip.js-tooltip",
+    "x": 701,
+    "y": 4668,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__box-wrapper--row > div.module-contact__row-content > div.module-contact__row-text",
+    "x": 569,
+    "y": 4698,
+    "w": 240,
+    "h": 36,
+    "text": "kostenpflichtig aus dem deutschen Mobilfunknetz"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__box-wrapper--row > div.module-contact__row-content > div.module-contact__row-headline",
+    "x": 569,
+    "y": 4750,
+    "w": 137,
+    "h": 24,
+    "text": "E-Mail"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact__row-content > div.module-contact__row-text > a.auto-init.js-decode",
+    "x": 569,
+    "y": 4776,
+    "w": 137,
+    "h": 14,
+    "text": "fernwaerme@mainova.de",
+    "href": "fernwaerme@mainova.de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-contact-person__wrapper > div.module-contact-person__content-wrapper > a.btn.btn--loader",
+    "x": 527,
+    "y": 4808,
+    "w": 163,
+    "h": 44,
+    "text": "kontaktformular",
+    "href": "/de/kontakt"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 4930,
+    "w": 576,
+    "h": 384,
+    "text": "mainova power index – strom für großunternehmen",
+    "file": "buehne-strom-power-index"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > div.module-teaser__item-content > h2.module-teaser__item-headline",
+    "x": 752,
+    "y": 5004,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "fernwärme indizes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-content > div.module-teaser__item-text.text-box > p",
+    "x": 752,
+    "y": 5056,
+    "w": 512,
+    "h": 24,
+    "text": "Hier finden Sie alle Marktwerte, die in die Preisformel eingehen."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > span.module-article__item-link > a.btn.btn--loader",
+    "x": 752,
+    "y": 5196,
+    "w": 179,
+    "h": 44,
+    "text": "fernwärme indizes",
+    "href": "/de/tarife/waerme/ferwaerme-indizes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#117568 > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 5392,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "weitere vorteile von mainova"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section#splide01 > div.splide__arrows.splide__arrows--ltr > button.splide__arrow.splide__arrow--prev",
+    "x": 48,
+    "y": 5782,
+    "w": 64,
+    "h": 64,
+    "text": "go to last slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section#splide01 > div.splide__arrows.splide__arrows--ltr > button.splide__arrow.splide__arrow--next",
+    "x": 1328,
+    "y": 5782,
+    "w": 64,
+    "h": 64,
+    "text": "vor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-teaser__image > picture > img.image-responsive",
+    "x": -21,
+    "y": 5489,
+    "w": 271,
+    "h": 152,
+    "text": "buehne_servicequalität_neu",
+    "file": "buehne-servicequalitaet-neu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > h3",
+    "x": 3,
+    "y": 5666,
+    "w": 223,
+    "h": 31,
+    "level": 3,
+    "text": "servicequalität"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > p",
+    "x": 3,
+    "y": 5713,
+    "w": 223,
+    "h": 168,
+    "text": "Unsere Tarifangebote und Energielösungen sind konsequent auf die Kundenbedürfnis"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > a.link",
+    "x": 3,
+    "y": 5897,
+    "w": 223,
+    "h": 42,
+    "text": "auszeichnungen und zertifizierungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-teaser__image > picture > img.image-responsive",
+    "x": 282,
+    "y": 5489,
+    "w": 271,
+    "h": 152,
+    "text": "",
+    "file": "bild-buehne-mainova-plus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > h3",
+    "x": 306,
+    "y": 5666,
+    "w": 223,
+    "h": 31,
+    "level": 3,
+    "text": "mainova plus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > p",
+    "x": 306,
+    "y": 5713,
+    "w": 223,
+    "h": 240,
+    "text": "Jeden Tag mehr erleben mit exklusiven Vorteilen, saisonalen Angeboten und region"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > a.link",
+    "x": 306,
+    "y": 5969,
+    "w": 170,
+    "h": 24,
+    "text": "vorteilswelt entdecken",
+    "href": "/de/service/plus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-teaser__image > picture > img.image-responsive",
+    "x": 585,
+    "y": 5489,
+    "w": 271,
+    "h": 152,
+    "text": "frau liegt auf der couch und surft am laptop mit tochter auf",
+    "file": "buehne-meinemainova"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > h3",
+    "x": 609,
+    "y": 5666,
+    "w": 223,
+    "h": 62,
+    "level": 3,
+    "text": "mainova onlineservice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > p",
+    "x": 609,
+    "y": 5744,
+    "w": 223,
+    "h": 264,
+    "text": "Setzen auch Sie auf unseren komfortablen OnlineService und erledigen Sie alles W"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > a.link",
+    "x": 609,
+    "y": 6024,
+    "w": 213,
+    "h": 24,
+    "text": "ihr onlineservice im überblick",
+    "href": "/de/service/kundenservice-online"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-teaser__image > picture > img.image-responsive",
+    "x": 887,
+    "y": 5489,
+    "w": 271,
+    "h": 152,
+    "text": "mann geht mit umzugskarton eine treppe hinab",
+    "file": "buehne-umzug-neu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > h3",
+    "x": 911,
+    "y": 5666,
+    "w": 223,
+    "h": 62,
+    "level": 3,
+    "text": "strom und gas ummelden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rte.default > p > span",
+    "x": 911,
+    "y": 5746,
+    "w": 221,
+    "h": 283,
+    "text": "Die Umzugsmeldung leicht gemacht: Nehmen Sie Mainova mit ins neue Zuhause! Wir b"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > a.link",
+    "x": 911,
+    "y": 6048,
+    "w": 167,
+    "h": 24,
+    "text": "entspannter umziehen",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-teaser__image > picture > img.image-responsive",
+    "x": 1190,
+    "y": 5489,
+    "w": 271,
+    "h": 152,
+    "text": "adobestock_493342569_preview",
+    "file": "bild-abschlagsrechner"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > h3",
+    "x": 1214,
+    "y": 5666,
+    "w": 223,
+    "h": 62,
+    "level": 3,
+    "text": "mainova abschlagsrechner"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > p",
+    "x": 1214,
+    "y": 5744,
+    "w": 223,
+    "h": 168,
+    "text": "Sie möchten unangenehme Überraschungen bei Ihrer nächsten Jahresabrechnung verme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.box-content > div.rte.default > a.link",
+    "x": 1214,
+    "y": 5928,
+    "w": 155,
+    "h": 24,
+    "text": "abschlag berechnen",
+    "href": "/de/service/services-ohne-login/mainova-abschlagsrechner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.floating-navigation__collapse-content > li > a.floating-navigation__elem",
+    "x": 1189,
+    "y": 816,
+    "w": 227,
+    "h": 60,
+    "text": "jetzt tarif berechnen",
+    "href": "/de/tarife/waerme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6242,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6286,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6331,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6375,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6420,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6464,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 605,
+    "y": 6240,
+    "w": 300,
+    "h": 24,
+    "text": "Kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 6284,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 6348,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 6412,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 905,
+    "y": 6240,
+    "w": 300,
+    "h": 24,
+    "text": "Zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > a.footer-nav__tel-link",
+    "x": 905,
+    "y": 6280,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > button.btn-tooltip.js-tooltip",
+    "x": 1040,
+    "y": 6280,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > button.btn-tooltip.js-tooltip",
+    "x": 1040,
+    "y": 6280,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__social > span.footer-headline",
+    "x": 144,
+    "y": 6594,
+    "w": 461,
+    "h": 24,
+    "text": "Folgen Sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 140,
+    "y": 6634,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf facebook",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 188,
+    "y": 6634,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf x",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 236,
+    "y": 6634,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf youtube",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 284,
+    "y": 6634,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf instagram",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 332,
+    "y": 6634,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf tiktok",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 380,
+    "y": 6634,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf linkedin",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__buttons > span.footer-headline",
+    "x": 605,
+    "y": 6594,
+    "w": 691,
+    "h": 24,
+    "text": "Mainova App"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 605,
+    "y": 6636,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 605,
+    "y": 6636,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "logo-play-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 743,
+    "y": 6636,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 743,
+    "y": 6636,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "logo-apple-store"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper.footer-info__wrapper--small > div.footer-info__gateway.footer-info__collapse > span.footer-headline",
+    "x": 144,
+    "y": 6767,
+    "w": 441,
+    "h": 24,
+    "text": "Tarife & Angebote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6819,
+    "w": 145,
+    "h": 24,
+    "text": "erdgas für zuhause",
+    "href": "/de/tarife/erdgas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6861,
+    "w": 140,
+    "h": 24,
+    "text": "strom für zuhause",
+    "href": "/de/tarife/strom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6903,
+    "w": 205,
+    "h": 24,
+    "text": "stromanbieter in ihrer region",
+    "href": "/de/ihr-stromanbieter-in-ihrer-region"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6945,
+    "w": 122,
+    "h": 24,
+    "text": "elektromobilität",
+    "href": "/de/loesungen/elektromobilitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 6987,
+    "w": 185,
+    "h": 24,
+    "text": "pv-strom selbst erzeugen",
+    "href": "/de/loesungen/photovoltaik-beratung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper.footer-info__wrapper--small > div.footer-info__topics.footer-info__collapse > span.footer-headline",
+    "x": 605,
+    "y": 6767,
+    "w": 691,
+    "h": 24,
+    "text": "Services & Informationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 6819,
+    "w": 129,
+    "h": 24,
+    "text": "umzugsmeldung",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 6861,
+    "w": 175,
+    "h": 24,
+    "text": "stromanbieter wechseln",
+    "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 6903,
+    "w": 124,
+    "h": 24,
+    "text": "freunde werben",
+    "href": "/de/service/weitere-angebote/freundschaftswerbung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 6819,
+    "w": 155,
+    "h": 24,
+    "text": "stromkennzeichnung",
+    "href": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 6861,
+    "w": 237,
+    "h": 24,
+    "text": "aktuelle versorgungsbedingungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 6903,
+    "w": 232,
+    "h": 24,
+    "text": "notruf und kontakt bei störungen",
+    "href": "/de/service/services-ohne-login/notruf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-about > div.footer-about__wrapper > div.copyright",
+    "x": 144,
+    "y": 7102,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 591,
+    "y": 7096,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 710,
+    "y": 7096,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 836,
+    "y": 7096,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.footer-about__element > strong > a.link-footer.link-footer--mainovablue",
+    "x": 990,
+    "y": 7096,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 1180,
+    "y": 7096,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 4,
+    "offPage": 48,
+    "textNodes": 143,
+    "controls": 90,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.carousel-teaser",
+     "path": "div.box.carousel-teaser__content > div.box-content > div.rte.default > p",
+     "text": "unsere tarifangebote und energielösungen sind konsequent auf",
+     "cutMin": 25,
+     "cutMax": 29
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.carousel-teaser",
+     "path": "div.box.carousel-teaser__content > div.box-content > div.rte.default > h3",
+     "text": "servicequalität",
+     "cutMin": 29,
+     "cutMax": 29
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.carousel-teaser",
+     "path": "div.box.carousel-teaser__content > div.box-content > div.rte.default > a.link",
+     "text": "auszeichnungen und zertifizierungen",
+     "cutMin": 29,
+     "cutMax": 29
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/tarife/waerme",
+  "at": "2026-11-23T22:59:09.522Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7001,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/tarife/waerme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link.is-active",
+    "x": 694,
+    "y": 0,
+    "w": 78,
+    "h": 32,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 798,
+    "y": 0,
+    "w": 109,
+    "h": 32,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 932,
+    "y": 0,
+    "w": 177,
+    "h": 32,
+    "text": "für die wohnungswirtschaft",
+    "href": "/de/wohnungswirtschaft"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 1134,
+    "y": 0,
+    "w": 87,
+    "h": 32,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 1246,
+    "y": 0,
+    "w": 50,
+    "h": 32,
+    "text": "karriere",
+    "href": "/de/karriere-verteiler"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "text": "tarife"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "label": "trigger",
+    "value": "tarife",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "text": "lösungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "label": "trigger",
+    "value": "lösungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "text": "service"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "label": "trigger",
+    "value": "service",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "label": "trigger",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "text": "onlineservice"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "label": "trigger",
+    "value": "onlineservice",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "suche"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "label": "suche",
+    "value": "suche",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.main-nav-logo-wrap > a.main-nav-logo",
+    "x": 144,
+    "y": 0,
+    "w": 176,
+    "h": 72,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo-wrap > a.main-nav-logo > img",
+    "x": 160,
+    "y": 16,
+    "w": 144,
+    "h": 40,
+    "text": "",
+    "file": "mainova-logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-media-wide > picture > img",
+    "x": -110,
+    "y": 68,
+    "w": 1661,
+    "h": 615,
+    "text": "mainova wärme classic – fernwärme für frankfurt",
+    "file": "media_13f515d0e17ae7a5cb19e72c68927f55a0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box > div.stage-box-title > h1#mainova-fernwärme-für-zu-hause",
+    "x": 342,
+    "y": 550,
+    "w": 756,
+    "h": 116,
+    "level": 1,
+    "text": "mainova fernwärme für zu hause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box > div.stage-box-text > p",
+    "x": 380,
+    "y": 745,
+    "w": 680,
+    "h": 28,
+    "text": "Mainova Wärme Classic: für Ihre komfortable Wärmeversorgung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box-text > ul > li",
+    "x": 380,
+    "y": 793,
+    "w": 680,
+    "h": 28,
+    "text": "Gebrauchsfertige Wärme aus zentraler Erzeugung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box-text > ul > li",
+    "x": 380,
+    "y": 841,
+    "w": 680,
+    "h": 28,
+    "text": "Zuverlässige Versorgung zum fairen Preis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box-text > ul > li",
+    "x": 380,
+    "y": 889,
+    "w": 680,
+    "h": 56,
+    "text": "Für Kunden und Kundinnen mit Anschluss an das Frankfurter Fernwärmenetz"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.tariff-calculator-container > div.default-content-wrapper > h2#wo-ist-fernwärme-verfügbar",
+    "x": 240,
+    "y": 1057,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "wo ist fernwärme verfügbar?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.tariff-calculator-container > div.default-content-wrapper > p",
+    "x": 240,
+    "y": 1125,
+    "w": 960,
+    "h": 72,
+    "text": "Planen Sie einen Neubau oder eine Modernisierung Ihrer Heizungsanlage? Mit dem V"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 949,
+    "y": 1175,
+    "w": 29,
+    "h": 19,
+    "text": "faq",
+    "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tariff-calculator-field.tariff-calculator-field-zip > div.tariff-calculator-label > p#tc1-zip-1-label",
+    "x": 280,
+    "y": 1251,
+    "w": 25,
+    "h": 20,
+    "text": "PLZ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tariff-calculator-field.tariff-calculator-field-kwh > div.tariff-calculator-label > p#tc1-kwh-1-label",
+    "x": 627,
+    "y": 1251,
+    "w": 41,
+    "h": 20,
+    "text": "Straße"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tariff-calculator-row > div.tariff-calculator-label > p#tc1-extra-1-2",
+    "x": 916,
+    "y": 1251,
+    "w": 18,
+    "h": 20,
+    "text": "Nr."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tariff-calculator-row > div.tariff-calculator-submit > div.tariff-calculator-submit-btn.btn",
+    "x": 958,
+    "y": 1280,
+    "w": 202,
+    "h": 54,
+    "text": "verfügbarkeit prüfen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.text-columns-container > div.default-content-wrapper > h2#zukunftssichere-wärmeversorgung-einfach-gemacht",
+    "x": 240,
+    "y": 1478,
+    "w": 960,
+    "h": 125,
+    "level": 2,
+    "text": "zukunftssichere wärmeversorgung, einfach gemacht"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-row > div.text-columns-col.text-columns-text > p",
+    "x": 340,
+    "y": 1629,
+    "w": 760,
+    "h": 245,
+    "text": "Im Tarif Mainova Wärme Classic beziehen Kunden und Kundinnen gebrauchsfertige Wä"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 144,
+    "y": 2034,
+    "w": 576,
+    "h": 384,
+    "text": "mainova wärme classic – fernwärme für frankfurt",
+    "file": "media_1b983f236ce00d934fdd0ba5e509d89dd0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#anschlussleistung-für-fernwärme",
+    "x": 752,
+    "y": 2098,
+    "w": 512,
+    "h": 84,
+    "level": 2,
+    "text": "anschlussleistung für fernwärme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-text > p",
+    "x": 752,
+    "y": 2192,
+    "w": 512,
+    "h": 96,
+    "text": "Eine Überprüfung der Anschlussleistung zahlt sich aus: Ist sie optimal dimension"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-cta > p.button-wrapper > a.button.secondary",
+    "x": 752,
+    "y": 2310,
+    "w": 220,
+    "h": 44,
+    "text": "anschlussleistung prüfen",
+    "href": "/de/tarife/waerme/anschlussleistung-fuer-fernwaerme"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.accordion-container > div.default-content-wrapper > h2#mainova-wärme-classic-preisblätter-und-downloads",
+    "x": 240,
+    "y": 2506,
+    "w": 960,
+    "h": 125,
+    "level": 2,
+    "text": "mainova wärme classic: preisblätter und downloads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2695,
+    "w": 922,
+    "h": 32,
+    "text": "preisblätter mainova wärme classic"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2695,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "preisblätter mainova wärme classic",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2793,
+    "w": 922,
+    "h": 32,
+    "text": "verbrauchsinformation und energiemix (inkl. netzverluste)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2793,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "verbrauchsinformation und energiemix (inkl. netzverluste)",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2891,
+    "w": 922,
+    "h": 32,
+    "text": "zertifikate und bescheinigungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2891,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "zertifikate und bescheinigungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2989,
+    "w": 922,
+    "h": 32,
+    "text": "wärmelieferbedingungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2989,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wärmelieferbedingungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3087,
+    "w": 922,
+    "h": 32,
+    "text": "technische anschlussbedingungen (tab) für wärme - dampf"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3087,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "technische anschlussbedingungen (tab) für wärme - dampf",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3185,
+    "w": 922,
+    "h": 32,
+    "text": "technische anschlussbedingungen (tab) für wärme - heizwasser"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3185,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "technische anschlussbedingungen (tab) für wärme - heizwasser",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3283,
+    "w": 922,
+    "h": 32,
+    "text": "avb fernwärmev und ergänzende bedingungen der mainova ag"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3283,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "avb fernwärmev und ergänzende bedingungen der mainova ag",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3381,
+    "w": 922,
+    "h": 32,
+    "text": "preisarchiv fernwärme classic"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 3381,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "preisarchiv fernwärme classic",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-row > div.duo-item > a.duo-img",
+    "x": 144,
+    "y": 3591,
+    "w": 560,
+    "h": 315,
+    "text": "frankfurt skyline am abend mit lichtern",
+    "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.duo-img > picture > img",
+    "x": 144,
+    "y": 3591,
+    "w": 560,
+    "h": 315,
+    "text": "frankfurt skyline am abend mit lichtern",
+    "file": "media_1d683b4db2db8043ca01d81052d1f73434"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-content > div.duo-title > h3#fernwärme-für-frankfurt",
+    "x": 176,
+    "y": 3938,
+    "w": 496,
+    "h": 36,
+    "level": 3,
+    "text": "fernwärme für frankfurt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-content > div.duo-copy > p",
+    "x": 176,
+    "y": 3992,
+    "w": 496,
+    "h": 112,
+    "text": "Zuverlässig und wartungsarm: Antworten auf Ihre Fragen rund um Fernwärme haben w"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-cta > p.button-wrapper > a.button.secondary",
+    "x": 176,
+    "y": 4139,
+    "w": 188,
+    "h": 44,
+    "text": "wärme für frankfurt",
+    "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-row > div.duo-item > a.duo-img",
+    "x": 736,
+    "y": 3591,
+    "w": 560,
+    "h": 315,
+    "text": "paar sitzt an einem holztisch und schaut gemeinsam auf einen laptop, umgeben von",
+    "href": "/de/wissenswertes/ratgeber/preisfakten/fernwaerme-kosten"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.duo-img > picture > img",
+    "x": 736,
+    "y": 3591,
+    "w": 560,
+    "h": 315,
+    "text": "paar sitzt an einem holztisch und schaut gemeinsam auf einen",
+    "file": "media_167d98bce3be37e421045d020c7193bac7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-content > div.duo-title > h3#der-fernwärmepreis-im-detail",
+    "x": 768,
+    "y": 3938,
+    "w": 496,
+    "h": 36,
+    "level": 3,
+    "text": "der fernwärmepreis im detail"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-content > div.duo-copy > p",
+    "x": 768,
+    "y": 3992,
+    "w": 496,
+    "h": 90,
+    "text": "Fernwärme ist eine zukunftssichere Alternative zur klassischen Gas- oder Ölheizu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.duo-cta > p.button-wrapper > a.button.secondary",
+    "x": 768,
+    "y": 4117,
+    "w": 269,
+    "h": 44,
+    "text": "fernwärmekosten einfach erklärt",
+    "href": "/de/wissenswertes/ratgeber/preisfakten/fernwaerme-kosten"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.contact-person-container > div.default-content-wrapper > h2#mainova-fernwärme-ihre-serviceline",
+    "x": 345,
+    "y": 4335,
+    "w": 750,
+    "h": 125,
+    "level": 2,
+    "text": "mainova fernwärme: ihre serviceline"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-row-content > div.contact-person-label > p",
+    "x": 569,
+    "y": 4500,
+    "w": 240,
+    "h": 24,
+    "text": "Telefon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-value > p > a",
+    "x": 569,
+    "y": 4528,
+    "w": 77,
+    "h": 14,
+    "text": "069 80088023",
+    "href": "06980088023"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-value > p > button.tip",
+    "x": 646,
+    "y": 4524,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-value > p > button.tip",
+    "x": 646,
+    "y": 4524,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-row-content > div.contact-person-note > p",
+    "x": 569,
+    "y": 4548,
+    "w": 240,
+    "h": 36,
+    "text": "kostenpflichtig aus dem deutschen Mobilfunknetz"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-row-content > div.contact-person-label > p",
+    "x": 569,
+    "y": 4600,
+    "w": 137,
+    "h": 24,
+    "text": "E-Mail"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-value > p > a",
+    "x": 569,
+    "y": 4626,
+    "w": 137,
+    "h": 14,
+    "text": "fernwaerme@mainova.de",
+    "href": "fernwaerme@mainova.de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-person-cta > p.button-wrapper > a.button.secondary",
+    "x": 527,
+    "y": 4658,
+    "w": 163,
+    "h": 44,
+    "text": "kontaktformular",
+    "href": "/de/kontakt"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 144,
+    "y": 4780,
+    "w": 576,
+    "h": 384,
+    "text": "mainova power index – strom für großunternehmen",
+    "file": "media_1b9a20a44620531db0af2412366274a878"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#fernwärme-indizes",
+    "x": 752,
+    "y": 4854,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "fernwärme indizes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-text > p",
+    "x": 752,
+    "y": 4906,
+    "w": 512,
+    "h": 24,
+    "text": "Hier finden Sie alle Marktwerte, die in die Preisformel eingehen."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-cta > p.button-wrapper > a.button.secondary",
+    "x": 752,
+    "y": 5046,
+    "w": 179,
+    "h": 44,
+    "text": "fernwärme indizes",
+    "href": "/de/tarife/waerme/ferwaerme-indizes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.carousel-container > div.default-content-wrapper > h2#weitere-vorteile-von-mainova",
+    "x": 240,
+    "y": 5242,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "weitere vorteile von mainova"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-wrapper > div.carousel.slim > button.carousel-arrow.carousel-arrow-prev",
+    "x": 48,
+    "y": 5632,
+    "w": 64,
+    "h": 64,
+    "text": "zurück"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-image > picture > img",
+    "x": -21,
+    "y": 5340,
+    "w": 271,
+    "h": 152,
+    "text": "buehne_servicequalität_neu",
+    "file": "media_1a826a728bb0302d12ae069719931c79a1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > h3#servicequalität",
+    "x": 3,
+    "y": 5516,
+    "w": 223,
+    "h": 31,
+    "level": 3,
+    "text": "servicequalität"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > p",
+    "x": 3,
+    "y": 5563,
+    "w": 223,
+    "h": 168,
+    "text": "Unsere Tarifangebote und Energielösungen sind konsequent auf die Kundenbedürfnis"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-body > p.carousel-link > a.arrow-link",
+    "x": 3,
+    "y": 5747,
+    "w": 223,
+    "h": 48,
+    "text": "auszeichnungen und zertifizierungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-image > picture > img",
+    "x": 282,
+    "y": 5340,
+    "w": 271,
+    "h": 152,
+    "text": "",
+    "file": "media_1fa202d91d58a3522448050ecbf2a38743"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide.is-active > div.carousel-body > h3#mainova-plus",
+    "x": 306,
+    "y": 5516,
+    "w": 223,
+    "h": 31,
+    "level": 3,
+    "text": "mainova plus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide.is-active > div.carousel-body > p",
+    "x": 306,
+    "y": 5563,
+    "w": 223,
+    "h": 240,
+    "text": "Jeden Tag mehr erleben mit exklusiven Vorteilen, saisonalen Angeboten und region"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-body > p.carousel-link > a.arrow-link",
+    "x": 306,
+    "y": 5819,
+    "w": 170,
+    "h": 24,
+    "text": "vorteilswelt entdecken",
+    "href": "/de/service/plus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-image > picture > img",
+    "x": 585,
+    "y": 5340,
+    "w": 271,
+    "h": 152,
+    "text": "frau liegt auf der couch und surft am laptop mit tochter auf",
+    "file": "media_1f8150e45efefa4269963f3edd16f86dd3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > h3#mainova-onlineservice",
+    "x": 609,
+    "y": 5516,
+    "w": 223,
+    "h": 62,
+    "level": 3,
+    "text": "mainova onlineservice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > p",
+    "x": 609,
+    "y": 5595,
+    "w": 223,
+    "h": 264,
+    "text": "Setzen auch Sie auf unseren komfortablen OnlineService und erledigen Sie alles W"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-body > p.carousel-link > a.arrow-link",
+    "x": 609,
+    "y": 5875,
+    "w": 213,
+    "h": 24,
+    "text": "ihr onlineservice im überblick",
+    "href": "/de/service/kundenservice-online"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-image > picture > img",
+    "x": 887,
+    "y": 5340,
+    "w": 271,
+    "h": 152,
+    "text": "mann geht mit umzugskarton eine treppe hinab",
+    "file": "media_130a99bffcbb085c4dcec39c5203f56e49"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > h3#strom-und-gas-ummelden",
+    "x": 911,
+    "y": 5516,
+    "w": 223,
+    "h": 62,
+    "level": 3,
+    "text": "strom und gas ummelden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > p",
+    "x": 911,
+    "y": 5595,
+    "w": 223,
+    "h": 288,
+    "text": "Die Umzugsmeldung leicht gemacht: Nehmen Sie Mainova mit ins neue Zuhause! Wir b"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-body > p.carousel-link > a.arrow-link",
+    "x": 911,
+    "y": 5899,
+    "w": 167,
+    "h": 24,
+    "text": "entspannter umziehen",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-image > picture > img",
+    "x": 1190,
+    "y": 5340,
+    "w": 271,
+    "h": 152,
+    "text": "adobestock_493342569_preview",
+    "file": "media_17e2203df51e0fda7133890a87981aba6d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > h3#mainova-abschlagsrechner",
+    "x": 1214,
+    "y": 5516,
+    "w": 223,
+    "h": 62,
+    "level": 3,
+    "text": "mainova abschlagsrechner"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-slide > div.carousel-body > p",
+    "x": 1214,
+    "y": 5595,
+    "w": 223,
+    "h": 168,
+    "text": "Sie möchten unangenehme Überraschungen bei Ihrer nächsten Jahresabrechnung verme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-body > p.carousel-link > a.arrow-link",
+    "x": 1214,
+    "y": 5779,
+    "w": 155,
+    "h": 24,
+    "text": "abschlag berechnen",
+    "href": "/de/service/services-ohne-login/mainova-abschlagsrechner"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carousel-wrapper > div.carousel.slim > button.carousel-arrow.carousel-arrow-next",
+    "x": 1328,
+    "y": 5632,
+    "w": 64,
+    "h": 64,
+    "text": "vor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.floatnav-toggle > p > a",
+    "x": 1356,
+    "y": 816,
+    "w": 60,
+    "h": 60,
+    "text": "jetzt tarif berechnen",
+    "href": "/de/tarife/waerme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 6093,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 6137,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 6182,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 6226,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 6271,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 6315,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#kundenservice",
+    "x": 605,
+    "y": 6091,
+    "w": 300,
+    "h": 24,
+    "level": 3,
+    "text": "kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 6135,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 6199,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 6263,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#zählerstand-übermitteln",
+    "x": 905,
+    "y": 6091,
+    "w": 300,
+    "h": 24,
+    "level": 3,
+    "text": "zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > a.site-footer-tel-link",
+    "x": 905,
+    "y": 6131,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 1040,
+    "y": 6131,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 1040,
+    "y": 6131,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 905,
+    "y": 6190,
+    "w": 185,
+    "h": 44,
+    "text": "mainova newsletter",
+    "href": "/de/service/weitere-angebote/mainova-newsletter"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-social > h3#folgen-sie-uns-auf",
+    "x": 144,
+    "y": 6445,
+    "w": 461,
+    "h": 24,
+    "level": 3,
+    "text": "folgen sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 140,
+    "y": 6485,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 188,
+    "y": 6485,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 236,
+    "y": 6485,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 284,
+    "y": 6485,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 332,
+    "y": 6485,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 380,
+    "y": 6485,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-apps > h3#mainova-app",
+    "x": 605,
+    "y": 6445,
+    "w": 691,
+    "h": 24,
+    "level": 3,
+    "text": "mainova app"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 605,
+    "y": 6487,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 605,
+    "y": 6487,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "media_12547d118299efb71c7d714c0f6ce8456a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 743,
+    "y": 6487,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 743,
+    "y": 6487,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "media_18151d63dd6c9fee2a2471e16c7052731a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-gateway > h3#tarife--angebote",
+    "x": 144,
+    "y": 6618,
+    "w": 441,
+    "h": 24,
+    "level": 3,
+    "text": "tarife & angebote"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-collapse.site-footer-collapse-gateway > h3#tarife--angebote > span.site-footer-toggle-text",
+    "x": 144,
+    "y": 6618,
+    "w": 441,
+    "h": 24,
+    "text": "Tarife & Angebote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 6670,
+    "w": 140,
+    "h": 24,
+    "text": "strom für zuhause",
+    "href": "/de/tarife/strom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 6712,
+    "w": 145,
+    "h": 24,
+    "text": "erdgas für zuhause",
+    "href": "/de/tarife/erdgas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 6754,
+    "w": 122,
+    "h": 24,
+    "text": "elektromobilität",
+    "href": "/de/loesungen/elektromobilitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 6796,
+    "w": 178,
+    "h": 24,
+    "text": "energieausweis erstellen",
+    "href": "/de/loesungen/energieausweis-erstellen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 6838,
+    "w": 205,
+    "h": 24,
+    "text": "stromanbieter in ihrer region",
+    "href": "/de/ihr-stromanbieter-in-ihrer-region"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-topics > h3#services--informationen",
+    "x": 605,
+    "y": 6618,
+    "w": 691,
+    "h": 24,
+    "level": 3,
+    "text": "services & informationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-collapse.site-footer-collapse-topics > h3#services--informationen > span.site-footer-toggle-text",
+    "x": 605,
+    "y": 6618,
+    "w": 691,
+    "h": 24,
+    "text": "Services & Informationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 6670,
+    "w": 75,
+    "h": 24,
+    "text": "podcast",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 6712,
+    "w": 129,
+    "h": 24,
+    "text": "umzugsmeldung",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 6754,
+    "w": 175,
+    "h": 24,
+    "text": "stromanbieter wechseln",
+    "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 6796,
+    "w": 124,
+    "h": 24,
+    "text": "freunde werben",
+    "href": "/de/service/weitere-angebote/freundschaftswerbung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 6838,
+    "w": 155,
+    "h": 24,
+    "text": "stromkennzeichnung",
+    "href": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 6670,
+    "w": 237,
+    "h": 24,
+    "text": "aktuelle versorgungsbedingungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 6712,
+    "w": 232,
+    "h": 24,
+    "text": "notruf und kontakt bei störungen",
+    "href": "/de/service/services-ohne-login/notruf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 6754,
+    "w": 116,
+    "h": 24,
+    "text": "servicequalität",
+    "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 6796,
+    "w": 102,
+    "h": 24,
+    "text": "service chat",
+    "href": "/de/service/services-ohne-login/chatbot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 6838,
+    "w": 254,
+    "h": 24,
+    "text": "hinweisgeber-/beschwerdeverfahren",
+    "href": "/de/ihre-mainova/ueber-uns/profil/compliance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-about > div.site-footer-wrap.site-footer-wrap-about > p.site-footer-copyright",
+    "x": 144,
+    "y": 6953,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 591,
+    "y": 6947,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 710,
+    "y": 6947,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 836,
+    "y": 6947,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > strong > a.footer-link.footer-link-blue",
+    "x": 990,
+    "y": 6947,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 1180,
+    "y": 6947,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 4,
+    "offPage": 0,
+    "textNodes": 112,
+    "controls": 83,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.carousel-track",
+     "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+     "text": "unsere tarifangebote und energielösungen sind konsequent auf",
+     "cutMin": 25,
+     "cutMax": 29
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.carousel-track",
+     "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#servicequalität",
+     "text": "servicequalität",
+     "cutMin": 29,
+     "cutMax": 29
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.carousel-track",
+     "path": "div.carousel-slide > div.carousel-body > p.carousel-link > a.arrow-link",
+     "text": "auszeichnungen und zertifizierungen",
+     "cutMin": 29,
+     "cutMax": 29
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 29,
+     "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#servicequalität",
+     "text": "servicequalität",
+     "clipper": "div.carousel-track",
+     "rect": {
+      "l": 3,
+      "t": 5516,
+      "r": 164,
+      "b": 5547,
+      "w": 161,
+      "h": 31
+     },
+     "clip": {
+      "l": 32,
+      "t": 5340,
+      "r": 1408,
+      "b": 5954,
+      "w": 1376,
+      "h": 614
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 29,
+     "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+     "text": "unsere tarifangebote und energielösungen sind konsequent auf",
+     "clipper": "div.carousel-track",
+     "rect": {
+      "l": 3,
+      "t": 5565,
+      "r": 186,
+      "b": 5584,
+      "w": 183,
+      "h": 19
+     },
+     "clip": {
+      "l": 32,
+      "t": 5340,
+      "r": 1408,
+      "b": 5954,
+      "w": 1376,
+      "h": 614
+     },
+     "lines": 7
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 29,
+     "path": "div.carousel-slide > div.carousel-body > p.carousel-link > a.arrow-link",
+     "text": "auszeichnungen und zertifizierungen",
+     "clipper": "div.carousel-track",
+     "rect": {
+      "l": 3,
+      "t": 5747,
+      "r": 226,
+      "b": 5795,
+      "w": 223,
+      "h": 48
+     },
+     "clip": {
+      "l": 32,
+      "t": 5340,
+      "r": 1408,
+      "b": 5954,
+      "w": 1376,
+      "h": 614
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 25,
+     "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+     "text": "sie möchten unangenehme überraschungen bei ihrer nächsten ja",
+     "clipper": "div.carousel-track",
+     "rect": {
+      "l": 1214,
+      "t": 5597,
+      "r": 1408,
+      "b": 5616,
+      "w": 194,
+      "h": 19
+     },
+     "clip": {
+      "l": 32,
+      "t": 5340,
+      "r": 1408,
+      "b": 5954,
+      "w": 1376,
+      "h": 614
+     },
+     "lines": 7
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "mainova fernwärme für zu hause",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "wo ist fernwärme verfügbar?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "zukunftssichere wärmeversorgung, einfach gemacht",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "anschlussleistung für fernwärme",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "mainova wärme classic: preisblätter und downloads",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 8,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 8,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "fernwärme für frankfurt",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "der fernwärmepreis im detail",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "mainova fernwärme: ihre serviceline",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 1,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "fernwärme indizes",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "weitere vorteile von mainova",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 5
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "servicequalität",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "mainova plus",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "mainova onlineservice",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "strom und gas ummelden",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "mainova abschlagsrechner",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 2,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "MISSING BUTTON"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"go to last slide\" in band \"mainova abschlagsrechner\" (origin y 5782) not on the served page",
+   "band": 15,
+   "n": 1,
+   "text": "go to last slide"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "straße = \"straße\" (band \"wo ist fernwärme verfügbar?\") has no served counterpart",
+   "band": 2,
+   "label": "straße",
+   "value": "straße"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"zurück\" served in band \"mainova abschlagsrechner\", no origin link or button",
+   "band": 15,
+   "n": 1,
+   "text": "zurück"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 1,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 3,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 694,
+    "y": 8,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 798,
+    "y": 8,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 932,
+    "y": 8,
+    "w": 177,
+    "h": 16
+   },
+   {
+    "x": 1134,
+    "y": 8,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 8,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 598,
+    "y": 48,
+    "w": 61,
+    "h": 31
+   },
+   {
+    "x": 683,
+    "y": 48,
+    "w": 102,
+    "h": 31
+   },
+   {
+    "x": 808,
+    "y": 48,
+    "w": 78,
+    "h": 31
+   },
+   {
+    "x": 910,
+    "y": 48,
+    "w": 156,
+    "h": 31
+   },
+   {
+    "x": 1143,
+    "y": 56,
+    "w": 73,
+    "h": 15
+   },
+   {
+    "x": 416,
+    "y": 516,
+    "w": 608,
+    "h": 65
+   },
+   {
+    "x": 649,
+    "y": 574,
+    "w": 142,
+    "h": 65
+   },
+   {
+    "x": 414,
+    "y": 645,
+    "w": 612,
+    "h": 40
+   },
+   {
+    "x": 594,
+    "y": 683,
+    "w": 252,
+    "h": 40
+   },
+   {
+    "x": 517,
+    "y": 792,
+    "w": 440,
+    "h": 24
+   },
+   {
+    "x": 552,
+    "y": 843,
+    "w": 370,
+    "h": 24
+   },
+   {
+    "x": 468,
+    "y": 894,
+    "w": 537,
+    "h": 24
+   },
+   {
+    "x": 666,
+    "y": 922,
+    "w": 138,
+    "h": 24
+   },
+   {
+    "x": 410,
+    "y": 1132,
+    "w": 621,
+    "h": 60
+   },
+   {
+    "x": 261,
+    "y": 1220,
+    "w": 919,
+    "h": 19
+   },
+   {
+    "x": 259,
+    "y": 1244,
+    "w": 922,
+    "h": 19
+   },
+   {
+    "x": 458,
+    "y": 1268,
+    "w": 490,
+    "h": 19
+   },
+   {
+    "x": 949,
+    "y": 1268,
+    "w": 29,
+    "h": 19
+   },
+   {
+    "x": 978,
+    "y": 1268,
+    "w": 4,
+    "h": 19
+   },
+   {
+    "x": 280,
+    "y": 1360,
+    "w": 25,
+    "h": 16
+   },
+   {
+    "x": 563,
+    "y": 1360,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 846,
+    "y": 1360,
+    "w": 18,
+    "h": 16
+   },
+   {
+    "x": 984,
+    "y": 1399,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 550,
+    "y": 1579,
+    "w": 339,
+    "h": 60
+   },
+   {
+    "x": 435,
+    "y": 1636,
+    "w": 569,
+    "h": 60
+   },
+   {
+    "x": 628,
+    "y": 1694,
+    "w": 184,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 1781,
+    "w": 710,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1805,
+    "w": 735,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1829,
+    "w": 744,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1853,
+    "w": 738,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1877,
+    "w": 248,
+    "h": 19
+   },
+   {
+    "x": 588,
+    "y": 1884,
+    "w": 7,
+    "h": 14
+   },
+   {
+    "x": 594,
+    "y": 1877,
+    "w": 423,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1901,
+    "w": 275,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1949,
+    "w": 758,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1973,
+    "w": 668,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1997,
+    "w": 135,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2209,
+    "w": 340,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 2251,
+    "w": 182,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 2307,
+    "w": 494,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2331,
+    "w": 485,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2355,
+    "w": 472,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2379,
+    "w": 164,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 2453,
+    "w": 160,
+    "h": 16
+   },
+   {
+    "x": 291,
+    "y": 2633,
+    "w": 858,
+    "h": 60
+   },
+   {
+    "x": 602,
+    "y": 2691,
+    "w": 235,
+    "h": 60
+   },
+   {
+    "x": 267,
+    "y": 2825,
+    "w": 376,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2923,
+    "w": 625,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3021,
+    "w": 343,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3119,
+    "w": 269,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3217,
+    "w": 631,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3315,
+    "w": 681,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3413,
+    "w": 668,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3511,
+    "w": 323,
+    "h": 31
+   },
+   {
+    "x": 176,
+    "y": 4067,
+    "w": 329,
+    "h": 38
+   },
+   {
+    "x": 176,
+    "y": 4123,
+    "w": 467,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4145,
+    "w": 495,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4167,
+    "w": 492,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4190,
+    "w": 446,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4212,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 206,
+    "y": 4282,
+    "w": 128,
+    "h": 16
+   },
+   {
+    "x": 768,
+    "y": 4067,
+    "w": 394,
+    "h": 38
+   },
+   {
+    "x": 768,
+    "y": 4123,
+    "w": 483,
+    "h": 19
+   },
+   {
+    "x": 768,
+    "y": 4145,
+    "w": 391,
+    "h": 19
+   },
+   {
+    "x": 768,
+    "y": 4167,
+    "w": 468,
+    "h": 19
+   },
+   {
+    "x": 768,
+    "y": 4190,
+    "w": 122,
+    "h": 19
+   },
+   {
+    "x": 798,
+    "y": 4260,
+    "w": 209,
+    "h": 16
+   },
+   {
+    "x": 450,
+    "y": 4463,
+    "w": 540,
+    "h": 60
+   },
+   {
+    "x": 597,
+    "y": 4520,
+    "w": 246,
+    "h": 60
+   },
+   {
+    "x": 569,
+    "y": 4646,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 569,
+    "y": 4671,
+    "w": 129,
+    "h": 24
+   },
+   {
+    "x": 569,
+    "y": 4700,
+    "w": 187,
+    "h": 14
+   },
+   {
+    "x": 569,
+    "y": 4718,
+    "w": 76,
+    "h": 14
+   },
+   {
+    "x": 569,
+    "y": 4752,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 569,
+    "y": 4776,
+    "w": 137,
+    "h": 14
+   },
+   {
+    "x": 557,
+    "y": 4821,
+    "w": 103,
+    "h": 16
+   },
+   {
+    "x": 752,
+    "y": 5002,
+    "w": 302,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 5058,
+    "w": 448,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 5209,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 413,
+    "y": 5390,
+    "w": 615,
+    "h": 60
+   },
+   {
+    "x": 3,
+    "y": 5666,
+    "w": 161,
+    "h": 31
+   },
+   {
+    "x": 3,
+    "y": 5715,
+    "w": 183,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5739,
+    "w": 152,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5763,
+    "w": 136,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5787,
+    "w": 138,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5811,
+    "w": 203,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5835,
+    "w": 111,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5859,
+    "w": 122,
+    "h": 19
+   },
+   {
+    "x": 31,
+    "y": 5899,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 31,
+    "y": 5920,
+    "w": 97,
+    "h": 16
+   },
+   {
+    "x": 306,
+    "y": 5666,
+    "w": 139,
+    "h": 31
+   },
+   {
+    "x": 306,
+    "y": 5715,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5739,
+    "w": 145,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5763,
+    "w": 189,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5787,
+    "w": 155,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5811,
+    "w": 164,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5835,
+    "w": 186,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5859,
+    "w": 146,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5883,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5907,
+    "w": 210,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5931,
+    "w": 128,
+    "h": 19
+   },
+   {
+    "x": 334,
+    "y": 5972,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 609,
+    "y": 5666,
+    "w": 89,
+    "h": 31
+   },
+   {
+    "x": 609,
+    "y": 5697,
+    "w": 147,
+    "h": 31
+   },
+   {
+    "x": 609,
+    "y": 5746,
+    "w": 201,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5770,
+    "w": 197,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5794,
+    "w": 159,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5818,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5842,
+    "w": 197,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5866,
+    "w": 174,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5890,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5914,
+    "w": 187,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5938,
+    "w": 217,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5962,
+    "w": 135,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5986,
+    "w": 120,
+    "h": 19
+   },
+   {
+    "x": 637,
+    "y": 6027,
+    "w": 185,
+    "h": 16
+   },
+   {
+    "x": 911,
+    "y": 5666,
+    "w": 154,
+    "h": 31
+   },
+   {
+    "x": 911,
+    "y": 5697,
+    "w": 114,
+    "h": 31
+   },
+   {
+    "x": 911,
+    "y": 5746,
+    "w": 190,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5770,
+    "w": 221,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5794,
+    "w": 184,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5818,
+    "w": 143,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5842,
+    "w": 200,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5866,
+    "w": 168,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5890,
+    "w": 202,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5914,
+    "w": 205,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5938,
+    "w": 182,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5962,
+    "w": 171,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5986,
+    "w": 162,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 6010,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 939,
+    "y": 6051,
+    "w": 139,
+    "h": 16
+   },
+   {
+    "x": 1214,
+    "y": 5666,
+    "w": 89,
+    "h": 31
+   },
+   {
+    "x": 1214,
+    "y": 5697,
+    "w": 188,
+    "h": 31
+   },
+   {
+    "x": 1214,
+    "y": 5746,
+    "w": 194,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5770,
+    "w": 178,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5794,
+    "w": 202,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5818,
+    "w": 194,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5842,
+    "w": 218,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5866,
+    "w": 212,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5890,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 1242,
+    "y": 5931,
+    "w": 127,
+    "h": 16
+   },
+   {
+    "x": 1239,
+    "y": 836,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 168,
+    "y": 6244,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6288,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6333,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6377,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6422,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6466,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 6240,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 635,
+    "y": 6297,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 6361,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 6425,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 905,
+    "y": 6240,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 929,
+    "y": 6282,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 144,
+    "y": 6594,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 6594,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 144,
+    "y": 6767,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6822,
+    "w": 121,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6864,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6906,
+    "w": 181,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6948,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6990,
+    "w": 161,
+    "h": 16
+   },
+   {
+    "x": 605,
+    "y": 6767,
+    "w": 201,
+    "h": 23
+   },
+   {
+    "x": 629,
+    "y": 6822,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 6864,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 6906,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6822,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6864,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6906,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 7104,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 615,
+    "y": 7099,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 734,
+    "y": 7099,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 860,
+    "y": 7099,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 1014,
+    "y": 7099,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 1204,
+    "y": 7099,
+    "w": 92,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 694,
+    "y": 8,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 798,
+    "y": 8,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 932,
+    "y": 8,
+    "w": 177,
+    "h": 16
+   },
+   {
+    "x": 1134,
+    "y": 8,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 8,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 598,
+    "y": 48,
+    "w": 61,
+    "h": 31
+   },
+   {
+    "x": 683,
+    "y": 48,
+    "w": 102,
+    "h": 31
+   },
+   {
+    "x": 808,
+    "y": 48,
+    "w": 78,
+    "h": 31
+   },
+   {
+    "x": 910,
+    "y": 48,
+    "w": 156,
+    "h": 31
+   },
+   {
+    "x": 1143,
+    "y": 56,
+    "w": 73,
+    "h": 15
+   },
+   {
+    "x": 416,
+    "y": 546,
+    "w": 608,
+    "h": 65
+   },
+   {
+    "x": 649,
+    "y": 604,
+    "w": 142,
+    "h": 65
+   },
+   {
+    "x": 436,
+    "y": 747,
+    "w": 569,
+    "h": 24
+   },
+   {
+    "x": 500,
+    "y": 795,
+    "w": 440,
+    "h": 24
+   },
+   {
+    "x": 535,
+    "y": 843,
+    "w": 370,
+    "h": 24
+   },
+   {
+    "x": 451,
+    "y": 891,
+    "w": 537,
+    "h": 24
+   },
+   {
+    "x": 651,
+    "y": 919,
+    "w": 138,
+    "h": 24
+   },
+   {
+    "x": 410,
+    "y": 1055,
+    "w": 621,
+    "h": 60
+   },
+   {
+    "x": 261,
+    "y": 1127,
+    "w": 919,
+    "h": 19
+   },
+   {
+    "x": 259,
+    "y": 1151,
+    "w": 922,
+    "h": 19
+   },
+   {
+    "x": 458,
+    "y": 1175,
+    "w": 490,
+    "h": 19
+   },
+   {
+    "x": 949,
+    "y": 1175,
+    "w": 29,
+    "h": 19
+   },
+   {
+    "x": 978,
+    "y": 1175,
+    "w": 4,
+    "h": 19
+   },
+   {
+    "x": 280,
+    "y": 1253,
+    "w": 25,
+    "h": 16
+   },
+   {
+    "x": 627,
+    "y": 1253,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 916,
+    "y": 1253,
+    "w": 18,
+    "h": 16
+   },
+   {
+    "x": 984,
+    "y": 1297,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 261,
+    "y": 1476,
+    "w": 918,
+    "h": 60
+   },
+   {
+    "x": 628,
+    "y": 1533,
+    "w": 184,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 1631,
+    "w": 710,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1655,
+    "w": 735,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1679,
+    "w": 744,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1703,
+    "w": 738,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1727,
+    "w": 248,
+    "h": 19
+   },
+   {
+    "x": 588,
+    "y": 1734,
+    "w": 8,
+    "h": 15
+   },
+   {
+    "x": 595,
+    "y": 1727,
+    "w": 423,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1756,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1804,
+    "w": 758,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1828,
+    "w": 668,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1852,
+    "w": 135,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2096,
+    "w": 340,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 2138,
+    "w": 182,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 2194,
+    "w": 494,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2218,
+    "w": 485,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2242,
+    "w": 472,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 2266,
+    "w": 164,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 2323,
+    "w": 160,
+    "h": 16
+   },
+   {
+    "x": 291,
+    "y": 2504,
+    "w": 858,
+    "h": 60
+   },
+   {
+    "x": 602,
+    "y": 2562,
+    "w": 235,
+    "h": 60
+   },
+   {
+    "x": 267,
+    "y": 2696,
+    "w": 376,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2794,
+    "w": 625,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2892,
+    "w": 343,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2990,
+    "w": 269,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3088,
+    "w": 631,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3186,
+    "w": 681,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3284,
+    "w": 668,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 3382,
+    "w": 323,
+    "h": 31
+   },
+   {
+    "x": 176,
+    "y": 3937,
+    "w": 329,
+    "h": 38
+   },
+   {
+    "x": 176,
+    "y": 3993,
+    "w": 467,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4016,
+    "w": 495,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4038,
+    "w": 492,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4060,
+    "w": 446,
+    "h": 19
+   },
+   {
+    "x": 176,
+    "y": 4083,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 206,
+    "y": 4153,
+    "w": 128,
+    "h": 16
+   },
+   {
+    "x": 768,
+    "y": 3937,
+    "w": 394,
+    "h": 38
+   },
+   {
+    "x": 768,
+    "y": 3993,
+    "w": 483,
+    "h": 19
+   },
+   {
+    "x": 768,
+    "y": 4016,
+    "w": 391,
+    "h": 19
+   },
+   {
+    "x": 768,
+    "y": 4038,
+    "w": 468,
+    "h": 19
+   },
+   {
+    "x": 768,
+    "y": 4060,
+    "w": 122,
+    "h": 19
+   },
+   {
+    "x": 798,
+    "y": 4130,
+    "w": 209,
+    "h": 16
+   },
+   {
+    "x": 450,
+    "y": 4333,
+    "w": 540,
+    "h": 60
+   },
+   {
+    "x": 597,
+    "y": 4391,
+    "w": 246,
+    "h": 60
+   },
+   {
+    "x": 569,
+    "y": 4502,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 569,
+    "y": 4528,
+    "w": 77,
+    "h": 14
+   },
+   {
+    "x": 569,
+    "y": 4550,
+    "w": 187,
+    "h": 14
+   },
+   {
+    "x": 569,
+    "y": 4568,
+    "w": 76,
+    "h": 14
+   },
+   {
+    "x": 569,
+    "y": 4602,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 569,
+    "y": 4626,
+    "w": 137,
+    "h": 14
+   },
+   {
+    "x": 557,
+    "y": 4672,
+    "w": 103,
+    "h": 16
+   },
+   {
+    "x": 752,
+    "y": 4852,
+    "w": 302,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 4908,
+    "w": 448,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 5060,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 413,
+    "y": 5240,
+    "w": 615,
+    "h": 60
+   },
+   {
+    "x": 3,
+    "y": 5516,
+    "w": 161,
+    "h": 31
+   },
+   {
+    "x": 3,
+    "y": 5565,
+    "w": 183,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5589,
+    "w": 152,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5613,
+    "w": 136,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5637,
+    "w": 138,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5661,
+    "w": 203,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5685,
+    "w": 111,
+    "h": 19
+   },
+   {
+    "x": 3,
+    "y": 5709,
+    "w": 122,
+    "h": 19
+   },
+   {
+    "x": 31,
+    "y": 5751,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 31,
+    "y": 5775,
+    "w": 97,
+    "h": 16
+   },
+   {
+    "x": 306,
+    "y": 5516,
+    "w": 139,
+    "h": 31
+   },
+   {
+    "x": 306,
+    "y": 5565,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5589,
+    "w": 145,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5613,
+    "w": 189,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5637,
+    "w": 155,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5661,
+    "w": 164,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5685,
+    "w": 186,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5709,
+    "w": 146,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5733,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5757,
+    "w": 210,
+    "h": 19
+   },
+   {
+    "x": 306,
+    "y": 5781,
+    "w": 124,
+    "h": 19
+   },
+   {
+    "x": 334,
+    "y": 5823,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 609,
+    "y": 5516,
+    "w": 89,
+    "h": 31
+   },
+   {
+    "x": 609,
+    "y": 5547,
+    "w": 147,
+    "h": 31
+   },
+   {
+    "x": 609,
+    "y": 5597,
+    "w": 201,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5621,
+    "w": 197,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5645,
+    "w": 159,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5669,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5693,
+    "w": 197,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5717,
+    "w": 174,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5741,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5765,
+    "w": 187,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5789,
+    "w": 217,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5813,
+    "w": 135,
+    "h": 19
+   },
+   {
+    "x": 609,
+    "y": 5837,
+    "w": 120,
+    "h": 19
+   },
+   {
+    "x": 637,
+    "y": 5879,
+    "w": 185,
+    "h": 16
+   },
+   {
+    "x": 911,
+    "y": 5516,
+    "w": 154,
+    "h": 31
+   },
+   {
+    "x": 911,
+    "y": 5547,
+    "w": 114,
+    "h": 31
+   },
+   {
+    "x": 911,
+    "y": 5597,
+    "w": 190,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5621,
+    "w": 221,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5645,
+    "w": 184,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5669,
+    "w": 143,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5693,
+    "w": 200,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5717,
+    "w": 168,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5741,
+    "w": 202,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5765,
+    "w": 205,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5789,
+    "w": 182,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5813,
+    "w": 171,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5837,
+    "w": 162,
+    "h": 19
+   },
+   {
+    "x": 911,
+    "y": 5861,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 939,
+    "y": 5903,
+    "w": 139,
+    "h": 16
+   },
+   {
+    "x": 1214,
+    "y": 5516,
+    "w": 89,
+    "h": 31
+   },
+   {
+    "x": 1214,
+    "y": 5547,
+    "w": 188,
+    "h": 31
+   },
+   {
+    "x": 1214,
+    "y": 5597,
+    "w": 194,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5621,
+    "w": 178,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5645,
+    "w": 202,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5669,
+    "w": 194,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5693,
+    "w": 218,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5717,
+    "w": 212,
+    "h": 19
+   },
+   {
+    "x": 1214,
+    "y": 5741,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 1242,
+    "y": 5783,
+    "w": 127,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6095,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6139,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6184,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6228,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6273,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6317,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 6091,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 635,
+    "y": 6148,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 6212,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 6276,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 905,
+    "y": 6091,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 929,
+    "y": 6133,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 935,
+    "y": 6203,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 6445,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 6445,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 144,
+    "y": 6618,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 6673,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6715,
+    "w": 121,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6757,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6799,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6841,
+    "w": 181,
+    "h": 16
+   },
+   {
+    "x": 605,
+    "y": 6618,
+    "w": 201,
+    "h": 23
+   },
+   {
+    "x": 629,
+    "y": 6673,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 6715,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 6757,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 6799,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 6841,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6673,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6715,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6757,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6799,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6841,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 6955,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 615,
+    "y": 6950,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 734,
+    "y": 6950,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 860,
+    "y": 6950,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 1014,
+    "y": 6950,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 1204,
+    "y": 6950,
+    "w": 92,
+    "h": 16
+   }
+  ]
+ }
+}

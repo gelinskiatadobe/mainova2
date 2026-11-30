@@ -1,0 +1,184 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-das-kostet-strom-in-frankfurt/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-das-kostet-strom-in-frankfurt/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5380,
+    "mode": "overlap"
+  },
+  "heightDelta": -28,
+  "differingPixels": 821217,
+  "pct": 10.6,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-das-kostet-strom-in-frankfurt/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.09,
+  "textBoxes": 153,
+  "textPixels": 947883,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 11.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 12.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 33.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 25.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5380,
+      "pct": 10.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.01,
+    "differingPixels": 156621,
+    "compared": {
+      "width": 1440,
+      "height": 5408,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1614,
+        "shift": 6,
+        "cumulative": 6
+      },
+      {
+        "y": 2297,
+        "shift": 22,
+        "cumulative": 28
+      }
+    ],
+    "maxOffset": 28,
+    "totalShift": 28,
+    "insertedRows": 28,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 11.2,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.2,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.9,
+        "unaligned": 33.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5380,
+        "pct": 0,
+        "unaligned": 10.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-das-kostet-strom-in-frankfurt/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 28,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/das-kostet-strom-in-frankfurt"
+  }
+}

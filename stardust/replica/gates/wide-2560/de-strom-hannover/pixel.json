@@ -1,0 +1,213 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-strom-hannover/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-strom-hannover/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6794,
+    "mode": "overlap"
+  },
+  "heightDelta": 17,
+  "differingPixels": 609351,
+  "pct": 3.5,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-strom-hannover/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 10.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6794,
+      "pct": 7.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.5,
+    "differingPixels": 87685,
+    "compared": {
+      "width": 2560,
+      "height": 6811,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3039,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 4346,
+        "shift": -1,
+        "cumulative": -17
+      }
+    ],
+    "maxOffset": 17,
+    "totalShift": 17,
+    "insertedRows": 0,
+    "deletedRows": 17,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.2,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.6,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6811,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-strom-hannover/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 68,
+    "totalShift": 17,
+    "pass": true
+  },
+  "reason": null
+}

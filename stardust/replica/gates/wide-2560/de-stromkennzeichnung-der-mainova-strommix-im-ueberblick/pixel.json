@@ -1,0 +1,124 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-stromkennzeichnung-der-mainova-strommix-im-ueberblick/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-stromkennzeichnung-der-mainova-strommix-im-ueberblick/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2829,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 69579,
+  "pct": 0.96,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-stromkennzeichnung-der-mainova-strommix-im-ueberblick/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.9
+    },
+    {
+      "y0": 2500,
+      "y1": 2829,
+      "pct": 1.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.65,
+    "differingPixels": 47167,
+    "compared": {
+      "width": 2560,
+      "height": 2830,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1877,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 1,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 2500,
+        "y1": 2829,
+        "pct": 0,
+        "unaligned": 1.1
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-stromkennzeichnung-der-mainova-strommix-im-ueberblick/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 28,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+  }
+}

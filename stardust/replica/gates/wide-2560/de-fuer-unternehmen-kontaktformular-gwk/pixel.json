@@ -1,0 +1,103 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-kontaktformular-gwk/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-kontaktformular-gwk/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1615,
+    "mode": "overlap"
+  },
+  "heightDelta": -78,
+  "differingPixels": 265416,
+  "pct": 6.42,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-kontaktformular-gwk/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.6
+    },
+    {
+      "y0": 1500,
+      "y1": 1615,
+      "pct": 66.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.97,
+    "differingPixels": 259779,
+    "compared": {
+      "width": 2560,
+      "height": 1699,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 657,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 1499,
+        "shift": 84,
+        "cumulative": 78
+      }
+    ],
+    "maxOffset": 78,
+    "totalShift": 90,
+    "insertedRows": 84,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.5,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 14.7,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1500,
+        "y1": 1615,
+        "pct": 0,
+        "unaligned": 66.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-kontaktformular-gwk/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 16,
+    "totalShift": 90,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 90px total — −6px at y=657, +84px at y=1499 (bound 16px)"
+}

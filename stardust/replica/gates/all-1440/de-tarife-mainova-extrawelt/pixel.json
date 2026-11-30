@@ -1,0 +1,209 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-tarife-mainova-extrawelt/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-tarife-mainova-extrawelt/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5380,
+    "mode": "overlap"
+  },
+  "heightDelta": -29,
+  "differingPixels": 542533,
+  "pct": 7,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-tarife-mainova-extrawelt/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.03,
+  "textBoxes": 103,
+  "textPixels": 695658,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 27
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5380,
+      "pct": 10.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.63,
+    "differingPixels": 127397,
+    "compared": {
+      "width": 1440,
+      "height": 5416,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 735,
+        "shift": 10,
+        "cumulative": 10
+      },
+      {
+        "y": 1135,
+        "shift": 9,
+        "cumulative": 19
+      },
+      {
+        "y": 1191,
+        "shift": 3,
+        "cumulative": 22
+      },
+      {
+        "y": 1272,
+        "shift": 3,
+        "cumulative": 25
+      },
+      {
+        "y": 1327,
+        "shift": 3,
+        "cumulative": 28
+      },
+      {
+        "y": 1461,
+        "shift": 8,
+        "cumulative": 36
+      },
+      {
+        "y": 2585,
+        "shift": -7,
+        "cumulative": 29
+      }
+    ],
+    "maxOffset": 36,
+    "totalShift": 43,
+    "insertedRows": 36,
+    "deletedRows": 7,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.3,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.8,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.4,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.4,
+        "unaligned": 5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.7,
+        "unaligned": 27
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5380,
+        "pct": 1.6,
+        "unaligned": 10.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-tarife-mainova-extrawelt/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 43,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/tarife/mainova-extrawelt"
+  }
+}

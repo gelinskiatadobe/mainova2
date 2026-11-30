@@ -1,0 +1,92 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T18:33:52.968Z",
+  "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/referenzen",
+  "width": 1440,
+  "vh": 900,
+  "height": 4926,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4926,
+    "pct": 14.36,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4926,
+    4926
+  ],
+  "noiseFloor": 14.36,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 892,
+      "h": 356,
+      "pct": 75.6
+    },
+    {
+      "y": 1632,
+      "h": 356,
+      "pct": 74.4
+    },
+    {
+      "y": 2512,
+      "h": 416,
+      "pct": 69.9
+    },
+    {
+      "y": 3292,
+      "h": 196,
+      "pct": 10.8
+    },
+    {
+      "y": 3732,
+      "h": 236,
+      "pct": 70
+    }
+  ],
+  "variableShare": 31.67,
+  "maskArg": "892:356,1632:356,2512:416,3292:196,3732:236",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T18:34:32.825Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

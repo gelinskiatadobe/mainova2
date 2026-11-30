@@ -1,0 +1,180 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T16:37:19.670Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-stromanbieter-augsburg"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-stromanbieter-augsburg",
+      "path": "/de/stromanbieter-augsburg",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.54,
+      "textPct": 17.12,
+      "heightDelta": 64,
+      "originH": 8350,
+      "edsH": 8286,
+      "alignedPct": 1.27,
+      "alignedUsed": true,
+      "totalShift": 68,
+      "steps": [
+        {
+          "y": 194,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1943,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 2494,
+          "shift": -41,
+          "cumulative": -41
+        },
+        {
+          "y": 2803,
+          "shift": -23,
+          "cumulative": -64
+        },
+        {
+          "y": 4677,
+          "shift": 1,
+          "cumulative": -63
+        },
+        {
+          "y": 4823,
+          "shift": -1,
+          "cumulative": -64
+        }
+      ],
+      "offsetBound": 84,
+      "offsetTolerance": 417,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 32,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 13 are origin-side: the live page's lazy article/teaser/seal images were unloaded at probe time (origin rects h 16-27 px = alt-text boxes, the image link rows shift with them); the EDS side renders every image in every capture (reference-unstable on the frozen stitch, live-origin stitch used); pixel aligned 4.72% (unaligned 28.69%), Δh 221, clip 0, content MISSING 0 / HIDDEN 0. Decision: accept-residual at the round cap (origin flakiness, not a build defect).",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:41.8%",
+        "3000-3500:16.3%",
+        "4500-5000:47.7%",
+        "5000-5500:50.6%",
+        "5500-6000:27.6%",
+        "6000-6500:31.4%",
+        "6500-7000:41.9%",
+        "8000-8286:25.3%"
+      ],
+      "error": null
+    }
+  ]
+}

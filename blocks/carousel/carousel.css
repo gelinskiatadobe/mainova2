@@ -1,0 +1,207 @@
+/*
+ * carousel — source .module-carousel (Splide, loop): the track is padded 18.14 % each
+ * side from 1024 px (249.6 px of 1376 at 1440), 4rem from 768, 24 px on phones (the
+ * carousel bleeds over the 16 px band padding); 32 px gaps (16 px below 1240 px).
+ * Arrows: 64 px newblue circles 16 px inside the track, centred on the carousel.
+ * Progress: 5 px #d9d9d9 rail, 30 px under the slides, newblue fill.
+ * Text box: white, 24 px padding; h3 18/27 px (24/31.2 px from 768); text 16/24 px.
+ * Values measured on /de/energie-fuer-junge-koepfe and
+ * /de/fuer-unternehmen/loesungen/energie-contracting (measure.mjs 1440 / 360).
+ */
+main > .section.carousel-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.carousel-container:has(.carousel.white) {
+  background-color: var(--color-white);
+}
+
+/* the carousel spans the band (source track 1376 px at 1440), not the 1152 px column */
+main > .section.carousel-container > .carousel-wrapper {
+  max-width: none;
+}
+
+main > .section.carousel-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.carousel-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.carousel {
+  --carousel-gap: 16px;
+  --carousel-per-page: 1;
+
+  position: relative;
+  margin: 0 -16px;
+}
+
+.carousel .carousel-track {
+  overflow: hidden;
+  padding: 0 24px;
+  touch-action: pan-y;
+}
+
+.carousel .carousel-list {
+  display: flex;
+  column-gap: var(--carousel-gap);
+}
+
+.carousel .carousel-list.is-moving {
+  transition: transform .4s ease;
+}
+
+.carousel .carousel-slide {
+  display: flex;
+  flex: 0 0 calc((100% - (var(--carousel-per-page) - 1) * var(--carousel-gap)) / var(--carousel-per-page));
+  flex-direction: column;
+  min-width: 0;
+  background-color: var(--color-white);
+}
+
+.carousel .carousel-image picture,
+.carousel .carousel-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.carousel .carousel-body {
+  padding: 24px;
+}
+
+.carousel .carousel-body :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-size: 1.125rem;
+  line-height: 27px;
+}
+
+.carousel .carousel-body p {
+  margin: 8px 0 0;
+  color: var(--color-tundora);
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.carousel .carousel-body p.carousel-link {
+  margin-top: 16px;
+}
+
+.carousel .carousel-arrow {
+  display: none;
+}
+
+.carousel .carousel-progress {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .carousel {
+    margin: 0;
+  }
+
+  .carousel .carousel-track {
+    padding: 0 4rem;
+  }
+
+  .carousel .carousel-body :is(h2, h3, h4) {
+    font-size: 1.5rem;
+    line-height: 31.2px;
+  }
+
+  .carousel .carousel-body p {
+    margin-top: 16px;
+  }
+
+  .carousel .carousel-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background-color: var(--color-mainova-newblue);
+    cursor: pointer;
+    transform: translateY(-50%);
+  }
+
+  .carousel .carousel-arrow .icon {
+    --icon-fill-color: var(--color-white);
+    --icon-size: 32px;
+  }
+
+  .carousel .carousel-arrow-prev {
+    left: 16px;
+  }
+
+  .carousel .carousel-arrow-prev .icon {
+    transform: rotate(180deg);
+  }
+
+  .carousel .carousel-arrow-next {
+    right: 16px;
+  }
+
+  .carousel .carousel-progress {
+    display: block;
+    height: 5px;
+    margin: 30px 4rem 0;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: #d9d9d9;
+  }
+
+  .carousel .carousel-progress-bar {
+    height: 100%;
+    border-radius: 5px;
+    background-color: var(--color-mainova-newblue);
+    transition: width .4s ease;
+  }
+
+  .carousel.slim {
+    --carousel-per-page: 2;
+  }
+
+  .carousel-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .carousel .carousel-track {
+    padding: 0 18.14%;
+  }
+
+  .carousel .carousel-progress {
+    margin: 30px 18.14% 0;
+  }
+}
+
+@media (width >= 1240px) {
+  .carousel {
+    --carousel-gap: 32px;
+  }
+
+  .carousel.slim {
+    --carousel-per-page: 3;
+  }
+}
+
+.carousel a.carousel-image {
+  display: block;
+}

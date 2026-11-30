@@ -1,0 +1,255 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-ihre-mainova-karriere/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-ihre-mainova-karriere/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7345,
+    "mode": "overlap"
+  },
+  "heightDelta": 336,
+  "differingPixels": 2627521,
+  "pct": 24.84,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-ihre-mainova-karriere/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 26.36,
+  "textBoxes": 220,
+  "textPixels": 1005895,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 50.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 37.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 20.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 32.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 25.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 27.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 47.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 7.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 25.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 46.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7345,
+      "pct": 25.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 12.9,
+    "differingPixels": 1438111,
+    "compared": {
+      "width": 1440,
+      "height": 7741,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1078,
+        "shift": -15,
+        "cumulative": -15
+      },
+      {
+        "y": 1333,
+        "shift": -1,
+        "cumulative": -16
+      },
+      {
+        "y": 1903,
+        "shift": -70,
+        "cumulative": -86
+      },
+      {
+        "y": 2710,
+        "shift": 60,
+        "cumulative": -26
+      },
+      {
+        "y": 4882,
+        "shift": -34,
+        "cumulative": -60
+      },
+      {
+        "y": 6067,
+        "shift": -273,
+        "cumulative": -333
+      },
+      {
+        "y": 6542,
+        "shift": -3,
+        "cumulative": -336
+      }
+    ],
+    "maxOffset": 336,
+    "totalShift": 456,
+    "insertedRows": 60,
+    "deletedRows": 396,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 14,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 50.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 10.8,
+        "unaligned": 37.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 9.6,
+        "unaligned": 32.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 13.3,
+        "unaligned": 25.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 30.3,
+        "unaligned": 27.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 44.1,
+        "unaligned": 47.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 7.2,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 58.3,
+        "unaligned": 25.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 2.1,
+        "unaligned": 46.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": null
+      },
+      {
+        "y0": 7500,
+        "y1": 7681,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-ihre-mainova-karriere/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 77,
+    "totalShift": 456,
+    "pass": false
+  },
+  "reason": "pixel aligned 12.9% (unaligned 24.84%) > 10%"
+}

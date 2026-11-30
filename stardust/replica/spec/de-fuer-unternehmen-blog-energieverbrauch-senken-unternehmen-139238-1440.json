@@ -1,0 +1,623 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-23T17:48:05.164Z",
+  "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 12167,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 123
+   },
+   {
+    "stack": "source-sans-bold, sans-serif",
+    "n": 32
+   },
+   {
+    "stack": "source-sans-semi, sans-serif",
+    "n": 7
+   }
+  ],
+  "loadedFaces": [
+   "source-sans-semi 600 normal",
+   "source-sans-bold 700 normal",
+   "Roboto 400 normal",
+   "Roboto 700 normal",
+   "Mouseflow Open Sans 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 67,
+    "roles": {
+     "p": 23,
+     "link": 13,
+     "li": 29,
+     "div": 2
+    },
+    "sample": "Jede Kilowattstunde, die nicht gebraucht wird, reduziert Energiekosten und stei…"
+   },
+   {
+    "key": "16/22 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "td": 13
+    },
+    "sample": "Erstmals 10 Jahre nach Inbetriebnahme, dann alle 10 Jahre"
+   },
+   {
+    "key": "14/21 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "link": 11
+    },
+    "sample": "Strom für Unternehmen"
+   },
+   {
+    "key": "18/27 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Für Zuhause"
+   },
+   {
+    "key": "16/24 700 Roboto",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "p": 6,
+     "link": 1
+    },
+    "sample": "Themenübersicht:"
+   },
+   {
+    "key": "24/28.8 700 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h4": 5,
+     "h3": 1
+    },
+    "sample": "Sanierungsfahrpläne, Audits und Managementsysteme schaffen Transparenz"
+   },
+   {
+    "key": "18/24 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "span": 6
+    },
+    "sample": "Kundenservice"
+   },
+   {
+    "key": "14/21 700 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "Bei Marktthemen up to date"
+   },
+   {
+    "key": "48/57.6 700 source-sans-bold",
+    "fontSize": 48,
+    "lineHeight": 57.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h1": 1,
+     "h2": 4
+    },
+    "sample": "Den Energieverbrauch in Unternehmen senken – unsere Toptipps auf einen Blick"
+   },
+   {
+    "key": "28/33.6 700 source-sans-bold",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "Tipp 1: Instrumente zum Erkennen von Einsparpotenzialen"
+   },
+   {
+    "key": "14/20 700 Roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Für Zuhause"
+   },
+   {
+    "key": "16/22 700 Roboto",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "td": 4
+    },
+    "sample": "Anlage"
+   },
+   {
+    "key": "24/27.6 400 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 27.6,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "Tarife"
+   },
+   {
+    "key": "16/18.4 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   },
+   {
+    "key": "30/36 700 source-sans-bold",
+    "fontSize": 30,
+    "lineHeight": 36,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Mainova Marktmonitor: bei Marktthemen immer up to date"
+   },
+   {
+    "key": "18/27 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "06.11.2026"
+   },
+   {
+    "key": "16/22.4 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 22.4,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Regelmäßige Marktreports, Live-Talks unserer Analysten und Premiuminhalte exklu…"
+   },
+   {
+    "key": "12/18 400 Roboto",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 1,
+     "div": 1
+    },
+    "sample": "b.utesch@abgnova.de"
+   },
+   {
+    "key": "48/42 700 source-sans-bold",
+    "fontSize": 48,
+    "lineHeight": 42,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "DECHEMA e.V.: Umstellung auf Fernwärme"
+   },
+   {
+    "key": "24/36 400 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Blog"
+   },
+   {
+    "key": "20/30 400 Roboto",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "069 213-84101"
+   },
+   {
+    "key": "18/20.7 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 20.7,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   },
+   {
+    "key": "15/18 400 Roboto",
+    "fontSize": 15,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Energieeffizienz"
+   },
+   {
+    "key": "12/13.8 400 source-sans-bold",
+    "fontSize": 12,
+    "lineHeight": 13.8,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "OnlineService"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(77, 77, 77)",
+    "n": 74
+   },
+   {
+    "color": "rgb(0, 44, 119)",
+    "n": 36
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 29
+   },
+   {
+    "color": "rgb(216, 33, 48)",
+    "n": 16
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 4
+   },
+   {
+    "color": "rgb(0, 151, 211)",
+    "n": 3
+   }
+  ],
+  "container": {
+   "left": 176,
+   "right": 176,
+   "content": 1088,
+   "leftCommon": {
+    "x": 340,
+    "n": 49
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":97,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Für Zuhause"},
+  {"i":1,"region":"main","y":97,"h":10072,"background":"rgb(255, 255, 255)","paddingTop":60,"paddingBottom":60,"selectorHint":"div#139238.container.container--white","firstText":"Den Energieverbrauch in Unternehmen senken – unsere Toptipp…"},
+  {"i":2,"region":"main","y":10169,"h":454,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":60,"selectorHint":"div#137000.container.container-collapse-padding","firstText":"Wir beraten Sie vom ersten Check bis zur Modernisierung!"},
+  {"i":3,"region":"main","y":10623,"h":675,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":60,"selectorHint":"div#173284.container.container-collapse-padding","firstText":"Mainova Marktmonitor: bei Marktthemen immer up to date"},
+  {"i":4,"region":"footer","y":11299,"h":868,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"Für Zuhause"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Für Zuhause","x":694,"y":0,"w":78,"h":32,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Für Unternehmen","x":798,"y":0,"w":109,"h":32,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/fuer-unternehmen"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Für die Wohnungswirtschaft","x":932,"y":0,"w":177,"h":32,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/wohnungswirtschaft"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Über Mainova","x":1134,"y":0,"w":87,"h":32,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/ihre-mainova"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Karriere","x":1246,"y":0,"w":50,"h":32,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/karriere-verteiler"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Tarife","x":706,"y":32,"w":61,"h":64,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":27.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Lösungen","x":792,"y":32,"w":102,"h":64,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":27.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Service","x":917,"y":32,"w":78,"h":64,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":27.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Blog","x":1019,"y":32,"w":48,"h":64,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/fuer-unternehmen/blog"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1106,"y":48,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"OnlineService","x":1106,"y":32,"w":110,"h":64,"fontFamily":"source-sans-bold","fontSize":12,"lineHeight":13.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1224,"y":48,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1264,"y":48,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Mainova (Link zur Startseite)","x":160,"y":16,"w":144,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[87,24],"src":"https://www.mainova.de/resource/crblob/100574/224e25bf80e7a932c8f1cb892d2f5988/mainova-logo-2-svg-data.svg","href":"/de"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Den Energieverbrauch in Unternehmen senken – unsere Toptipps auf einen Blick","x":270,"y":217,"w":900,"h":125,"fontFamily":"source-sans-bold","fontSize":48,"lineHeight":57.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Energieeffizienz","x":662,"y":362,"w":105,"h":18,"fontFamily":"Roboto","fontSize":15,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 151, 211)","lines":1,"href":"/de/fuer-unternehmen/blog?blog=efficiency"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"06.11.2026","x":577,"y":404,"w":151,"h":51,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":593,"y":418,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"7 Minuten","x":728,"y":404,"w":135,"h":51,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":736,"y":418,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Jede Kilowattstunde, die nicht gebraucht wird, reduziert Energiekosten und stei…","x":340,"y":503,"w":760,"h":72,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Geschäftsfrau, die den Thermostat im Büro einstellt","x":340,"y":617,"w":760,"h":507,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[760,506],"src":"https://www.mainova.de/resource/image/139546/landscape_ratio3x2/760/506/9aacf48560a2a4eace6baefe08c7238c/B63755E3DD3AFD11824519348C78A814/blogbild-energieeffizienz-in-gebaeuden.avif"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Themenübersicht:","x":340,"y":1147,"w":760,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Energie sparen, aber wie? Potenziale erkennen, Lösungen finden, Förderung nutzen","x":340,"y":1205,"w":613,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"#energiesparen"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Tipp 1: Instrumente zum Erkennen von Einsparpotenzialen","x":340,"y":1237,"w":440,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"#tipp-eins"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Tipp 2: Systemoptimierung und effektives Zusammenspiel von Komponenten","x":340,"y":1269,"w":575,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"#tipp-zwei"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Tipp 3: aktives Nutzerverhalten","x":340,"y":1301,"w":247,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"#tipp-drei"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Tipp 4: attraktive Fördermöglichkeiten für verschiedene Maßnahmen","x":340,"y":1333,"w":512,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"#tipp-vier"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Weshalb ein Umdenken so wichtig ist","x":340,"y":1365,"w":292,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"#umdenken"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Die Reduzierung des Energieverbrauchs ist eine kontinuierliche Aufgabe und beda…","x":340,"y":1411,"w":760,"h":192,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":8},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Efficiency First! Pflichten und Anreize für Energieeinsparungen","x":340,"y":1635,"w":760,"h":115,"fontFamily":"source-sans-bold","fontSize":48,"lineHeight":57.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Für eine dauerhaft tragfähige Energie- und Wärmeversorgung sind Unternehmen gef…","x":340,"y":1766,"w":760,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Mit dem Energiedienstleistungsgesetz (EDL-G) und Energieeffizienzgesetz (EnEfG)…","x":370,"y":1846,"w":730,"h":120,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Energieeffizienzgesetz (EnEfG)","x":735,"y":1848,"w":218,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/fuer-unternehmen/blog/energieeffizienzgesetz-136456"},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Das Gebäudemodernisierungsgesetz (GModG) 2026 beinhaltet eine Inspektionspflich…","x":370,"y":1974,"w":730,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Für Nichtwohngebäude definiert das GModG bis Ende 2029 Nachrüstpflichten für di…","x":370,"y":2030,"w":730,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Für Maßnahmen gibt es staatliche Investitionszuschüsse, zum Beispiel für Kälte-…","x":340,"y":2110,"w":760,"h":49,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":402,"y":2135,"w":24,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Energie sparen, aber wie? Potenziale erkennen, Lösungen finden, Förderung nutzen","x":340,"y":2191,"w":760,"h":173,"fontFamily":"source-sans-bold","fontSize":48,"lineHeight":57.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Regulatorische Auflagen erfüllen, rentable Entscheidungen treffen und stets die…","x":340,"y":2380,"w":760,"h":72,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Was bedeuten die Gesetze und sind wir wirklich gesetzeskonform?","x":370,"y":2484,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Wie können wir Energiesparpotenziale erkennen?","x":370,"y":2516,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Welche Instrumente sind wirtschaftlich sinnvoll?","x":370,"y":2548,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Welche Fördermittel stehen uns zu?","x":370,"y":2580,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":340,"y":2636,"w":760,"h":507,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[760,506],"src":"https://www.mainova.de/resource/image/35408/landscape_ratio3x2/760/506/15f81de1f9ac04cae04ef735dd9bf6d4/13CEADCBBC368FB4345514906BA773F7/bild-energieaudit-diagramm.avif"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"So sieht ein möglicher Einstiegsfahrplan aus","x":340,"y":3181,"w":760,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Verbräuche erfassen, Betrieb und Systeme prüfen, Nutzer einbinden, Förderungen …","x":340,"y":3237,"w":760,"h":120,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Tipp 1: Instrumente zum Erkennen von Einsparpotenzialen","x":340,"y":3389,"w":760,"h":34,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Nur was man durchschaut, kann man auch beeinflussen. Einsparpotenziale müssen e…","x":340,"y":3439,"w":760,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Sanierungsfahrpläne, Audits und Managementsysteme schaffen Transparenz","x":340,"y":3519,"w":760,"h":58,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Die Transparenz über Energieflüsse ermöglicht fundierte Investitionsentscheidun…","x":340,"y":3592,"w":760,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Förderfähige Sanierungsfahrpläne mit Gebäude-Digital Twin und Wirtschaftlichkei…","x":370,"y":3648,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Energieausweise","x":370,"y":3680,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Energieaudits, Energiemanagement- und Umweltmanagementsysteme (z. B. EMAS oder …","x":370,"y":3712,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Einstiegsberatungen/Machbarkeitsstudien zur Optimierung von Energiesystemen. Of…","x":370,"y":3744,"w":730,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Gebäudeautomationssysteme","x":340,"y":3824,"w":760,"h":29,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Über allen Maßnahmen steht das Ziel, Energie nur einzusetzen, wenn und wo sie g…","x":340,"y":3869,"w":760,"h":265,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":11},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":967,"y":3990,"w":24,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Energetische Inspektion von Klima- und Lüftungsanlagen","x":340,"y":4166,"w":760,"h":29,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Gemäß GModG gelten folgende Inspektionspflichten, sofern das Gebäude nicht mit …","x":340,"y":4211,"w":760,"h":96,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Anlage","x":340,"y":4339,"w":253,"h":121,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Kältebedarf","x":617,"y":4379,"w":205,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Zeitpunkt Inspektion","x":871,"y":4379,"w":205,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Klimaanlage","x":394,"y":4500,"w":175,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Kälte-Lüftungsanlage","x":394,"y":4532,"w":175,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"12 bis 70 kW","x":617,"y":4516,"w":205,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Erstmals 10 Jahre nach Inbetriebnahme, dann alle 10 Jahre","x":847,"y":4459,"w":253,"h":153,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Klimaanlage","x":394,"y":4653,"w":175,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Kälte-Lüftungsanlage","x":394,"y":4685,"w":175,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Lüftungsanlage","x":394,"y":4717,"w":175,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"> 70 kW","x":617,"y":4685,"w":205,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Erstmals 5 Jahre nach Inbetriebnahme, dann alle 5 Jahre","x":847,"y":4612,"w":253,"h":185,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Klimaanlagen","x":394,"y":4841,"w":175,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Klima-Lüftungsanlagen","x":394,"y":4873,"w":175,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"> 12 kW","x":593,"y":4797,"w":253,"h":159,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Bei Anlagen, die im Oktober 2023 älter als 10 Jahre waren, ist bis Ende 2028 ei…","x":847,"y":4797,"w":253,"h":159,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Tipp 2: Systemoptimierung und effektives Zusammenspiel von Komponenten","x":340,"y":4981,"w":760,"h":67,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Schon in den letzten 20 Jahren wurden große Fortschritte bei Geräten und Anlage…","x":340,"y":5064,"w":760,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"LED sind heute State-of-the-Art.","x":370,"y":5120,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Die Erneuerung von Ventilatoren in Lüftungszentralen oder Rückkühlwerken (Retro…","x":370,"y":5152,"w":730,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Bei Kälteanlagen können spürbare Verbesserungen unter anderem durch zukunftsfäh…","x":370,"y":5208,"w":730,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Wärmepumpen machen Umweltwärme nutzbar.","x":370,"y":5264,"w":730,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Auch die Erneuerung von Pumpen, USV-Anlagen oder Transformatoren bietet Potenzi…","x":370,"y":5296,"w":730,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Ein Techniker arbeitet in einem Serverraum und installiert oder wartet Serverge…","x":340,"y":5376,"w":760,"h":507,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[760,506],"src":"https://www.mainova.de/resource/image/76240/landscape_ratio3x2/760/506/f73e7187fe4ce623cc6739e39a6b8973/9B5F6C9443657704857261774AFC7770/bild-usv.avif"},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Kälte-/Klimasysteme: Impulse aus unserer Beraterpraxis","x":340,"y":5922,"w":760,"h":29,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Vor einer Systemoptimierung stellen sich zentrale Fragen. Eine Checkliste gibt …","x":340,"y":5966,"w":760,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Arbeiten die Komponenten des Systems effektiv zusammen?","x":370,"y":6046,"w":730,"h":27,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Passt das System noch zum Bedarf, beispielsweise durch mehr Homeoffice?","x":370,"y":6081,"w":730,"h":27,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Stimmt die Regelstrategie noch?","x":370,"y":6116,"w":730,"h":27,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Maßnahmen und Investitionsbedarf – Beispiele für RLT-Anlagen für die Beurteilun…","x":340,"y":6175,"w":760,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Maßnahmen","x":340,"y":6231,"w":253,"h":71,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Investitionskosten","x":593,"y":6231,"w":253,"h":71,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Return on Investment (ROI)","x":847,"y":6231,"w":253,"h":71,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Niedriginvestive Maßnahmen: Systemparameter einstellen: z. B. Luftführung optim…","x":340,"y":6302,"w":253,"h":181,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":6},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"5.000 bis 15.000 €","x":593,"y":6302,"w":253,"h":181,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"ROI < 1 Jahr","x":847,"y":6302,"w":253,"h":181,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Mittelinvestive Maßnahmen: z. B. hydraulischen Abgleich durchführen, Pumpen, Ve…","x":340,"y":6483,"w":253,"h":225,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":8},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"15.000 bis 45.000 €","x":593,"y":6483,"w":253,"h":225,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"ROI circa 1 bis 3 Jahre","x":847,"y":6483,"w":253,"h":225,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Höherinvestive Maßnahmen: Hauptkomponenten austauschen oder erneuern: z. B. Kom…","x":340,"y":6708,"w":253,"h":203,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":7},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"50.000 bis 250.000 €","x":593,"y":6708,"w":253,"h":203,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"ROI circa 3 bis 7 Jahre","x":847,"y":6708,"w":253,"h":203,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Neue Heizanlage: Impulse aus unserer Beraterpraxis","x":340,"y":6935,"w":760,"h":29,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"In der Wärmeversorgung gewinnen zukunftsfähige Technologien an Bedeutung, z. B.…","x":340,"y":6980,"w":760,"h":96,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Die Wirtschaftlichkeit (Re-/Investitionen, Fördermittel)","x":370,"y":7108,"w":730,"h":27,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Künftige Vermieter-Anteile an den Verbrauchskosten (§ 5a CO2KostAufG)","x":370,"y":7143,"w":730,"h":27,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"§ 5a CO2KostAufG","x":751,"y":7148,"w":134,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"https://www.gesetze-im-internet.de/co2kostaufg/__5a.html"},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Energiebedarf und Energietechnik (Wärmequellen, Aufstellungsoptionen, Wartungsa…","x":370,"y":7178,"w":730,"h":51,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Hinweis für Sie: Wärmepumpen in Mehrfamilienhäusern – zu diesem Thema findet am…","x":340,"y":7261,"w":760,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Online-Veranstaltung","x":893,"y":7287,"w":148,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/fuer-unternehmen/service-unternehmen/seminare-veranstaltungen/kaelte-und-waermepumpensysteme-171366"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Tipp 3: aktives Nutzerverhalten","x":340,"y":7341,"w":760,"h":67,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"h3","text":"Zwei Frauen und vier Männer sprechen in einem Meetingraum miteinander","x":340,"y":7351,"w":334,"h":188,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[334,187],"src":"https://www.mainova.de/img/scale/139548/334/65c233bbb6eb47981eb0016451bd85ad/CEAD12DA75133FCD1F301A4E10A6C3E1/blogbild-gespraechsrunde-kollegen.avif"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Überall dort, wo Nutzer Einfluss auf den Energieverbrauch haben, sollten sie zu…","x":340,"y":7424,"w":760,"h":312,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":13},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Veranstaltungskalender aufrufen","x":340,"y":7770,"w":260,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/fuer-unternehmen/service-unternehmen/seminare-veranstaltungen"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Tipp 4: finanzielle Unterstützung im Rahmen der BEG","x":340,"y":7824,"w":760,"h":34,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Die Bundesförderung für effiziente Gebäude (BEG) fasst Förderprogramme im Gebäu…","x":340,"y":7874,"w":760,"h":96,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Wer mehr wissen will: Lassen Sie sich individuell beraten. Die Fördermittelbera…","x":340,"y":8002,"w":760,"h":72,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Fördermittelberatung der ABGnova","x":779,"y":8004,"w":246,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"https://www.abgnova.de/energie/energieberatung-energiemanagement/foerdermittelberatung.php"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"DECHEMA Firmensitz Theodor-Heuss-Allee 25 in 60486 Frankfurt am Main","x":144,"y":8111,"w":576,"h":384,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[601,400],"src":"https://www.mainova.de/resource/image/167224/landscape_ratio3x2/601/400/13c7b113dfe812fd98792648b2fc46fb/46CA1C5E810C631597FD8955556AF186/referenz-dechema-buehne.avif","href":"/de/fuer-unternehmen/loesungen/referenzen/individuelle-versorgung-referenzen/referenz-dechema"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"DECHEMA e.V.: Umstellung auf Fernwärme","x":752,"y":8154,"w":512,"h":126,"fontFamily":"source-sans-bold","fontSize":48,"lineHeight":42,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Wie es gemeinsam mit Mainova gelang, alle Herausforderungen auf dem Weg von der…","x":752,"y":8290,"w":512,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Referenz lesen","x":752,"y":8392,"w":167,"h":44,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/fuer-unternehmen/loesungen/referenzen/individuelle-versorgung-referenzen/referenz-dechema"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Weshalb ein Umdenken in Unternehmen und Wirtschaft wichtig ist","x":340,"y":8531,"w":760,"h":173,"fontFamily":"source-sans-bold","fontSize":48,"lineHeight":57.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Extremwetterereignisse, veränderte Niederschlagsmuster und erhöhte Durchschnitt…","x":340,"y":8720,"w":760,"h":265,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":11},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":650,"y":8961,"w":24,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Symbolbild: Grüne Wiese und grüne Füße aus Gras vor blauem Himmel","x":340,"y":9017,"w":760,"h":507,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[760,506],"src":"https://www.mainova.de/resource/image/81346/landscape_ratio3x2/760/506/349af626f905fbd8d551b8651fd8a099/1484CCCB7E9BCB7DB9258CC6785F6DF1/blog-klimastrategie.avif"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Im Bundes-Klimaschutzgesetz hat Deutschland seine übergreifenden Ziele definier…","x":340,"y":9562,"w":760,"h":264,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":10},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Bundes-Klimaschutzgesetz","x":362,"y":9588,"w":193,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"https://www.bundesumweltministerium.de/gesetz/bundes-klimaschutzgesetz"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Mithalten und die Vorteile nutzen! Mit externer Expertise zum Erfolg","x":340,"y":9858,"w":760,"h":67,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Mainova bietet Ihnen eine breite Palette an Tarifen und Lösungen, um Energie wi…","x":340,"y":9941,"w":760,"h":72,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Lösungen von Mainova im Überblick","x":340,"y":10047,"w":285,"h":19,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/fuer-unternehmen/loesungen/energieeffizienz-steigern"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Wir beraten Sie vom ersten Check bis zur Modernisierung!","x":345,"y":10169,"w":750,"h":125,"fontFamily":"source-sans-bold","fontSize":48,"lineHeight":57.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Sie haben Fragen zum Energieeffizienzgesetz oder interessieren sich für Möglich…","x":345,"y":10295,"w":750,"h":48,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 77, 77)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"Kontakt Bernd Utesch","x":495,"y":10383,"w":144,"h":144,"fit":"fill","shape":{"pos":"50% 50%","clip":"circle(70px)"},"natural":[144,144],"src":"https://www.mainova.de/resource/image/60318/portrait_ratio1x1/144/144/25222d5d01e92123ad2fb475b28f7d8/199BDF3F723074F90CA473BDBEB4B34B/kontakt-bernd-utesch.avif"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Bernd Utesch","x":671,"y":10383,"w":176,"h":29,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":671,"y":10435,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Telefon","x":713,"y":10435,"w":134,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 151, 211)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"069 213-84101","x":713,"y":10459,"w":134,"h":30,"fontFamily":"Roboto","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1,"href":"tel:06921384101"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":671,"y":10505,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"E-Mail","x":713,"y":10505,"w":119,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 151, 211)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"b.utesch@abgnova.de","x":713,"y":10531,"w":119,"h":14,"fontFamily":"Roboto","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1,"href":"mailto:b.utesch@abgnova.de"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Blau-weiße geometrische Formen auf hellem Grund, links ein auffälliger roter Kr…","x":144,"y":10623,"w":560,"h":315,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[563,316],"src":"https://www.mainova.de/resource/image/143740/landscape_ratio16x9/563/316/146b567661724bc8ec19d0f8546597ec/4731723F6B2FCD3267DCA3B0B898BA33/stage-verteiler-seite.avif","href":"/de/fuer-unternehmen/service-unternehmen/wissen-hilfe-unternehmen/mainova-marktmonitor-bei-marktthemen-immer-up-to-date"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Mainova Marktmonitor: bei Marktthemen immer up to date","x":176,"y":10970,"w":496,"h":72,"fontFamily":"source-sans-bold","fontSize":30,"lineHeight":36,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Regelmäßige Marktreports, Live-Talks unserer Analysten und Premiuminhalte exklu…","x":176,"y":11060,"w":496,"h":67,"fontFamily":"Roboto","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Bei Marktthemen up to date","x":176,"y":11163,"w":235,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/fuer-unternehmen/service-unternehmen/wissen-hilfe-unternehmen/mainova-marktmonitor-bei-marktthemen-immer-up-to-date"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":736,"y":10623,"w":560,"h":315,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[563,316],"src":"https://www.mainova.de/resource/image/58944/landscape_ratio16x9/563/316/ef36b5af572a9ab27c4b112cafe34842/0C201B664D9F65B10F1DF8216F3DFC09/bild-veranstaltungen-teaser.avif","href":"/de/fuer-unternehmen/service-unternehmen/seminare-veranstaltungen"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Aktuelle Veranstaltungen","x":768,"y":10970,"w":496,"h":36,"fontFamily":"source-sans-bold","fontSize":30,"lineHeight":36,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Tauschen Sie sich vor Ort auf Messen und Veranstaltungen mit unseren Experten a…","x":768,"y":11024,"w":496,"h":67,"fontFamily":"Roboto","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Veranstaltungen","x":768,"y":11127,"w":164,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/fuer-unternehmen/service-unternehmen/seminare-veranstaltungen"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11344,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Zuhause","x":144,"y":11343,"w":119,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11389,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Unternehmen","x":144,"y":11387,"w":161,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11433,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Über Mainova","x":144,"y":11432,"w":130,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11478,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/karriere"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":144,"y":11476,"w":87,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/karriere"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11522,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":144,"y":11521,"w":163,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11567,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/presse"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Presse","x":144,"y":11565,"w":75,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/presse"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"Kundenservice","x":605,"y":11341,"w":300,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"OnlineService","x":605,"y":11385,"w":147,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/onlineservice/dashboard"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQ & Hilfecenter","x":605,"y":11449,"w":171,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/wissenswertes/faq"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Zählerstand erfassen","x":605,"y":11513,"w":194,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"Zählerstand übermitteln:","x":905,"y":11341,"w":300,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"0800 0004263","x":905,"y":11381,"w":129,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"tel:08000004263"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":905,"y":11381,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:08000004263"},
+  {"section":4,"region":"footer","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":1040,"y":11381,"w":24,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":20.7,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"Folgen Sie uns auf","x":144,"y":11695,"w":461,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":140,"y":11735,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/MainovaAG"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":188,"y":11735,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://twitter.com/MainovaService"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":236,"y":11735,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/mainova"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":284,"y":11735,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/mainovaag/"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":332,"y":11735,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.tiktok.com/@mainovaag"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":380,"y":11735,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/mainovaag"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"Mainova App","x":605,"y":11695,"w":691,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"footer","kind":"image","tag":"picture","role":"link","text":"android","x":605,"y":11737,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90406/de16e8773b4fc92e0a177ad69c39e76b/A4EDDE66695FBAFDFF7D86BE858DA32D/logo-play-store.avif","href":"https://play.google.com/store/apps/details?id=de.mainova.mainova.app"},
+  {"section":4,"region":"footer","kind":"image","tag":"picture","role":"link","text":"apple","x":743,"y":11737,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90408/369be46f6cd51f3901e7cc602ffbb27f/20BC2A8D6D647D74A11E2C495CF4F2E1/logo-apple-store.avif","href":"https://apps.apple.com/de/app/mainova-app/id1590992330"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"Tarife & Lösungen","x":144,"y":11868,"w":441,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11920,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen/tarife/strom"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Strom für Unternehmen","x":144,"y":11920,"w":170,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen/tarife/strom"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":11962,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen/tarife/erdgas"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Erdgas für Unternehmen","x":144,"y":11962,"w":175,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen/tarife/erdgas"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":144,"y":12004,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen/loesungen/energieeffizienz-steigern"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Energieeffizienz steigern","x":144,"y":12004,"w":176,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen/loesungen/energieeffizienz-steigern"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"Services & Informationen","x":605,"y":11868,"w":691,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":605,"y":11920,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/wissenswertes/podcast"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Podcast","x":605,"y":11920,"w":75,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/wissenswertes/podcast"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":605,"y":11962,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Stromkennzeichnung","x":605,"y":11962,"w":155,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":800,"y":11920,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Aktuelle Versorgungsbedingungen","x":800,"y":11920,"w":237,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":800,"y":11962,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/notruf"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Notruf und Kontakt bei Störungen","x":800,"y":11962,"w":232,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/services-ohne-login/notruf"},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Mainova AG","x":144,"y":12119,"w":107,"h":18,"fontFamily":"Roboto","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":591,"y":12113,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/impressum"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":591,"y":12113,"w":94,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/impressum"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":710,"y":12113,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/datenschutz"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz","x":710,"y":12113,"w":102,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/datenschutz"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":836,"y":12113,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vertrag kündigen","x":836,"y":12113,"w":130,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":990,"y":12113,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"● Vertrag widerrufen ●","x":990,"y":12113,"w":166,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":1180,"y":12113,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/barrierefreiheit"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Barrierefreiheit","x":1180,"y":12113,"w":116,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/barrierefreiheit"}
+ ]
+}

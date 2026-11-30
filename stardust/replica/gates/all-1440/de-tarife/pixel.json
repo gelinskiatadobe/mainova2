@@ -1,0 +1,243 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-tarife/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-tarife/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7093,
+    "mode": "overlap"
+  },
+  "heightDelta": 153,
+  "differingPixels": 3195070,
+  "pct": 31.28,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-tarife/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 32.14,
+  "textBoxes": 202,
+  "textPixels": 1077152,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 45.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 26.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 22.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 38.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 39.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 18.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 34
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 38.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 31.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 25.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 51.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 35
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7093,
+      "pct": 83.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.85,
+    "differingPixels": 610560,
+    "compared": {
+      "width": 1440,
+      "height": 7246,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 0,
+        "shift": -57,
+        "cumulative": -57
+      },
+      {
+        "y": 3074,
+        "shift": -24,
+        "cumulative": -81
+      },
+      {
+        "y": 4673,
+        "shift": -43,
+        "cumulative": -124
+      },
+      {
+        "y": 5320,
+        "shift": -28,
+        "cumulative": -152
+      },
+      {
+        "y": 7245,
+        "shift": -1,
+        "cumulative": -153
+      }
+    ],
+    "maxOffset": 153,
+    "totalShift": 153,
+    "insertedRows": 0,
+    "deletedRows": 153,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.4,
+        "unaligned": 45.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.9,
+        "unaligned": 26.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.3,
+        "unaligned": 38.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 39.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.9,
+        "unaligned": 18.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.9,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.5,
+        "unaligned": 34
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 30.3,
+        "unaligned": 38.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 12.1,
+        "unaligned": 31.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 7.1,
+        "unaligned": 25.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.5,
+        "unaligned": 51.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.9,
+        "unaligned": 35
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.5,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7246,
+        "pct": 2.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-tarife/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 72,
+    "totalShift": 153,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 153px total — −57px at y=0, −24px at y=3074, −43px at y=4673, −28px at y=5320, −1px at y=7245 (bound 72px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-wissenswertes-faq/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-wissenswertes-faq/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3311,
+    "mode": "overlap"
+  },
+  "heightDelta": 146,
+  "differingPixels": 946493,
+  "pct": 11.17,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-wissenswertes-faq/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 47.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3311,
+      "pct": 25.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.54,
+    "differingPixels": 490597,
+    "compared": {
+      "width": 2560,
+      "height": 3457,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1828,
+        "shift": -111,
+        "cumulative": -111
+      },
+      {
+        "y": 2110,
+        "shift": -18,
+        "cumulative": -129
+      },
+      {
+        "y": 2471,
+        "shift": -17,
+        "cumulative": -146
+      }
+    ],
+    "maxOffset": 146,
+    "totalShift": 146,
+    "insertedRows": 0,
+    "deletedRows": 146,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 22.8,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10.1,
+        "unaligned": 47.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3457,
+        "pct": 0.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-wissenswertes-faq/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 35,
+    "totalShift": 146,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 146px total — −111px at y=1828, −18px at y=2110, −17px at y=2471 (bound 35px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/faq"
+  }
+}

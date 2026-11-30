@@ -1,0 +1,71 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T09:31:56.024Z",
+  "url": "https://www.mainova.de/de/",
+  "width": 1440,
+  "vh": 900,
+  "height": 5380,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5437,
+    "pct": 25.65,
+    "heightDelta": 57
+  },
+  "captures": 2,
+  "heights": [
+    5380,
+    5380
+  ],
+  "noiseFloor": 0.05,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4852,
+      "h": 76,
+      "pct": 7
+    }
+  ],
+  "variableShare": 1.41,
+  "maskArg": "4852:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T09:32:38.772Z",
+  "flags": {
+    "consent": "#grant_full_submit button",
+    "dismiss": "#grant_full_submit button",
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

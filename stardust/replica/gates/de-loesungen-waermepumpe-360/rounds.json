@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T14-05-44-753Z",
+          "at": "2026-11-23T14:05:44.753Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T14-13-34-036Z",
+          "at": "2026-11-23T14:13:34.036Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T00-08-16-115Z",
+          "at": "2026-11-24T00:08:16.124Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T00-32-14-369Z",
+          "at": "2026-11-24T00:32:14.371Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-48-19-768Z",
+          "at": "2026-11-24T04:48:19.775Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units off 1 = article copy <p><span> inline-rect measurement (w 290 vs 295, same lines) as on city; units missing 1 not attributable to a unit row. Best valid row 1.03 % aligned / Δh 15 (round 1, after a reference-unstable error row); round 2 3.86 % / Δh -6 with Roboto dead on the origin capture (instrument noise, not a build change). Pixel, height, clip, content pass (gates/all-360/de-loesungen-waermepumpe/units.json).",
+          "at": "2026-11-23T14:13:45.948Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

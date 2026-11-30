@@ -1,0 +1,123 @@
+/*
+ * plus-stage — source .module-stage-simple + .module-stage-content (Mainova Plus).
+ * Values from oeb.css and source-spec de-service-plus (1440 / 360).
+ */
+main > .section.plus-stage-container {
+  padding: 16px;
+}
+
+main > .section.plus-stage-container > div {
+  max-width: none;
+}
+
+.plus-stage {
+  color: #011230;
+}
+
+.plus-stage .plus-stage-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.plus-stage :is(h1, h2) {
+  margin: 0;
+  color: inherit;
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+.plus-stage .plus-stage-title p {
+  margin: 8px 0 0;
+  font-family: var(--semi-font-family);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.plus-stage .plus-stage-intro p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.plus-stage .plus-stage-intro ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plus-stage .plus-stage-intro li {
+  position: relative;
+  padding-left: 32px;
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.plus-stage .plus-stage-intro li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  background-color: #011230;
+  mask: url("/icons/haken-outline.svg") center / contain no-repeat;
+}
+
+.plus-stage .plus-stage-img {
+  margin-top: 32px;
+  line-height: 0;
+}
+
+.plus-stage .plus-stage-img img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+@media (width >= 768px) {
+  .plus-stage .plus-stage-img img {
+    aspect-ratio: 27 / 10;
+    border-radius: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  main > .section.plus-stage-container {
+    padding-top: 24px;
+  }
+
+  .plus-stage .plus-stage-text {
+    flex-direction: row;
+    gap: 96px;
+  }
+
+  .plus-stage .plus-stage-text > div {
+    flex: 1 1 0;
+  }
+
+  .plus-stage :is(h1, h2) {
+    font-size: 3rem;
+    line-height: 1.3;
+  }
+
+  .plus-stage .plus-stage-title p {
+    margin-top: 16px;
+    font-size: 1.5rem;
+  }
+
+  .plus-stage .plus-stage-intro {
+    padding-top: 16px;
+  }
+
+  .plus-stage .plus-stage-img {
+    margin-top: 40px;
+  }
+}

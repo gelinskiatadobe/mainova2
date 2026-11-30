@@ -1,0 +1,87 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-24T00:35:17.918Z",
+  "url": "https://www.mainova.de/de/",
+  "width": 2560,
+  "vh": 900,
+  "height": 4934,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5533,
+    "pct": 25.5,
+    "heightDelta": 599
+  },
+  "captures": 2,
+  "heights": [
+    4934,
+    5533
+  ],
+  "noiseFloor": 25.5,
+  "heightSpread": 599,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 1572,
+      "h": 176,
+      "pct": 6.8
+    },
+    {
+      "y": 1932,
+      "h": 1956,
+      "pct": 43.8
+    },
+    {
+      "y": 3912,
+      "h": 36,
+      "pct": 0.6
+    },
+    {
+      "y": 3972,
+      "h": 962,
+      "pct": 100
+    }
+  ],
+  "variableShare": 63.44,
+  "maskArg": "1572:176,1932:1956,3912:36,3972:962",
+  "stable": false,
+  "reason": "heights 4934 vs 5533",
+  "frozenAt": "2026-11-24T00:36:04.668Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

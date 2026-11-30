@@ -1,0 +1,112 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T20:32:46.784Z",
+  "url": "https://www.mainova.de/de/tarife/mainova-aqua-classic",
+  "width": 1440,
+  "vh": 900,
+  "height": 6282,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6520,
+    "pct": 17.24,
+    "heightDelta": 238
+  },
+  "captures": 2,
+  "heights": [
+    6282,
+    6520
+  ],
+  "noiseFloor": 17.24,
+  "heightSpread": 238,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2032,
+      "h": 336,
+      "pct": 74.9
+    },
+    {
+      "y": 2872,
+      "h": 436,
+      "pct": 36
+    },
+    {
+      "y": 3432,
+      "h": 76,
+      "pct": 20.1
+    },
+    {
+      "y": 3552,
+      "h": 96,
+      "pct": 18.1
+    },
+    {
+      "y": 3672,
+      "h": 96,
+      "pct": 11
+    },
+    {
+      "y": 3792,
+      "h": 536,
+      "pct": 80
+    },
+    {
+      "y": 4372,
+      "h": 316,
+      "pct": 15.3
+    },
+    {
+      "y": 4712,
+      "h": 1156,
+      "pct": 99.5
+    },
+    {
+      "y": 5892,
+      "h": 390,
+      "pct": 99.8
+    }
+  ],
+  "variableShare": 54.73,
+  "maskArg": "2032:336,2872:436,3432:76,3552:96,3672:96,3792:536,4372:316,4712:1156,5892:390",
+  "stable": false,
+  "reason": "heights 6282 vs 6520",
+  "frozenAt": "2026-11-23T20:33:36.694Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

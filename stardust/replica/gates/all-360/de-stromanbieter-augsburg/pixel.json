@@ -1,0 +1,266 @@
+{
+  "a": "stardust/replica/gates/all-360/de-stromanbieter-augsburg/origin.png",
+  "b": "stardust/replica/gates/all-360/de-stromanbieter-augsburg/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8286,
+    "mode": "overlap"
+  },
+  "heightDelta": 64,
+  "differingPixels": 582993,
+  "pct": 19.54,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-stromanbieter-augsburg/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21,
+  "textBoxes": 170,
+  "textPixels": 668774,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 41.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 47.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 50.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 27.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 31.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 41.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 13.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8286,
+      "pct": 25.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.27,
+    "differingPixels": 38086,
+    "compared": {
+      "width": 360,
+      "height": 8352,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 194,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1943,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2494,
+        "shift": -41,
+        "cumulative": -41
+      },
+      {
+        "y": 2803,
+        "shift": -23,
+        "cumulative": -64
+      },
+      {
+        "y": 4677,
+        "shift": 1,
+        "cumulative": -63
+      },
+      {
+        "y": 4823,
+        "shift": -1,
+        "cumulative": -64
+      }
+    ],
+    "maxOffset": 64,
+    "totalShift": 68,
+    "insertedRows": 2,
+    "deletedRows": 66,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.2,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.7,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 12.3,
+        "unaligned": 41.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 16.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.3,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.3,
+        "unaligned": 47.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 50.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 27.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.1,
+        "unaligned": 31.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 41.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8350,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-stromanbieter-augsburg/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 84,
+    "totalShift": 68,
+    "pass": true
+  },
+  "reason": null
+}

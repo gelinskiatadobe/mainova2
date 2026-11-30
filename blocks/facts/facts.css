@@ -1,0 +1,259 @@
+/*
+ * facts — source .module-key-facts--is-linked (+ .module-introbox head).
+ * Ported from the gated prototype (stardust/prototypes/index.css § Key facts).
+ */
+main > .section.facts-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.facts-container:has(.facts.white) {
+  background-color: var(--color-white);
+}
+
+/* section head (source .module-introbox), default content styled in place */
+main > .section.facts-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.facts-container .default-content-wrapper :is(h2, h3) {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.facts {
+  display: grid;
+  grid-template: repeat(2, 1fr) / repeat(2, 1fr);
+  gap: 16px;
+  justify-content: center;
+  max-width: 1152px;
+  margin: 40px auto;
+}
+
+.facts .facts-item {
+  position: relative;
+}
+
+.facts .facts-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 16px 8px;
+  border-radius: 8px;
+  background-color: var(--color-white);
+  box-shadow: 0 12px 24px 0 var(--color-botticelli);
+  color: var(--color-mainova-blue);
+  text-align: center;
+}
+
+/* white band (source .container--white .module-key-facts__card) */
+.facts.white .facts-card {
+  background-color: var(--color-aqua-haze);
+  box-shadow: 0 12px 24px #6680ad66;
+}
+
+.facts .facts-icon {
+  display: block;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 7px;
+}
+
+.facts .facts-icon p {
+  margin: 0;
+  line-height: 0;
+}
+
+.facts .facts-icon .icon {
+  --icon-fill-color: var(--color-mainova-blue);
+  --icon-size: 32px;
+}
+
+.facts .facts-title {
+  align-self: stretch;
+}
+
+.facts .facts-title :is(h2, h3, h4) {
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  hyphens: auto;
+}
+
+.facts .facts-text,
+.facts .facts-more {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  overflow-wrap: normal;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.facts .facts-text {
+  font-size: 1rem;
+  line-height: 1.375rem;
+}
+
+.facts .facts-text p {
+  margin: 0;
+}
+
+.facts .facts-link {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid transparent;
+  color: var(--color-mainova-red);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.facts .facts-link p {
+  position: relative;
+  margin: 0;
+}
+
+.facts .facts-link .icon {
+  --icon-fill-color: var(--color-mainova-red);
+
+  display: none;
+}
+
+.facts .facts-card:hover {
+  background-color: var(--color-mainova-blue);
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.facts .facts-card:hover .icon {
+  --icon-fill-color: var(--color-white);
+}
+
+.facts .facts-card:hover .facts-title :is(h2, h3, h4),
+.facts .facts-card:hover .facts-link {
+  color: var(--color-white);
+}
+
+.facts .facts-badge {
+  position: absolute;
+  top: 100%;
+  right: 20px;
+  left: 20px;
+  z-index: 1;
+  margin-top: -11px;
+  padding: 5px 10px;
+  border-radius: 6px 0 6px 6px;
+  background: var(--color-mainova-newblue);
+  color: var(--color-white);
+  font-family: var(--semi-font-family);
+  font-size: 18px;
+  line-height: 20px;
+  text-align: center;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.facts .facts-badge p {
+  margin: 0;
+}
+
+.facts .facts-badge a:any-link {
+  color: var(--color-white);
+}
+
+.facts .facts-badge a:hover {
+  text-decoration: none;
+}
+
+@media (width >= 768px) {
+  main > .section.facts-container > .default-content-wrapper {
+    margin-bottom: 30px;
+  }
+
+  .facts-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .facts {
+    gap: 24px;
+    margin: 30px auto 0;
+  }
+
+  .facts .facts-card {
+    align-items: flex-start;
+    padding: 24px 24px 27px;
+    text-align: left;
+  }
+
+  .facts .facts-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .facts .facts-icon .icon {
+    --icon-size: 56px;
+  }
+
+  .facts .facts-title :is(h2, h3, h4) {
+    font-size: 1.5rem;
+    line-height: 1.875rem;
+  }
+
+  .facts .facts-text,
+  .facts .facts-more {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+  }
+
+  .facts .facts-text {
+    flex-grow: 1;
+    margin: 16px 0 18px;
+  }
+
+  .facts .facts-more {
+    display: flex;
+  }
+
+  .facts .facts-link {
+    margin-left: -10px;
+  }
+
+  .facts .facts-link .icon {
+    display: inline-block;
+  }
+
+  .facts .facts-badge {
+    inset: auto 13px 100% auto;
+    max-width: 305px;
+    margin: 0 0 -11px;
+    border-radius: 6px 6px 6px 0;
+    line-height: 18px;
+    text-align: left;
+  }
+}
+
+@media (width >= 1024px) {
+  .facts {
+    grid-template: none / repeat(4, 1fr);
+    gap: 32px;
+  }
+
+  .facts .facts-badge {
+    max-width: 216px;
+    line-height: 24px;
+  }
+}

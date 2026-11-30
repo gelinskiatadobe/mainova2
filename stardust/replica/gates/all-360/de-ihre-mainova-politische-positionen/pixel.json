@@ -1,0 +1,223 @@
+{
+  "a": "stardust/replica/gates/all-360/de-ihre-mainova-politische-positionen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-ihre-mainova-politische-positionen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4618,
+    "mode": "overlap"
+  },
+  "heightDelta": -91,
+  "differingPixels": 330492,
+  "pct": 19.88,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-ihre-mainova-politische-positionen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 24.63,
+  "textBoxes": 122,
+  "textPixels": 490555,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 15.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 14.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 15.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 32.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 43
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 28.1
+    },
+    {
+      "y0": 4500,
+      "y1": 4618,
+      "pct": 4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.63,
+    "differingPixels": 95567,
+    "compared": {
+      "width": 360,
+      "height": 4711,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 845,
+        "shift": 11,
+        "cumulative": 11
+      },
+      {
+        "y": 878,
+        "shift": 1,
+        "cumulative": 12
+      },
+      {
+        "y": 999,
+        "shift": 9,
+        "cumulative": 21
+      },
+      {
+        "y": 1495,
+        "shift": 36,
+        "cumulative": 57
+      },
+      {
+        "y": 1590,
+        "shift": 11,
+        "cumulative": 68
+      },
+      {
+        "y": 1789,
+        "shift": 6,
+        "cumulative": 74
+      },
+      {
+        "y": 1831,
+        "shift": 6,
+        "cumulative": 80
+      },
+      {
+        "y": 1891,
+        "shift": 6,
+        "cumulative": 86
+      },
+      {
+        "y": 1933,
+        "shift": 6,
+        "cumulative": 92
+      },
+      {
+        "y": 2405,
+        "shift": -1,
+        "cumulative": 91
+      },
+      {
+        "y": 4419,
+        "shift": 1,
+        "cumulative": 92
+      },
+      {
+        "y": 4577,
+        "shift": -1,
+        "cumulative": 91
+      }
+    ],
+    "maxOffset": 92,
+    "totalShift": 95,
+    "insertedRows": 93,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.7,
+        "unaligned": 15.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 13.4,
+        "unaligned": 14.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6.7,
+        "unaligned": 15.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 8.4,
+        "unaligned": 13.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.6,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 32.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 43
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 28.1
+      },
+      {
+        "y0": 4500,
+        "y1": 4618,
+        "pct": 0.9,
+        "unaligned": 4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-ihre-mainova-politische-positionen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 46,
+    "totalShift": 95,
+    "pass": false
+  },
+  "reason": "offsets: 12 step(s), 95px total — +11px at y=845, +1px at y=878, +9px at y=999, +36px at y=1495, +11px at y=1590, +6px at y=1789, … 6 more (bound 46px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/politische-positionen"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T21:04:30.940Z",
+  "url": "https://www.mainova.de/de/tarife",
+  "width": 360,
+  "vh": 900,
+  "height": 8961,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8961,
+    "pct": 2.89,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8961,
+    8961
+  ],
+  "noiseFloor": 2.79,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 692,
+      "h": 36,
+      "pct": 0.6
+    },
+    {
+      "y": 752,
+      "h": 56,
+      "pct": 5.6
+    },
+    {
+      "y": 832,
+      "h": 76,
+      "pct": 10
+    },
+    {
+      "y": 1752,
+      "h": 56,
+      "pct": 7.9
+    },
+    {
+      "y": 1852,
+      "h": 236,
+      "pct": 99.9
+    },
+    {
+      "y": 2232,
+      "h": 56,
+      "pct": 12.2
+    },
+    {
+      "y": 2832,
+      "h": 76,
+      "pct": 16.3
+    },
+    {
+      "y": 3312,
+      "h": 76,
+      "pct": 18.8
+    },
+    {
+      "y": 3832,
+      "h": 36,
+      "pct": 9
+    },
+    {
+      "y": 3972,
+      "h": 36,
+      "pct": 12.3
+    },
+    {
+      "y": 4552,
+      "h": 76,
+      "pct": 13.3
+    },
+    {
+      "y": 6032,
+      "h": 76,
+      "pct": 15
+    },
+    {
+      "y": 6632,
+      "h": 36,
+      "pct": 5.1
+    },
+    {
+      "y": 7992,
+      "h": 36,
+      "pct": 7.3
+    },
+    {
+      "y": 8052,
+      "h": 116,
+      "pct": 8.8
+    },
+    {
+      "y": 8452,
+      "h": 76,
+      "pct": 43.5
+    },
+    {
+      "y": 8792,
+      "h": 36,
+      "pct": 6.6
+    }
+  ],
+  "variableShare": 13.3,
+  "maskArg": "692:36,752:56,832:76,1752:56,1852:236,2232:56,2832:76,3312:76,3832:36,3972:36,4552:76,6032:76,6632:36,7992:36,8052:116,8452:76,8792:36",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (Roboto vs none)",
+  "frozenAt": "2026-11-23T21:05:16.265Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

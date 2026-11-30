@@ -1,0 +1,696 @@
+{
+  "tool": "chrome-explore",
+  "url": "https://www.mainova.de/de/",
+  "at": "2026-11-23T08:51:47.994Z",
+  "shots": "stardust/.work/chrome/header-contract",
+  "widths": {
+    "390": {
+      "root": "body>header",
+      "controls": [
+        {
+          "name": "Zusätzliche Informationen verfügbar",
+          "key": "zusätzliche informationen verfügbar",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "#announcement-165032>div>div>div>div>div>div>p>button",
+          "expanded": "false",
+          "rect": [
+            192,
+            65,
+            24,
+            24
+          ],
+          "actions": {
+            "click": {
+              "opened": true,
+              "hidden": 0,
+              "panel": {
+                "links": [],
+                "headings": [],
+                "images": 0,
+                "inputs": [],
+                "buttons": [
+                  "Tooltip schließen"
+                ],
+                "options": 0,
+                "rect": [
+                  54,
+                  99,
+                  300,
+                  134
+                ]
+              },
+              "expanded": "true",
+              "focus": "panel",
+              "scrollLock": false,
+              "motion": [
+                {
+                  "kind": "transition",
+                  "prop": "opacity",
+                  "ms": 300,
+                  "delay": 0,
+                  "easing": "ease",
+                  "target": "div.tippy-box"
+                }
+              ],
+              "shot": "390-001-Zus-tzliche-Informationen-verf-gbar-clic.png"
+            },
+            "key": {
+              "opened": true,
+              "hidden": 0,
+              "panel": {
+                "links": [],
+                "headings": [],
+                "images": 0,
+                "inputs": [],
+                "buttons": [
+                  "Tooltip schließen"
+                ],
+                "options": 0,
+                "rect": [
+                  54,
+                  99,
+                  300,
+                  134
+                ]
+              },
+              "expanded": "true",
+              "focus": "panel",
+              "scrollLock": false,
+              "motion": [
+                {
+                  "kind": "transition",
+                  "prop": "opacity",
+                  "ms": 300,
+                  "delay": 0,
+                  "easing": "ease",
+                  "target": "div.tippy-box"
+                }
+              ],
+              "shot": "390-002-Zus-tzliche-Informationen-verf-gbar-key.png",
+              "tabReachesPanel": false
+            }
+          },
+          "close": {
+            "escape": true,
+            "focusReturn": true,
+            "outside": true,
+            "toggle": true
+          },
+          "children": [
+            {
+              "name": "Tooltip schließen",
+              "key": "tooltip schließen",
+              "role": "toggle",
+              "kind": "menu",
+              "sel": "#tippy-1>div>div:nth-of-type(1)>button",
+              "expanded": null,
+              "rect": [
+                322,
+                107,
+                24,
+                24
+              ],
+              "actions": {
+                "click": null,
+                "key": null
+              }
+            }
+          ]
+        },
+        {
+          "name": "Schließen",
+          "key": "schließen",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "#announcement-165032>div>div>button",
+          "expanded": null,
+          "rect": [
+            350,
+            16,
+            24,
+            24
+          ],
+          "actions": {
+            "click": {
+              "opened": false,
+              "hides": 2
+            },
+            "key": null
+          }
+        },
+        {
+          "name": "",
+          "key": "",
+          "role": "link",
+          "kind": "link",
+          "sel": "body>header>nav:nth-of-type(2)>div>a:nth-of-type(1)",
+          "href": "https://www.mainova.de/de",
+          "expanded": null,
+          "rect": [
+            0,
+            105,
+            118,
+            56
+          ],
+          "actions": {}
+        },
+        {
+          "name": "OnlineService",
+          "key": "onlineservice",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>button",
+          "expanded": null,
+          "rect": [
+            231,
+            105,
+            32,
+            68
+          ],
+          "actions": {
+            "click": {
+              "opened": true,
+              "hidden": 0,
+              "panel": {
+                "links": [
+                  {
+                    "text": "",
+                    "href": "https://www.mainova.de/de"
+                  },
+                  {
+                    "text": "Zählerstand eingeben",
+                    "href": "https://www.mainova.de/de/onlineservice/uc03/zaehlerstand"
+                  },
+                  {
+                    "text": "Abschlag ändern",
+                    "href": "https://www.mainova.de/de/onlineservice/uc01/ihre-abschlagsplaene"
+                  },
+                  {
+                    "text": "Meine Rechnungen",
+                    "href": "https://www.mainova.de/de/onlineservice/uc21/dokumente"
+                  },
+                  {
+                    "text": "Meine Kundendaten",
+                    "href": "https://www.mainova.de/de/onlineservice/uc28/meine-kundendaten"
+                  },
+                  {
+                    "text": "Zählerstand bequem ohne Login erfassen",
+                    "href": "https://www.mainova.de/de/onlineservice/uc50-1/zaehlerstand-erfassen"
+                  },
+                  {
+                    "text": "Erklärvideo zum OnlineService",
+                    "href": "https://www.mainova.de/de/wissenswertes/faq/erklaervideo-zum-onlineservice-63536"
+                  },
+                  {
+                    "text": "Jetzt einloggen",
+                    "href": "https://www.mainova.de/de/onlineservice/login"
+                  },
+                  {
+                    "text": "Kostenfrei registrieren",
+                    "href": "https://www.mainova.de/de/onlineservice/uc10-1/registrierung"
+                  },
+                  {
+                    "text": "Zugangsdaten vergessen?",
+                    "href": "https://www.mainova.de/de/onlineservice/uc12-1/zugangsdaten-anfordern"
+                  }
+                ],
+                "headings": [],
+                "images": 1,
+                "inputs": [],
+                "buttons": [
+                  "Schließen"
+                ],
+                "options": 0,
+                "rect": [
+                  0,
+                  0,
+                  371,
+                  774
+                ]
+              },
+              "expanded": null,
+              "focus": "trigger",
+              "scrollLock": true,
+              "motion": [
+                {
+                  "kind": "transition",
+                  "prop": "transform",
+                  "ms": 600,
+                  "delay": 0,
+                  "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+                  "target": "ul.main-nav__flyout"
+                }
+              ],
+              "shot": "390-003-OnlineService-click.png"
+            },
+            "key": null
+          },
+          "close": {
+            "escape": true,
+            "focusReturn": true,
+            "outside": true,
+            "toggle": true
+          },
+          "children": []
+        },
+        {
+          "name": "Kontakt",
+          "key": "kontakt",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+          "expanded": null,
+          "rect": [
+            271,
+            105,
+            32,
+            68
+          ],
+          "actions": {
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "Suche",
+          "key": "suche",
+          "role": "toggle",
+          "kind": "search",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+          "expanded": null,
+          "rect": [
+            311,
+            105,
+            32,
+            68
+          ],
+          "actions": {
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "",
+          "key": "",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>a:nth-of-type(2)",
+          "expanded": null,
+          "rect": [
+            348,
+            123,
+            32,
+            32
+          ],
+          "actions": {
+            "click": null,
+            "key": null
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "at": "top",
+          "y": 0,
+          "top": 0,
+          "height": 68,
+          "position": "static",
+          "inView": true
+        },
+        {
+          "at": "down",
+          "y": 1000,
+          "top": -1000,
+          "height": 68,
+          "position": "static",
+          "inView": false
+        },
+        {
+          "at": "up",
+          "y": 700,
+          "top": -700,
+          "height": 68,
+          "position": "static",
+          "inView": false
+        },
+        {
+          "at": "back",
+          "y": 0,
+          "top": 0,
+          "height": 68,
+          "position": "static",
+          "inView": true
+        }
+      ],
+      "states": 3,
+      "truncated": null,
+      "loads": 3,
+      "requests": 156,
+      "maxRequests": 600,
+      "inputsSkipped": 0,
+      "watch": {
+        "status": "ran",
+        "ms": 8230,
+        "samples": 17,
+        "excluded": 0,
+        "regions": []
+      }
+    },
+    "1440": {
+      "root": "body>header",
+      "controls": [
+        {
+          "name": "Für Zuhause",
+          "key": "für zuhause",
+          "role": "link",
+          "kind": "link",
+          "sel": "body>header>nav:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+          "href": "https://www.mainova.de/de",
+          "expanded": null,
+          "rect": [
+            694,
+            0,
+            78,
+            32
+          ],
+          "actions": {}
+        },
+        {
+          "name": "Für Unternehmen",
+          "key": "für unternehmen",
+          "role": "link",
+          "kind": "link",
+          "sel": "body>header>nav:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+          "href": "https://www.mainova.de/de/fuer-unternehmen",
+          "expanded": null,
+          "rect": [
+            798,
+            0,
+            109,
+            32
+          ],
+          "actions": {}
+        },
+        {
+          "name": "Für die Wohnungswirtschaft",
+          "key": "für die wohnungswirtschaft",
+          "role": "link",
+          "kind": "link",
+          "sel": "body>header>nav:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+          "href": "https://www.mainova.de/de/wohnungswirtschaft",
+          "expanded": null,
+          "rect": [
+            932,
+            0,
+            177,
+            32
+          ],
+          "actions": {}
+        },
+        {
+          "name": "Über Mainova",
+          "key": "über mainova",
+          "role": "link",
+          "kind": "link",
+          "sel": "body>header>nav:nth-of-type(1)>ul>li:nth-of-type(4)>a",
+          "href": "https://www.mainova.de/de/ihre-mainova",
+          "expanded": null,
+          "rect": [
+            1134,
+            0,
+            87,
+            32
+          ],
+          "actions": {}
+        },
+        {
+          "name": "Karriere",
+          "key": "karriere",
+          "role": "link",
+          "kind": "link",
+          "sel": "body>header>nav:nth-of-type(1)>ul>li:nth-of-type(5)>a",
+          "href": "https://www.mainova.de/de/karriere-verteiler",
+          "expanded": null,
+          "rect": [
+            1246,
+            0,
+            50,
+            32
+          ],
+          "actions": {}
+        },
+        {
+          "name": "Tarife",
+          "key": "tarife",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>div>ul:nth-of-type(2)>li:nth-of-type(1)>button",
+          "expanded": "false",
+          "rect": [
+            598,
+            32,
+            61,
+            64
+          ],
+          "actions": {
+            "hover": null,
+            "click": {
+              "opened": true,
+              "hidden": 0,
+              "panel": {
+                "links": [
+                  {
+                    "text": "Alle Tarife",
+                    "href": "https://www.mainova.de/de/tarife"
+                  },
+                  {
+                    "text": "Wasser",
+                    "href": "https://www.mainova.de/de/tarife/mainova-aqua-classic"
+                  },
+                  {
+                    "text": "Zur Übersicht unserer Tarife",
+                    "href": "https://www.mainova.de/de/tarife"
+                  }
+                ],
+                "headings": [],
+                "images": 1,
+                "inputs": [],
+                "buttons": [
+                  "Schließen",
+                  "Strom",
+                  "Erdgas",
+                  "Wärme"
+                ],
+                "options": 0,
+                "rect": [
+                  144,
+                  96,
+                  1152,
+                  490
+                ]
+              },
+              "expanded": "false",
+              "focus": "trigger",
+              "scrollLock": false,
+              "motion": [
+                {
+                  "kind": "transition",
+                  "prop": "transform",
+                  "ms": 600,
+                  "delay": 0,
+                  "easing": "cubic-bezier(0.83, 0, 0.17, 1)",
+                  "target": "ul.main-nav__flyout"
+                }
+              ],
+              "shot": "1440-001-Tarife-click.png"
+            },
+            "key": null
+          },
+          "close": {
+            "escape": true,
+            "focusReturn": true,
+            "outside": true,
+            "toggle": true
+          },
+          "children": []
+        },
+        {
+          "name": "Lösungen",
+          "key": "lösungen",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>div>ul:nth-of-type(2)>li:nth-of-type(2)>button",
+          "expanded": "false",
+          "rect": [
+            683,
+            32,
+            102,
+            64
+          ],
+          "actions": {
+            "hover": null,
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "Service",
+          "key": "service",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>div>ul:nth-of-type(2)>li:nth-of-type(3)>button",
+          "expanded": "false",
+          "rect": [
+            808,
+            32,
+            78,
+            64
+          ],
+          "actions": {
+            "hover": null,
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "Wissenswertes",
+          "key": "wissenswertes",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>div>ul:nth-of-type(2)>li:nth-of-type(4)>button",
+          "expanded": "false",
+          "rect": [
+            910,
+            32,
+            156,
+            64
+          ],
+          "actions": {
+            "hover": null,
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "OnlineService",
+          "key": "onlineservice",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>button",
+          "expanded": null,
+          "rect": [
+            1106,
+            32,
+            110,
+            64
+          ],
+          "actions": {
+            "hover": null,
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "Kontakt",
+          "key": "kontakt",
+          "role": "toggle",
+          "kind": "menu",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+          "expanded": null,
+          "rect": [
+            1224,
+            32,
+            32,
+            64
+          ],
+          "actions": {
+            "hover": null,
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "Suche",
+          "key": "suche",
+          "role": "toggle",
+          "kind": "search",
+          "sel": "body>header>nav:nth-of-type(2)>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+          "expanded": null,
+          "rect": [
+            1264,
+            32,
+            32,
+            64
+          ],
+          "actions": {
+            "hover": null,
+            "click": null,
+            "key": null
+          }
+        },
+        {
+          "name": "",
+          "key": "",
+          "role": "link",
+          "kind": "link",
+          "sel": "body>header>div:nth-of-type(2)>a",
+          "href": "https://www.mainova.de/de",
+          "expanded": null,
+          "rect": [
+            144,
+            0,
+            176,
+            72
+          ],
+          "actions": {}
+        }
+      ],
+      "scroll": [
+        {
+          "at": "top",
+          "y": 0,
+          "top": 0,
+          "height": 97,
+          "position": "static",
+          "inView": true
+        },
+        {
+          "at": "down",
+          "y": 1000,
+          "top": -1000,
+          "height": 97,
+          "position": "static",
+          "inView": false
+        },
+        {
+          "at": "up",
+          "y": 700,
+          "top": -700,
+          "height": 97,
+          "position": "static",
+          "inView": false
+        },
+        {
+          "at": "back",
+          "y": 0,
+          "top": 0,
+          "height": 97,
+          "position": "static",
+          "inView": true
+        }
+      ],
+      "states": 1,
+      "truncated": null,
+      "loads": 2,
+      "requests": 118,
+      "maxRequests": 4000,
+      "inputsSkipped": 0,
+      "watch": {
+        "status": "not-triggered"
+      }
+    }
+  },
+  "probe": null,
+  "notes": "1440 re-explored with --max-requests 4000 (first pass truncated at the request budget). 13 controls recorded (5 portal links, 6 mega-menu toggles: Tarife, Lösungen, Service, Wissenswertes, OnlineService, Kontakt; search). Open states were not reached: the source consent dialog (Tealium CONSENTMGR) overlays the page and the explorer has no consent flag; flyout content is in the captured DOM (stardust/current/pages/de.html header)."
+}

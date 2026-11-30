@@ -1,0 +1,157 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:41:25.046Z",
+  "url": "https://www.mainova.de/de/tarife/erdgas",
+  "width": 360,
+  "vh": 900,
+  "height": 7388,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7388,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7388,
+    7388
+  ],
+  "noiseFloor": 1.17,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 292,
+      "h": 36,
+      "pct": 0.6
+    },
+    {
+      "y": 392,
+      "h": 76,
+      "pct": 2.2
+    },
+    {
+      "y": 512,
+      "h": 36,
+      "pct": 5
+    },
+    {
+      "y": 872,
+      "h": 36,
+      "pct": 6
+    },
+    {
+      "y": 1072,
+      "h": 36,
+      "pct": 6.8
+    },
+    {
+      "y": 1272,
+      "h": 36,
+      "pct": 10.9
+    },
+    {
+      "y": 1812,
+      "h": 96,
+      "pct": 11.7
+    },
+    {
+      "y": 2792,
+      "h": 156,
+      "pct": 15.8
+    },
+    {
+      "y": 3212,
+      "h": 136,
+      "pct": 15.4
+    },
+    {
+      "y": 3792,
+      "h": 156,
+      "pct": 14.5
+    },
+    {
+      "y": 4212,
+      "h": 176,
+      "pct": 14.5
+    },
+    {
+      "y": 4652,
+      "h": 176,
+      "pct": 14.3
+    },
+    {
+      "y": 5272,
+      "h": 76,
+      "pct": 12.4
+    },
+    {
+      "y": 5612,
+      "h": 56,
+      "pct": 17.4
+    },
+    {
+      "y": 5892,
+      "h": 56,
+      "pct": 3.1
+    },
+    {
+      "y": 7172,
+      "h": 36,
+      "pct": 5.1
+    },
+    {
+      "y": 7232,
+      "h": 76,
+      "pct": 3.8
+    },
+    {
+      "y": 7332,
+      "h": 36,
+      "pct": 3.1
+    }
+  ],
+  "variableShare": 20.14,
+  "maskArg": "292:36,392:76,512:36,872:36,1072:36,1272:36,1812:96,2792:156,3212:136,3792:156,4212:176,4652:176,5272:76,5612:56,5892:56,7172:36,7232:76,7332:36",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (none vs Roboto)",
+  "frozenAt": "2026-11-23T23:42:03.594Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

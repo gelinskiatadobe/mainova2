@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-23T10:30:13.410Z",
+          "verdict": "fail",
+          "kind": "first"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "Budget stop after iter1 (coordinator wrap-up). iter1: pixel aligned 0.35% (unaligned 0.85%), Δh 1px, content-diff 0 red / 0 nothing-lost, visual-diff 0, clip 0, overflow ok, chrome crops header/footer 0.00%. unit-geometry FAIL is origin capture state: the probe's live inventory had article images unloaded (origin units 168px short, links at y-10) while the frozen 3-capture reference has them loaded; build geometry matches the reference.",
+          "at": "2026-11-23T10:30:31.502Z",
+          "counted": 1
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T13-11-51-925Z",
+          "at": "2026-11-23T13:11:51.926Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T13-19-31-926Z",
+          "at": "2026-11-23T13:19:31.927Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T13-21-52-159Z",
+          "at": "2026-11-23T13:21:52.159Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T16-03-27-456Z",
+          "at": "2026-11-23T16:03:27.457Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T00-08-16-115Z",
+          "at": "2026-11-24T00:08:16.133Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "pub1-gate-all",
+          "at": "2026-11-23T13:14:09.580Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "pub2-gate-all",
+          "at": "2026-11-23T13:19:38.867Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "pub3-gate-all",
+          "at": "2026-11-23T13:22:06.527Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "Best valid row (pub1, live stitch 7944): aligned 2.54% (unaligned 42.74%), Δh 107 = accepted campaign announcement bar (105px, stardust/replica/accepted.json) at the top of the live stitch, clip 0, content 0, units off 2 (article text rows: source inline <span> rect vs EDS block <p>, same 8/5 lines). pub2/pub3: live origin stitched at 6620px (lazy content not loaded; settled origin docH 7839 vs EDS 7837 in units.json) — origin instability, not a build delta. Header band 3.85% = origin logo image failed to load in the capture (alt text); footer 1.76%. Evidence stardust/.work/archetype-landing/pixel-360-r2-origin6620.json, stardust/replica/gates/all-360/index/units.json",
+          "at": "2026-11-23T13:22:06.567Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

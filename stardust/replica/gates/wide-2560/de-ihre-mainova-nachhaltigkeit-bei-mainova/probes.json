@@ -1,0 +1,74 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-24T01:45:26.383Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 28,
+   "textNodes": 117,
+   "controls": 81,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+    "text": "mainova engagiert sich auf vielen ebenen.",
+    "cutMin": 57,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#engagement-nach-innen-und-außen",
+    "text": "engagement nach innen und außen",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-slide > div.carousel-body > p.carousel-link > a.arrow-link",
+    "text": "zu unserem engagement",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-body > p.carousel-link > a.arrow-link > span.arrow-link-text",
+    "text": "zu unserem engagement",
+    "cutMin": 36,
+    "cutMax": 36
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#erneuerbare-im-fokus-mainovas-ausbau-von-wind--und-solarenergie",
+    "text": "erneuerbare im fokus: mainovas ausbau von wind- und solarene",
+    "cutMin": 29,
+    "cutMax": 29
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

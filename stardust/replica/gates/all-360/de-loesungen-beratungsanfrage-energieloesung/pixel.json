@@ -1,0 +1,194 @@
+{
+  "a": "stardust/replica/gates/all-360/de-loesungen-beratungsanfrage-energieloesung/origin.png",
+  "b": "stardust/replica/gates/all-360/de-loesungen-beratungsanfrage-energieloesung/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5099,
+    "mode": "overlap"
+  },
+  "heightDelta": 32,
+  "differingPixels": 215568,
+  "pct": 11.74,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-loesungen-beratungsanfrage-energieloesung/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.26,
+  "textBoxes": 64,
+  "textPixels": 251694,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 26.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 16.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 18.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5099,
+      "pct": 2.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.71,
+    "differingPixels": 31820,
+    "compared": {
+      "width": 360,
+      "height": 5159,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 214,
+        "shift": -30,
+        "cumulative": -30
+      },
+      {
+        "y": 1977,
+        "shift": 8,
+        "cumulative": -22
+      },
+      {
+        "y": 2266,
+        "shift": 20,
+        "cumulative": -2
+      },
+      {
+        "y": 2937,
+        "shift": -30,
+        "cumulative": -32
+      }
+    ],
+    "maxOffset": 32,
+    "totalShift": 88,
+    "insertedRows": 28,
+    "deletedRows": 60,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 6,
+        "unaligned": 4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 26.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.6,
+        "unaligned": 16.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.8,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 18.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5131,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-loesungen-beratungsanfrage-energieloesung/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 51,
+    "totalShift": 88,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 88px total — −30px at y=214, +8px at y=1977, +20px at y=2266, −30px at y=2937 (bound 51px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/beratungsanfrage-energieloesung"
+  }
+}

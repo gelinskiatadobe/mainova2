@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-24T03:45:21.397Z",
+  "url": "https://www.mainova.de/de/wissenswertes/podcast",
+  "width": 360,
+  "vh": 900,
+  "height": 7086,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7086,
+    "pct": 0.04,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7086,
+    7086
+  ],
+  "noiseFloor": 0.3,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 96,
+      "pct": 12.2
+    },
+    {
+      "y": 1792,
+      "h": 116,
+      "pct": 22.7
+    },
+    {
+      "y": 2052,
+      "h": 196,
+      "pct": 2.1
+    }
+  ],
+  "variableShare": 5.76,
+  "maskArg": "812:96,1792:116,2052:196",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-24T03:46:12.059Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

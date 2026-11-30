@@ -1,0 +1,660 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T14:53:56.186Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-das-kostet-strom-in-frankfurt",
+      "de-energieversorger-offenbach",
+      "de-strom-aschaffenburg",
+      "de-stromanbieter-augsburg",
+      "de-stromanbieter-bielefeld",
+      "de-stromanbieter-wiesbaden"
+    ]
+  },
+  "totals": {
+    "pages": 6,
+    "pass": 2,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 3,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 2,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 3,
+    "referenceUnstable": 3,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "de-das-kostet-strom-in-frankfurt",
+      "path": "/de/das-kostet-strom-in-frankfurt",
+      "template": "city",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 5380 vs 96068 after priming; not frozen (stardust/replica/gates/all-1440/de-das-kostet-strom-in-frankfurt/reference-unstable.json)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 5380 vs 96068 after priming; not frozen (stardust/replica/gates/all-1440/de-das-kostet-strom-in-frankfurt/reference-unstable.json)"
+    },
+    {
+      "slug": "de-energieversorger-offenbach",
+      "path": "/de/energieversorger-offenbach",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.79,
+      "textPct": 18.86,
+      "heightDelta": -24,
+      "originH": 7356,
+      "edsH": 7380,
+      "alignedPct": 2.53,
+      "alignedUsed": true,
+      "totalShift": 116,
+      "steps": [
+        {
+          "y": 1173,
+          "shift": 32,
+          "cumulative": 32
+        },
+        {
+          "y": 1799,
+          "shift": -16,
+          "cumulative": 16
+        },
+        {
+          "y": 2471,
+          "shift": 6,
+          "cumulative": 22
+        },
+        {
+          "y": 2575,
+          "shift": -10,
+          "cumulative": 12
+        },
+        {
+          "y": 3578,
+          "shift": -19,
+          "cumulative": -7
+        },
+        {
+          "y": 4413,
+          "shift": -1,
+          "cumulative": -8
+        },
+        {
+          "y": 5984,
+          "shift": 32,
+          "cumulative": 24
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 367,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 116px total, largest step 32px (strict bound 74px, tolerance 367px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 596,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 7.17%)",
+      "reference": "stardust/replica/gates/all-1440/de-energieversorger-offenbach",
+      "noiseFloor": 7.17,
+      "variableRows": 596,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:15.9%",
+        "6000-6500:22.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-strom-aschaffenburg",
+      "path": "/de/strom-aschaffenburg",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.3,
+      "textPct": 20.14,
+      "heightDelta": -113,
+      "originH": 7276,
+      "edsH": 7389,
+      "alignedPct": 3.45,
+      "alignedUsed": true,
+      "totalShift": 173,
+      "steps": [
+        {
+          "y": 1321,
+          "shift": 20,
+          "cumulative": 20
+        },
+        {
+          "y": 1948,
+          "shift": -16,
+          "cumulative": 4
+        },
+        {
+          "y": 3095,
+          "shift": -1,
+          "cumulative": 3
+        },
+        {
+          "y": 3211,
+          "shift": -10,
+          "cumulative": -7
+        },
+        {
+          "y": 3565,
+          "shift": 88,
+          "cumulative": 81
+        },
+        {
+          "y": 3803,
+          "shift": 1,
+          "cumulative": 82
+        },
+        {
+          "y": 4328,
+          "shift": -1,
+          "cumulative": 81
+        },
+        {
+          "y": 4753,
+          "shift": -1,
+          "cumulative": 80
+        },
+        {
+          "y": 4884,
+          "shift": 1,
+          "cumulative": 81
+        },
+        {
+          "y": 5904,
+          "shift": 32,
+          "cumulative": 113
+        },
+        {
+          "y": 6949,
+          "shift": -1,
+          "cumulative": 112
+        },
+        {
+          "y": 7276,
+          "shift": 1,
+          "cumulative": 113
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 363,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 173px total, largest step 88px (strict bound 73px, tolerance 363px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-strom-aschaffenburg",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:40.7%",
+        "5000-5500:32.1%",
+        "6000-6500:47.2%",
+        "7000-7276:29.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-augsburg",
+      "path": "/de/stromanbieter-augsburg",
+      "template": "city",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 6089 vs 5946 after priming; not frozen (stardust/replica/gates/all-1440/de-stromanbieter-augsburg/reference-unstable.json)",
+        "units off 13 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 12,
+        "off": 13,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 13
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 6089 vs 5946 after priming; not frozen (stardust/replica/gates/all-1440/de-stromanbieter-augsburg/reference-unstable.json)"
+    },
+    {
+      "slug": "de-stromanbieter-bielefeld",
+      "path": "/de/stromanbieter-bielefeld",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.2,
+      "textPct": 17.4,
+      "heightDelta": -38,
+      "originH": 6427,
+      "edsH": 6465,
+      "alignedPct": 1.75,
+      "alignedUsed": true,
+      "totalShift": 72,
+      "steps": [
+        {
+          "y": 1285,
+          "shift": 23,
+          "cumulative": 23
+        },
+        {
+          "y": 1911,
+          "shift": -16,
+          "cumulative": 7
+        },
+        {
+          "y": 3952,
+          "shift": -1,
+          "cumulative": 6
+        },
+        {
+          "y": 5055,
+          "shift": 32,
+          "cumulative": 38
+        }
+      ],
+      "offsetBound": 64,
+      "offsetTolerance": 321,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 72px total, largest step 32px (strict bound 64px, tolerance 321px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 35,
+        "off": 1,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 1
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-stromanbieter-bielefeld",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:28.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-wiesbaden",
+      "path": "/de/stromanbieter-wiesbaden",
+      "template": "city",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 7593 vs 7431 after priming; not frozen (stardust/replica/gates/all-1440/de-stromanbieter-wiesbaden/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 7593 vs 7431 after priming; not frozen (stardust/replica/gates/all-1440/de-stromanbieter-wiesbaden/reference-unstable.json)"
+    }
+  ]
+}

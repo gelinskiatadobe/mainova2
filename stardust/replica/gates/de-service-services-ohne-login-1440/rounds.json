@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T17-55-00-948Z",
+          "at": "2026-11-23T17:55:00.950Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T18-01-46-931Z",
+          "at": "2026-11-23T18:01:46.933Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T18-35-15-412Z",
+          "at": "2026-11-23T18:35:15.414Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T19-09-37-736Z",
+          "at": "2026-11-23T19:09:37.739Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-46-58-590Z",
+          "at": "2026-11-23T20:46:58.593Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.966Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units off 1 = source <p><span> inline rect vs EDS <p> (Δw 12 Δh 3, same lines); pixel aligned 0.86% Δh 37 clip 0 content 0 — override gates/all-1440/overrides.json",
+          "at": "2026-11-23T20:51:34.497Z",
+          "counted": 5
+        }
+      ]
+    }
+  }
+}

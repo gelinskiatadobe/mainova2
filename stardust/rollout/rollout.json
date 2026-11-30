@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-23T10:52:14.586Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "http://www.mainova.de/",
+    "da": {
+      "org": "aemcoder",
+      "site": "67dd1727",
+      "ref": "main"
+    },
+    "liveHost": "main--67dd1727--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 91,
+    "discovered": 379,
+    "capped": true,
+    "pageCap": 100
+  },
+  "lastRun": {
+    "at": "2026-11-24T05:38:45.972Z",
+    "pages": {
+      "total": 90,
+      "verified": 90,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 8,
+      "converted": 0,
+      "pending": 8
+    },
+    "verifyFailures": 0
+  }
+}

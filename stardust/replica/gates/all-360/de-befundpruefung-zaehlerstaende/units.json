@@ -1,0 +1,1444 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T05:04:55.293Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/befundpruefung-zaehlerstaende",
+  "at": "2026-11-23T19:42:12.475Z",
+  "docH": 6045
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/befundpruefung-zaehlerstaende",
+  "at": "2026-11-24T05:04:55.230Z",
+  "docH": 6694
+ },
+ "results": [
+  {
+   "sel": ".module-step-teaser=.steps .steps-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-steps.module-steps-horizontal > div.module-steps-horizontal__wrapper > div#83566"
+     },
+     "eds": {
+      "path": "div.steps.block > div.steps-list > div.steps-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 134,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 62,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:eine person schreibt auf ein klemmbrett,",
+       "role": "image",
+       "text": "eine person schreibt auf ein klemmbrett, während eine andere",
+       "edsText": "eine person schreibt auf ein klemmbrett, während eine andere",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 225,
+        "h": 127,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -25,
+       "dh": 55,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:checkliste abhaken",
+       "role": "heading",
+       "text": "checkliste abhaken",
+       "edsText": "checkliste abhaken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 85,
+        "w": 313,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 147,
+        "w": 313,
+        "h": 19,
+        "sel": "h3#checkliste-abhaken",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 62,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.step-bubble#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": -15,
+        "y": 90,
+        "w": 46,
+        "h": 46
+       },
+       "eds": {
+        "x": -15,
+        "y": 90,
+        "w": 46,
+        "h": 46,
+        "sel": "div.steps-bubble",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:1",
+       "role": "text",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 98,
+        "w": 10,
+        "h": 30
+       },
+       "eds": {
+        "x": 3,
+        "y": 98,
+        "w": 10,
+        "h": 30,
+        "sel": "span.steps-count",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:vor der veranlassung einer ggfs. kostenp",
+       "role": "text",
+       "text": "vor der veranlassung einer ggfs. kostenpflichtigen maßnahme,",
+       "edsText": "vor der veranlassung einer ggfs. kostenpflichtigen maßnahme,",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 118,
+        "w": 313,
+        "h": 84
+       },
+       "eds": {
+        "x": 0,
+        "y": 180,
+        "w": 313,
+        "h": 84,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 62,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ganz einfach mit einem klick zu ihrer sp",
+       "role": "text",
+       "text": "ganz einfach mit einem klick zu ihrer sparte.",
+       "edsText": "ganz einfach mit einem klick zu ihrer sparte.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 216,
+        "w": 313,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 278,
+        "w": 313,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 62,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:download checkliste",
+       "role": "link",
+       "text": "download checkliste",
+       "edsText": "download checkliste",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 253,
+        "w": 177,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 315,
+        "w": 177,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 62,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:hierzu können sie gerne unseren kundense",
+       "role": "text",
+       "text": "hierzu können sie gerne unseren kundenservice unter kontakti",
+       "edsText": "hierzu können sie gerne unseren kundenservice unter kontakti",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 289,
+        "w": 313,
+        "h": 45
+       },
+       "eds": {
+        "x": 0,
+        "y": 351,
+        "w": 313,
+        "h": 45,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 62,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:069-213-27302",
+       "role": "link",
+       "text": "069-213-27302",
+       "edsText": "069-213-27302",
+       "byPosition": false,
+       "origin": {
+        "x": 36,
+        "y": 312,
+        "w": 136,
+        "h": 19
+       },
+       "eds": {
+        "x": 36,
+        "y": 374,
+        "w": 136,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 62,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:bitte halten sie für die nachfrage folge",
+       "role": "text",
+       "text": "bitte halten sie für die nachfrage folgende angaben bereit",
+       "edsText": "bitte halten sie für die nachfrage folgende angaben bereit",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 348,
+        "w": 313,
+        "h": 42
+       },
+       "eds": {
+        "x": 0,
+        "y": 410,
+        "w": 313,
+        "h": 42,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 62,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:zählernummer",
+       "role": "text",
+       "text": "zählernummer",
+       "edsText": "zählernummer",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 406,
+        "w": 283,
+        "h": 24
+       },
+       "eds": {
+        "x": 30,
+        "y": 466,
+        "w": 283,
+        "h": 31,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 60,
+       "dw": 0,
+       "dh": 7,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/24/400"
+       }
+      },
+      {
+       "key": "text:sparte",
+       "role": "text",
+       "text": "sparte",
+       "edsText": "sparte",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 436,
+        "w": 283,
+        "h": 18
+       },
+       "eds": {
+        "x": 30,
+        "y": 505,
+        "w": 283,
+        "h": 24,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 69,
+       "dw": 0,
+       "dh": 6,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/24/400"
+       }
+      },
+      {
+       "key": "text:liegenschaft",
+       "role": "text",
+       "text": "liegenschaft",
+       "edsText": "liegenschaft",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 460,
+        "w": 283,
+        "h": 18
+       },
+       "eds": {
+        "x": 30,
+        "y": 537,
+        "w": 283,
+        "h": 24,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 77,
+       "dw": 0,
+       "dh": 6,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.btn-tooltip.js-tooltip",
+       "text": "",
+       "boxed": false,
+       "x": 126,
+       "y": 406,
+       "w": 24,
+       "h": 24,
+       "absY": 2450,
+       "hidden": false,
+       "fs": 14,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:button.btn-tooltip.js-tooltip#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-tooltip",
+       "text": "",
+       "boxed": true,
+       "x": 126,
+       "y": 406,
+       "w": 24,
+       "h": 24,
+       "absY": 2450,
+       "hidden": false,
+       "fs": 14,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": "rgb(0, 44, 119)",
+       "position": "static",
+       "key": "box:span.icon.icon-tooltip#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 121,
+       "y": 466,
+       "w": 24,
+       "h": 24,
+       "absY": 2613,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "nur für zähler aus unserem netzgebiet",
+       "boxed": false,
+       "x": 40,
+       "y": 577,
+       "w": 233,
+       "h": 42,
+       "absY": 2724,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:nur für zähler aus unserem netzgebiet"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 31,
+       "y": 2044,
+       "w": 313,
+       "h": 527
+      },
+      "eds": {
+       "x": 31,
+       "y": 2148,
+       "w": 313,
+       "h": 668
+      },
+      "dx": 0,
+      "dy": 104,
+      "dw": 0,
+      "dh": 141
+     },
+     "summary": {
+      "elements": 16,
+      "within": 2,
+      "off": 5,
+      "displaced": 7,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 2,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-steps.module-steps-horizontal > div.module-steps-horizontal__wrapper > div#83568"
+     },
+     "eds": {
+      "path": "div.steps.block > div.steps-list > div.steps-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 134,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 86,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:frau sitzt vor einem laptop, mit stift u",
+       "role": "image",
+       "text": "frau sitzt vor einem laptop, mit stift und block",
+       "edsText": "frau sitzt vor einem laptop, mit stift und block",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 225,
+        "h": 127,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -25,
+       "dh": 79,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:antrag ausfüllen",
+       "role": "heading",
+       "text": "antrag ausfüllen",
+       "edsText": "antrag ausfüllen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 61,
+        "w": 313,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 147,
+        "w": 313,
+        "h": 19,
+        "sel": "h3#antrag-ausfüllen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 86,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "box:div.step-bubble#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": -15,
+        "y": 90,
+        "w": 46,
+        "h": 46
+       },
+       "eds": {
+        "x": -15,
+        "y": 90,
+        "w": 46,
+        "h": 46,
+        "sel": "div.steps-bubble",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:sie sind die checkliste durchgegangen un",
+       "role": "text",
+       "text": "sie sind die checkliste durchgegangen und sicher, dass sie i",
+       "edsText": "sie sind die checkliste durchgegangen und sicher, dass sie i",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 94,
+        "w": 313,
+        "h": 84
+       },
+       "eds": {
+        "x": 0,
+        "y": 180,
+        "w": 313,
+        "h": 84,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 86,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 98,
+        "w": 10,
+        "h": 30
+       },
+       "eds": {
+        "x": 3,
+        "y": 98,
+        "w": 10,
+        "h": 30,
+        "sel": "span.steps-count",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "link:download antrag",
+       "role": "link",
+       "text": "download antrag",
+       "edsText": "download antrag",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 151,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 280,
+        "w": 151,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 86,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:per post:",
+       "role": "text",
+       "text": "per post:",
+       "edsText": "per post:",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 232,
+        "w": 236,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 318,
+        "w": 57,
+        "h": 16,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 86,
+       "dw": -179,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      },
+      {
+       "key": "text:mainova servicedienste gmbh",
+       "role": "text",
+       "text": "mainova servicedienste gmbh",
+       "edsText": "mainova servicedienste gmbh messwesen zähler- und gerätelogi",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 267,
+        "w": 192,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 351,
+        "w": 313,
+        "h": 105,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 84,
+       "dw": 121,
+       "dh": 89,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:oder per e-mail:",
+       "role": "text",
+       "text": "oder per e-mail:",
+       "edsText": "oder per e-mail:",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 386,
+        "w": 106,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 472,
+        "w": 101,
+        "h": 16,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 86,
+       "dw": -5,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span",
+       "text": "messwesen",
+       "boxed": false,
+       "x": 0,
+       "y": 288,
+       "w": 74,
+       "h": 16,
+       "absY": 2859,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:messwesen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span",
+       "text": "zähler- und gerätelogistik",
+       "boxed": false,
+       "x": 0,
+       "y": 309,
+       "w": 159,
+       "h": 16,
+       "absY": 2880,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:zähler- und gerätelogistik"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span",
+       "text": "gutleutstr. 280",
+       "boxed": false,
+       "x": 0,
+       "y": 330,
+       "w": 91,
+       "h": 16,
+       "absY": 2901,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:gutleutstr. 280"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span",
+       "text": "60327 frankfurt am main",
+       "boxed": false,
+       "x": 0,
+       "y": 351,
+       "w": 157,
+       "h": 16,
+       "absY": 2922,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:60327 frankfurt am main"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "befundpruefung@mainova-servicedienste.de",
+       "boxed": false,
+       "x": 0,
+       "y": 507,
+       "w": 278,
+       "h": 16,
+       "absY": 3322,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "link:befundpruefung@mainova-servicedienste.de"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 31,
+       "y": 2571,
+       "w": 313,
+       "h": 452
+      },
+      "eds": {
+       "x": 31,
+       "y": 2815,
+       "w": 313,
+       "h": 573
+      },
+      "dx": 0,
+      "dy": 244,
+      "dw": 0,
+      "dh": 121
+     },
+     "summary": {
+      "elements": 14,
+      "within": 2,
+      "off": 5,
+      "displaced": 3,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-steps.module-steps-horizontal > div.module-steps-horizontal__wrapper > div#83570"
+     },
+     "eds": {
+      "path": "div.steps.block > div.steps-list > div.steps-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 134,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 38,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:eine person arbeitet an einem laptop mit",
+       "role": "image",
+       "text": "eine person arbeitet an einem laptop mit steuerformularen, e",
+       "edsText": "eine person arbeitet an einem laptop mit steuerformularen, e",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 225,
+        "h": 127,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -25,
+       "dh": 31,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.step-bubble#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": -15,
+        "y": 90,
+        "w": 46,
+        "h": 46
+       },
+       "eds": {
+        "x": -15,
+        "y": 90,
+        "w": 46,
+        "h": 46,
+        "sel": "div.steps-bubble",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:3",
+       "role": "text",
+       "text": "3",
+       "edsText": "3",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 98,
+        "w": 10,
+        "h": 30
+       },
+       "eds": {
+        "x": 3,
+        "y": 98,
+        "w": 10,
+        "h": 30,
+        "sel": "span.steps-count",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "heading:unsere prüfung",
+       "role": "heading",
+       "text": "unsere prüfung",
+       "edsText": "unsere prüfung",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 109,
+        "w": 313,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 147,
+        "w": 313,
+        "h": 19,
+        "sel": "h3#unsere-prüfung",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 38,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:nachdem ihr antrag eingegangen ist, werd",
+       "role": "text",
+       "text": "nachdem ihr antrag eingegangen ist, werden wir ihren zähler ",
+       "edsText": "nachdem ihr antrag eingegangen ist, werden wir ihren zähler ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 142,
+        "w": 313,
+        "h": 84
+       },
+       "eds": {
+        "x": 0,
+        "y": 180,
+        "w": 313,
+        "h": 84,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 38,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:die prüfung umfasst folgendes:",
+       "role": "text",
+       "text": "die prüfung umfasst folgendes:",
+       "edsText": "die prüfung umfasst folgendes:",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 242,
+        "w": 215,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 280,
+        "w": 202,
+        "h": 16,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 38,
+       "dw": -13,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      },
+      {
+       "key": "text:äußere beschaffenheitsprüfung (äußere be",
+       "role": "text",
+       "text": "äußere beschaffenheitsprüfung (äußere beschädigungen)",
+       "edsText": "äußere beschaffenheitsprüfung (äußere beschädigungen)",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 277,
+        "w": 283,
+        "h": 36
+       },
+       "eds": {
+        "x": 30,
+        "y": 313,
+        "w": 283,
+        "h": 48,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 36,
+       "dw": 0,
+       "dh": 12,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/24/400"
+       }
+      },
+      {
+       "key": "text:messtechnische prüfung (überprüfung auf ",
+       "role": "text",
+       "text": "messtechnische prüfung (überprüfung auf fehler des messgerät",
+       "edsText": "messtechnische prüfung (überprüfung auf fehler des messgerät",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 319,
+        "w": 283,
+        "h": 54
+       },
+       "eds": {
+        "x": 30,
+        "y": 369,
+        "w": 283,
+        "h": 72,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 50,
+       "dw": 0,
+       "dh": 18,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/24/400"
+       }
+      },
+      {
+       "key": "text:ggf. innere beschaffenheitsprüfung (nich",
+       "role": "text",
+       "text": "ggf. innere beschaffenheitsprüfung (nicht zerstörungsfrei)",
+       "edsText": "ggf. innere beschaffenheitsprüfung (nicht zerstörungsfrei)",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 379,
+        "w": 283,
+        "h": 36
+       },
+       "eds": {
+        "x": 30,
+        "y": 449,
+        "w": 283,
+        "h": 48,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 70,
+       "dw": 0,
+       "dh": 12,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/24/400"
+       }
+      },
+      {
+       "key": "text:ausstellung eines prüfscheins (bei nicht",
+       "role": "text",
+       "text": "ausstellung eines prüfscheins (bei nicht bestandener prüfung",
+       "edsText": "ausstellung eines prüfscheins (bei nicht bestandener prüfung",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 421,
+        "w": 283,
+        "h": 54
+       },
+       "eds": {
+        "x": 30,
+        "y": 505,
+        "w": 283,
+        "h": 72,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 84,
+       "dw": 0,
+       "dh": 18,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 31,
+       "y": 3023,
+       "w": 313,
+       "h": 524
+      },
+      "eds": {
+       "x": 31,
+       "y": 3388,
+       "w": 313,
+       "h": 624
+      },
+      "dx": 0,
+      "dy": 365,
+      "dw": 0,
+      "dh": 100
+     },
+     "summary": {
+      "elements": 11,
+      "within": 2,
+      "off": 7,
+      "displaced": 2,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 6,
+  "off": 17,
+  "hidden": 0,
+  "missing": 6,
+  "errors": 0,
+  "requiredOff": 23
+ }
+}

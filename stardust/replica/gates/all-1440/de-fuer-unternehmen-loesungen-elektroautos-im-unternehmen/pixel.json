@@ -1,0 +1,185 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5060,
+    "mode": "overlap"
+  },
+  "heightDelta": 5,
+  "differingPixels": 1052373,
+  "pct": 14.44,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 27.02,
+  "textBoxes": 111,
+  "textPixels": 697116,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 22.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 29
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 18.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 28.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 30.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5060,
+      "pct": 3.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.73,
+    "differingPixels": 201091,
+    "compared": {
+      "width": 1440,
+      "height": 5107,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1036,
+        "shift": 42,
+        "cumulative": 42
+      },
+      {
+        "y": 3868,
+        "shift": -24,
+        "cumulative": 18
+      },
+      {
+        "y": 4151,
+        "shift": -23,
+        "cumulative": -5
+      }
+    ],
+    "maxOffset": 42,
+    "totalShift": 89,
+    "insertedRows": 42,
+    "deletedRows": 47,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 9.2,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.8,
+        "unaligned": 29
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.6,
+        "unaligned": 18.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 28.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 30.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.6,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 5.1,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5065,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 51,
+    "totalShift": 89,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 89px total — +42px at y=1036, −24px at y=3868, −23px at y=4151 (bound 51px)"
+}

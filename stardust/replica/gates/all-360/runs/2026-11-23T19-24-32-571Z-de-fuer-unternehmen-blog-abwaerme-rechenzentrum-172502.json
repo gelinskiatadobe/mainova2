@@ -1,0 +1,183 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T19:24:32.570Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "http://localhost:3041",
+    "edsHostOverride": "http://localhost:3041",
+    "only": [
+      "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 1,
+    "probeErrors": 1,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+      "path": "/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.72,
+      "textPct": null,
+      "heightDelta": -41,
+      "originH": 12463,
+      "edsH": 12504,
+      "alignedPct": 1.42,
+      "alignedUsed": true,
+      "totalShift": 115,
+      "steps": [
+        {
+          "y": 780,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 6864,
+          "shift": -20,
+          "cumulative": -22
+        },
+        {
+          "y": 7420,
+          "shift": -1,
+          "cumulative": -23
+        },
+        {
+          "y": 7848,
+          "shift": 1,
+          "cumulative": -22
+        },
+        {
+          "y": 10063,
+          "shift": -12,
+          "cumulative": -34
+        },
+        {
+          "y": 11792,
+          "shift": 76,
+          "cumulative": 42
+        },
+        {
+          "y": 12064,
+          "shift": -1,
+          "cumulative": 41
+        },
+        {
+          "y": 12264,
+          "shift": 1,
+          "cumulative": 42
+        },
+        {
+          "y": 12422,
+          "shift": -1,
+          "cumulative": 41
+        }
+      ],
+      "offsetBound": 125,
+      "offsetTolerance": 623,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "probe"
+      ],
+      "unwaived": [
+        "probe"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [
+        {
+          "probe": "content",
+          "error": "content-presence exit 1: content-presence error: page.goto: Timeout 90000ms exceeded."
+        }
+      ],
+      "reasons": [
+        "probe-error:content: content-presence exit 1: content-presence error: page.goto: Timeout 90000ms exceeded."
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5500-6000:15.4%",
+        "7000-7500:17%",
+        "7500-8000:17.6%",
+        "8000-8500:19.7%",
+        "8500-9000:38.5%",
+        "9000-9500:15.8%",
+        "10000-10500:40.4%",
+        "10500-11000:52.3%",
+        "11000-11500:20.3%",
+        "12000-12463:19%"
+      ],
+      "error": null
+    }
+  ]
+}

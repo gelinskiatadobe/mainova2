@@ -1,0 +1,5703 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-24T05:10:04.077Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/zaehlerstand-mitteilen",
+  "at": "2026-11-24T05:09:42.823Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6124,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element.portal-nav__element--active",
+    "x": 694,
+    "y": 0,
+    "w": 78,
+    "h": 32,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 798,
+    "y": 0,
+    "w": 109,
+    "h": 32,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 932,
+    "y": 0,
+    "w": 177,
+    "h": 32,
+    "text": "für die wohnungswirtschaft",
+    "href": "/de/wohnungswirtschaft"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 1134,
+    "y": 0,
+    "w": 87,
+    "h": 32,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav__list > li > a.portal-nav__element",
+    "x": 1246,
+    "y": 0,
+    "w": 50,
+    "h": 32,
+    "text": "karriere",
+    "href": "/de/karriere-verteiler"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "text": "tarife"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "label": "trigger",
+    "value": "tarife",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "text": "lösungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "label": "trigger",
+    "value": "lösungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "text": "service"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "label": "trigger",
+    "value": "service",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__list > li > button.main-nav__element",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "label": "trigger",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element.meta__element-my-mainova",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "text": "onlineservice"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "kontakt"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav__meta > li > button.meta__element",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "suche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div.main-nav__logo-wrapper.hide-mobile > a.main-nav__logo",
+    "x": 144,
+    "y": 0,
+    "w": 176,
+    "h": 72,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav__logo-wrapper.hide-mobile > a.main-nav__logo > img",
+    "x": 160,
+    "y": 16,
+    "w": 144,
+    "h": 40,
+    "text": "mainova (link zur startseite)",
+    "file": "mainova-logo-2-svg-data"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#139642 > div.module-stage.module-stage-start > a.module-stage__image-wrapper",
+    "x": 0,
+    "y": 97,
+    "w": 1440,
+    "h": 558,
+    "text": "zwei sportlerinnen klatschen sich lächelnd ab",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage__image > picture > img.image-ratio",
+    "x": -110,
+    "y": 69,
+    "w": 1661,
+    "h": 615,
+    "text": "zwei sportlerinnen klatschen sich lächelnd ab",
+    "file": "bild-zaehlerstand-mitteilen-lp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage.module-stage-start > div.module-stage__contentbox.module-stage__contentbox--bgblue > h1.module-stage__headline",
+    "x": 516,
+    "y": 407,
+    "w": 440,
+    "h": 56,
+    "level": 1,
+    "text": "zählerstand erfassen – warum das für sie wichtig ist"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage__contentbox.module-stage__contentbox--bgblue > div.eyecatcher.eyecatcher-blue > p",
+    "x": 587,
+    "y": 327,
+    "w": 297,
+    "h": 60,
+    "text": "Nicht vergessen: Zählerstand mitteilen!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage__contentbox.module-stage__contentbox--bgblue > div.text-box > p",
+    "x": 496,
+    "y": 499,
+    "w": 480,
+    "h": 40,
+    "text": "Wir benötigen den Zählerstand für die exakte Abrechnung Ihres Energieverbrauchs."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-stage.module-stage-start > div.module-stage__contentbox.module-stage__contentbox--bgblue > a.btn.btn--primary-on-dark",
+    "x": 654,
+    "y": 555,
+    "w": 163,
+    "h": 44,
+    "text": "so funktioniert’s",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.module-anchorlink-nav__list > li.module-anchorlink-nav__item > a.module-anchorlink-nav__link",
+    "x": 596,
+    "y": 633,
+    "w": 58,
+    "h": 40,
+    "text": "english",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.module-anchorlink-nav__list > li.module-anchorlink-nav__item > a.module-anchorlink-nav__link",
+    "x": 698,
+    "y": 633,
+    "w": 53,
+    "h": 40,
+    "text": "türkçe",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.module-anchorlink-nav__list > li.module-anchorlink-nav__item > a.module-anchorlink-nav__link",
+    "x": 796,
+    "y": 633,
+    "w": 48,
+    "h": 40,
+    "text": "polski",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#139648 > div.module-imgtext__wrapper > h2.module-headline",
+    "x": 340,
+    "y": 715,
+    "w": 760,
+    "h": 183,
+    "level": 2,
+    "text": "warum sollte ich meinen zählerstand immer pünktlich erfassen?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-imgtext > div.text-box.text-align-left > p",
+    "x": 340,
+    "y": 914,
+    "w": 760,
+    "h": 144,
+    "text": "Zugegeben: Es gibt Dinge, die machen mehr Spaß als die Erfassung Ihres Zählersta"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#139650 > div.module-imgtext__wrapper > h3.module-headline",
+    "x": 397,
+    "y": 1218,
+    "w": 647,
+    "h": 68,
+    "level": 3,
+    "text": "zähler ablesen bringt vorteile"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > ul.check.rte--list > li",
+    "x": 370,
+    "y": 1301,
+    "w": 730,
+    "h": 27,
+    "text": "Sie zahlen das, was Sie wirklich verbraucht haben"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > ul.check.rte--list > li",
+    "x": 370,
+    "y": 1336,
+    "w": 730,
+    "h": 51,
+    "text": "Das Ablesen der verbrauchten Energiemenge ist die Grundlage für die Berechnung m"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > ul.check.rte--list > li",
+    "x": 370,
+    "y": 1395,
+    "w": 730,
+    "h": 75,
+    "text": "Ob Lieferbeginn, Jahres- oder Schlussabrechnung: Fehlt der aktuelle Zählerstand,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > ul.check.rte--list > li",
+    "x": 370,
+    "y": 1478,
+    "w": 730,
+    "h": 27,
+    "text": "Auf Basis des aktuellen Zählerstands wird Ihr künftiger Abschlag optimal berechn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > ul.check.rte--list > li",
+    "x": 370,
+    "y": 1513,
+    "w": 730,
+    "h": 27,
+    "text": "Das regelmäßige Ablesen verschafft Ihnen einen besseren Überblick über den Verbr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-imgtext > div.text-box.text-align-left > p",
+    "x": 340,
+    "y": 1572,
+    "w": 760,
+    "h": 72,
+    "text": "Auch der örtliche Netzbetreiber benötigt regelmäßig den aktuellen Zählerstand. D"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-steps.module-steps-horizontal > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 1804,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "so einfach teilen sie ihren zählerstand mit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step-text.text-box > div.module-step__text-wrapper > h3.module-step__text-headline",
+    "x": 176,
+    "y": 2026,
+    "w": 320,
+    "h": 32,
+    "level": 3,
+    "text": "im onlineservice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step-text.text-box > div.module-step__text-wrapper > p",
+    "x": 176,
+    "y": 2072,
+    "w": 320,
+    "h": 105,
+    "text": "Sie sind bereits für den OnlineService registriert? Wunderbar! Dann geben Sie Ih"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step__text-wrapper > p > a",
+    "x": 348,
+    "y": 2158,
+    "w": 35,
+    "h": 16,
+    "text": "login",
+    "href": "/de/onlineservice/uc03/zaehlerstand"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step-text.text-box > div.module-step__text-wrapper > h3.module-step__text-headline",
+    "x": 560,
+    "y": 2026,
+    "w": 320,
+    "h": 32,
+    "level": 3,
+    "text": "per online-formular"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step-text.text-box > div.module-step__text-wrapper > p",
+    "x": 560,
+    "y": 2072,
+    "w": 320,
+    "h": 105,
+    "text": "Gerne können Sie auf unserer Webseite den Zählerstand auch ohne Login erfassen. "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step__text-wrapper > p > a",
+    "x": 649,
+    "y": 2158,
+    "w": 99,
+    "h": 16,
+    "text": "online-formular",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step-text.text-box > div.module-step__text-wrapper > h3.module-step__text-headline",
+    "x": 944,
+    "y": 2026,
+    "w": 320,
+    "h": 32,
+    "level": 3,
+    "text": "über das sprachportal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step-text.text-box > div.module-step__text-wrapper > p",
+    "x": 944,
+    "y": 2072,
+    "w": 320,
+    "h": 108,
+    "text": "Alternativ können Sie Ihren Zählerstand auch jederzeit über unser Sprachportal r"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-step__text-wrapper > p > a.link-telephone-red",
+    "x": 1091,
+    "y": 2158,
+    "w": 131,
+    "h": 19,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-container > div.module-introbox > h2.module-headline",
+    "x": 240,
+    "y": 2359,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "tipps rund um die zählerstandserfassung"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139662 > button#collapsibletrigger1",
+    "x": 259,
+    "y": 2491,
+    "w": 922,
+    "h": 32,
+    "text": "wann genau muss ich meinen zählerstand erfassen?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139662 > button#collapsibletrigger1",
+    "x": 259,
+    "y": 2491,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wann genau muss ich meinen zählerstand erfassen?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139664 > button#collapsibletrigger2",
+    "x": 259,
+    "y": 2589,
+    "w": 922,
+    "h": 32,
+    "text": "wo befindet sich mein zähler?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139664 > button#collapsibletrigger2",
+    "x": 259,
+    "y": 2589,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wo befindet sich mein zähler?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139666 > button#collapsibletrigger3",
+    "x": 259,
+    "y": 2687,
+    "w": 922,
+    "h": 32,
+    "text": "wo finde ich die zählernummer?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139666 > button#collapsibletrigger3",
+    "x": 259,
+    "y": 2687,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wo finde ich die zählernummer?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139668 > button#collapsibletrigger4",
+    "x": 259,
+    "y": 2785,
+    "w": 922,
+    "h": 32,
+    "text": "wie lese ich die verbrauchswerte richtig ab?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139668 > button#collapsibletrigger4",
+    "x": 259,
+    "y": 2785,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wie lese ich die verbrauchswerte richtig ab?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139670 > button#collapsibletrigger5",
+    "x": 259,
+    "y": 2883,
+    "w": 922,
+    "h": 32,
+    "text": "wo kann ich meine kundennummer einsehen?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.collapsible.auto-init > div#139670 > button#collapsibletrigger5",
+    "x": 259,
+    "y": 2883,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wo kann ich meine kundennummer einsehen?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#139672 > div.module-imgtext__wrapper > h2.module-headline",
+    "x": 340,
+    "y": 3093,
+    "w": 760,
+    "h": 125,
+    "level": 2,
+    "text": "recording the meter reading – why is this important for you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-imgtext > div.text-box.text-align-left > p",
+    "x": 340,
+    "y": 3234,
+    "w": 760,
+    "h": 168,
+    "text": "We admit that, there are more fun things to do than recording your meter reading"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > p > a.link-download-red",
+    "x": 340,
+    "y": 3436,
+    "w": 516,
+    "h": 19,
+    "text": "record the meter reading on time: information sheet (pdf in english)",
+    "href": "/resource/blob/141576/2be90fe9039a4d12a64378fe4a57d1f1/mainova-lp-zaehlerstandserfassung-uebersetzung-en-data.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > p > a.link-download-red",
+    "x": 340,
+    "y": 3492,
+    "w": 454,
+    "h": 19,
+    "text": "reading-meter types correctly: instructions (pdf in german)",
+    "href": "/resource/blob/24082/16295ea56d98016bcc15ef272e456cd6/infoblatt-zaehlerstand-ablesen-data.pdf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#139674 > div.module-imgtext__wrapper > h2.module-headline",
+    "x": 340,
+    "y": 3674,
+    "w": 760,
+    "h": 125,
+    "level": 2,
+    "text": "sayaç okumasını kaydedin – bu sizin için neden önemli?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-imgtext > div.text-box.text-align-left > p",
+    "x": 340,
+    "y": 3815,
+    "w": 760,
+    "h": 144,
+    "text": "Kabul ediyorum: Sayaç değerlerinizi kaydetmekten daha eğlenceli şeyler vardır. A"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > p > a.link-download-red",
+    "x": 340,
+    "y": 3993,
+    "w": 480,
+    "h": 19,
+    "text": "sayaç okumasını zamanında kaydedin: bilgi formu (pdf türkçe)",
+    "href": "/resource/blob/141574/c96e06dba1a579fb5c097113354bedec/mainova-lp-zaehlerstandserfassung-uebersetzung-tr-data.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > p > a.link-download-red",
+    "x": 340,
+    "y": 4049,
+    "w": 418,
+    "h": 19,
+    "text": "sayaç tiplerini doğru okuyun: talimatlar (pdf almanca)",
+    "href": "/resource/blob/24082/16295ea56d98016bcc15ef272e456cd6/infoblatt-zaehlerstand-ablesen-data.pdf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#139878 > div.module-imgtext__wrapper > h2.module-headline",
+    "x": 340,
+    "y": 4231,
+    "w": 760,
+    "h": 125,
+    "level": 2,
+    "text": "rejestrowanie odczytu licznika - dlaczego jest to ważne?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-imgtext > div.text-box.text-align-left > p",
+    "x": 340,
+    "y": 4372,
+    "w": 760,
+    "h": 168,
+    "text": "Trzeba przyznać: Są rzeczy, które są bardziej zabawne niż rejestrowanie odczytów"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > p > a.link-download-red",
+    "x": 340,
+    "y": 4574,
+    "w": 659,
+    "h": 19,
+    "text": "odczyty licznika należy rejestrować na czas: arkusz informacyjny (pdf w języku p",
+    "href": "/resource/blob/141572/90e9029d3255fd965a98ccd50a1c586a/mainova-lp-zaehlerstandserfassung-uebersetzung-pl-data.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-box.text-align-left > p > a.link-download-red",
+    "x": 340,
+    "y": 4630,
+    "w": 601,
+    "h": 19,
+    "text": "prawidłowe odczytywanie typów liczników: instrukcje (pdf w języku niemieckim)",
+    "href": "/resource/blob/24082/16295ea56d98016bcc15ef272e456cd6/infoblatt-zaehlerstand-ablesen-data.pdf"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.image-ratio",
+    "x": 144,
+    "y": 4770,
+    "w": 576,
+    "h": 384,
+    "text": "personengruppe in einem raum versammelt, stellt fragen an ei",
+    "file": "buehne-faq"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > div.module-teaser__item-content > h2.module-teaser__item-headline",
+    "x": 752,
+    "y": 4844,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "fragen zur energieversorgung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-content > div.module-teaser__item-text.text-box > p",
+    "x": 752,
+    "y": 4896,
+    "w": 512,
+    "h": 48,
+    "text": "Im Bereich „Wissenswertes“ haben wir Antworten auf FAQ – häufig gestellte Fragen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.module-teaser__item-wrapper.module-teaser__item-wrapper--bgdarkblue > span.module-article__item-link > a.btn.btn--loader",
+    "x": 752,
+    "y": 5036,
+    "w": 231,
+    "h": 44,
+    "text": "faq zur energieversorgung",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5216,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5261,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5305,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5350,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5394,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5439,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 605,
+    "y": 5214,
+    "w": 300,
+    "h": 24,
+    "text": "Kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 5258,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 5322,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 605,
+    "y": 5386,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box > div.footer-nav__box-box-wrapper > span.footer-headline",
+    "x": 905,
+    "y": 5214,
+    "w": 300,
+    "h": 24,
+    "text": "Zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > a.footer-nav__tel-link",
+    "x": 905,
+    "y": 5254,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > button.btn-tooltip.js-tooltip",
+    "x": 1040,
+    "y": 5254,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > span.footer-nav__box-link-wrapper > button.btn-tooltip.js-tooltip",
+    "x": 1040,
+    "y": 5254,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-nav__box-content > div.footer-nav__button > a.btn.btn--loader",
+    "x": 905,
+    "y": 5313,
+    "w": 185,
+    "h": 44,
+    "text": "mainova newsletter",
+    "href": "/de/service/weitere-angebote/mainova-newsletter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__social > span.footer-headline",
+    "x": 144,
+    "y": 5568,
+    "w": 461,
+    "h": 24,
+    "text": "Folgen Sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 140,
+    "y": 5608,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf facebook",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 188,
+    "y": 5608,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf x",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 236,
+    "y": 5608,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf youtube",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 284,
+    "y": 5608,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf instagram",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 332,
+    "y": 5608,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf tiktok",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__social > div.footer-info__socialbox > a",
+    "x": 380,
+    "y": 5608,
+    "w": 32,
+    "h": 39,
+    "text": "mainova auf linkedin",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper > div.footer-info__buttons > span.footer-headline",
+    "x": 605,
+    "y": 5568,
+    "w": 691,
+    "h": 24,
+    "text": "Mainova App"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 605,
+    "y": 5611,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 605,
+    "y": 5611,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "logo-play-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__buttons > div.footer-nav__button > a.img-link",
+    "x": 743,
+    "y": 5611,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.img-link > picture > img.image-ratio",
+    "x": 743,
+    "y": 5611,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "logo-apple-store"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper.footer-info__wrapper--small > div.footer-info__gateway.footer-info__collapse > span.footer-headline",
+    "x": 144,
+    "y": 5741,
+    "w": 441,
+    "h": 24,
+    "text": "Tarife & Angebote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5793,
+    "w": 140,
+    "h": 24,
+    "text": "strom für zuhause",
+    "href": "/de/tarife/strom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5835,
+    "w": 145,
+    "h": 24,
+    "text": "erdgas für zuhause",
+    "href": "/de/tarife/erdgas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5877,
+    "w": 122,
+    "h": 24,
+    "text": "elektromobilität",
+    "href": "/de/loesungen/elektromobilitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5919,
+    "w": 178,
+    "h": 24,
+    "text": "energieausweis erstellen",
+    "href": "/de/loesungen/energieausweis-erstellen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.link-footer.link-footer--white",
+    "x": 144,
+    "y": 5961,
+    "w": 205,
+    "h": 24,
+    "text": "stromanbieter in ihrer region",
+    "href": "/de/ihr-stromanbieter-in-ihrer-region"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-info__wrapper.footer-info__wrapper--small > div.footer-info__topics.footer-info__collapse > span.footer-headline",
+    "x": 605,
+    "y": 5741,
+    "w": 691,
+    "h": 24,
+    "text": "Services & Informationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 5793,
+    "w": 75,
+    "h": 24,
+    "text": "podcast",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 5835,
+    "w": 129,
+    "h": 24,
+    "text": "umzugsmeldung",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 5877,
+    "w": 175,
+    "h": 24,
+    "text": "stromanbieter wechseln",
+    "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 5919,
+    "w": 124,
+    "h": 24,
+    "text": "freunde werben",
+    "href": "/de/service/weitere-angebote/freundschaftswerbung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 605,
+    "y": 5961,
+    "w": 155,
+    "h": 24,
+    "text": "stromkennzeichnung",
+    "href": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 5793,
+    "w": 237,
+    "h": 24,
+    "text": "aktuelle versorgungsbedingungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 5835,
+    "w": 232,
+    "h": 24,
+    "text": "notruf und kontakt bei störungen",
+    "href": "/de/service/services-ohne-login/notruf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 5877,
+    "w": 116,
+    "h": 24,
+    "text": "servicequalität",
+    "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 5919,
+    "w": 102,
+    "h": 24,
+    "text": "service chat",
+    "href": "/de/service/services-ohne-login/chatbot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-info__topics--list > li > a.link-footer.link-footer--white",
+    "x": 820,
+    "y": 5961,
+    "w": 254,
+    "h": 24,
+    "text": "hinweisgeber-/beschwerdeverfahren",
+    "href": "/de/ihre-mainova/ueber-uns/profil/compliance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-about > div.footer-about__wrapper > div.copyright",
+    "x": 144,
+    "y": 6076,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 591,
+    "y": 6070,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 710,
+    "y": 6070,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 836,
+    "y": 6070,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.footer-about__element > strong > a.link-footer.link-footer--mainovablue",
+    "x": 990,
+    "y": 6070,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-about__nav--list > li.footer-about__element > a.link-footer.link-footer--mainovablue",
+    "x": 1180,
+    "y": 6070,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 108,
+    "controls": 74,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/zaehlerstand-mitteilen",
+  "at": "2026-11-24T05:10:03.939Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6173,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 0,
+    "y": -100,
+    "w": 144,
+    "h": 18,
+    "text": "zum seiteninhalt springen",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link.is-active",
+    "x": 694,
+    "y": 0,
+    "w": 78,
+    "h": 32,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 798,
+    "y": 0,
+    "w": 109,
+    "h": 32,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 932,
+    "y": 0,
+    "w": 177,
+    "h": 32,
+    "text": "für die wohnungswirtschaft",
+    "href": "/de/wohnungswirtschaft"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 1134,
+    "y": 0,
+    "w": 87,
+    "h": 32,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.portal-nav-list > li > a.portal-nav-link",
+    "x": 1246,
+    "y": 0,
+    "w": 50,
+    "h": 32,
+    "text": "karriere",
+    "href": "/de/karriere-verteiler"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "text": "tarife"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 598,
+    "y": 32,
+    "w": 61,
+    "h": 64,
+    "label": "trigger",
+    "value": "tarife",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "text": "lösungen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 683,
+    "y": 32,
+    "w": 102,
+    "h": 64,
+    "label": "trigger",
+    "value": "lösungen",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "text": "service"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 808,
+    "y": 32,
+    "w": 78,
+    "h": 64,
+    "label": "trigger",
+    "value": "service",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-list > li.main-nav-item > button.main-nav-toggle",
+    "x": 910,
+    "y": 32,
+    "w": 156,
+    "h": 64,
+    "label": "trigger",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "text": "onlineservice"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn.main-nav-meta-btn-os",
+    "x": 1106,
+    "y": 32,
+    "w": 110,
+    "h": 64,
+    "label": "trigger",
+    "value": "onlineservice",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1224,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "text": "suche"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.main-nav-meta > li.main-nav-meta-item > button.main-nav-meta-btn",
+    "x": 1264,
+    "y": 32,
+    "w": 32,
+    "h": 64,
+    "label": "suche",
+    "value": "suche",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.main-nav-logo-wrap > a.main-nav-logo",
+    "x": 144,
+    "y": 0,
+    "w": 176,
+    "h": 72,
+    "text": "mainova (link zur startseite)",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo-wrap > a.main-nav-logo > img",
+    "x": 160,
+    "y": 16,
+    "w": 144,
+    "h": 40,
+    "text": "",
+    "file": "mainova-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage.block > div.stage-media > a.stage-media-link",
+    "x": 0,
+    "y": 97,
+    "w": 1440,
+    "h": 558,
+    "text": "zwei sportlerinnen klatschen sich lächelnd ab",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-media-wide > picture > img",
+    "x": -110,
+    "y": 68,
+    "w": 1661,
+    "h": 615,
+    "text": "zwei sportlerinnen klatschen sich lächelnd ab",
+    "file": "media_1ed7a14825c5e944e70f0a038d80396d45"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-eyecatcher > div.stage-eyecatcher-line > p",
+    "x": 291,
+    "y": 409,
+    "w": 318,
+    "h": 20,
+    "text": "Nicht vergessen: Zählerstand mitteilen!"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box > div.stage-box-title > h1#zählerstand-erfassen--warum-das-für-sie-wichtig-ist",
+    "x": 516,
+    "y": 407,
+    "w": 440,
+    "h": 56,
+    "level": 1,
+    "text": "zählerstand erfassen – warum das für sie wichtig ist"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box > div.stage-box-text > p",
+    "x": 496,
+    "y": 499,
+    "w": 480,
+    "h": 40,
+    "text": "Wir benötigen den Zählerstand für die exakte Abrechnung Ihres Energieverbrauchs."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stage-box-text > p.button-wrapper > a.button.primary",
+    "x": 654,
+    "y": 555,
+    "w": 163,
+    "h": 44,
+    "text": "so funktioniert’s",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 596,
+    "y": 633,
+    "w": 58,
+    "h": 40,
+    "text": "english",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 698,
+    "y": 633,
+    "w": 53,
+    "h": 40,
+    "text": "türkçe",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 796,
+    "y": 633,
+    "w": 48,
+    "h": 40,
+    "text": "polski",
+    "href": "/de/zaehlerstand-mitteilen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.text-columns-container > div.default-content-wrapper > h2#warum-sollte-ich-meinen-zählerstand-immer-pünktlich-erfassen",
+    "x": 240,
+    "y": 715,
+    "w": 960,
+    "h": 125,
+    "level": 2,
+    "text": "warum sollte ich meinen zählerstand immer pünktlich erfassen?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-row > div.text-columns-col.text-columns-text > p",
+    "x": 340,
+    "y": 866,
+    "w": 760,
+    "h": 144,
+    "text": "Zugegeben: Es gibt Dinge, die machen mehr Spaß als die Erfassung Ihres Zählersta"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.text-columns-container > div.default-content-wrapper > h3#zähler-ablesen-bringt-vorteile",
+    "x": 240,
+    "y": 1202,
+    "w": 960,
+    "h": 68,
+    "level": 3,
+    "text": "zähler ablesen bringt vorteile"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > ul > li",
+    "x": 370,
+    "y": 1296,
+    "w": 730,
+    "h": 27,
+    "text": "Sie zahlen das, was Sie wirklich verbraucht haben"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > ul > li",
+    "x": 370,
+    "y": 1331,
+    "w": 730,
+    "h": 51,
+    "text": "Das Ablesen der verbrauchten Energiemenge ist die Grundlage für die Berechnung m"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > ul > li",
+    "x": 370,
+    "y": 1390,
+    "w": 730,
+    "h": 75,
+    "text": "Ob Lieferbeginn, Jahres- oder Schlussabrechnung: Fehlt der aktuelle Zählerstand,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > ul > li",
+    "x": 370,
+    "y": 1473,
+    "w": 730,
+    "h": 27,
+    "text": "Auf Basis des aktuellen Zählerstands wird Ihr künftiger Abschlag optimal berechn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > ul > li",
+    "x": 370,
+    "y": 1508,
+    "w": 730,
+    "h": 27,
+    "text": "Das regelmäßige Ablesen verschafft Ihnen einen besseren Überblick über den Verbr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-row > div.text-columns-col.text-columns-text > p",
+    "x": 340,
+    "y": 1567,
+    "w": 760,
+    "h": 72,
+    "text": "Auch der örtliche Netzbetreiber benötigt regelmäßig den aktuellen Zählerstand. D"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.steps-container > div.default-content-wrapper > h2#so-einfach-teilen-sie-ihren-zählerstand-mit",
+    "x": 240,
+    "y": 1831,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "so einfach teilen sie ihren zählerstand mit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-item > div.steps-text > h3#im-onlineservice",
+    "x": 176,
+    "y": 1948,
+    "w": 320,
+    "h": 32,
+    "level": 3,
+    "text": "im onlineservice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-item > div.steps-text > p",
+    "x": 176,
+    "y": 1994,
+    "w": 320,
+    "h": 105,
+    "text": "Sie sind bereits für den OnlineService registriert? Wunderbar! Dann geben Sie Ih"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-text > p > a",
+    "x": 348,
+    "y": 2080,
+    "w": 35,
+    "h": 16,
+    "text": "login",
+    "href": "/de/onlineservice/uc03/zaehlerstand"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-item > div.steps-text > h3#per-online-formular",
+    "x": 560,
+    "y": 1948,
+    "w": 320,
+    "h": 32,
+    "level": 3,
+    "text": "per online-formular"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-item > div.steps-text > p",
+    "x": 560,
+    "y": 1994,
+    "w": 320,
+    "h": 105,
+    "text": "Gerne können Sie auf unserer Webseite den Zählerstand auch ohne Login erfassen. "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-text > p > a",
+    "x": 649,
+    "y": 2080,
+    "w": 99,
+    "h": 16,
+    "text": "online-formular",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-item > div.steps-text > h3#über-das-sprachportal",
+    "x": 944,
+    "y": 1948,
+    "w": 320,
+    "h": 32,
+    "level": 3,
+    "text": "über das sprachportal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-item > div.steps-text > p",
+    "x": 944,
+    "y": 1994,
+    "w": 320,
+    "h": 108,
+    "text": "Alternativ können Sie Ihren Zählerstand auch jederzeit über unser Sprachportal r"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.steps-text > p > a",
+    "x": 1091,
+    "y": 2080,
+    "w": 131,
+    "h": 19,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.accordion-container > div.default-content-wrapper > h2#tipps-rund-um-die-zählerstandserfassung",
+    "x": 240,
+    "y": 2281,
+    "w": 960,
+    "h": 68,
+    "level": 2,
+    "text": "tipps rund um die zählerstandserfassung"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2413,
+    "w": 922,
+    "h": 32,
+    "text": "wann genau muss ich meinen zählerstand erfassen?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2413,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wann genau muss ich meinen zählerstand erfassen?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2511,
+    "w": 922,
+    "h": 32,
+    "text": "wo befindet sich mein zähler?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2511,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wo befindet sich mein zähler?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2609,
+    "w": 922,
+    "h": 32,
+    "text": "wo finde ich die zählernummer?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2609,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wo finde ich die zählernummer?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2707,
+    "w": 922,
+    "h": 32,
+    "text": "wie lese ich die verbrauchswerte richtig ab?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2707,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wie lese ich die verbrauchswerte richtig ab?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2805,
+    "w": 922,
+    "h": 32,
+    "text": "wo kann ich meine kundennummer einsehen?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.white > div.accordion-item > div.accordion-trigger",
+    "x": 259,
+    "y": 2805,
+    "w": 922,
+    "h": 32,
+    "label": "trigger",
+    "value": "wo kann ich meine kundennummer einsehen?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.text-columns-container > div.default-content-wrapper > h2#recording-the-meter-reading--why-is-this-important-for-you",
+    "x": 240,
+    "y": 3015,
+    "w": 960,
+    "h": 125,
+    "level": 2,
+    "text": "recording the meter reading – why is this important for you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-row > div.text-columns-col.text-columns-text > p",
+    "x": 340,
+    "y": 3166,
+    "w": 760,
+    "h": 168,
+    "text": "We admit that, there are more fun things to do than recording your meter reading"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > p > a",
+    "x": 340,
+    "y": 3368,
+    "w": 516,
+    "h": 19,
+    "text": "record the meter reading on time: information sheet (pdf in english)",
+    "href": "/resource/blob/141576/2be90fe9039a4d12a64378fe4a57d1f1/mainova-lp-zaehlerstandserfassung-uebersetzung-en-data.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > p > a",
+    "x": 340,
+    "y": 3424,
+    "w": 454,
+    "h": 19,
+    "text": "reading-meter types correctly: instructions (pdf in german)",
+    "href": "/resource/blob/24082/16295ea56d98016bcc15ef272e456cd6/infoblatt-zaehlerstand-ablesen-data.pdf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.text-columns-container > div.default-content-wrapper > h2#sayaç-okumasını-kaydedin--bu-sizin-için-neden-önemli",
+    "x": 240,
+    "y": 3638,
+    "w": 960,
+    "h": 125,
+    "level": 2,
+    "text": "sayaç okumasını kaydedin – bu sizin için neden önemli?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-row > div.text-columns-col.text-columns-text > p",
+    "x": 340,
+    "y": 3789,
+    "w": 760,
+    "h": 144,
+    "text": "Kabul ediyorum: Sayaç değerlerinizi kaydetmekten daha eğlenceli şeyler vardır. A"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > p > a",
+    "x": 340,
+    "y": 3967,
+    "w": 480,
+    "h": 19,
+    "text": "sayaç okumasını zamanında kaydedin: bilgi formu (pdf türkçe)",
+    "href": "/resource/blob/141574/c96e06dba1a579fb5c097113354bedec/mainova-lp-zaehlerstandserfassung-uebersetzung-tr-data.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > p > a",
+    "x": 340,
+    "y": 4023,
+    "w": 418,
+    "h": 19,
+    "text": "sayaç tiplerini doğru okuyun: talimatlar (pdf almanca)",
+    "href": "/resource/blob/24082/16295ea56d98016bcc15ef272e456cd6/infoblatt-zaehlerstand-ablesen-data.pdf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.text-columns-container > div.default-content-wrapper > h2#rejestrowanie-odczytu-licznika---dlaczego-jest-to-ważne",
+    "x": 240,
+    "y": 4237,
+    "w": 960,
+    "h": 125,
+    "level": 2,
+    "text": "rejestrowanie odczytu licznika - dlaczego jest to ważne?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-row > div.text-columns-col.text-columns-text > p",
+    "x": 340,
+    "y": 4389,
+    "w": 760,
+    "h": 168,
+    "text": "Trzeba przyznać: Są rzeczy, które są bardziej zabawne niż rejestrowanie odczytów"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > p > a",
+    "x": 340,
+    "y": 4591,
+    "w": 659,
+    "h": 19,
+    "text": "odczyty licznika należy rejestrować na czas: arkusz informacyjny (pdf w języku p",
+    "href": "/resource/blob/141572/90e9029d3255fd965a98ccd50a1c586a/mainova-lp-zaehlerstandserfassung-uebersetzung-pl-data.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-columns-col.text-columns-text > p > a",
+    "x": 340,
+    "y": 4647,
+    "w": 601,
+    "h": 19,
+    "text": "prawidłowe odczytywanie typów liczników: instrukcje (pdf w języku niemieckim)",
+    "href": "/resource/blob/24082/16295ea56d98016bcc15ef272e456cd6/infoblatt-zaehlerstand-ablesen-data.pdf"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 144,
+    "y": 4819,
+    "w": 576,
+    "h": 384,
+    "text": "personengruppe in einem raum versammelt, stellt fragen an ei",
+    "file": "media_1e544a460fc3a93779a84d61702f872aa4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#fragen-zur-energieversorgung",
+    "x": 752,
+    "y": 4893,
+    "w": 512,
+    "h": 42,
+    "level": 2,
+    "text": "fragen zur energieversorgung"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-text > p",
+    "x": 752,
+    "y": 4945,
+    "w": 512,
+    "h": 48,
+    "text": "Im Bereich „Wissenswertes“ haben wir Antworten auf FAQ – häufig gestellte Fragen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-cta > p.button-wrapper > a.button.secondary",
+    "x": 752,
+    "y": 5085,
+    "w": 231,
+    "h": 44,
+    "text": "faq zur energieversorgung",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 5265,
+    "w": 119,
+    "h": 27,
+    "text": "für zuhause",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 5309,
+    "w": 161,
+    "h": 27,
+    "text": "für unternehmen",
+    "href": "/de/fuer-unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 5354,
+    "w": 130,
+    "h": 27,
+    "text": "über mainova",
+    "href": "/de/ihre-mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 5398,
+    "w": 87,
+    "h": 27,
+    "text": "karriere",
+    "href": "/de/ihre-mainova/karriere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 5443,
+    "w": 163,
+    "h": 27,
+    "text": "investor relations",
+    "href": "/de/ihre-mainova/ueber-uns/investor-relations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-lg",
+    "x": 144,
+    "y": 5487,
+    "w": 75,
+    "h": 27,
+    "text": "presse",
+    "href": "/de/ihre-mainova/presse"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#kundenservice",
+    "x": 605,
+    "y": 5263,
+    "w": 300,
+    "h": 24,
+    "level": 3,
+    "text": "kundenservice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 5307,
+    "w": 147,
+    "h": 44,
+    "text": "onlineservice",
+    "href": "/de/onlineservice/dashboard"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 5371,
+    "w": 171,
+    "h": 44,
+    "text": "faq & hilfecenter",
+    "href": "/de/wissenswertes/faq"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 605,
+    "y": 5435,
+    "w": 194,
+    "h": 44,
+    "text": "zählerstand erfassen",
+    "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-box > div.site-footer-group > h3#zählerstand-übermitteln",
+    "x": 905,
+    "y": 5263,
+    "w": 300,
+    "h": 24,
+    "level": 3,
+    "text": "zählerstand übermitteln:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > a.site-footer-tel-link",
+    "x": 905,
+    "y": 5303,
+    "w": 129,
+    "h": 27,
+    "text": "0800 0004263",
+    "href": "08000004263"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 1040,
+    "y": 5303,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-tel > button.tip.tip-on-dark",
+    "x": 1040,
+    "y": 5303,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-content > p.site-footer-btn > a.btn.btn-on-dark",
+    "x": 905,
+    "y": 5362,
+    "w": 185,
+    "h": 44,
+    "text": "mainova newsletter",
+    "href": "/de/service/weitere-angebote/mainova-newsletter"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-social > h3#folgen-sie-uns-auf",
+    "x": 144,
+    "y": 5617,
+    "w": 461,
+    "h": 24,
+    "level": 3,
+    "text": "folgen sie uns auf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 140,
+    "y": 5657,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaAG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 188,
+    "y": 5657,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/MainovaService"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 236,
+    "y": 5657,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainova"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 284,
+    "y": 5657,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/mainovaag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 332,
+    "y": 5657,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/@mainovaag"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-socialbox > li > a",
+    "x": 380,
+    "y": 5657,
+    "w": 32,
+    "h": 39,
+    "text": "",
+    "href": "/company/mainovaag"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-info > div.site-footer-apps > h3#mainova-app",
+    "x": 605,
+    "y": 5617,
+    "w": 691,
+    "h": 24,
+    "level": 3,
+    "text": "mainova app"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 605,
+    "y": 5659,
+    "w": 122,
+    "h": 43,
+    "text": "android",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 605,
+    "y": 5659,
+    "w": 122,
+    "h": 36,
+    "text": "android",
+    "file": "media_12547d118299efb71c7d714c0f6ce8456a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-apps > div.site-footer-badges > a.site-footer-badge",
+    "x": 743,
+    "y": 5659,
+    "w": 122,
+    "h": 43,
+    "text": "apple",
+    "href": "/de/app/mainova-app/id1590992330"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-footer-badge > picture > img",
+    "x": 743,
+    "y": 5659,
+    "w": 122,
+    "h": 36,
+    "text": "apple",
+    "file": "media_18151d63dd6c9fee2a2471e16c7052731a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-gateway > h3#tarife--angebote",
+    "x": 144,
+    "y": 5790,
+    "w": 441,
+    "h": 24,
+    "level": 3,
+    "text": "tarife & angebote"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-collapse.site-footer-collapse-gateway > h3#tarife--angebote > span.site-footer-toggle-text",
+    "x": 144,
+    "y": 5790,
+    "w": 441,
+    "h": 24,
+    "text": "Tarife & Angebote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 5842,
+    "w": 140,
+    "h": 24,
+    "text": "strom für zuhause",
+    "href": "/de/tarife/strom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 5884,
+    "w": 145,
+    "h": 24,
+    "text": "erdgas für zuhause",
+    "href": "/de/tarife/erdgas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 5926,
+    "w": 122,
+    "h": 24,
+    "text": "elektromobilität",
+    "href": "/de/loesungen/elektromobilitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 5968,
+    "w": 178,
+    "h": 24,
+    "text": "energieausweis erstellen",
+    "href": "/de/loesungen/energieausweis-erstellen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 144,
+    "y": 6010,
+    "w": 205,
+    "h": 24,
+    "text": "stromanbieter in ihrer region",
+    "href": "/de/ihr-stromanbieter-in-ihrer-region"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-wrap.site-footer-wrap-small > div.site-footer-collapse.site-footer-collapse-topics > h3#services--informationen",
+    "x": 605,
+    "y": 5790,
+    "w": 691,
+    "h": 24,
+    "level": 3,
+    "text": "services & informationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-collapse.site-footer-collapse-topics > h3#services--informationen > span.site-footer-toggle-text",
+    "x": 605,
+    "y": 5790,
+    "w": 691,
+    "h": 24,
+    "text": "Services & Informationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 5842,
+    "w": 75,
+    "h": 24,
+    "text": "podcast",
+    "href": "/de/wissenswertes/podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 5884,
+    "w": 129,
+    "h": 24,
+    "text": "umzugsmeldung",
+    "href": "/de/service/services-ohne-login/umzugshilfe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 5926,
+    "w": 175,
+    "h": 24,
+    "text": "stromanbieter wechseln",
+    "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 5968,
+    "w": 124,
+    "h": 24,
+    "text": "freunde werben",
+    "href": "/de/service/weitere-angebote/freundschaftswerbung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 605,
+    "y": 6010,
+    "w": 155,
+    "h": 24,
+    "text": "stromkennzeichnung",
+    "href": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 5842,
+    "w": 237,
+    "h": 24,
+    "text": "aktuelle versorgungsbedingungen",
+    "href": "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 5884,
+    "w": 232,
+    "h": 24,
+    "text": "notruf und kontakt bei störungen",
+    "href": "/de/service/services-ohne-login/notruf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 5926,
+    "w": 116,
+    "h": 24,
+    "text": "servicequalität",
+    "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 5968,
+    "w": 102,
+    "h": 24,
+    "text": "service chat",
+    "href": "/de/service/services-ohne-login/chatbot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 820,
+    "y": 6010,
+    "w": 254,
+    "h": 24,
+    "text": "hinweisgeber-/beschwerdeverfahren",
+    "href": "/de/ihre-mainova/ueber-uns/profil/compliance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-about > div.site-footer-wrap.site-footer-wrap-about > p.site-footer-copyright",
+    "x": 144,
+    "y": 6125,
+    "w": 107,
+    "h": 18,
+    "text": "© 2026 Mainova AG"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 591,
+    "y": 6119,
+    "w": 94,
+    "h": 24,
+    "text": "impressum",
+    "href": "/de/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 710,
+    "y": 6119,
+    "w": 102,
+    "h": 24,
+    "text": "datenschutz",
+    "href": "/de/datenschutz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 836,
+    "y": 6119,
+    "w": 130,
+    "h": 24,
+    "text": "vertrag kündigen",
+    "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > strong > a.footer-link.footer-link-blue",
+    "x": 990,
+    "y": 6119,
+    "w": 166,
+    "h": 24,
+    "text": "● vertrag widerrufen ●",
+    "href": "/de/service/services-ohne-login/widerrufsformular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link.footer-link-blue",
+    "x": 1180,
+    "y": 6119,
+    "w": 116,
+    "h": 24,
+    "text": "barrierefreiheit",
+    "href": "/de/barrierefreiheit"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 108,
+    "controls": 74,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "zählerstand erfassen – warum das für sie wichtig ist",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "warum sollte ich meinen zählerstand immer pünktlich erfassen?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "zähler ablesen bringt vorteile",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "so einfach teilen sie ihren zählerstand mit",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "im onlineservice",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "per online-formular",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "über das sprachportal",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "tipps rund um die zählerstandserfassung",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 5,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 5,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "recording the meter reading – why is this important for you",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "sayaç okumasını kaydedin – bu sizin için neden önemli?",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "rejestrowanie odczytu licznika - dlaczego jest to ważne?",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "fragen zur energieversorgung",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 694,
+    "y": 8,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 798,
+    "y": 8,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 932,
+    "y": 8,
+    "w": 177,
+    "h": 16
+   },
+   {
+    "x": 1134,
+    "y": 8,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 8,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 598,
+    "y": 48,
+    "w": 61,
+    "h": 31
+   },
+   {
+    "x": 683,
+    "y": 48,
+    "w": 102,
+    "h": 31
+   },
+   {
+    "x": 808,
+    "y": 48,
+    "w": 78,
+    "h": 31
+   },
+   {
+    "x": 910,
+    "y": 48,
+    "w": 156,
+    "h": 31
+   },
+   {
+    "x": 1143,
+    "y": 56,
+    "w": 73,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 403,
+    "w": 419,
+    "h": 36
+   },
+   {
+    "x": 629,
+    "y": 431,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 597,
+    "y": 347,
+    "w": 277,
+    "h": 19
+   },
+   {
+    "x": 513,
+    "y": 499,
+    "w": 447,
+    "h": 19
+   },
+   {
+    "x": 548,
+    "y": 519,
+    "w": 375,
+    "h": 19
+   },
+   {
+    "x": 684,
+    "y": 569,
+    "w": 103,
+    "h": 16
+   },
+   {
+    "x": 596,
+    "y": 641,
+    "w": 58,
+    "h": 23
+   },
+   {
+    "x": 698,
+    "y": 641,
+    "w": 53,
+    "h": 23
+   },
+   {
+    "x": 796,
+    "y": 641,
+    "w": 48,
+    "h": 23
+   },
+   {
+    "x": 460,
+    "y": 713,
+    "w": 520,
+    "h": 60
+   },
+   {
+    "x": 413,
+    "y": 771,
+    "w": 614,
+    "h": 60
+   },
+   {
+    "x": 620,
+    "y": 828,
+    "w": 201,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 916,
+    "w": 759,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 940,
+    "w": 686,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 964,
+    "w": 682,
+    "h": 19
+   },
+   {
+    "x": 1022,
+    "y": 964,
+    "w": 66,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 988,
+    "w": 742,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1012,
+    "w": 702,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1036,
+    "w": 59,
+    "h": 19
+   },
+   {
+    "x": 399,
+    "y": 1036,
+    "w": 673,
+    "h": 19
+   },
+   {
+    "x": 407,
+    "y": 1216,
+    "w": 627,
+    "h": 60
+   },
+   {
+    "x": 370,
+    "y": 1306,
+    "w": 350,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1341,
+    "w": 701,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1365,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1400,
+    "w": 684,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1424,
+    "w": 702,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1448,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1483,
+    "w": 590,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1518,
+    "w": 625,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1574,
+    "w": 136,
+    "h": 19
+   },
+   {
+    "x": 476,
+    "y": 1574,
+    "w": 591,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1598,
+    "w": 714,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1622,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 274,
+    "y": 1802,
+    "w": 892,
+    "h": 60
+   },
+   {
+    "x": 217,
+    "y": 1926,
+    "w": 23,
+    "h": 55
+   },
+   {
+    "x": 176,
+    "y": 2024,
+    "w": 209,
+    "h": 36
+   },
+   {
+    "x": 176,
+    "y": 2074,
+    "w": 301,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2095,
+    "w": 266,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2116,
+    "w": 291,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2137,
+    "w": 254,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2158,
+    "w": 172,
+    "h": 16
+   },
+   {
+    "x": 348,
+    "y": 2158,
+    "w": 35,
+    "h": 16
+   },
+   {
+    "x": 601,
+    "y": 1926,
+    "w": 23,
+    "h": 55
+   },
+   {
+    "x": 560,
+    "y": 2024,
+    "w": 253,
+    "h": 36
+   },
+   {
+    "x": 560,
+    "y": 2074,
+    "w": 270,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2095,
+    "w": 288,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2116,
+    "w": 315,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2137,
+    "w": 291,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2158,
+    "w": 89,
+    "h": 16
+   },
+   {
+    "x": 649,
+    "y": 2158,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 985,
+    "y": 1926,
+    "w": 23,
+    "h": 55
+   },
+   {
+    "x": 944,
+    "y": 2024,
+    "w": 276,
+    "h": 36
+   },
+   {
+    "x": 944,
+    "y": 2074,
+    "w": 278,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2095,
+    "w": 261,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2116,
+    "w": 287,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2137,
+    "w": 311,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2160,
+    "w": 147,
+    "h": 16
+   },
+   {
+    "x": 1119,
+    "y": 2158,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 284,
+    "y": 2357,
+    "w": 872,
+    "h": 60
+   },
+   {
+    "x": 267,
+    "y": 2491,
+    "w": 547,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2589,
+    "w": 316,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2687,
+    "w": 341,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2785,
+    "w": 461,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2883,
+    "w": 486,
+    "h": 31
+   },
+   {
+    "x": 353,
+    "y": 3091,
+    "w": 734,
+    "h": 60
+   },
+   {
+    "x": 465,
+    "y": 3148,
+    "w": 510,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 3236,
+    "w": 723,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3260,
+    "w": 742,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3284,
+    "w": 533,
+    "h": 19
+   },
+   {
+    "x": 873,
+    "y": 3284,
+    "w": 204,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3308,
+    "w": 715,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3332,
+    "w": 517,
+    "h": 19
+   },
+   {
+    "x": 857,
+    "y": 3332,
+    "w": 220,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3356,
+    "w": 759,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3380,
+    "w": 635,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 3436,
+    "w": 488,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 3492,
+    "w": 426,
+    "h": 19
+   },
+   {
+    "x": 391,
+    "y": 3672,
+    "w": 657,
+    "h": 60
+   },
+   {
+    "x": 468,
+    "y": 3729,
+    "w": 504,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 3817,
+    "w": 726,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3841,
+    "w": 742,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3865,
+    "w": 415,
+    "h": 19
+   },
+   {
+    "x": 755,
+    "y": 3865,
+    "w": 319,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3889,
+    "w": 745,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3913,
+    "w": 319,
+    "h": 19
+   },
+   {
+    "x": 659,
+    "y": 3913,
+    "w": 424,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3937,
+    "w": 701,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 3993,
+    "w": 452,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 4049,
+    "w": 390,
+    "h": 19
+   },
+   {
+    "x": 380,
+    "y": 4229,
+    "w": 680,
+    "h": 60
+   },
+   {
+    "x": 472,
+    "y": 4287,
+    "w": 496,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 4374,
+    "w": 754,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4398,
+    "w": 758,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4422,
+    "w": 759,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4446,
+    "w": 714,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4470,
+    "w": 748,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4494,
+    "w": 703,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4518,
+    "w": 463,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 4574,
+    "w": 631,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 4630,
+    "w": 573,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 4842,
+    "w": 475,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 4898,
+    "w": 473,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 4922,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 5050,
+    "w": 171,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5218,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5263,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5307,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5352,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5396,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5441,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 5214,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 635,
+    "y": 5272,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 5336,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 5400,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 905,
+    "y": 5214,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 929,
+    "y": 5256,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 935,
+    "y": 5327,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 5568,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 5568,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 144,
+    "y": 5741,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5797,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5839,
+    "w": 121,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5881,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5923,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5965,
+    "w": 181,
+    "h": 16
+   },
+   {
+    "x": 605,
+    "y": 5741,
+    "w": 201,
+    "h": 23
+   },
+   {
+    "x": 629,
+    "y": 5797,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 5839,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 5881,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 5923,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 5965,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5797,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5839,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5881,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5923,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5965,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 6078,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 615,
+    "y": 6074,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 734,
+    "y": 6074,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 860,
+    "y": 6074,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 1014,
+    "y": 6074,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 1204,
+    "y": 6074,
+    "w": 92,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 0,
+    "y": -98,
+    "w": 139,
+    "h": 14
+   },
+   {
+    "x": 694,
+    "y": 8,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 798,
+    "y": 8,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 932,
+    "y": 8,
+    "w": 177,
+    "h": 16
+   },
+   {
+    "x": 1134,
+    "y": 8,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 8,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 598,
+    "y": 48,
+    "w": 61,
+    "h": 31
+   },
+   {
+    "x": 683,
+    "y": 48,
+    "w": 102,
+    "h": 31
+   },
+   {
+    "x": 808,
+    "y": 48,
+    "w": 78,
+    "h": 31
+   },
+   {
+    "x": 910,
+    "y": 48,
+    "w": 156,
+    "h": 31
+   },
+   {
+    "x": 1143,
+    "y": 56,
+    "w": 73,
+    "h": 15
+   },
+   {
+    "x": 291,
+    "y": 408,
+    "w": 318,
+    "h": 21
+   },
+   {
+    "x": 527,
+    "y": 403,
+    "w": 419,
+    "h": 36
+   },
+   {
+    "x": 629,
+    "y": 431,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 513,
+    "y": 499,
+    "w": 447,
+    "h": 19
+   },
+   {
+    "x": 548,
+    "y": 519,
+    "w": 375,
+    "h": 19
+   },
+   {
+    "x": 684,
+    "y": 569,
+    "w": 103,
+    "h": 16
+   },
+   {
+    "x": 596,
+    "y": 641,
+    "w": 58,
+    "h": 23
+   },
+   {
+    "x": 698,
+    "y": 641,
+    "w": 53,
+    "h": 23
+   },
+   {
+    "x": 796,
+    "y": 641,
+    "w": 48,
+    "h": 23
+   },
+   {
+    "x": 254,
+    "y": 713,
+    "w": 932,
+    "h": 60
+   },
+   {
+    "x": 514,
+    "y": 771,
+    "w": 413,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 868,
+    "w": 759,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 892,
+    "w": 686,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 916,
+    "w": 682,
+    "h": 19
+   },
+   {
+    "x": 1022,
+    "y": 916,
+    "w": 66,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 940,
+    "w": 742,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 964,
+    "w": 702,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 988,
+    "w": 59,
+    "h": 19
+   },
+   {
+    "x": 399,
+    "y": 988,
+    "w": 673,
+    "h": 19
+   },
+   {
+    "x": 407,
+    "y": 1200,
+    "w": 627,
+    "h": 60
+   },
+   {
+    "x": 370,
+    "y": 1301,
+    "w": 350,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1336,
+    "w": 701,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1360,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1395,
+    "w": 684,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1419,
+    "w": 702,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1443,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1478,
+    "w": 590,
+    "h": 19
+   },
+   {
+    "x": 370,
+    "y": 1513,
+    "w": 625,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1569,
+    "w": 136,
+    "h": 19
+   },
+   {
+    "x": 476,
+    "y": 1569,
+    "w": 591,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1593,
+    "w": 714,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 1617,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 274,
+    "y": 1829,
+    "w": 892,
+    "h": 60
+   },
+   {
+    "x": 189,
+    "y": 2065,
+    "w": 18,
+    "h": 45
+   },
+   {
+    "x": 176,
+    "y": 1946,
+    "w": 209,
+    "h": 36
+   },
+   {
+    "x": 176,
+    "y": 1996,
+    "w": 301,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2017,
+    "w": 266,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2038,
+    "w": 291,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2059,
+    "w": 254,
+    "h": 16
+   },
+   {
+    "x": 176,
+    "y": 2080,
+    "w": 172,
+    "h": 16
+   },
+   {
+    "x": 348,
+    "y": 2080,
+    "w": 35,
+    "h": 16
+   },
+   {
+    "x": 573,
+    "y": 2065,
+    "w": 18,
+    "h": 45
+   },
+   {
+    "x": 560,
+    "y": 1946,
+    "w": 253,
+    "h": 36
+   },
+   {
+    "x": 560,
+    "y": 1996,
+    "w": 270,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2017,
+    "w": 288,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2038,
+    "w": 315,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2059,
+    "w": 291,
+    "h": 16
+   },
+   {
+    "x": 560,
+    "y": 2080,
+    "w": 89,
+    "h": 16
+   },
+   {
+    "x": 649,
+    "y": 2080,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 957,
+    "y": 2065,
+    "w": 18,
+    "h": 45
+   },
+   {
+    "x": 944,
+    "y": 1946,
+    "w": 276,
+    "h": 36
+   },
+   {
+    "x": 944,
+    "y": 1996,
+    "w": 278,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2017,
+    "w": 261,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2038,
+    "w": 287,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2059,
+    "w": 311,
+    "h": 16
+   },
+   {
+    "x": 944,
+    "y": 2082,
+    "w": 147,
+    "h": 16
+   },
+   {
+    "x": 1119,
+    "y": 2080,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 284,
+    "y": 2279,
+    "w": 872,
+    "h": 60
+   },
+   {
+    "x": 267,
+    "y": 2413,
+    "w": 547,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2511,
+    "w": 316,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2609,
+    "w": 341,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2707,
+    "w": 461,
+    "h": 31
+   },
+   {
+    "x": 267,
+    "y": 2805,
+    "w": 486,
+    "h": 31
+   },
+   {
+    "x": 286,
+    "y": 3013,
+    "w": 868,
+    "h": 60
+   },
+   {
+    "x": 532,
+    "y": 3071,
+    "w": 376,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 3168,
+    "w": 723,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3192,
+    "w": 742,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3216,
+    "w": 533,
+    "h": 19
+   },
+   {
+    "x": 873,
+    "y": 3216,
+    "w": 204,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3240,
+    "w": 715,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3264,
+    "w": 513,
+    "h": 19
+   },
+   {
+    "x": 853,
+    "y": 3264,
+    "w": 224,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3288,
+    "w": 759,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3312,
+    "w": 635,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 3368,
+    "w": 488,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 3424,
+    "w": 426,
+    "h": 19
+   },
+   {
+    "x": 295,
+    "y": 3636,
+    "w": 850,
+    "h": 60
+   },
+   {
+    "x": 564,
+    "y": 3694,
+    "w": 311,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 3791,
+    "w": 726,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3815,
+    "w": 742,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3839,
+    "w": 415,
+    "h": 19
+   },
+   {
+    "x": 755,
+    "y": 3839,
+    "w": 319,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3863,
+    "w": 745,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3887,
+    "w": 319,
+    "h": 19
+   },
+   {
+    "x": 659,
+    "y": 3887,
+    "w": 424,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 3911,
+    "w": 701,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 3967,
+    "w": 452,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 4023,
+    "w": 390,
+    "h": 19
+   },
+   {
+    "x": 282,
+    "y": 4235,
+    "w": 876,
+    "h": 60
+   },
+   {
+    "x": 570,
+    "y": 4293,
+    "w": 300,
+    "h": 60
+   },
+   {
+    "x": 340,
+    "y": 4391,
+    "w": 754,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4415,
+    "w": 758,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4439,
+    "w": 759,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4463,
+    "w": 714,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4487,
+    "w": 748,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4511,
+    "w": 703,
+    "h": 19
+   },
+   {
+    "x": 340,
+    "y": 4535,
+    "w": 463,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 4591,
+    "w": 631,
+    "h": 19
+   },
+   {
+    "x": 368,
+    "y": 4647,
+    "w": 573,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 4891,
+    "w": 475,
+    "h": 45
+   },
+   {
+    "x": 752,
+    "y": 4947,
+    "w": 473,
+    "h": 19
+   },
+   {
+    "x": 752,
+    "y": 4971,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 782,
+    "y": 5098,
+    "w": 171,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5267,
+    "w": 95,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5311,
+    "w": 137,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5356,
+    "w": 106,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5400,
+    "w": 63,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5445,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5489,
+    "w": 51,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 5263,
+    "w": 118,
+    "h": 23
+   },
+   {
+    "x": 635,
+    "y": 5320,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 5384,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 635,
+    "y": 5448,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 905,
+    "y": 5263,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 929,
+    "y": 5305,
+    "w": 105,
+    "h": 23
+   },
+   {
+    "x": 935,
+    "y": 5375,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 5617,
+    "w": 143,
+    "h": 23
+   },
+   {
+    "x": 605,
+    "y": 5617,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 144,
+    "y": 5790,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 168,
+    "y": 5845,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5887,
+    "w": 121,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5929,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 5971,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 168,
+    "y": 6013,
+    "w": 181,
+    "h": 16
+   },
+   {
+    "x": 605,
+    "y": 5790,
+    "w": 201,
+    "h": 23
+   },
+   {
+    "x": 629,
+    "y": 5845,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 5887,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 5929,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 5971,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 629,
+    "y": 6013,
+    "w": 131,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5845,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5887,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5929,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 5971,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 844,
+    "y": 6013,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 144,
+    "y": 6127,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 615,
+    "y": 6122,
+    "w": 70,
+    "h": 16
+   },
+   {
+    "x": 734,
+    "y": 6122,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 860,
+    "y": 6122,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 1014,
+    "y": 6122,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 1204,
+    "y": 6122,
+    "w": 92,
+    "h": 16
+   }
+  ]
+ }
+}

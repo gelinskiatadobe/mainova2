@@ -1,0 +1,3250 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-11-23T08:57:17.779Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.mainova.de/",
+   "https://www.mainova.de/de/stromanbieter-berlin",
+   "https://www.mainova.de/de/loesungen/waermepumpe",
+   "https://www.mainova.de/de/service",
+   "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+   "https://www.mainova.de/de/impressum",
+   "https://www.mainova.de/de/kontakt"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://www.mainova.de/",
+   "status": 200,
+   "host": "www.mainova.de",
+   "title": "Mainova AG – Bundesweite Energieversorgung aus Frankfurt",
+   "forms": [
+    {
+     "name": "form-flyout-search",
+     "action": "https://www.mainova.de/de/suche",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:search-nav"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "form-137114",
+     "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/20342-137114#137114",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 8,
+     "signature": [
+      "text:zipAndCity",
+      "number:consumptions[ELECTRICITY]",
+      "text:zipAndCity",
+      "number:consumptions[GAS]",
+      "text:zipAndCity",
+      "number:consumptions[CAR_POWER]",
+      "text:zipAndCity",
+      "text:ncformfield"
+     ],
+     "hidden": [
+      "_csrfToken",
+      "uuid",
+      "orderType",
+      "tcbId",
+      "divisionType",
+      "usageType",
+      "confidenceLevel",
+      "divisionType",
+      "usageType",
+      "confidenceLevel",
+      "divisionType",
+      "usageType"
+     ],
+     "tokens": [
+      "_csrfToken"
+     ],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Tarife",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Tarife",
+     "href": "https://www.mainova.de/de/tarife",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Strom",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Erdgas",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärme",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wasser",
+     "href": "https://www.mainova.de/de/tarife/mainova-aqua-classic",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Lösungen",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Lösungen",
+     "href": "https://www.mainova.de/de/loesungen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Elektromobilität",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "PV-Strom selbst erzeugen",
+     "href": "https://www.mainova.de/de/loesungen/photovoltaik-beratung",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärmepumpenlösung",
+     "href": "https://www.mainova.de/de/loesungen/waermepumpe",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieausweis erstellen",
+     "href": "https://www.mainova.de/de/loesungen/energieausweis-erstellen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieberater finden",
+     "href": "https://www.mainova.de/de/loesungen/energieberater-finden",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Smartes HEMS",
+     "href": "https://www.mainova.de/de/loesungen/home-energy-management-system",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Service",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Serviceangebote",
+     "href": "https://www.mainova.de/de/service",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "OnlineService",
+     "href": "https://www.mainova.de/de/service/kundenservice-online",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Services ohne Login",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Services vor Ort",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Mainova Plus",
+     "href": "https://www.mainova.de/de/service/plus",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Weitere Angebote",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wissenswertes",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Wissensthemen",
+     "href": "https://www.mainova.de/de/wissenswertes",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Blog",
+     "href": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Podcast",
+     "href": "https://www.mainova.de/de/wissenswertes/podcast",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Videos „Energie Kompakt“",
+     "href": "https://www.mainova.de/de/wissenswertes/energie-kompakt",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "FAQ & Hilfecenter",
+     "href": "https://www.mainova.de/de/wissenswertes/faq",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Ratgeber",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Einwilligung für ein besseres Nutzungserlebnis",
+     "textLen": 1074,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Einstellungen für Ihr Nutzungserlebnis verwalten",
+     "textLen": 2664,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 5,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://www.mainova.de/de/service/services-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/service/services-ohne-login/kuendigung",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de-DE",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "utag_data": [
+     "cc_attributes",
+     "customer_quitting",
+     "customer_region",
+     "customer_type1",
+     "customer_type2",
+     "customer_type3",
+     "customer_zip",
+     "customer_account",
+     "etracker_accountid",
+     "event_action",
+     "event_category",
+     "event_object",
+     "fb_initiateCheckout",
+     "fb_viewContent",
+     "first_tariffcalculator",
+     "last_tariffcalculator",
+     "google_conversion_id",
+     "google_conversion_label",
+     "intelliad_vz",
+     "order_currency",
+     "order_id",
+     "order_status",
+     "order_type",
+     "order_total",
+     "order_value",
+     "order_email",
+     "promo_code",
+     "content_id",
+     "page_name",
+     "page_id"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager",
+    "gtag",
+    "clarity",
+    "utag"
+   ],
+   "clientRendered": [
+    {
+     "cls": "eyecatcher eyecatcher-blue btn-tooltip",
+     "attrs": [],
+     "text": "Bis zu 450 €Neukundenbonus TOOLTIPP Zusätzliche Informatione"
+    },
+    {
+     "cls": "tabs-wrapper js-tabs tabs--pill",
+     "attrs": [],
+     "text": "Strom Erdgas Autostrom Wärmestrom"
+    },
+    {
+     "cls": "tabs__content-wrapper js-tabs__content-wrapper",
+     "attrs": [],
+     "text": "PLZ Personenanzahl im Haushalt 2 Personen Jahresverbrauch in"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-stepper",
+     "attrs": [],
+     "text": "Personenanzahl im Haushalt 2 Personen"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-rate-input",
+     "attrs": [],
+     "text": "Jahresverbrauch in kWh"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-rate-input",
+     "attrs": [],
+     "text": "Jahresverbrauch in kWh"
+    },
+    {
+     "cls": "btn btn--loader btn--primary",
+     "attrs": [],
+     "text": "Erdgaspreis berechnen"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-rate-input",
+     "attrs": [],
+     "text": "Jahresverbrauch in kWh"
+    },
+    {
+     "cls": "btn btn--loader btn--primary",
+     "attrs": [],
+     "text": "Wärmepumpenstrom berechnen"
+    }
+   ],
+   "listingCandidates": [
+    {
+     "cls": "module-key-facts module-key-facts--is-linked",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    },
+    {
+     "cls": "module-article__wrapper",
+     "cards": 6,
+     "sameSite": 6,
+     "hasDate": true
+    }
+   ],
+   "inlineScripts": 6,
+   "inlineFetch": true,
+   "mainText": 3688,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "www.mainova.de": 74,
+    "tags.mainova.de": 3,
+    "ab.mainova.de": 2,
+    "www.googletagmanager.com": 1,
+    "cookieconsent.mainova.de": 1
+   },
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "scripts": [
+    "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+    "https://ab.mainova.de/varify.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-module-172388-2.js",
+    "https://www.mainova.de/resources/js/jquery-3.5.1.min.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autoInitBase-172334-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/preload-helper-172404-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/initGlobals-172382-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/breakpoints-172338-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/event-172364-1.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-global-172352-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-search-172358-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-nav-172354-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-forms-172350-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-calculator-172346-6.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-ui-172362-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/options-172402-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form.esm-172370-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autocomplete-172336-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/modal.esm-172394-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/helper-172374-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form-base.esm-172368-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/vendor-172412-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-preloader.esm-172408-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/rolldown-runtime-172406-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/flatpickr-172366-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/decode.esm-172344-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/video.esm-172414-1.js",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://tags.mainova.de/mainova.de/prod/utag.v.js?a=mainova/mainova.de/202611230730&cb=1795424241062"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "ab.mainova.de",
+     "path": "/v/{n}",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ab.mainova.de/v/212"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 3672,
+   "mainEmptyAtLoad": false
+  },
+  "/de/stromanbieter-berlin": {
+   "url": "https://www.mainova.de/de/stromanbieter-berlin",
+   "status": 200,
+   "host": "www.mainova.de",
+   "title": "Stromanbieter Berlin: Strom nach Bedarf von Mainova",
+   "forms": [
+    {
+     "name": "form-flyout-search",
+     "action": "https://www.mainova.de/de/suche",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:search-nav"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "form-26808",
+     "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/91292-26808#26808",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 8,
+     "signature": [
+      "text:zipAndCity",
+      "number:consumptions[ELECTRICITY]",
+      "text:zipAndCity",
+      "number:consumptions[GAS]",
+      "text:zipAndCity",
+      "number:consumptions[CAR_POWER]",
+      "text:zipAndCity",
+      "text:ncformfield"
+     ],
+     "hidden": [
+      "_csrfToken",
+      "uuid",
+      "orderType",
+      "tcbId",
+      "divisionType",
+      "usageType",
+      "confidenceLevel",
+      "divisionType",
+      "usageType",
+      "confidenceLevel",
+      "divisionType",
+      "usageType"
+     ],
+     "tokens": [
+      "_csrfToken"
+     ],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Einwilligung für ein besseres Nutzungserlebnis",
+     "textLen": 1074,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Einstellungen für Ihr Nutzungserlebnis verwalten",
+     "textLen": 2664,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 5,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://www.mainova.de/de/onlineservice/login",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/onlineservice/login",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de-DE",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "utag_data": [
+     "cc_attributes",
+     "customer_quitting",
+     "customer_region",
+     "customer_type1",
+     "customer_type2",
+     "customer_type3",
+     "customer_zip",
+     "customer_account",
+     "etracker_accountid",
+     "event_action",
+     "event_category",
+     "event_object",
+     "fb_initiateCheckout",
+     "fb_viewContent",
+     "first_tariffcalculator",
+     "last_tariffcalculator",
+     "google_conversion_id",
+     "google_conversion_label",
+     "intelliad_vz",
+     "order_currency",
+     "order_id",
+     "order_status",
+     "order_type",
+     "order_total",
+     "order_value",
+     "order_email",
+     "promo_code",
+     "content_id",
+     "page_name",
+     "page_id"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager",
+    "gtag",
+    "clarity",
+    "utag"
+   ],
+   "clientRendered": [
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    },
+    {
+     "cls": "tabs-wrapper js-tabs tabs--pill",
+     "attrs": [],
+     "text": "Strom Erdgas Autostrom Wärmestrom"
+    },
+    {
+     "cls": "tabs__content-wrapper js-tabs__content-wrapper",
+     "attrs": [],
+     "text": "PLZ Personenanzahl im Haushalt 2 Personen Jahresverbrauch in"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-stepper",
+     "attrs": [],
+     "text": "Personenanzahl im Haushalt 2 Personen"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-rate-input",
+     "attrs": [],
+     "text": "Jahresverbrauch in kWh"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-rate-input",
+     "attrs": [],
+     "text": "Jahresverbrauch in kWh"
+    },
+    {
+     "cls": "btn btn--loader btn--primary",
+     "attrs": [],
+     "text": "Erdgaspreis berechnen"
+    },
+    {
+     "cls": "form-item form-item--rate-calculator js-rate-input",
+     "attrs": [],
+     "text": "Jahresverbrauch in kWh"
+    },
+    {
+     "cls": "btn btn--loader btn--primary",
+     "attrs": [],
+     "text": "Wärmepumpenstrom berechnen"
+    },
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    },
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    }
+   ],
+   "listingCandidates": [
+    {
+     "cls": "module-article__wrapper",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 6,
+   "inlineFetch": true,
+   "mainText": 4815,
+   "domAddedAfterLoad": 6,
+   "hosts": {
+    "www.mainova.de": 49,
+    "tags.mainova.de": 3,
+    "ab.mainova.de": 2,
+    "www.googletagmanager.com": 1,
+    "cookieconsent.mainova.de": 1
+   },
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "scripts": [
+    "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+    "https://ab.mainova.de/varify.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-module-172388-2.js",
+    "https://www.mainova.de/resources/js/jquery-3.5.1.min.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autoInitBase-172334-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/preload-helper-172404-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/breakpoints-172338-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/initGlobals-172382-1.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.v.js?a=mainova/mainova.de/202611230730&cb=1795424253541",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.mainova.de/resource/themes/mainova/js/event-172364-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-global-172352-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-search-172358-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-nav-172354-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-ui-172362-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-calculator-172346-6.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-forms-172350-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/options-172402-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/modal.esm-172394-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+    "https://www.mainova.de/resource/themes/mainova/js/vendor-172412-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autocomplete-172336-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/decode.esm-172344-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-preloader.esm-172408-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form.esm-172370-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/helper-172374-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form-base.esm-172368-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/flatpickr-172366-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/video.esm-172414-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/rolldown-runtime-172406-5.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "ab.mainova.de",
+     "path": "/v/{n}",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ab.mainova.de/v/212"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 4799,
+   "mainEmptyAtLoad": false
+  },
+  "/de/loesungen/waermepumpe": {
+   "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+   "status": 200,
+   "host": "www.mainova.de",
+   "title": "Wärmepumpe für zu Hause | Beratung & Antworten auf Ihre Fragen",
+   "forms": [
+    {
+     "name": "form-flyout-search",
+     "action": "https://www.mainova.de/de/suche",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:search-nav"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Tarife",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Tarife",
+     "href": "https://www.mainova.de/de/tarife",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Strom",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Erdgas",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärme",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wasser",
+     "href": "https://www.mainova.de/de/tarife/mainova-aqua-classic",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Lösungen",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Lösungen",
+     "href": "https://www.mainova.de/de/loesungen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Elektromobilität",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "PV-Strom selbst erzeugen",
+     "href": "https://www.mainova.de/de/loesungen/photovoltaik-beratung",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärmepumpenlösung",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieausweis erstellen",
+     "href": "https://www.mainova.de/de/loesungen/energieausweis-erstellen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieberater finden",
+     "href": "https://www.mainova.de/de/loesungen/energieberater-finden",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Smartes HEMS",
+     "href": "https://www.mainova.de/de/loesungen/home-energy-management-system",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Service",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Serviceangebote",
+     "href": "https://www.mainova.de/de/service",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "OnlineService",
+     "href": "https://www.mainova.de/de/service/kundenservice-online",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Services ohne Login",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Services vor Ort",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Mainova Plus",
+     "href": "https://www.mainova.de/de/service/plus",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Weitere Angebote",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wissenswertes",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Wissensthemen",
+     "href": "https://www.mainova.de/de/wissenswertes",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Blog",
+     "href": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Podcast",
+     "href": "https://www.mainova.de/de/wissenswertes/podcast",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Videos „Energie Kompakt“",
+     "href": "https://www.mainova.de/de/wissenswertes/energie-kompakt",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "FAQ & Hilfecenter",
+     "href": "https://www.mainova.de/de/wissenswertes/faq",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Ratgeber",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Einwilligung für ein besseres Nutzungserlebnis",
+     "textLen": 1074,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Einstellungen für Ihr Nutzungserlebnis verwalten",
+     "textLen": 2664,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 5,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://www.mainova.de/de/service/services-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/service/services-ohne-login/kuendigung",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de-DE",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "utag_data": [
+     "cc_attributes",
+     "customer_quitting",
+     "customer_region",
+     "customer_type1",
+     "customer_type2",
+     "customer_type3",
+     "customer_zip",
+     "customer_account",
+     "etracker_accountid",
+     "event_action",
+     "event_category",
+     "event_object",
+     "fb_initiateCheckout",
+     "fb_viewContent",
+     "first_tariffcalculator",
+     "last_tariffcalculator",
+     "google_conversion_id",
+     "google_conversion_label",
+     "intelliad_vz",
+     "order_currency",
+     "order_id",
+     "order_status",
+     "order_type",
+     "order_total",
+     "order_value",
+     "order_email",
+     "promo_code",
+     "content_id",
+     "page_name",
+     "page_id"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager",
+    "gtag",
+    "clarity",
+    "utag"
+   ],
+   "clientRendered": [
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    },
+    {
+     "cls": "tabs-wrapper js-tabs tabs--contentpage",
+     "attrs": [],
+     "text": "Zur Wärmepumpe Zu Förderungen"
+    },
+    {
+     "cls": "tabs__content-wrapper js-tabs__content-wrapper",
+     "attrs": [],
+     "text": "Wer ist mein Vertragspartner für die Wärmepumpenlösung? Die "
+    },
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    }
+   ],
+   "listingCandidates": [
+    {
+     "cls": "module-anchorlink-nav__list",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    },
+    {
+     "cls": "module-article__wrapper",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 6,
+   "inlineFetch": true,
+   "mainText": 5802,
+   "domAddedAfterLoad": 5,
+   "hosts": {
+    "www.mainova.de": 61,
+    "tags.mainova.de": 3,
+    "ab.mainova.de": 2,
+    "www.googletagmanager.com": 1,
+    "cookieconsent.mainova.de": 1
+   },
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "scripts": [
+    "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+    "https://ab.mainova.de/varify.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-module-172388-2.js",
+    "https://www.mainova.de/resources/js/jquery-3.5.1.min.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autoInitBase-172334-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/preload-helper-172404-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/initGlobals-172382-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/breakpoints-172338-1.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.v.js?a=mainova/mainova.de/202611230730&cb=1795424267116",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.mainova.de/resource/themes/mainova/js/event-172364-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-global-172352-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-search-172358-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-ui-172362-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-nav-172354-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/options-172402-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/modal.esm-172394-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+    "https://www.mainova.de/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/vendor-172412-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/helper-172374-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form-base.esm-172368-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/rolldown-runtime-172406-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autocomplete-172336-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/decode.esm-172344-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/video.esm-172414-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-preloader.esm-172408-1.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "ab.mainova.de",
+     "path": "/v/{n}",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ab.mainova.de/v/212"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 5776,
+   "mainEmptyAtLoad": false
+  },
+  "/de/service": {
+   "url": "https://www.mainova.de/de/service",
+   "status": 200,
+   "host": "www.mainova.de",
+   "title": "Service für Privatkunden | Alle Mainova Serviceangebote",
+   "forms": [
+    {
+     "name": "form-flyout-search",
+     "action": "https://www.mainova.de/de/suche",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:search-nav"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Tarife",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Tarife",
+     "href": "https://www.mainova.de/de/tarife",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Strom",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Erdgas",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärme",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wasser",
+     "href": "https://www.mainova.de/de/tarife/mainova-aqua-classic",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Lösungen",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Lösungen",
+     "href": "https://www.mainova.de/de/loesungen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Elektromobilität",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "PV-Strom selbst erzeugen",
+     "href": "https://www.mainova.de/de/loesungen/photovoltaik-beratung",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärmepumpenlösung",
+     "href": "https://www.mainova.de/de/loesungen/waermepumpe",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieausweis erstellen",
+     "href": "https://www.mainova.de/de/loesungen/energieausweis-erstellen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieberater finden",
+     "href": "https://www.mainova.de/de/loesungen/energieberater-finden",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Smartes HEMS",
+     "href": "https://www.mainova.de/de/loesungen/home-energy-management-system",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Service",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Serviceangebote",
+     "href": "https://www.mainova.de/de/service",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "OnlineService",
+     "href": "https://www.mainova.de/de/service/kundenservice-online",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Services ohne Login",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "Services ohne Login",
+      "textLen": 263,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Services vor Ort",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Mainova Plus",
+     "href": "https://www.mainova.de/de/service/plus",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Weitere Angebote",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 190,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Wissenswertes",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Wissensthemen",
+     "href": "https://www.mainova.de/de/wissenswertes",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Blog",
+     "href": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Podcast",
+     "href": "https://www.mainova.de/de/wissenswertes/podcast",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Videos „Energie Kompakt“",
+     "href": "https://www.mainova.de/de/wissenswertes/energie-kompakt",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "FAQ & Hilfecenter",
+     "href": "https://www.mainova.de/de/wissenswertes/faq",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Ratgeber",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "Mainova Ratgeber",
+      "textLen": 203,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Einwilligung für ein besseres Nutzungserlebnis",
+     "textLen": 1083,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Einstellungen für Ihr Nutzungserlebnis verwalten",
+     "textLen": 2664,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 5,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://www.mainova.de/de/service/services-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/service/services-ohne-login/kuendigung",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de-DE",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "utag_data": [
+     "cc_attributes",
+     "customer_quitting",
+     "customer_region",
+     "customer_type1",
+     "customer_type2",
+     "customer_type3",
+     "customer_zip",
+     "customer_account",
+     "etracker_accountid",
+     "event_action",
+     "event_category",
+     "event_object",
+     "fb_initiateCheckout",
+     "fb_viewContent",
+     "first_tariffcalculator",
+     "last_tariffcalculator",
+     "google_conversion_id",
+     "google_conversion_label",
+     "intelliad_vz",
+     "order_currency",
+     "order_id",
+     "order_status",
+     "order_type",
+     "order_total",
+     "order_value",
+     "order_email",
+     "promo_code",
+     "content_id",
+     "page_name",
+     "page_id"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager",
+    "gtag",
+    "clarity",
+    "utag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "module-article__wrapper",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 6,
+   "inlineFetch": true,
+   "mainText": 3425,
+   "domAddedAfterLoad": 3,
+   "hosts": {
+    "www.mainova.de": 62,
+    "tags.mainova.de": 3,
+    "ab.mainova.de": 2,
+    "www.googletagmanager.com": 1,
+    "cookieconsent.mainova.de": 1
+   },
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "scripts": [
+    "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+    "https://ab.mainova.de/varify.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-module-172388-2.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.js",
+    "https://www.mainova.de/resources/js/jquery-3.5.1.min.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autoInitBase-172334-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/preload-helper-172404-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/breakpoints-172338-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/initGlobals-172382-1.js",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.mainova.de/resource/themes/mainova/js/event-172364-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-global-172352-5.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.v.js?a=mainova/mainova.de/202611230730&cb=1795424280599",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-search-172358-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-nav-172354-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/options-172402-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+    "https://www.mainova.de/resource/themes/mainova/js/modal.esm-172394-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/vendor-172412-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/rolldown-runtime-172406-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autocomplete-172336-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/video.esm-172414-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form-base.esm-172368-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-preloader.esm-172408-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/helper-172374-1.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "ab.mainova.de",
+     "path": "/v/{n}",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ab.mainova.de/v/212"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 3403,
+   "mainEmptyAtLoad": false
+  },
+  "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238": {
+   "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+   "status": 200,
+   "host": "www.mainova.de",
+   "title": "Den Energieverbrauch in Unternehmen senken: Mainova Tipps",
+   "forms": [
+    {
+     "name": "form-flyout-search",
+     "action": "https://www.mainova.de/de/suche",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:search-nav"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Tarife",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Tarife",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/tarife",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Strom",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Erdgas",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärme",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wasser",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Lösungen",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Lösungen",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/loesungen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energie-Contracting",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energie­erzeugung",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energiebeschaffung und -vermarktung",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieeffizienz steigern",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "E-Mobilität",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Angebote für Vertriebspartner",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/loesungen/vertriebspartner",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Referenzen",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Service",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Service",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Medienabos",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/aktuelles",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wissen & Hilfe",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Service Center Frankfurt",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/servicecenter-frankfurt",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Zusatzangebote",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Zählerstand erfassen",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/zaehlerstandserfassung-ohne-login-unternehmen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Veranstaltungen",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/seminare-veranstaltungen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Blog",
+     "href": "https://www.mainova.de/de/fuer-unternehmen/blog",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Einwilligung für ein besseres Nutzungserlebnis",
+     "textLen": 1083,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Einstellungen für Ihr Nutzungserlebnis verwalten",
+     "textLen": 2664,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 5,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/zaehlerstandserfassung-ohne-login-unternehmen",
+    "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/zaehlerstandserfassung-ohne-login-unternehmen",
+    "https://www.mainova.de/de/onlineservice/login",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/onlineservice/login",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de-DE",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "utag_data": [
+     "cc_attributes",
+     "customer_quitting",
+     "customer_region",
+     "customer_type1",
+     "customer_type2",
+     "customer_type3",
+     "customer_zip",
+     "customer_account",
+     "etracker_accountid",
+     "event_action",
+     "event_category",
+     "event_object",
+     "fb_initiateCheckout",
+     "fb_viewContent",
+     "first_tariffcalculator",
+     "last_tariffcalculator",
+     "google_conversion_id",
+     "google_conversion_label",
+     "intelliad_vz",
+     "order_currency",
+     "order_id",
+     "order_status",
+     "order_type",
+     "order_total",
+     "order_value",
+     "order_email",
+     "promo_code",
+     "content_id",
+     "page_name",
+     "page_id"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager",
+    "gtag",
+    "clarity",
+    "utag"
+   ],
+   "clientRendered": [
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    },
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    },
+    {
+     "cls": "btn-tooltip js-tooltip",
+     "attrs": [],
+     "text": "Zusätzliche Informationen verfügbar"
+    }
+   ],
+   "listingCandidates": [
+    {
+     "cls": "anchor-box rte--list",
+     "cards": 6,
+     "sameSite": 6,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 6,
+   "inlineFetch": true,
+   "mainText": 13444,
+   "domAddedAfterLoad": 4,
+   "hosts": {
+    "www.mainova.de": 50,
+    "tags.mainova.de": 3,
+    "ab.mainova.de": 2,
+    "www.googletagmanager.com": 1,
+    "cookieconsent.mainova.de": 1
+   },
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "scripts": [
+    "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+    "https://ab.mainova.de/varify.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-module-172388-2.js",
+    "https://www.mainova.de/resources/js/jquery-3.5.1.min.js",
+    "https://www.mainova.de/resource/themes/mainova/js/preload-helper-172404-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/breakpoints-172338-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autoInitBase-172334-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/initGlobals-172382-1.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.v.js?a=mainova/mainova.de/202611230730&cb=1795424293471",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.mainova.de/resource/themes/mainova/js/event-172364-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-global-172352-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-search-172358-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-nav-172354-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-ui-172362-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-content-172348-6.js",
+    "https://www.mainova.de/resource/themes/mainova/js/options-172402-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+    "https://www.mainova.de/resource/themes/mainova/js/modal.esm-172394-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/decode.esm-172344-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/helper-172374-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form-base.esm-172368-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/video.esm-172414-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/vendor-172412-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/rolldown-runtime-172406-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autocomplete-172336-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-preloader.esm-172408-1.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "ab.mainova.de",
+     "path": "/v/{n}",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ab.mainova.de/v/212"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 13424,
+   "mainEmptyAtLoad": false
+  },
+  "/de/impressum": {
+   "url": "https://www.mainova.de/de/impressum",
+   "status": 200,
+   "host": "www.mainova.de",
+   "title": "Impressum – rechtliche Informationen der Mainova AG",
+   "forms": [
+    {
+     "name": "form-flyout-search",
+     "action": "https://www.mainova.de/de/suche",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:search-nav"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Einwilligung für ein besseres Nutzungserlebnis",
+     "textLen": 1074,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Einstellungen für Ihr Nutzungserlebnis verwalten",
+     "textLen": 2664,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 5,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://www.mainova.de/de/onlineservice/login",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/onlineservice/login",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de-DE",
+    "hreflang": [],
+    "switcher": [
+     "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Kontaktformular/Form01/formular_node.html"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "utag_data": [
+     "cc_attributes",
+     "customer_quitting",
+     "customer_region",
+     "customer_type1",
+     "customer_type2",
+     "customer_type3",
+     "customer_zip",
+     "customer_account",
+     "etracker_accountid",
+     "event_action",
+     "event_category",
+     "event_object",
+     "fb_initiateCheckout",
+     "fb_viewContent",
+     "first_tariffcalculator",
+     "last_tariffcalculator",
+     "google_conversion_id",
+     "google_conversion_label",
+     "intelliad_vz",
+     "order_currency",
+     "order_id",
+     "order_status",
+     "order_type",
+     "order_total",
+     "order_value",
+     "order_email",
+     "promo_code",
+     "content_id",
+     "page_name",
+     "page_id"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager",
+    "gtag",
+    "clarity",
+    "utag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 6,
+   "inlineFetch": true,
+   "mainText": 2714,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "www.mainova.de": 40,
+    "tags.mainova.de": 3,
+    "ab.mainova.de": 2,
+    "www.googletagmanager.com": 1,
+    "cookieconsent.mainova.de": 1
+   },
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "scripts": [
+    "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+    "https://ab.mainova.de/varify.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-module-172388-2.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.js",
+    "https://www.mainova.de/resources/js/jquery-3.5.1.min.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autoInitBase-172334-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/preload-helper-172404-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/breakpoints-172338-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/initGlobals-172382-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/event-172364-1.js",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-global-172352-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-search-172358-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-nav-172354-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-ui-172362-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/options-172402-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+    "https://www.mainova.de/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/modal.esm-172394-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/vendor-172412-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/decode.esm-172344-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/helper-172374-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/rolldown-runtime-172406-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form-base.esm-172368-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.v.js?a=mainova/mainova.de/202611230730&cb=1795424306018",
+    "https://www.mainova.de/resource/themes/mainova/js/autocomplete-172336-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/video.esm-172414-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-preloader.esm-172408-1.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "ab.mainova.de",
+     "path": "/v/{n}",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ab.mainova.de/v/212"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 2661,
+   "mainEmptyAtLoad": false
+  },
+  "/de/kontakt": {
+   "url": "https://www.mainova.de/de/kontakt",
+   "status": 200,
+   "host": "www.mainova.de",
+   "title": "Ihr Kontakt zu Mainova – praktisches Online-Kontaktformular",
+   "forms": [
+    {
+     "name": "form-flyout-search",
+     "action": "https://www.mainova.de/de/suche",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:search-nav"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "form-89282",
+     "action": "https://www.mainova.de/de/cfsrq/24432-89282",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 44,
+     "signature": [
+      "radio:isCustomer",
+      "radio:isCustomer",
+      "select:subject",
+      "select:subject",
+      "select:onlineServiceIssue",
+      "select:identification",
+      "text:803625289",
+      "text:meterNo",
+      "text:1193007133",
+      "text:ibanLegitimation",
+      "text:2034734394",
+      "text:1949877916"
+     ],
+     "hidden": [
+      "_csrfToken",
+      "uuid",
+      "1025370054:visible",
+      "1053786922:visible",
+      "isLoggedIn",
+      "255716870:visible",
+      "811878088:visible",
+      "1799125062:visible",
+      "1019742626:visible",
+      "704007536:visible",
+      "1377870819:visible",
+      "803625289:visible"
+     ],
+     "tokens": [
+      "_csrfToken"
+     ],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Tarife",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Tarife",
+     "href": "https://www.mainova.de/de/tarife",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Strom",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Erdgas",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärme",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wasser",
+     "href": "https://www.mainova.de/de/tarife/mainova-aqua-classic",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Lösungen",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Lösungen",
+     "href": "https://www.mainova.de/de/loesungen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Elektromobilität",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "PV-Strom selbst erzeugen",
+     "href": "https://www.mainova.de/de/loesungen/photovoltaik-beratung",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wärmepumpenlösung",
+     "href": "https://www.mainova.de/de/loesungen/waermepumpe",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieausweis erstellen",
+     "href": "https://www.mainova.de/de/loesungen/energieausweis-erstellen",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Energieberater finden",
+     "href": "https://www.mainova.de/de/loesungen/energieberater-finden",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Smartes HEMS",
+     "href": "https://www.mainova.de/de/loesungen/home-energy-management-system",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Service",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Serviceangebote",
+     "href": "https://www.mainova.de/de/service",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "OnlineService",
+     "href": "https://www.mainova.de/de/service/kundenservice-online",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Services ohne Login",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Services vor Ort",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Mainova Plus",
+     "href": "https://www.mainova.de/de/service/plus",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Weitere Angebote",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Wissenswertes",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle Wissensthemen",
+     "href": "https://www.mainova.de/de/wissenswertes",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Blog",
+     "href": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Podcast",
+     "href": "https://www.mainova.de/de/wissenswertes/podcast",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Videos „Energie Kompakt“",
+     "href": "https://www.mainova.de/de/wissenswertes/energie-kompakt",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "FAQ & Hilfecenter",
+     "href": "https://www.mainova.de/de/wissenswertes/faq",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Ratgeber",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Einwilligung für ein besseres Nutzungserlebnis",
+     "textLen": 1083,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Einstellungen für Ihr Nutzungserlebnis verwalten",
+     "textLen": 2664,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 5,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://www.mainova.de/de/service/services-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/service/services-ohne-login/kuendigung",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/zahlung-und-bankverbindung"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "de-DE",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "utag_data": [
+     "cc_attributes",
+     "customer_quitting",
+     "customer_region",
+     "customer_type1",
+     "customer_type2",
+     "customer_type3",
+     "customer_zip",
+     "customer_account",
+     "etracker_accountid",
+     "event_action",
+     "event_category",
+     "event_object",
+     "fb_initiateCheckout",
+     "fb_viewContent",
+     "first_tariffcalculator",
+     "last_tariffcalculator",
+     "google_conversion_id",
+     "google_conversion_label",
+     "intelliad_vz",
+     "order_currency",
+     "order_id",
+     "order_status",
+     "order_type",
+     "order_total",
+     "order_value",
+     "order_email",
+     "promo_code",
+     "content_id",
+     "page_name",
+     "page_id"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager",
+    "gtag",
+    "clarity",
+    "utag"
+   ],
+   "clientRendered": [
+    {
+     "cls": "form-item input-radio auto-init",
+     "attrs": [],
+     "text": "Ich bin kein Mainova Kunde label.aria.toggle Ich bin Mainova"
+    },
+    {
+     "cls": "form-row form-row--hidden js-conditional-content",
+     "attrs": [],
+     "text": "Betreff Betreff Ich möchte einen neuen Vertrag abschließen I"
+    },
+    {
+     "cls": "form-item form-select auto-init",
+     "attrs": [],
+     "text": "Betreff Betreff Ich möchte einen neuen Vertrag abschließen I"
+    },
+    {
+     "cls": "js-animate-label no-mouseflow",
+     "attrs": [],
+     "text": "Betreff Ich möchte einen neuen Vertrag abschließen Ich wünsc"
+    },
+    {
+     "cls": "form-row form-row--hidden js-conditional-content",
+     "attrs": [],
+     "text": "Betreff Betreff Abschlag Fernwärme Fragen zur Rechnung Frage"
+    },
+    {
+     "cls": "form-item form-select auto-init",
+     "attrs": [],
+     "text": "Betreff Betreff Abschlag Fernwärme Fragen zur Rechnung Frage"
+    },
+    {
+     "cls": "js-animate-label no-mouseflow",
+     "attrs": [],
+     "text": "Betreff Abschlag Fernwärme Fragen zur Rechnung Fragen zu Zah"
+    },
+    {
+     "cls": "form-wrapper form-row--hidden js-conditional-content",
+     "attrs": [],
+     "text": "Sie können Ihren Zählerstand ohne Login eingeben. Zählerstan"
+    },
+    {
+     "cls": "form-row form-row--hidden js-conditional-content",
+     "attrs": [],
+     "text": "Anliegen Anliegen Registrierung Kennwort vergessen label.ari"
+    },
+    {
+     "cls": "form-item form-select auto-init",
+     "attrs": [],
+     "text": "Anliegen Anliegen Registrierung Kennwort vergessen label.ari"
+    },
+    {
+     "cls": "js-animate-label no-mouseflow",
+     "attrs": [],
+     "text": "Anliegen Registrierung Kennwort vergessen"
+    },
+    {
+     "cls": "form-wrapper form-row--hidden js-conditional-content",
+     "attrs": [],
+     "text": "Sie können Ihre Kundendaten im OnlineService ändern OnlineSe"
+    }
+   ],
+   "listingCandidates": [
+    {
+     "cls": "module-quicklink--links",
+     "cards": 5,
+     "sameSite": 5,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 6,
+   "inlineFetch": true,
+   "mainText": 542,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "www.mainova.de": 57,
+    "tags.mainova.de": 3,
+    "ab.mainova.de": 2,
+    "www.googletagmanager.com": 1,
+    "cookieconsent.mainova.de": 1
+   },
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "scripts": [
+    "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+    "https://ab.mainova.de/varify.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-module-172388-2.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.js",
+    "https://www.mainova.de/resources/js/jquery-3.5.1.min.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autoInitBase-172334-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/preload-helper-172404-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/initGlobals-172382-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/breakpoints-172338-1.js",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://www.mainova.de/resource/themes/mainova/js/event-172364-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-global-172352-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-search-172358-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-nav-172354-2.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-forms-172350-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/entry-portal-172356-6.js",
+    "https://www.mainova.de/resource/themes/mainova/js/cleanupEvents-172342-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/options-172402-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/lazyloading.esm-172384-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav-tab-navigation.esm-172390-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/onsite-search.esm-172400-3.js",
+    "https://www.mainova.de/resource/themes/mainova/js/modal.esm-172394-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/vendor-172412-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/main-nav.esm-172392-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/module-announcement.esm-172396-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form.esm-172370-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/autocomplete-172336-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/rolldown-runtime-172406-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/form-base.esm-172368-4.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-preloader.esm-172408-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/helper-172374-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/uc-xhr-search.esm-172410-5.js",
+    "https://www.mainova.de/resource/themes/mainova/js/video.esm-172414-1.js",
+    "https://www.mainova.de/resource/themes/mainova/js/flatpickr-172366-5.js",
+    "https://tags.mainova.de/mainova.de/prod/utag.v.js?a=mainova/mainova.de/202611230730&cb=1795424319185"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "ab.mainova.de",
+     "path": "/v/{n}",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ab.mainova.de/v/212"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 526,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-first-party-api-get-v-n",
+   "class": "A",
+   "feature": "first-party API GET /v/{n}",
+   "api": {
+    "method": "GET",
+    "path": "/v/{n}"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /v/{n} → 200"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe",
+    "/de/service",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+    "/de/impressum",
+    "/de/kontakt"
+   ],
+   "reach": {
+    "pages": 92,
+    "of": 92
+   }
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe",
+    "/de/service",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+    "/de/impressum",
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-utag-data",
+   "class": "A",
+   "feature": "CMS / app settings object utag_data",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe",
+    "/de/service",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+    "/de/impressum",
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-tabs-content-wrapper-js-tabs-content",
+   "class": "CR",
+   "feature": "client-rendered slot tabs__content-wrapper js-tabs__content-wrapper",
+   "hint": "client-rendered",
+   "evidence": [
+    "PLZ Personenanzahl im Haushalt 2 Personen Jahresverbrauch in",
+    "Wer ist mein Vertragspartner für die Wärmepumpenlösung? Die "
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-btn-tooltip-js-tooltip",
+   "class": "CR",
+   "feature": "client-rendered slot btn-tooltip js-tooltip",
+   "hint": "client-rendered",
+   "evidence": [
+    "Zusätzliche Informationen verfügbar"
+   ],
+   "pages": [
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-tabs-wrapper-js-tabs-tabs-pill",
+   "class": "CR",
+   "feature": "client-rendered slot tabs-wrapper js-tabs tabs--pill",
+   "hint": "client-rendered",
+   "evidence": [
+    "Strom Erdgas Autostrom Wärmestrom"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-form-item-form-item-rate-calculator-",
+   "class": "CR",
+   "feature": "client-rendered slot form-item form-item--rate-calculator js-stepper",
+   "hint": "client-rendered",
+   "evidence": [
+    "Personenanzahl im Haushalt 2 Personen"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-form-item-form-item-rate-calculator-",
+   "class": "CR",
+   "feature": "client-rendered slot form-item form-item--rate-calculator js-rate-input",
+   "hint": "client-rendered",
+   "evidence": [
+    "Jahresverbrauch in kWh"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-btn-btn-loader-btn-primary",
+   "class": "CR",
+   "feature": "client-rendered slot btn btn--loader btn--primary",
+   "hint": "client-rendered",
+   "evidence": [
+    "Erdgaspreis berechnen",
+    "Wärmepumpenstrom berechnen"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-eyecatcher-eyecatcher-blue-btn-toolt",
+   "class": "CR",
+   "feature": "client-rendered slot eyecatcher eyecatcher-blue btn-tooltip",
+   "hint": "client-rendered",
+   "evidence": [
+    "Bis zu 450 €Neukundenbonus TOOLTIPP Zusätzliche Informatione"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-tabs-wrapper-js-tabs-tabs-contentpag",
+   "class": "CR",
+   "feature": "client-rendered slot tabs-wrapper js-tabs tabs--contentpage",
+   "hint": "client-rendered",
+   "evidence": [
+    "Zur Wärmepumpe Zu Förderungen"
+   ],
+   "pages": [
+    "/de/loesungen/waermepumpe"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-form-item-input-radio-auto-init",
+   "class": "CR",
+   "feature": "client-rendered slot form-item input-radio auto-init",
+   "hint": "client-rendered",
+   "evidence": [
+    "Ich bin kein Mainova Kunde label.aria.toggle Ich bin Mainova"
+   ],
+   "pages": [
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-form-row-form-row-hidden-js-conditio",
+   "class": "CR",
+   "feature": "client-rendered slot form-row form-row--hidden js-conditional-content",
+   "hint": "client-rendered",
+   "evidence": [
+    "Betreff Betreff Ich möchte einen neuen Vertrag abschließen I",
+    "Betreff Betreff Abschlag Fernwärme Fragen zur Rechnung Frage",
+    "Anliegen Anliegen Registrierung Kennwort vergessen label.ari"
+   ],
+   "pages": [
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-form-item-form-select-auto-init",
+   "class": "CR",
+   "feature": "client-rendered slot form-item form-select auto-init",
+   "hint": "client-rendered",
+   "evidence": [
+    "Betreff Betreff Ich möchte einen neuen Vertrag abschließen I",
+    "Betreff Betreff Abschlag Fernwärme Fragen zur Rechnung Frage",
+    "Anliegen Anliegen Registrierung Kennwort vergessen label.ari"
+   ],
+   "pages": [
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-js-animate-label-no-mouseflow",
+   "class": "CR",
+   "feature": "client-rendered slot js-animate-label no-mouseflow",
+   "hint": "client-rendered",
+   "evidence": [
+    "Betreff Ich möchte einen neuen Vertrag abschließen Ich wünsc",
+    "Betreff Abschlag Fernwärme Fragen zur Rechnung Fragen zu Zah",
+    "Anliegen Registrierung Kennwort vergessen"
+   ],
+   "pages": [
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-form-wrapper-form-row-hidden-js-cond",
+   "class": "CR",
+   "feature": "client-rendered slot form-wrapper form-row--hidden js-conditional-content",
+   "hint": "client-rendered",
+   "evidence": [
+    "Sie können Ihren Zählerstand ohne Login eingeben. Zählerstan",
+    "Sie können Ihre Kundendaten im OnlineService ändern OnlineSe"
+   ],
+   "pages": [
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "f-form-form-flyout-search-origin-de-suche-1-fields",
+   "class": "F",
+   "feature": "form \"form-flyout-search\" → origin /de/suche (1 fields)",
+   "signature": [
+    "text:search-nav"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:search-nav"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe",
+    "/de/service",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+    "/de/impressum",
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "f-form-form-137114-origin-de-onlineservice-uc34-tarifergebni",
+   "class": "F",
+   "feature": "form \"form-137114\" → origin /de/onlineservice/uc34/tarifergebnis/20342-137114 (8 fields, tokens: _csrfToken)",
+   "signature": [
+    "text:zipAndCity",
+    "number:consumptions[ELECTRICITY]",
+    "text:zipAndCity",
+    "number:consumptions[GAS]",
+    "text:zipAndCity",
+    "number:consumptions[CAR_POWER]",
+    "text:zipAndCity",
+    "text:ncformfield"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:zipAndCity,number:consumptions[ELECTRICITY],text:zipAndCity,number:consumptions[GAS],text:zipAndCity,number:consumptions[CAR_POWER],text:zipAndCity,text:ncformfield",
+    "_csrfToken,uuid,orderType,tcbId,divisionType,usageType,confidenceLevel,divisionType,usageType,confidenceLevel,divisionType,usageType"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "f-form-form-26808-origin-de-onlineservice-uc34-tarifergebnis",
+   "class": "F",
+   "feature": "form \"form-26808\" → origin /de/onlineservice/uc34/tarifergebnis/91292-26808 (8 fields, tokens: _csrfToken)",
+   "signature": [
+    "text:zipAndCity",
+    "number:consumptions[ELECTRICITY]",
+    "text:zipAndCity",
+    "number:consumptions[GAS]",
+    "text:zipAndCity",
+    "number:consumptions[CAR_POWER]",
+    "text:zipAndCity",
+    "text:ncformfield"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:zipAndCity,number:consumptions[ELECTRICITY],text:zipAndCity,number:consumptions[GAS],text:zipAndCity,number:consumptions[CAR_POWER],text:zipAndCity,text:ncformfield",
+    "_csrfToken,uuid,orderType,tcbId,divisionType,usageType,confidenceLevel,divisionType,usageType,confidenceLevel,divisionType,usageType"
+   ],
+   "pages": [
+    "/de/stromanbieter-berlin"
+   ]
+  },
+  {
+   "id": "f-form-form-89282-origin-de-cfsrq-24432-89282-44-fields-toke",
+   "class": "F",
+   "feature": "form \"form-89282\" → origin /de/cfsrq/24432-89282 (44 fields, tokens: _csrfToken)",
+   "signature": [
+    "radio:isCustomer",
+    "radio:isCustomer",
+    "select:subject",
+    "select:subject",
+    "select:onlineServiceIssue",
+    "select:identification",
+    "text:803625289",
+    "text:meterNo",
+    "text:1193007133",
+    "text:ibanLegitimation",
+    "text:2034734394",
+    "text:1949877916"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "radio:isCustomer,radio:isCustomer,select:subject,select:subject,select:onlineServiceIssue,select:identification,text:803625289,text:meterNo,text:1193007133,text:ibanLegitimation,text:2034734394,text:1949877916",
+    "_csrfToken,uuid,1025370054:visible,1053786922:visible,isLoggedIn,255716870:visible,811878088:visible,1799125062:visible,1019742626:visible,704007536:visible,1377870819:visible,803625289:visible"
+   ],
+   "pages": [
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-de",
+   "class": "I18N",
+   "feature": "locale variants DE",
+   "hint": "locale",
+   "evidence": [
+    "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Kontaktformular/Form01/formular_node.html"
+   ],
+   "pages": [
+    "/de/impressum"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-module-article-wrapper-6-cards",
+   "class": "L",
+   "feature": "listing candidate module-article__wrapper (6 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-anchor-box-rte-list-6-cards",
+   "class": "L",
+   "feature": "listing candidate anchor-box rte--list (6 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-target-outside-dom",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → target outside DOM at capture",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "Tarife",
+    "https://www.mainova.de/de/tarife",
+    "Strom",
+    "Erdgas",
+    "https://www.mainova.de/de/fuer-unternehmen/tarife"
+   ],
+   "pages": [
+    "/",
+    "/de/loesungen/waermepumpe",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+    "/de/kontakt"
+   ],
+   "reach": {
+    "pages": 1838,
+    "of": 92
+   }
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-div-content",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → div:content",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "Tarife",
+    "https://www.mainova.de/de/tarife",
+    "Strom",
+    "Erdgas"
+   ],
+   "pages": [
+    "/de/service"
+   ],
+   "reach": {
+    "pages": 1838,
+    "of": 92
+   }
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe",
+    "/de/service",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+    "/de/impressum",
+    "/de/kontakt"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://www.mainova.de/de/service/services-ohne-login",
+    "https://www.mainova.de/de/service/services-ohne-login/mainova-abschlagsrechner",
+    "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+    "https://www.mainova.de/de/service/services-ohne-login/notruf",
+    "https://www.mainova.de/de/onlineservice/login",
+    "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+    "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen/zaehlerstandserfassung-ohne-login-unternehmen",
+    "https://www.mainova.de/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"
+   ],
+   "pages": [
+    "/",
+    "/de/stromanbieter-berlin",
+    "/de/loesungen/waermepumpe",
+    "/de/service",
+    "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+    "/de/impressum",
+    "/de/kontakt"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 92,
+  "of": 92,
+  "endpoints": {
+   "GET ab.mainova.de/v/{n}": 92,
+   "GET portal.epilot.cloud/locales/de/entity.json": 1,
+   "GET journey-config.sls.epilot.io/v1/journey/configuration/{uuid}": 1,
+   "GET design-builder-api.sls.epilot.io/v1/designs/{uuid}/parse": 1,
+   "POST browser-intake-datadoghq.eu/api/v2/rum": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 37,
+  "triggerPages": {
+   "aria-haspopup": 1838,
+   "modal-open": 1
+  }
+ }
+}

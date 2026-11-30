@@ -1,0 +1,349 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-23T23:47:24.609Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/strom-muenchen",
+  "at": "2026-11-23T15:18:56.520Z",
+  "docH": 6924
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/strom-muenchen",
+  "at": "2026-11-23T23:47:24.522Z",
+  "docH": 6919
+ },
+ "results": [
+  {
+   "sel": ".module-trust__item=.awards .awards-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 145
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 145,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 138
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 138,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 44,
+       "y": 2824,
+       "w": 120,
+       "h": 145
+      },
+      "eds": {
+       "x": 44,
+       "y": 2819,
+       "w": 120,
+       "h": 145
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 167
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:energiewende award 2026/27: gewinner als",
+       "role": "image",
+       "text": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "edsText": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 160
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 196,
+       "y": 2824,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 196,
+       "y": 2819,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 166
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:preissieger mainova siegel von focus mon",
+       "role": "image",
+       "text": "preissieger mainova siegel von focus money",
+       "edsText": "preissieger mainova siegel von focus money",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 159
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 120,
+       "y": 3016,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 120,
+       "y": 3011,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 6,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

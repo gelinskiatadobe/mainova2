@@ -1,0 +1,1879 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T08:43:10.825Z",
+  "title": "Design System: Mainova (current state)",
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "readArtifacts": [
+      "stardust/current/assets/css/oeb.css",
+      "stardust/current/pages/*.json",
+      "stardust/current/pages/*.html"
+    ],
+    "synthesizedInputs": []
+  },
+  "extensions": {
+    "colorMeta": {
+      "mainova-blue": {
+        "role": "primary",
+        "displayName": "Mainova Blue"
+      },
+      "mainova-newblue": {
+        "role": "accent",
+        "displayName": "Mainova New Blue"
+      },
+      "mainova-red": {
+        "role": "cta",
+        "displayName": "Mainova Red"
+      },
+      "tundora": {
+        "role": "text",
+        "displayName": "Tundora"
+      },
+      "aqua-haze": {
+        "role": "surface",
+        "displayName": "Aqua Haze"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headlines (headline-xxl)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, Roboto."
+      }
+    },
+    "motion": [
+      {
+        "name": "btn-ease",
+        "value": ".25s cubic-bezier(.5,.02,.5,1)",
+        "purpose": "Button colour transitions (.btn)."
+      }
+    ],
+    "sourceBreakpoints": [
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1240px"
+      },
+      {
+        "name": "xxl",
+        "value": "1440px"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "source-sans-semi",
+        "weight": 600,
+        "file": "stardust/current/assets/fonts/source-sans-pro-v11-latin-600.woff2",
+        "license": "OFL"
+      },
+      {
+        "family": "source-sans-italic",
+        "weight": 400,
+        "style": "italic",
+        "file": "stardust/current/assets/fonts/source-sans-pro-v11-latin-italic.woff2",
+        "license": "OFL"
+      },
+      {
+        "family": "source-sans-bold",
+        "weight": 700,
+        "file": "stardust/current/assets/fonts/source-sans-pro-v11-latin-700.woff2",
+        "license": "OFL"
+      },
+      {
+        "family": "Roboto",
+        "weight": 400,
+        "file": "stardust/current/assets/fonts/roboto-regular.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "Roboto",
+        "weight": 700,
+        "file": "stardust/current/assets/fonts/roboto-bold.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "Roboto",
+        "weight": 400,
+        "style": "italic",
+        "file": "stardust/current/assets/fonts/roboto-italic.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "Roboto",
+        "weight": 700,
+        "style": "italic",
+        "file": "stardust/current/assets/fonts/roboto-bolditalic.woff2",
+        "license": "Apache-2.0"
+      },
+      {
+        "family": "roboto-light",
+        "weight": 300,
+        "file": "stardust/current/assets/fonts/roboto-v20-latin-300.woff2",
+        "license": "Apache-2.0"
+      }
+    ],
+    "voice": {
+      "heroHeadline": "Energietarife voller Vorteile",
+      "ctas": [
+        "Jetzt Tarif berechnen",
+        "Mehr erfahren"
+      ],
+      "description": "Mainova: Wir versorgen Privathaushalte und Unternehmen zuverlässig mit Strom, Erdgas, Wasser und Wärme. Zu den Tarifen und Dienstleistungen!"
+    },
+    "modules": [
+      {
+        "id": "candidate-contact-person",
+        "name": "Contact person (\"Wir sind persönlich für Sie da\")",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "portrait",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "name",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "phone",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "link",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-referenzen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-fuer-unternehmen-service-unternehmen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-fuer-unternehmen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-ihr-stromanbieter-in-ihrer-region",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-kontakt-servicecenter",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-loesungen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-tarife-erdgas",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-tarife-mainova-aqua-classic",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-tarife-mainova-extrawelt",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-tarife-strom",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-tarife",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-wissenswertes-podcast",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-wohnungswirtschaft-hausverwaltungen",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          },
+          {
+            "slug": "de-wohnungswirtschaft",
+            "selector": "heading \"Wir sind persönlich für Sie da\""
+          }
+        ],
+        "instanceCount": 21,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-awards",
+        "name": "Award badges (\"Unsere Auszeichnungen\")",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "badges[]",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-ihr-stromanbieter-in-ihrer-region",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-ihre-mainova-karriere",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-karriere-verteiler",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-mainova-erfahrungen",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-service",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-strom-hannover",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-strom-muenchen",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-stromanbieter-augsburg",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-stromanbieter-berlin",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-stromanbieter-bielefeld",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-stromanbieter-dresden",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-stromanbieter-hamburg",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-stromanbieter-leipzig",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-tarife-erdgas",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de-tarife-strom",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          },
+          {
+            "slug": "de",
+            "selector": "heading \"Unsere Auszeichnungen\""
+          }
+        ],
+        "instanceCount": 16,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-tariff-calculator",
+        "name": "Tariff calculator (Jetzt passenden Tarif finden)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "tabs[]",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "form",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-das-kostet-strom-in-frankfurt",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-energieversorger-offenbach",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-strom-aschaffenburg",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-strom-hannover",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-strom-mainz",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-strom-muenchen",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-augsburg",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-berlin",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-bielefeld",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-darmstadt",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-dresden",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-hamburg",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-leipzig",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-stromanbieter-wiesbaden",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          },
+          {
+            "slug": "de-tarife",
+            "selector": "heading \"Jetzt passenden Tarif finden\""
+          }
+        ],
+        "instanceCount": 15,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-accordion",
+        "name": "FAQ accordion",
+        "slots": [
+          {
+            "name": "question",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "answer",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-kontakt-zugangsdaten-anfordern",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-loesungen-energieausweis-erstellen",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-loesungen-home-energy-management-system",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-loesungen-photovoltaik-beratung",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-loesungen-waermepumpe",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-nutzerwechsel-melden",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-service-kundenservice-online",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-stromanbieter-augsburg",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-stromanbieter-berlin",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-stromanbieter-bielefeld",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-stromanbieter-dresden",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-stromanbieter-hamburg",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-stromanbieter-leipzig",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-tarife-mainova-extrawelt",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-tarife-waerme",
+            "selector": "class=\"[^\"]*accordion"
+          },
+          {
+            "slug": "de-zaehlerstand-mitteilen",
+            "selector": "class=\"[^\"]*accordion"
+          }
+        ],
+        "instanceCount": 17,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-teaser-cards",
+        "name": "Teaser card grid",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "headline",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "text",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "link",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-befundpruefung-zaehlerstaende",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-das-kostet-strom-in-frankfurt",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-datenschutz",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-energie-fuer-junge-koepfe",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-energieversorger-offenbach",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fernwaerme-stellenangebote",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-kontaktformular-gwk",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-referenzen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-service-unternehmen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen-tarife",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-fuer-unternehmen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihr-kontakt-zu-mainova-89282",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihr-stromanbieter-in-ihrer-region",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihre-mainova-karriere",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihre-mainova-politische-positionen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihre-mainova-presse",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihre-mainova-ueber-uns",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-ihre-mainova",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-impressum",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-karriere-verteiler",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-kontakt-servicecenter",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-kontakt-zugangsdaten-anfordern",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-kontakt",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-loesungen-beratungsanfrage-energieloesung",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-loesungen-elektromobilitaet",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-loesungen-energieausweis-erstellen",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-loesungen-energieberater-finden",
+            "selector": "class=\"[^\"]*teaser"
+          },
+          {
+            "slug": "de-loesungen-home-energy-management-system",
+            "selector": "class=\"[^\"]*teaser"
+          }
+        ],
+        "instanceCount": 89,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-stage",
+        "name": "Photo hero / stage",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "headline",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "text",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-befundpruefung-zaehlerstaende",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-das-kostet-strom-in-frankfurt",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-datenschutz",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-energie-fuer-junge-koepfe",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-energieversorger-offenbach",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fernwaerme-stellenangebote",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-referenzen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-service-unternehmen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen-tarife",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-fuer-unternehmen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-ihr-stromanbieter-in-ihrer-region",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-ihre-mainova-karriere",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-ihre-mainova-politische-positionen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-ihre-mainova-presse",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-ihre-mainova-ueber-uns",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-ihre-mainova",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-karriere-verteiler",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-kontakt-servicecenter",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-loesungen-elektromobilitaet",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-loesungen-energieausweis-erstellen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-loesungen-energieberater-finden",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-loesungen-home-energy-management-system",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-loesungen-photovoltaik-beratung",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-loesungen-waermepumpe",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-loesungen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-mainova-erfahrungen",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-nutzerwechsel-melden",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-service-kundenservice-online",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-service-plus",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-service-services-ohne-login",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-service-services-vor-ort",
+            "selector": "class=\"[^\"]*stage"
+          },
+          {
+            "slug": "de-service-weitere-angebote",
+            "selector": "class=\"[^\"]*stage"
+          }
+        ],
+        "instanceCount": 71,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-carousel",
+        "name": "Carousel / slider",
+        "slots": [
+          {
+            "name": "slides[]",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-barrierefreiheit",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-befundpruefung-zaehlerstaende",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-das-kostet-strom-in-frankfurt",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-datenschutz",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-energie-fuer-junge-koepfe",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-energieversorger-offenbach",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fernwaerme-stellenangebote",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-blog",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-kontaktformular-gwk",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen-referenzen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-loesungen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-service-unternehmen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen-tarife",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-fuer-unternehmen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihr-kontakt-zu-mainova-89282",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihr-stromanbieter-in-ihrer-region",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihre-mainova-karriere",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihre-mainova-politische-positionen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihre-mainova-presse",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihre-mainova-ueber-uns",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-ihre-mainova",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-impressum",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-karriere-verteiler",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-kontakt-servicecenter",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-kontakt-zugangsdaten-anfordern",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-kontakt",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-loesungen-beratungsanfrage-energieloesung",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-loesungen-elektromobilitaet",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-loesungen-energieausweis-erstellen",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          },
+          {
+            "slug": "de-loesungen-energieberater-finden",
+            "selector": "class=\"[^\"]*(slider|swiper|carousel)"
+          }
+        ],
+        "instanceCount": 90,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-blog-teaser",
+        "name": "Mainova Blog teaser",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cards[]",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-das-kostet-strom-in-frankfurt",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-energieversorger-offenbach",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-ihre-mainova",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-loesungen",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-service-services-ohne-login",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-service-services-vor-ort",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-service-weitere-angebote",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-service",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-strom-aschaffenburg",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-strom-hannover",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-strom-mainz",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-strom-muenchen",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-augsburg",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-berlin",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-bielefeld",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-darmstadt",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-dresden",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-hamburg",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-leipzig",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-stromanbieter-wiesbaden",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-wissenswertes-podcast",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-wissenswertes-ratgeber",
+            "selector": "heading \"Mainova Blog\""
+          },
+          {
+            "slug": "de-wissenswertes",
+            "selector": "heading \"Mainova Blog\""
+          }
+        ],
+        "instanceCount": 23,
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-mainova-plus",
+        "name": "Mainova Plus banner",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "text",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-energieversorger-offenbach",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-service-plus",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-service",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-strom-aschaffenburg",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-strom-hannover",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-strom-mainz",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-strom-muenchen",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-augsburg",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-berlin",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-bielefeld",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-darmstadt",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-dresden",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-hamburg",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-leipzig",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-stromanbieter-wiesbaden",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-tarife-mainova-aqua-classic",
+            "selector": "heading \"Mainova Plus\""
+          },
+          {
+            "slug": "de-tarife-waerme",
+            "selector": "heading \"Mainova Plus\""
+          }
+        ],
+        "instanceCount": 17,
+        "status": "candidate"
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "1152px",
+      "probeWidth": 2560,
+      "shellMaxWidth": null,
+      "caps": [
+        {
+          "kind": "module",
+          "px": 1920,
+          "via": "max-width",
+          "selector": "#main-content > div.module-stage.module-stage-start > div.module-stage__image-wrapper > div.module-stage__image",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1152,
+          "via": "max-width",
+          "selector": "#main-content > div.container.container--grey > div.module-key-facts.module-key-facts--is-linked",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+            "https://www.mainova.de/de/impressum",
+            "https://www.mainova.de/de/kontakt"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1060,
+          "via": "max-width",
+          "selector": "#main-content > div.container.container--grey > div",
+          "pages": [
+            "https://www.mainova.de/de/loesungen/waermepumpe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 960,
+          "via": "max-width",
+          "selector": "#main-content > div.container.container--grey > div.module-introbox",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/kontakt"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 928,
+          "via": "max-width",
+          "selector": "#main-content > div.module-background--grey > form.auto-init.box",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 900,
+          "via": "max-width",
+          "selector": "#main-content > div.container.container--white > div.news-events-intro.presse-intro",
+          "pages": [
+            "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 850,
+          "via": "fixed",
+          "selector": "#collapsibletrigger6 > span.headline-sm.text--color-mainova-blue",
+          "pages": [
+            "https://www.mainova.de/de/loesungen/waermepumpe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 750,
+          "via": "max-width",
+          "selector": "#main-content > div.container.container--grey > div.module-contact",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+            "https://www.mainova.de/de/impressum"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 722,
+          "via": "fixed",
+          "selector": "#main-content > div.container.container--white > div > h2.module-headline",
+          "pages": [
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/impressum"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 682,
+          "via": "fixed",
+          "selector": "#collapsibletrigger7 > span.headline-sm.text--color-mainova-blue",
+          "pages": [
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/kontakt"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 648,
+          "via": "fixed",
+          "selector": "#main-content > div.container--full-width > div.module-anchorlink-nav.auto-init",
+          "pages": [
+            "https://www.mainova.de/de/loesungen/waermepumpe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 627,
+          "via": "fixed",
+          "selector": "#collapsibletrigger1 > span.headline-sm.text--color-mainova-blue",
+          "pages": [
+            "https://www.mainova.de/de/loesungen/waermepumpe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 590,
+          "via": "fixed",
+          "selector": "#collapsibletrigger4 > span.headline-sm.text--color-mainova-blue",
+          "pages": [
+            "https://www.mainova.de/de/stromanbieter-berlin"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 560,
+          "via": "fixed",
+          "selector": "div.container.container--white > div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div.module-teaser-two-col__item.module-teaser-two-col--bgblue",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+            "https://www.mainova.de/de/impressum"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 530,
+          "via": "fixed",
+          "selector": "div.container.container--grey > div > div.module-imgtext.module-imgtext__twocolumns > div.text-box.text-align-left",
+          "pages": [
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/kontakt"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 491,
+          "via": "fixed",
+          "selector": "div.module-teaser-two-col__content > div.module-teaser-two-col__copytext.text-box > p > span",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 470,
+          "via": "max-width",
+          "selector": "#main-content > div.container.container--grey > div.module-contact > div",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 389,
+          "via": "fixed",
+          "selector": "#main-content > div.module-background--grey > form.auto-init.box > div.box-headline",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/loesungen/waermepumpe"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 363,
+          "via": "fixed",
+          "selector": "div.container.container--grey > div.module-article.module-article-threeitems > div.module-article__wrapper > div.module-article__item",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 341,
+          "via": "fixed",
+          "selector": "#main-content > div.module-stage.module-stage-start > div.module-stage-start__eyecatcher > button.eyecatcher.eyecatcher-blue",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 300,
+          "via": "fixed",
+          "selector": "div.module-article__wrapper > div.module-article__item > div.module-article__item-wrapper > span.module-article__item-link",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 264,
+          "via": "fixed",
+          "selector": "#main-content > div.container.container--grey > div.module-key-facts.module-key-facts--is-linked > div.module-key-facts__item",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/impressum"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 240,
+          "via": "fixed",
+          "selector": "#tabPill1 > div.rate-calculator.auto-init > div.rate-calculator__wrapper > div.form-item.form-item--rate-calculator",
+          "pages": [
+            "https://www.mainova.de/de/",
+            "https://www.mainova.de/de/stromanbieter-berlin",
+            "https://www.mainova.de/de/loesungen/waermepumpe",
+            "https://www.mainova.de/de/service",
+            "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+            "https://www.mainova.de/de/impressum",
+            "https://www.mainova.de/de/kontakt"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 0,
+          "selector": "#main-content > div.module-stage.module-stage-start",
+          "px": 1920
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 1,
+          "selector": "#main-content > div.module-background--grey",
+          "px": 928
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 2,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 3,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 4,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 5,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 6,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 750
+        },
+        {
+          "url": "https://www.mainova.de/de/",
+          "section": 7,
+          "selector": "#main-content > div.floating-navigation.auto-init",
+          "px": null
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 0,
+          "selector": "#main-content > div.container--full-width",
+          "px": 1920
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 1,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 760
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 2,
+          "selector": "#main-content > div.container.container--full-width",
+          "px": 960
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 3,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 760
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 4,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 5,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 6,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 7,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 760
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 8,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/stromanbieter-berlin",
+          "section": 9,
+          "selector": "#main-content > div.floating-navigation.auto-init",
+          "px": null
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 0,
+          "selector": "#main-content > div.container--full-width",
+          "px": 1920
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 1,
+          "selector": "#main-content > div.container--full-width",
+          "px": 648
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 2,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1060
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 3,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 4,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 5,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1060
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 6,
+          "selector": "#main-content > div.container.container-negative-padding",
+          "px": 1060
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 7,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 8,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 9,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 750
+        },
+        {
+          "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+          "section": 10,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 0,
+          "selector": "#main-content > div.container--full-width",
+          "px": 1920
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 1,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 760
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 2,
+          "selector": "#main-content > div.container.container-collapse-padding",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 3,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 4,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 5,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 6,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 7,
+          "selector": "#main-content > div.container.container--white",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/service",
+          "section": 8,
+          "selector": "#main-content > div.floating-navigation.auto-init",
+          "px": null
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "section": 0,
+          "selector": "#main-content > div.container.container--white",
+          "px": 900
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "section": 1,
+          "selector": "#main-content > div.container.container-collapse-padding",
+          "px": 750
+        },
+        {
+          "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "section": 2,
+          "selector": "#main-content > div.container.container-collapse-padding",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/impressum",
+          "section": 0,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 760
+        },
+        {
+          "url": "https://www.mainova.de/de/impressum",
+          "section": 1,
+          "selector": "#main-content > div.container.container--white",
+          "px": 760
+        },
+        {
+          "url": "https://www.mainova.de/de/impressum",
+          "section": 2,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/impressum",
+          "section": 3,
+          "selector": "#main-content > div.floating-navigation.auto-init",
+          "px": null
+        },
+        {
+          "url": "https://www.mainova.de/de/kontakt",
+          "section": 0,
+          "selector": "#main-content > div.container.container--grey",
+          "px": 1152
+        },
+        {
+          "url": "https://www.mainova.de/de/kontakt",
+          "section": 1,
+          "selector": "#main-content > div.container.container--white",
+          "px": 680
+        },
+        {
+          "url": "https://www.mainova.de/de/kontakt",
+          "section": 2,
+          "selector": "#main-content > div.floating-navigation.auto-init",
+          "px": null
+        }
+      ],
+      "capRegister": [
+        "contentMaxWidth differs between archetypes: 1152 (https://www.mainova.de/de/), fluid (https://www.mainova.de/de/stromanbieter-berlin), fluid (https://www.mainova.de/de/loesungen/waermepumpe), 1152 (https://www.mainova.de/de/service), fluid (https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238), 760 (https://www.mainova.de/de/impressum), 1152 (https://www.mainova.de/de/kontakt) — decide per template in the inconsistency register",
+        "module cap 900px on a single section (#main-content > div.container.container--white > div.news-events-intro.presse-intro, https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238) — intent or mistake? register it",
+        "module cap 648px on a single section (#main-content > div.container--full-width > div.module-anchorlink-nav.auto-init, https://www.mainova.de/de/loesungen/waermepumpe) — intent or mistake? register it"
+      ],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-11-23T08:49:46.646Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://www.mainova.de/de/",
+          "https://www.mainova.de/de/stromanbieter-berlin",
+          "https://www.mainova.de/de/loesungen/waermepumpe",
+          "https://www.mainova.de/de/service",
+          "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+          "https://www.mainova.de/de/impressum",
+          "https://www.mainova.de/de/kontakt"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Red pill CTA.",
+      "html": "<a class=\"btn btn--primary\">Mehr erfahren</a>",
+      "css": ".btn{border:2px solid;border-radius:100px;font:700 .875rem/1.5 Roboto,sans-serif;padding:10px 28px;min-width:80px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The regional utility next door",
+    "overview": "Navy and sky-blue service brand with red calls to action.",
+    "keyCharacteristics": [
+      "navy headlines",
+      "red pill CTAs",
+      "tinted section surfaces"
+    ],
+    "dos": [
+      "Keep red for CTAs"
+    ],
+    "donts": [
+      "No new colours"
+    ]
+  }
+}

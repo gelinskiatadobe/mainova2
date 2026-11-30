@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-23T09:34:00.337Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-23T09:39:33.619Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-23T09:46:30.880Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: pixel 0.33% (Δh 0), content-diff 0 red / 0 nothing-lost, visual-diff 0, clip 0, units PASS, overflow ok, chrome crops header 0.00% footer 0.28%. Only the header-contract probe (not compared in-round) failed: chrome-compare 6 errors (announcement tooltip absent by accepted campaign-bar decision; mobile OnlineService scroll-lock/close-path; open-state panel visuals 15-19%) — mega-menu CSS and close/scroll-lock JS revised after the run, logged as residual.",
+          "at": "2026-11-23T10:15:45.721Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T12-53-57-201Z",
+          "at": "2026-11-23T12:53:57.201Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T12-55-33-072Z",
+          "at": "2026-11-23T12:55:33.072Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T12-57-53-972Z",
+          "at": "2026-11-23T12:57:53.972Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T13-05-28-962Z",
+          "at": "2026-11-23T13:05:28.962Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T13-17-11-725Z",
+          "at": "2026-11-23T13:17:11.725Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T16-00-59-496Z",
+          "at": "2026-11-23T16:00:59.497Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.973Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "pub1-gate-all",
+          "at": "2026-11-23T13:02:25.044Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "pub2-gate-all",
+          "at": "2026-11-23T13:05:31.647Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "pub3-gate-all",
+          "at": "2026-11-23T13:17:18.984Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.54% Δh 0 clip 0 content 0; units off 6 = measurement-model residuals: facts/duo text rows are inline <span> rects on the source (richtext spans DA cannot carry) vs block <p> on EDS (same lines, Δw 5-8 Δh 3); article 3 image unloaded on origin at probe time (alt box 300x16). Evidence stardust/replica/gates/all-1440/index/units.json",
+          "at": "2026-11-23T13:17:19.024Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-23T18:27:27.791Z",
+  "url": "https://www.mainova.de/de/kontakt",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.mainova.de/de/kontakt",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 2748,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 21
+   },
+   {
+    "stack": "source-sans-semi, sans-serif",
+    "n": 9
+   },
+   {
+    "stack": "source-sans-bold, sans-serif",
+    "n": 7
+   }
+  ],
+  "loadedFaces": [
+   "source-sans-semi 600 normal",
+   "source-sans-bold 700 normal",
+   "Roboto 400 normal",
+   "Roboto 700 normal",
+   "Mouseflow Open Sans 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/21 700 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "link": 10
+    },
+    "sample": "Kundendaten ändern"
+   },
+   {
+    "key": "18/27 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Für Zuhause"
+   },
+   {
+    "key": "14/21 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "p": 1,
+     "link": 5
+    },
+    "sample": "Machen Sie es sich leicht! Aktuelle Rechnungen einsehen, den Abschlagsplan anpa…"
+   },
+   {
+    "key": "18/24 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "span": 4
+    },
+    "sample": "Kundenservice"
+   },
+   {
+    "key": "18/50 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 50,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "label": 2
+    },
+    "sample": "Tarife & Angebote"
+   },
+   {
+    "key": "14/24 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Ich bin kein Mainova Kunde"
+   },
+   {
+    "key": "28/33.6 700 source-sans-bold",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Ihr Kontakt zu Mainova"
+   },
+   {
+    "key": "24/36 400 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "default": 1
+    },
+    "sample": "Ihr Kontakt zu Mainova"
+   },
+   {
+    "key": "20/24 700 source-sans-bold",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Ihre Anfrage"
+   },
+   {
+    "key": "18/20.7 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 20.7,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   },
+   {
+    "key": "16/24 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Hier finden Sie schnell die Antworten zu den häufig gestellten Fragen."
+   },
+   {
+    "key": "12/18 400 Roboto",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "© 2026 Mainova AG"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 17
+   },
+   {
+    "color": "rgb(0, 44, 119)",
+    "n": 9
+   },
+   {
+    "color": "rgb(216, 33, 48)",
+    "n": 7
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 2
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 1
+   },
+   {
+    "color": "rgb(77, 77, 77)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 16,
+   "right": 16,
+   "content": 328,
+   "leftCommon": {
+    "x": 16,
+    "n": 3
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":68,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":""},
+  {"i":1,"region":"main","y":68,"h":803,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#79074.container.container--grey","firstText":"Ihr Kontakt zu Mainova"},
+  {"i":2,"region":"main","y":871,"h":453,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#89282.container.container--white","firstText":"Ihr Kontakt zu Mainova"},
+  {"i":3,"region":"footer","y":1324,"h":1424,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"Für Zuhause"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Mainova (Link zur Startseite)","x":9,"y":14,"w":100,"h":28,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[87,24],"src":"https://www.mainova.de/resource/crblob/100574/224e25bf80e7a932c8f1cb892d2f5988/mainova-logo-2-svg-data.svg","href":"/de"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":201,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":241,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":281,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":318,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Ihr Kontakt zu Mainova","x":16,"y":104,"w":328,"h":42,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Machen Sie es sich leicht! Aktuelle Rechnungen einsehen, den Abschlagsplan anpa…","x":16,"y":160,"w":328,"h":105,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 77, 77)","lines":5},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":91,"y":319,"w":55,"h":55,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/onlineservice/uc28/meine-kundendaten"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Kundendaten ändern","x":76,"y":409,"w":84,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":2,"href":"/de/onlineservice/uc28/meine-kundendaten"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":215,"y":319,"w":55,"h":55,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/onlineservice/uc28/meine-kundendaten"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zahlungsdaten ändern","x":195,"y":409,"w":94,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":2,"href":"/de/onlineservice/uc28/meine-kundendaten"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":91,"y":485,"w":55,"h":55,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/onlineservice/uc50-1/zaehlerstand-erfassen"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zählerstand eingeben","x":76,"y":575,"w":84,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":2,"href":"/de/onlineservice/uc50-1/zaehlerstand-erfassen"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":215,"y":485,"w":55,"h":55,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/onlineservice/uc01/ihre-abschlagsplaene"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Abschlag ändern","x":200,"y":575,"w":84,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":2,"href":"/de/onlineservice/uc01/ihre-abschlagsplaene"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":153,"y":651,"w":55,"h":55,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/umzugshilfe/umzugsmeldung"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Umzug melden","x":138,"y":741,"w":84,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":2,"href":"/de/service/services-ohne-login/umzugshilfe/umzugsmeldung"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":99,"y":811,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#89282"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zum Kontaktformular","x":99,"y":811,"w":161,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"#89282"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":162,"y":957,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"default","role":null,"text":"Ihr Kontakt zu Mainova","x":54,"y":993,"w":253,"h":36,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Hier finden Sie schnell die Antworten zu den häufig gestellten Fragen.","x":25,"y":1046,"w":310,"h":43,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(216, 33, 48)","lines":2,"href":"/de/wissenswertes/faq"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ihre Anfrage","x":16,"y":1142,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":20,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Ich bin kein Mainova Kunde","x":47,"y":1193,"w":297,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Ich bin Mainova Kunde","x":47,"y":1233,"w":297,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":1369,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Zuhause","x":16,"y":1368,"w":119,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":1414,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Unternehmen","x":16,"y":1412,"w":161,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":1458,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Über Mainova","x":16,"y":1457,"w":130,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":1503,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/karriere"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":16,"y":1501,"w":87,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/karriere"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":1547,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":16,"y":1546,"w":163,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":1592,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/presse"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Presse","x":16,"y":1590,"w":75,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/presse"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Kundenservice","x":16,"y":1655,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"OnlineService","x":16,"y":1699,"w":147,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/onlineservice/dashboard"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQ & Hilfecenter","x":16,"y":1763,"w":171,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/wissenswertes/faq"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Zählerstand erfassen","x":16,"y":1827,"w":194,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Zählerstand übermitteln:","x":16,"y":1903,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"0800 0004263","x":16,"y":1943,"w":129,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"tel:08000004263"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":1943,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:08000004263"},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":151,"y":1943,"w":24,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":20.7,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Mainova Newsletter","x":16,"y":2002,"w":185,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/weitere-angebote/mainova-newsletter"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Folgen Sie uns auf","x":16,"y":2131,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":12,"y":2171,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/MainovaAG"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":52,"y":2171,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://twitter.com/MainovaService"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":92,"y":2171,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/mainova"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":132,"y":2171,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/mainovaag/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":172,"y":2171,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.tiktok.com/@mainovaag"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":212,"y":2171,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/mainovaag"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Mainova App","x":16,"y":2226,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"android","x":16,"y":2266,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90406/de16e8773b4fc92e0a177ad69c39e76b/A4EDDE66695FBAFDFF7D86BE858DA32D/logo-play-store.avif","href":"https://play.google.com/store/apps/details?id=de.mainova.mainova.app"},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"apple","x":154,"y":2266,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90408/369be46f6cd51f3901e7cc602ffbb27f/20BC2A8D6D647D74A11E2C495CF4F2E1/logo-apple-store.avif","href":"https://apps.apple.com/de/app/mainova-app/id1590992330"},
+  {"section":3,"region":"footer","kind":"text","tag":"label","role":null,"text":"Tarife & Angebote","x":16,"y":2376,"w":328,"h":50,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"label","role":null,"text":"Services & Informationen","x":16,"y":2426,"w":328,"h":51,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Mainova AG","x":16,"y":2706,"w":107,"h":18,"fontFamily":"Roboto","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":2544,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/impressum"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":8,"y":2544,"w":94,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/impressum"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":114,"y":2544,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/datenschutz"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz","x":114,"y":2544,"w":102,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/datenschutz"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":2590,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vertrag kündigen","x":8,"y":2590,"w":130,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":150,"y":2590,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"● Vertrag widerrufen ●","x":150,"y":2590,"w":166,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":2636,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/barrierefreiheit"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Barrierefreiheit","x":8,"y":2636,"w":116,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/barrierefreiheit"}
+ ]
+}

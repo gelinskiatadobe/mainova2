@@ -1,0 +1,31 @@
+{
+  "archetypes": {
+    "index": {
+      "pageType": "landing",
+      "live": "https://www.mainova.de/de/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "regime": "prototype",
+      "sharedLayers": ["shared/base.css", "shared/chrome.css", "shared/chrome.js", "shared/header.html", "shared/footer.html", "shared/announcement.html", "shared/icons.json", "shared/media.json", "shared/assemble.mjs"],
+      "pageLayers": ["src/index.html", "index.css", "index.js"],
+      "sourceSpecCompare": { "1440": "exit 0 (offset 0px)", "360": "exit 0 (offset 1px)" },
+      "gates": {
+        "1440": { "rounds": 3, "decision": "accept-residual", "pixelPct": 0.33, "alignedPct": 0.33, "heightDelta": 0, "contentDiff": { "red": 0, "nothingLost": 0 }, "visualDiff": 0, "clipped": 0, "overflow": "ok", "units": "PASS", "chromeCrop": { "header": 0.00, "footer": 0.28 }, "chromeParity": "quiet", "headerContract": "FAIL 6 errors (pre-fix run)", "evidence": "stardust/replica/gates/index-1440/verdict-iter3.json" },
+        "360": { "rounds": 1, "decision": "accept-residual (budget stop)", "pixelPct": 0.85, "alignedPct": 0.35, "heightDelta": 1, "contentDiff": { "red": 0, "nothingLost": 0 }, "visualDiff": 0, "clipped": 0, "overflow": "ok", "units": "FAIL (origin capture state)", "chromeCrop": { "header": 0.00, "footer": 0.00 }, "chromeParity": "quiet (1 accepted)", "evidence": "stardust/replica/gates/index-360/verdict-iter1.json" }
+      },
+      "capProbe": { "width": 2560, "result": "PASS", "rows": "0 of 9 failed", "evidence": "stardust/replica/gates/index-2560/cap-iter.json" },
+      "residuals": [
+        { "width": 1440, "probe": "header-contract", "cause": "chrome-compare 6 errors on the pre-fix build: announcement tooltip control absent (accepted campaign bar), mobile OnlineService scroll-lock + close-path, open-state panel visuals 15-19 % (Tarife 1440, OnlineService 390). Mega-menu CSS, below-bar mobile flyouts, outside-click close and scroll lock were revised after the run; not re-gated (cap reached).", "permanent": false },
+        { "width": 360, "probe": "unit-geometry", "cause": "origin inventory captured with article images unloaded (units 168 px short, image links at y-10) while the frozen 3-capture reference has them loaded; capture state, build geometry matches the reference", "permanent": false },
+        { "width": "all", "element": "campaign announcement bar (Mainova Energy Deals, bis 06.12.)", "cause": "authored-volatile / A-B served: present in 2 of 6 live observations; kept as shared/announcement.html, not included; content-diff/chrome-parity entries in stardust/replica/accepted.json", "permanent": true },
+        { "width": 360, "element": "live 360 reference", "cause": "4 freeze attempts UNSTABLE (source CDN intermittently failed images: 6620 vs 7839 px); reference frozen on a stable 3-capture run", "permanent": false }
+      ],
+      "captureState": [],
+      "portations": [
+        "tooltip mask icons (data URIs verbatim from oeb.css .btn-tooltip, footer .toggle__icon)",
+        "flyout state machine: visibility hidden + translateY(-100%) / translate(100%) mobile, .6s cubic-bezier(.83,0,.17,1) (source .main-nav__flyout--inactive/--active)"
+      ],
+      "dynamics": { "tariffCalculator": "UI rebuilt (tabs, steppers); submit opens the source tariff result on www.mainova.de (GET, new tab)", "search": "submits to https://www.mainova.de/de/suche", "tooltips": "client-only (data-tip)" },
+      "motion": { "observed": null, "implemented": [], "dead": [], "status": "not run — budget (coordinator wrap-up); hover rules present only where lifted from source CSS (tabs, buttons, links, key-facts cards)" }
+    }
+  }
+}

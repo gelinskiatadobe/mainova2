@@ -1,0 +1,87 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 78 text nodes — 21 headings, 0 eyebrows, 12 CTAs, 45 body; 14 img
+  build: 82 text nodes — 22 headings, 0 eyebrows, 14 CTAs, 46 body; 14 img
+  editable texts (outermost h*/p/ul/ol): source 37 / build 35
+  attributes (placeholder/aria-label/title): source 11 / build 13; icons: source 31 / build 33
+root "header"
+  source: 183 text nodes — 0 headings, 0 eyebrows, 114 CTAs, 69 body; 21 img
+  build: 186 text nodes — 0 headings, 0 eyebrows, 112 CTAs, 74 body; 18 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 5
+  attributes (placeholder/aria-label/title): source 17 / build 18; icons: source 95 / build 81
+root "footer"
+  source: 41 text nodes — 0 headings, 0 eyebrows, 31 CTAs, 10 body; 2 img
+  build: 41 text nodes — 0 headings, 0 eyebrows, 31 CTAs, 10 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 5
+  attributes (placeholder/aria-label/title): source 6 / build 10; icons: source 36 / build 36
+
+Findings: 67 (11 structural 🔴)
+Tiers: looks-same 🔴 11 · nothing-lost 🟡 7 · accepted 🟢 0 (owner 0, auto 0) · advisory 49
+  🔴 MISSING CTA [header]: source cta "Mehr dazu hier." → /de/wissenswertes has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Ihre letzte Suche" → /de/suche?query= has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "blog" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "podcast" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "videos „energie kompakt“" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (24×24) at "jetzt service-chat nutzen" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "faq & hilfecenter" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "schließen" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "schließen" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (34×34) at "suche" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "/de/" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [main]: build heading "Mainova Chatbot" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Akzeptieren und Chat starten" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Datenschutzhinweise" has no source source — Unexpected node with no source.
+  🟡 MISSING SR-ONLY TEXT [main]: source body "Stand 1.10.2026" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING SR-ONLY TEXT [main]: source body "Stand 1.10.2026" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING SR-ONLY TEXT [main]: source body "label.backToTop" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING SR-ONLY TEXT [main]: source body "label.contextMenu" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 EXTRA [main]: build body "Nach oben" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Chatbot" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Chatbot" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Cookies akzeptieren" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Soweit Sie unseren Chat nutzen, willigen Sie ein" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [main]: build has 35 outermost editable element(s) vs 37 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA ARIA-LABEL [main]: build <section> aria-label="Neukundenbonus" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Flyout schließen" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "label.backtotop" is at "nach oben" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "label.contextmenu" is at "chatbot chatbot" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "label.contextmenu" is at "flyout schließen" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "cookies akzeptieren soweit sie unseren c" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "datenschutzhinweise" has no source source. Build-only icon — confirm it is intended.
+  🟡 MISSING BODY [header]: source body "Gut mit Wissen versorgt! Von unserem Blog über d"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [header]: build body "Jetzt Angebot berechnen und" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Mainova Energy Deals:" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "bis zum 06.12. 100 € Extrabonus sichern!" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Schließen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Gut mit Wissen versorgt! Von unserem Blog über d" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Zusätzliche Informationen verfügbar" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING ARIA-LABEL [header]: source <button> aria-label="Schließen" has no build <button> with that aria-label (build <button> aria-labels: "Schließen", "Zurück", "Schließen"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [header]: source <button> aria-label="Schließen" has no build <button> with that aria-label (build <button> aria-labels: "Schließen", "Zurück", "Schließen"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [header]: source <button> aria-label="Schließen" has no build <button> with that aria-label (build <button> aria-labels: "Schließen", "Zurück", "Schließen"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Zurück" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Zurück" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Zurück" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Zurück" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "button#1" is at "mainova energy deals: jetzt angebot bere" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "wasser" is at "zurück" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "button#2" is at "zurück" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "pv-strom selbst erzeugen" is at "zurück" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "wärmepumpenlösung" is at "zurück" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "energieausweis erstellen" is at "069 80088077 zusätzliche informationen v" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "energieberater finden" is at "069 800880000 zusätzliche informationen " in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "smartes hems" is at "0800 0004263 zusätzliche informationen v" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "button#3" is at "0800 5533388 zusätzliche informationen v" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "mainova plus" is at "069 213 - 88110" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "button#4" is at "/index-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (36×36) at "onlineservice" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "interessenten 069 80088077 zusätzliche i" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "bestandskunden 069 800880000 zusätzliche" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "zählerstand übermitteln 0800 0004263 zus" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "telefon 0800 5533388 zusätzliche informa" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "telefon 069 213 - 88110" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [header]: build empty icon box (0×0) at "zusätzliche informationen verfügbar" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Footer Portal" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Tarife & Angebote" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Services & Informationen" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Rechtliches" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

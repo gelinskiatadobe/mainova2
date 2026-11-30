@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T18-21-36-203Z",
+          "at": "2026-11-23T18:21:36.206Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T20-02-28-187Z",
+          "at": "2026-11-23T20:02:28.190Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T21-29-37-516Z",
+          "at": "2026-11-23T21:29:37.517Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T00-08-16-115Z",
+          "at": "2026-11-24T00:08:16.125Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "origin unstable (live-origin); units off 1 = source <p><span> inline rect vs EDS <p>; pixel aligned 2.52% Δh 51 clip 0 content 0 — override gates/all-360/overrides.json",
+          "at": "2026-11-23T21:41:40.169Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

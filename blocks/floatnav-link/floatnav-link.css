@@ -1,0 +1,89 @@
+/*
+ * floatnav-link — source .floating-navigation with a single labelled entry.
+ * Values from oeb.css (.floating-navigation__main, __collapse-content, __elem,
+ * __elem-label, .backtotop).
+ */
+main > .section.floatnav-link-container {
+  padding: 0;
+}
+
+.floatnav-link {
+  position: fixed;
+  right: 8px;
+  bottom: 8px;
+  z-index: 8;
+}
+
+.floatnav-link .floatnav-link-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.floatnav-link .floatnav-link-top[hidden] {
+  display: none;
+}
+
+.floatnav-link .floatnav-link-top-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  min-width: 60px;
+  height: 60px;
+  border: 0;
+  border-radius: 100%;
+  background: var(--color-white);
+  box-shadow: 0 0 15px #33333326;
+  cursor: pointer;
+  transition: transform .3s ease-out;
+}
+
+.floatnav-link .floatnav-link-top-btn:hover {
+  transform: translateY(-4px);
+}
+
+.floatnav-link .floatnav-link-pill {
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: 30px;
+  background-color: var(--color-white);
+  box-shadow: 0 0 15px #33333326;
+}
+
+.floatnav-link .floatnav-link-pill p {
+  margin: 0;
+}
+
+.floatnav-link .floatnav-link-pill a:any-link {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+  min-width: 60px;
+  padding: 0 24px 0 12px;
+  color: var(--color-mainova-blue);
+  font-family: Roboto, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+  text-decoration: none;
+  transition: all .2s ease-out;
+}
+
+.floatnav-link .floatnav-link-pill a:any-link:hover {
+  background: var(--color-mainova-blue);
+  color: var(--color-white);
+}
+
+.floatnav-link .floatnav-link-pill a:any-link:hover .icon {
+  --icon-fill-color: var(--color-white);
+}
+
+@media (width >= 768px) {
+  .floatnav-link {
+    right: 24px;
+    bottom: 24px;
+  }
+}

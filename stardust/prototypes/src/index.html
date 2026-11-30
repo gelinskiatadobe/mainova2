@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mainova AG – Bundesweite Energieversorgung aus Frankfurt</title>
+  <meta name="description" content="Mainova: Wir versorgen Privathaushalte und Unternehmen zuverlässig mit Strom, Erdgas, Wasser und Wärme. Zu den Tarifen und Dienstleistungen!">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="shared/base.css">
+  <link rel="stylesheet" href="shared/chrome.css">
+  <link rel="stylesheet" href="index.css">
+  <script src="shared/chrome.js" defer></script>
+  <script src="index.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Zum Seiteninhalt springen</a>
+<!-- @include shared/header.html -->
+<main class="main-content" id="main-content">
+
+  <!-- Stage: hero image, bonus eyecatcher, trust seal -->
+  <section class="stage">
+    <div class="stage__media">
+      <picture>
+        <source media="(min-width: 1920px)" srcset="assets/media/166058-27x10-1920x711-header-bonus.avif" width="1920" height="711">
+        <source media="(min-width: 1240px)" srcset="assets/media/166058-27x10-1661x615-header-bonus.avif" width="1661" height="615">
+        <source media="(min-width: 1024px)" srcset="assets/media/166058-27x10-1240x459-header-bonus.avif" width="1240" height="459">
+        <source media="(min-width: 768px)" srcset="assets/media/166058-16x9-1029x578-header-bonus.avif" width="1029" height="578">
+        <img class="stage__img" src="assets/media/166058-16x9-320x180-header-bonus.avif" width="320" height="180" alt="Zwei Personen sitzen am Tisch mit Laptop, lachen und geben sich einen High-Five beim Arbeiten." fetchpriority="high">
+      </picture>
+    </div>
+    <div class="stage__eyecatcher-wrap">
+      <button class="stage__eyecatcher" type="button" aria-expanded="false" data-tip="&lt;p&gt;Die individuell zutreffende Bonushöhe ergibt sich nach Eingabe der Postleitzahl und des Verbrauchs im Tarifrechner (&lt;a href=&quot;https://www.mainova.de/resource/blob/30808/8aaceb1d13cc8691c1bd90764696177b/bonusbedingungen-pug-data.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Bonusbedingungen&lt;/a&gt;).&lt;/p&gt;">
+        <span class="stage__eyecatcher-line"><span class="stage__eyecatcher-small">Bis zu&nbsp;</span><span class="stage__eyecatcher-break"></span><span class="stage__eyecatcher-large">450 €</span><span class="stage__eyecatcher-break"></span><span class="stage__eyecatcher-small">Neukundenbonus </span><span class="stage__eyecatcher-tip"><strong>TOOLTIPP</strong></span></span>
+        <span class="visually-hidden">Zusätzliche Informationen verfügbar</span>
+      </button>
+    </div>
+    <div class="stage__seal">
+      <a class="stage__seal-link" href="https://www.trustedshops.de/bewertung/info_X61031E283C48FA4801191D09D3CA811A.html" target="_blank" rel="noopener">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/media/147656-scale-120-servicequalitaet-trusted-shops-v4-mit-rand.png" width="120" height="138">
+          <img src="assets/media/147656-scale-50-servicequalitaet-trusted-shops-v4-mit-rand.png" width="50" height="57" alt="">
+        </picture>
+      </a>
+    </div>
+  </section>
+
+  <!-- Tariff calculator (over the stage) -->
+  <div class="calc-band">
+    <form class="calc" id="tarifrechner" action="https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/20342-137114" method="get" target="_blank" novalidate autocomplete="off">
+      <div class="calc__head">
+        <h1 class="calc__title">Energietarife voller Vorteile</h1>
+      </div>
+      <div class="calc__body">
+        <div class="calc__tabs" role="tablist">
+          <button class="calc__tab is-active" id="calc-tab-1" role="tab" type="button" aria-selected="true" aria-controls="calc-panel-1"><span class="icon calc__tab-on" aria-hidden="true">{{icon:strom_filled}}</span><span class="icon calc__tab-off" aria-hidden="true">{{icon:strom_outline}}</span> Strom</button>
+          <button class="calc__tab" id="calc-tab-2" role="tab" type="button" aria-selected="false" aria-controls="calc-panel-2" tabindex="-1"><span class="icon calc__tab-on" aria-hidden="true">{{icon:erdgas_filled}}</span><span class="icon calc__tab-off" aria-hidden="true">{{icon:erdgas_outline}}</span> Erdgas</button>
+          <button class="calc__tab" id="calc-tab-3" role="tab" type="button" aria-selected="false" aria-controls="calc-panel-3" tabindex="-1"><span class="icon calc__tab-on" aria-hidden="true">{{icon:autostrom_filled}}</span><span class="icon calc__tab-off" aria-hidden="true">{{icon:autostrom_outline}}</span> Autostrom</button>
+          <button class="calc__tab" id="calc-tab-4" role="tab" type="button" aria-selected="false" aria-controls="calc-panel-4" tabindex="-1"><span class="icon calc__tab-on" aria-hidden="true">{{icon:waermestrom_filled}}</span><span class="icon calc__tab-off" aria-hidden="true">{{icon:waermestrom_outline}}</span> Wärmestrom</button>
+        </div>
+
+        <div class="calc__panel is-active" id="calc-panel-1" role="tabpanel" aria-labelledby="calc-tab-1">
+          <div class="calc__row">
+            <div class="calc__field calc__field--zip">
+              <label class="calc__label" for="zip-1">PLZ</label>
+              <input class="calc__input" id="zip-1" name="zipAndCity" type="text" inputmode="numeric" placeholder="PLZ" required pattern="^\d{5}\s+.+$">
+            </div>
+            <div class="calc__field calc__field--stepper" role="group" aria-labelledby="calc-persons-label">
+              <span class="calc__label" id="calc-persons-label">Personenanzahl im Haushalt</span>
+              <div class="calc__stepper" data-step="persons" data-min="1" data-max="5" data-value="2">
+                <button class="calc__step" type="button" aria-label="Wert verringern" data-dir="-1"><span class="icon icon--blue" aria-hidden="true">{{icon:minus_outline}}</span></button>
+                <span class="calc__step-value" role="spinbutton" aria-valuenow="2" aria-valuemin="1" aria-valuemax="5" aria-labelledby="calc-persons-label"><span class="icon icon--blue calc__step-icon" aria-hidden="true">{{icon:benutzer-2_outline}}</span><span class="calc__step-display">2 Personen</span></span>
+                <button class="calc__step" type="button" aria-label="Wert erhöhen" data-dir="1"><span class="icon icon--blue" aria-hidden="true">{{icon:plus_outline}}</span></button>
+              </div>
+            </div>
+            <div class="calc__field calc__field--kwh">
+              <label class="calc__label" for="kwh-1">Jahresverbrauch in kWh</label>
+              <input class="calc__input calc__input--filled" id="kwh-1" name="consumptions[ELECTRICITY]" type="number" inputmode="numeric" min="1" max="9999999" step="1" value="2500" placeholder="Jahresverbrauch in kWh" required>
+            </div>
+            <button class="btn btn--primary btn--large calc__submit" type="submit"><span>Strompreis berechnen</span></button>
+          </div>
+        </div>
+
+        <div class="calc__panel" id="calc-panel-2" role="tabpanel" aria-labelledby="calc-tab-2" hidden>
+          <div class="calc__row">
+            <div class="calc__field calc__field--zip">
+              <label class="calc__label" for="zip-2">PLZ</label>
+              <input class="calc__input" id="zip-2" name="zipAndCity" type="text" inputmode="numeric" placeholder="PLZ" required pattern="^\d{5}\s+.+$" disabled>
+            </div>
+            <div class="calc__field calc__field--stepper" role="group" aria-labelledby="calc-area-label">
+              <span class="calc__label" id="calc-area-label">Wohnfläche</span>
+              <div class="calc__stepper" data-step="area">
+                <button class="calc__step" type="button" aria-label="Wert verringern" data-dir="-1"><span class="icon icon--blue" aria-hidden="true">{{icon:minus_outline}}</span></button>
+                <span class="calc__step-value" role="spinbutton" aria-labelledby="calc-area-label"><span class="icon icon--blue calc__step-icon" aria-hidden="true">{{icon:einfamilienhaus_outline}}</span><span class="calc__step-display">100m²</span></span>
+                <button class="calc__step" type="button" aria-label="Wert erhöhen" data-dir="1"><span class="icon icon--blue" aria-hidden="true">{{icon:plus_outline}}</span></button>
+              </div>
+            </div>
+            <div class="calc__field calc__field--kwh">
+              <label class="calc__label" for="kwh-2">Jahresverbrauch in kWh</label>
+              <input class="calc__input calc__input--filled" id="kwh-2" name="consumptions[GAS]" type="number" inputmode="numeric" min="1" max="9999999" step="1" value="12000" placeholder="Jahresverbrauch in kWh" required disabled>
+            </div>
+            <button class="btn btn--primary btn--large calc__submit" type="submit"><span>Erdgaspreis berechnen</span></button>
+          </div>
+        </div>
+
+        <div class="calc__panel" id="calc-panel-3" role="tabpanel" aria-labelledby="calc-tab-3" hidden>
+          <div class="calc__row">
+            <div class="calc__field calc__field--zip">
+              <label class="calc__label" for="zip-3">PLZ</label>
+              <input class="calc__input" id="zip-3" name="zipAndCity" type="text" inputmode="numeric" placeholder="PLZ" required pattern="^\d{5}\s+.+$" disabled>
+            </div>
+            <div class="calc__field calc__field--kwh">
+              <label class="calc__label" for="kwh-3">Jahresverbrauch in kWh</label>
+              <input class="calc__input calc__input--filled" id="kwh-3" name="consumptions[CAR_POWER]" type="number" inputmode="numeric" min="1" max="9999999" step="1" value="4500" placeholder="Jahresverbrauch in kWh" required disabled>
+            </div>
+            <button class="btn btn--primary btn--large calc__submit" type="submit"><span>Autostrom berechnen</span></button>
+          </div>
+        </div>
+
+        <div class="calc__panel" id="calc-panel-4" role="tabpanel" aria-labelledby="calc-tab-4" hidden>
+          <div class="calc__row">
+            <div class="calc__field calc__field--zip">
+              <label class="calc__label" for="zip-4">PLZ</label>
+              <input class="calc__input" id="zip-4" name="zipAndCity" type="text" inputmode="numeric" placeholder="PLZ" required pattern="^\d{5}\s+.+$" disabled>
+            </div>
+            <button class="btn btn--primary btn--large calc__submit" type="submit"><span>Wärmepumpenstrom berechnen</span></button>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- Key facts -->
+  <section class="band band--grey" aria-labelledby="h-gruende">
+    <div class="intro"><h2 class="intro__title" id="h-gruende">Gute Gründe für bessere Energie</h2></div>
+    <div class="facts">
+      <div class="facts__item">
+        <a class="facts__card" href="/de/ihre-mainova/ueber-uns/engagement">
+          <span class="facts__icon" aria-hidden="true">{{icon:ziel-erreicht_outline}}</span>
+          <h3 class="facts__title">Engagement</h3>
+          <div class="facts__text"><p><span>Genießen Sie unsere lebenswerte Region! Wir engagieren uns für Bildung, Sport, Kultur und fördern eine nachhaltige Energiezukunft.</span></p></div>
+          <div class="facts__more"><span class="facts__link"><span class="icon icon--red" aria-hidden="true">{{icon:navigation-rechts_outline}}</span><span class="facts__link-text">Engagement entdecken</span></span></div>
+        </a>
+      </div>
+      <div class="facts__item">
+        <a class="facts__card" href="/de/tarife#142728">
+          <span class="facts__icon" aria-hidden="true">{{icon:taschenrechner_outline}}</span>
+          <h3 class="facts__title">Tarifvielfalt</h3>
+          <div class="facts__text"><p>Strom, Gas, Wärme, Wasser: Mit unseren Tarifen und Lösungen sind Sie stets sicher versorgt und haben mehr Energie für den Alltag.</p></div>
+          <div class="facts__more"><span class="facts__link"><span class="icon icon--red" aria-hidden="true">{{icon:navigation-rechts_outline}}</span><span class="facts__link-text">Tarifvielfalt ansehen</span></span></div>
+        </a>
+      </div>
+      <div class="facts__item">
+        <a class="facts__badge" href="/de/service/plus">Mit Mainova Plus Card</a>
+        <a class="facts__card" href="/de/service/plus">
+          <span class="facts__icon" aria-hidden="true">{{icon:benefit_outline}}</span>
+          <h3 class="facts__title">Vorteilsprogramm</h3>
+          <div class="facts__text"><p><span>Jeden Tag mehr erleben mit exklusiven Vorteilen, saisonalen Angeboten und regionalen Highlights, die den Alltag bereichern.&nbsp;</span></p></div>
+          <div class="facts__more"><span class="facts__link"><span class="icon icon--red" aria-hidden="true">{{icon:navigation-rechts_outline}}</span><span class="facts__link-text">Mainova Plus kennenlernen</span></span></div>
+        </a>
+      </div>
+      <div class="facts__item">
+        <a class="facts__card" href="/de/service">
+          <span class="facts__icon" aria-hidden="true">{{icon:kontakt_outline}}</span>
+          <h3 class="facts__title">Serviceangebot</h3>
+          <div class="facts__text"><p><span>Profitieren Sie von Service- und Info-Angeboten&nbsp;nach Maß! Regeln Sie Ihre&nbsp;Energie im Handumdrehen&nbsp;und sparen Sie Zeit für&nbsp;wichtige Dinge.</span></p></div>
+          <div class="facts__more"><span class="facts__link"><span class="icon icon--red" aria-hidden="true">{{icon:navigation-rechts_outline}}</span><span class="facts__link-text">Service erleben</span></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards / trust seals -->
+  <section class="band band--white" aria-labelledby="h-auszeichnungen">
+    <div class="intro"><h2 class="intro__title" id="h-auszeichnungen">Unsere Auszeichnungen</h2></div>
+    <div class="trust">
+      <a class="trust__item" href="https://www.trustedshops.de/bewertung/info_X61031E283C48FA4801191D09D3CA811A.html" target="_blank" rel="noopener">
+        <span class="trust__img"><picture><img src="assets/media/147656-fit-120x160-servicequalitaet-trusted-shops-v4-mit-rand.avif" width="120" height="138" alt="" loading="lazy"></picture></span>
+        <div class="trust__text"><div class="trust__meta"><p>Stand 1.10.2026</p></div><div class="trust__title"><h3>Trusted Shops</h3></div><div class="trust__meta"><p>Stand 1.10.2026</p></div></div>
+      </a>
+      <a class="trust__item" href="/de/ihre-mainova/ueber-uns/profil/servicequalitaet">
+        <span class="trust__img"><picture><img src="assets/media/170194-fit-120x160-ewa-siegel-energiewende-2026-27.avif" width="118" height="160" alt="Energiewende Award 2026/27: Gewinner als Top-Energieversorger in der Kategorie Energiewende." loading="lazy"></picture></span>
+        <div class="trust__text"><div class="trust__title"><h3>Energiewende Award 2026 – Strom, Wärme, Energiewende</h3></div></div>
+      </a>
+      <a class="trust__item" href="/de/ihre-mainova/ueber-uns/profil/servicequalitaet">
+        <span class="trust__img"><picture><img src="assets/media/164474-fit-120x160-focus-money-unternehmen-des-jahres-2026.avif" width="94" height="160" alt="Preissieger Mainova Siegel von Focus Money" loading="lazy"></picture></span>
+        <div class="trust__text"><div class="trust__title"><h3>Unternehmen des Jahres 2026 Deutschland Test</h3></div></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Article teasers -->
+  <section class="band band--grey" aria-labelledby="h-umgang">
+    <div class="intro"><h2 class="intro__title" id="h-umgang">Verantwortungsvoller Umgang mit Energie</h2></div>
+    <div class="articles">
+      {{article:90644|buehne-gb-2022|Luftansicht Frankfurt, in der Mitte fließt vertikal der Main.|/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946|Versorgungssicherheit Frankfurt|Wärmepumpen, Ladepunkte, neue Rechenzentren &amp; Co: Schon heute frisst unser Alltag ordentlich Strom. Und der Bedarf wird weiter wachsen. Deshalb brauchen wir starke Stromnetze, in die Mainova kräftig investiert. Wir erklären, wie sie funktionieren und worauf es bei der Versorgungssicherheit in Frankfurt ankommt.|Blogbeitrag lesen}}
+      {{article:164968|buehne-es-geht-voran-neu|Kneipenwirt in Frankfurt|/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt|Es geht voran - Energiezukunft in Frankfurt|Mainova macht Frankfurts Energieversorgung fit für die Zukunft. Dafür verlegen wir Fernwärmeleitungen, verstärken Stromnetze, bauen Photovoltaikanlagen auf Dächer und errichten Ladestationen.&nbsp;|Hier bauen wir an Frankfurts Energiezukunft}}
+      {{article:143614|buehne-fernwaerme-frankfurt|Frankfurt Skyline am Abend mit Lichtern|/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme|Mehr Fernwärme für Frankfurt|Zuverlässig und wartungsarm: Informieren Sie sich über die Vorteile und den geplanten Ausbau des Fernwärmenetzes von Mainova.|Wärme für Frankfurt}}
+      {{article:41812|buehne-preisfakten|Frau und Kind vor Rechenschieber|/de/wissenswertes/ratgeber/preisfakten|Preisfakten|Als verlässlicher Energiepartner an Ihrer Seite: Wir erläutern Ihnen die Zusammensetzung der Energiepreise und die Preisbestandteile – leicht verständlich und transparent.|Die Preisfakten im Detail}}
+      {{article:171110|blog-azubistart-2026|Junge Menschen stehen in einer Gruppe in einem großen Raum|/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348|Karrierestart bei Mainova|Willkommen an Bord: Im August haben 50 Nachwuchskräfte ihre Ausbildung oder ihr duales Studium bei Mainova begonnen. Das freut uns sehr, denn in die Förderung junger Menschen stecken wir jede Menge Energie. Mehr über den gelungenen Start und die Bewerbungsmöglichkeiten für 2027!|Karrierestart bei Mainova}}
+      {{article:89526|blog-buehne-kundenservice-20220127|Paar sitzt mit Smartphone und Tablet auf Sofa|/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508|Service, der einfach funktioniert|Zählerstände online melden oder Abschläge bequem ändern – digitale Services erleichtern den Alltag. Doch auch persönliche Beratung bleibt gefragt, wie eine Studie zur Kundenloyalität zeigt.|Blogbeitrag lesen}}
+    </div>
+  </section>
+
+  <!-- Two-column teasers -->
+  <section class="band band--white" aria-labelledby="h-zukunft">
+    <div class="duo">
+      <div class="intro"><h2 class="intro__title" id="h-zukunft">Die Energiezukunft gestalten</h2></div>
+      <div class="duo__row">
+        <div class="duo__item">
+          <a class="duo__img" href="/de/service/weitere-angebote/mainova-newsletter">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="assets/media/99530-16x9-563x316-buehne-permission-info.avif" width="563" height="316">
+              <source media="(min-width: 768px)" srcset="assets/media/99530-16x9-468x263-buehne-permission-info.avif" width="468" height="263">
+              <img src="assets/media/99530-16x9-690x388-buehne-permission-info.avif" width="690" height="388" alt="" loading="lazy">
+            </picture>
+          </a>
+          <div class="duo__content">
+            <h3 class="duo__title">Exklusiv für unsere Kunden - Immer bestens informiert</h3>
+            <div class="duo__copy"><p>Im Mainova Newsletter&nbsp;informieren wir Sie regelmäßig über aktuelle Entwicklungen am Energiemarkt sowie neue Produktangebote&nbsp;und stehen Ihnen mit Rat und Tat beim Thema Energie sparen zur Seite.</p></div>
+            <div class="duo__cta"><a class="btn btn--secondary" href="/de/service/weitere-angebote/mainova-newsletter"><span>Jetzt anmelden</span></a></div>
+          </div>
+        </div>
+        <div class="duo__item">
+          <a class="duo__img" href="/de/service/services-ohne-login/umzugshilfe">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="assets/media/133264-16x9-563x316-buehne-umzug-neu.avif" width="563" height="316">
+              <source media="(min-width: 768px)" srcset="assets/media/133264-16x9-468x263-buehne-umzug-neu.avif" width="468" height="263">
+              <img src="assets/media/133264-16x9-690x388-buehne-umzug-neu.avif" width="690" height="388" alt="Mann geht mit Umzugskarton eine Treppe hinab" loading="lazy">
+            </picture>
+          </a>
+          <div class="duo__content">
+            <h3 class="duo__title">Sie ziehen um – wir kümmern uns um Ihre Energie!</h3>
+            <div class="duo__copy"><p><span>Steht bei Ihnen ein Umzug an? Nehmen Sie Mainova mit in Ihr neues Zuhause! Wir beliefern Sie in ganz Deutschland zuverlässig mit Strom und Erdgas. Bitte melden Sie uns Ihren Umzug mindestens 14 Tage vor dem Umzugstermin online – je früher, desto besser. Nach Erhalt Ihrer Ummeldung kümmern wir uns um alles Weitere.</span></p></div>
+            <div class="duo__cta"><a class="btn btn--secondary" href="/de/service/services-ohne-login/umzugshilfe"><span>Entspannter umziehen</span></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer service contact -->
+  <section class="band band--grey" aria-labelledby="h-kundenservice">
+    <div class="contact">
+      <div class="intro intro--text">
+        <h2 class="intro__title" id="h-kundenservice">Kundenservice rund um die Uhr</h2>
+        <div class="intro__text"><p>Machen Sie es sich leicht! Im <a href="/de/onlineservice/dashboard">Mainova OnlineService</a> verwalten Sie Rechnungen, Verträge und Zähler jederzeit selbst. Antworten auf häufig gestellte Fragen finden Sie übersichtlich in unseren <a href="/de/wissenswertes/faq">FAQ</a>.&nbsp;</p></div>
+      </div>
+      <div class="contact__img">
+        <img src="assets/media/73278-16x9-470x264-buehne-meinemainova.avif" width="470" height="264" alt="Frau liegt auf der Couch und surft am Laptop mit Tochter auf dem Rücken" loading="lazy">
+      </div>
+      <a class="btn btn--secondary contact__btn" href="/de/onlineservice/dashboard"><span>OnlineService Login</span></a>
+    </div>
+  </section>
+
+  <!-- Floating navigation (back-to-top + context button; live renders the single chatbot entry as a round button) -->
+  <div class="floatnav">
+    <div class="floatnav__main">
+      <div class="floatnav__top" hidden>
+        <button class="floatnav__top-btn" type="button"><span class="visually-hidden">label.backToTop</span><span class="icon icon--blue icon--m" aria-hidden="true">{{icon:pfeil-oben_outline}}</span></button>
+      </div>
+      <button class="floatnav__toggle" type="button"><span class="visually-hidden">label.contextMenu</span><span class="icon icon--white icon--m floatnav__icon-open" aria-hidden="true">{{icon:chatbot_outline}}</span><span class="icon icon--white icon--m floatnav__icon-close" aria-hidden="true">{{icon:schliessen-gross_outline}}</span></button>
+    </div>
+  </div>
+</main>
+<!-- @include shared/footer.html -->
+</body>
+</html>

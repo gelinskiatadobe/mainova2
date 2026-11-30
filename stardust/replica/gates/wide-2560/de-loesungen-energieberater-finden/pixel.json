@@ -1,0 +1,211 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-loesungen-energieberater-finden/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-loesungen-energieberater-finden/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5889,
+    "mode": "overlap"
+  },
+  "heightDelta": 160,
+  "differingPixels": 1376161,
+  "pct": 9.13,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-loesungen-energieberater-finden/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 16.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 28.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 20.9
+    },
+    {
+      "y0": 5500,
+      "y1": 5889,
+      "pct": 21.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.81,
+    "differingPixels": 590181,
+    "compared": {
+      "width": 2560,
+      "height": 6050,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1512,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 3300,
+        "shift": -142,
+        "cumulative": -144
+      },
+      {
+        "y": 3734,
+        "shift": -17,
+        "cumulative": -161
+      },
+      {
+        "y": 4789,
+        "shift": 1,
+        "cumulative": -160
+      }
+    ],
+    "maxOffset": 161,
+    "totalShift": 162,
+    "insertedRows": 1,
+    "deletedRows": 161,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.1,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.8,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.7,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 28.6,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.4,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.8,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.5,
+        "unaligned": 28.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 20.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": null
+      },
+      {
+        "y0": 6000,
+        "y1": 6049,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-loesungen-energieberater-finden/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 60,
+    "totalShift": 162,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 162px total — −2px at y=1512, −142px at y=3300, −17px at y=3734, +1px at y=4789 (bound 60px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/energieberater-finden"
+  }
+}

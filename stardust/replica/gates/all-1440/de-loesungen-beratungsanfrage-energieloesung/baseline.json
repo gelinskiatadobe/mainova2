@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T19:49:40.028Z",
+  "url": "https://www.mainova.de/de/loesungen/beratungsanfrage-energieloesung",
+  "width": 1440,
+  "vh": 900,
+  "height": 3757,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3757,
+    "pct": 0.01,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3757,
+    3757
+  ],
+  "noiseFloor": 0.01,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2192,
+      "h": 36,
+      "pct": 1.1
+    }
+  ],
+  "variableShare": 0.96,
+  "maskArg": "2192:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T19:50:18.492Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wohnungswirtschaft-immonews/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wohnungswirtschaft-immonews/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7781,
+    "mode": "overlap"
+  },
+  "heightDelta": -33,
+  "differingPixels": 684447,
+  "pct": 24.43,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft-immonews/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 26.57,
+  "textBoxes": 142,
+  "textPixels": 544496,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 32.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 22.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 42.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 43.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 14.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 23.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 39.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 30.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 33.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 39.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 5.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 12.9
+    },
+    {
+      "y0": 7500,
+      "y1": 7781,
+      "pct": 15.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.06,
+    "differingPixels": 229594,
+    "compared": {
+      "width": 360,
+      "height": 7913,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 392,
+        "shift": -65,
+        "cumulative": -65
+      },
+      {
+        "y": 665,
+        "shift": 2,
+        "cumulative": -63
+      },
+      {
+        "y": 882,
+        "shift": 9,
+        "cumulative": -54
+      },
+      {
+        "y": 942,
+        "shift": 20,
+        "cumulative": -34
+      },
+      {
+        "y": 1255,
+        "shift": 2,
+        "cumulative": -32
+      },
+      {
+        "y": 1329,
+        "shift": -11,
+        "cumulative": -43
+      },
+      {
+        "y": 1688,
+        "shift": -1,
+        "cumulative": -44
+      },
+      {
+        "y": 1809,
+        "shift": 2,
+        "cumulative": -42
+      },
+      {
+        "y": 2115,
+        "shift": 30,
+        "cumulative": -12
+      },
+      {
+        "y": 2438,
+        "shift": 2,
+        "cumulative": -10
+      },
+      {
+        "y": 2664,
+        "shift": 9,
+        "cumulative": -1
+      },
+      {
+        "y": 2988,
+        "shift": 2,
+        "cumulative": 1
+      },
+      {
+        "y": 3145,
+        "shift": 9,
+        "cumulative": 10
+      },
+      {
+        "y": 3678,
+        "shift": 1,
+        "cumulative": 11
+      },
+      {
+        "y": 3752,
+        "shift": -11,
+        "cumulative": 0
+      },
+      {
+        "y": 4028,
+        "shift": 21,
+        "cumulative": 21
+      },
+      {
+        "y": 4331,
+        "shift": 2,
+        "cumulative": 23
+      },
+      {
+        "y": 4509,
+        "shift": 9,
+        "cumulative": 32
+      },
+      {
+        "y": 4981,
+        "shift": 2,
+        "cumulative": 34
+      },
+      {
+        "y": 5078,
+        "shift": 9,
+        "cumulative": 43
+      },
+      {
+        "y": 5455,
+        "shift": -1,
+        "cumulative": 42
+      },
+      {
+        "y": 5623,
+        "shift": -9,
+        "cumulative": 33
+      },
+      {
+        "y": 7582,
+        "shift": 1,
+        "cumulative": 34
+      },
+      {
+        "y": 7740,
+        "shift": -1,
+        "cumulative": 33
+      }
+    ],
+    "maxOffset": 65,
+    "totalShift": 231,
+    "insertedRows": 132,
+    "deletedRows": 99,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 39.6,
+        "unaligned": 32.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 11.9,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.4,
+        "unaligned": 42.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.7,
+        "unaligned": 43.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10.3,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.1,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 10,
+        "unaligned": 14.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 8,
+        "unaligned": 23.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 7.4,
+        "unaligned": 39.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 9.1,
+        "unaligned": 30.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 3.7,
+        "unaligned": 33.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.5,
+        "unaligned": 39.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.7,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.2,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 7500,
+        "y1": 7781,
+        "pct": 0.7,
+        "unaligned": 15.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft-immonews/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 78,
+    "totalShift": 231,
+    "pass": false
+  },
+  "reason": "offsets: 24 step(s), 231px total — −65px at y=392, +2px at y=665, +9px at y=882, +20px at y=942, +2px at y=1255, −11px at y=1329, … 18 more (bound 78px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/immonews"
+  }
+}

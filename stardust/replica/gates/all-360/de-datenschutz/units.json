@@ -1,0 +1,246 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-23T23:11:03.520Z",
+  "tol": 4,
+  "n": 2,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/datenschutz",
+  "at": "2026-11-23T17:42:28.312Z",
+  "docH": 52751
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/datenschutz",
+  "at": "2026-11-23T23:11:03.434Z",
+  "docH": 52395
+ },
+ "results": [
+  {
+   "sel": ".module-teaser-two-col__item=.duo .duo-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#26800"
+     },
+     "eds": {
+      "path": "div.duo.grey > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "heading:nutzungsbedingungen",
+       "role": "heading",
+       "text": "nutzungsbedingungen",
+       "edsText": "nutzungsbedingungen",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 32,
+        "w": 328,
+        "h": 30
+       },
+       "eds": {
+        "x": 16,
+        "y": 32,
+        "w": 328,
+        "h": 30,
+        "sel": "h3#nutzungsbedingungen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/30/700",
+        "eds": "25/30/700"
+       }
+      },
+      {
+       "key": "link:mehr erfahren",
+       "role": "link",
+       "text": "mehr erfahren",
+       "edsText": "mehr erfahren",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 97,
+        "w": 150,
+        "h": 44
+       },
+       "eds": {
+        "x": 16,
+        "y": 97,
+        "w": 150,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 50914,
+       "w": 360,
+       "h": 173
+      },
+      "eds": {
+       "x": 0,
+       "y": 50559,
+       "w": 360,
+       "h": 173
+      },
+      "dx": 0,
+      "dy": -355,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#24384"
+     },
+     "eds": {
+      "path": "div.duo.grey > div.duo-row > div.duo-item"
+     },
+     "rows": [
+      {
+       "key": "heading:impressum",
+       "role": "heading",
+       "text": "impressum",
+       "edsText": "impressum",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 32,
+        "w": 328,
+        "h": 30
+       },
+       "eds": {
+        "x": 16,
+        "y": 32,
+        "w": 328,
+        "h": 30,
+        "sel": "h3#impressum",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/30/700",
+        "eds": "25/30/700"
+       }
+      },
+      {
+       "key": "link:zum impressum der mainova ag",
+       "role": "link",
+       "text": "zum impressum der mainova ag",
+       "edsText": "zum impressum der mainova ag",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 97,
+        "w": 266,
+        "h": 44
+       },
+       "eds": {
+        "x": 16,
+        "y": 97,
+        "w": 266,
+        "h": 44,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 51117,
+       "w": 360,
+       "h": 173
+      },
+      "eds": {
+       "x": 0,
+       "y": 50762,
+       "w": 360,
+       "h": 173
+      },
+      "dx": 0,
+      "dy": -355,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 4,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

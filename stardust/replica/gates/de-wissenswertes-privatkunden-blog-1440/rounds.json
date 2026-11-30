@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T19-42-51-562Z",
+          "at": "2026-11-23T19:42:51.564Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T20-05-49-086Z",
+          "at": "2026-11-23T20:05:49.088Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-46-58-590Z",
+          "at": "2026-11-23T20:46:58.595Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.972Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "content MISSING 6 = source JS pager links + filter 'Suche' submit (placeholders, not pages); pixel aligned 5.62% Δh 200 clip 0 — override gates/all-1440/overrides.json",
+          "at": "2026-11-23T20:51:34.583Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

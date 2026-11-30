@@ -1,0 +1,145 @@
+/*
+ * social-feed — source .module-carousel .carousel-teaser--social-media
+ * (+ .module-introbox head). Values from oeb.css and source-spec de-fuer-unternehmen.
+ */
+main > .section.social-feed-container {
+  background-color: var(--color-white);
+}
+
+main > .section.social-feed-container:has(.social-feed.grey) {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.social-feed-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.social-feed-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.social-feed {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.social-feed .social-feed-track {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0 8px;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+}
+
+.social-feed .social-feed-item {
+  flex: 0 0 calc(100% - 16px);
+  scroll-snap-align: center;
+}
+
+.social-feed .social-feed-clone {
+  display: none;
+}
+
+.social-feed .social-feed-card {
+  display: block;
+  height: 100%;
+  padding: 24px;
+  background-color: var(--color-aqua-haze);
+  color: var(--color-tundora);
+  text-decoration: none;
+}
+
+.social-feed .social-feed-head {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.social-feed .social-feed-icon {
+  display: flex;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-mainova-blue);
+}
+
+.social-feed .social-feed-icon .icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  color: var(--color-white);
+  fill: currentcolor;
+}
+
+.social-feed .social-feed-icon .icon :is(svg, img) {
+  width: 100%;
+  height: 100%;
+}
+
+.social-feed .social-feed-meta :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.social-feed .social-feed-meta p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.social-feed .social-feed-text p {
+  margin: 8px 0 0;
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+@media (width >= 768px) {
+  .social-feed-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .social-feed .social-feed-meta :is(h2, h3, h4) {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+
+  .social-feed .social-feed-text p {
+    margin-top: 16px;
+  }
+
+  .social-feed .social-feed-item {
+    flex-basis: 271px;
+  }
+}
+
+@media (width >= 1024px) {
+  .social-feed .social-feed-track {
+    justify-content: center;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    padding: 0;
+    gap: 32px;
+    overflow: hidden;
+  }
+
+  .social-feed .social-feed-item {
+    flex-shrink: 0;
+  }
+
+  .social-feed .social-feed-clone {
+    display: block;
+  }
+}

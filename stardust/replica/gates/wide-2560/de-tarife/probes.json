@@ -1,0 +1,64 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-24T02:28:56.812Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 0,
+   "textNodes": 122,
+   "controls": 97,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+    "text": "abwärme lässt sich effizient zum heizen von gebäuden nutzen.",
+    "cutMin": 49,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#mit-netflix-die-wohnung-heizen-das-potenzial-von-abwärme-nutzen",
+    "text": "mit netflix die wohnung heizen? das potenzial von abwärme nu",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-slide > div.carousel-body > p.carousel-link > a.arrow-link",
+    "text": "mit netflix die wohnung heizen? das potenzial von abwärme nu",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-body > p.carousel-link > a.arrow-link > span.arrow-link-text",
+    "text": "mit netflix die wohnung heizen? das potenzial von abwärme nu",
+    "cutMin": 36,
+    "cutMax": 36
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

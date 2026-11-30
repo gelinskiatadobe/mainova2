@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T22:35:05.670Z",
+  "url": "https://www.mainova.de/de/wohnungswirtschaft/wohnungsbaugesellschaften",
+  "width": 1440,
+  "vh": 900,
+  "height": 7222,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7427,
+    "pct": 10.38,
+    "heightDelta": 205
+  },
+  "captures": 2,
+  "heights": [
+    7222,
+    7427
+  ],
+  "noiseFloor": 10.38,
+  "heightSpread": 205,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4632,
+      "h": 816,
+      "pct": 77
+    },
+    {
+      "y": 5472,
+      "h": 1750,
+      "pct": 100
+    }
+  ],
+  "variableShare": 35.53,
+  "maskArg": "4632:816,5472:1750",
+  "stable": false,
+  "reason": "heights 7222 vs 7427",
+  "frozenAt": "2026-11-23T22:35:54.041Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

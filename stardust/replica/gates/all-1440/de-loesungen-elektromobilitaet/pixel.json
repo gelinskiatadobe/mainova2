@@ -1,0 +1,266 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-loesungen-elektromobilitaet/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-loesungen-elektromobilitaet/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5185,
+    "mode": "overlap"
+  },
+  "heightDelta": -18,
+  "differingPixels": 666501,
+  "pct": 12.49,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-loesungen-elektromobilitaet/diff.png",
+  "masks": [
+    {
+      "yA": 0,
+      "h": 28,
+      "yB": 0
+    },
+    {
+      "yA": 532,
+      "h": 56,
+      "yB": 532
+    },
+    {
+      "yA": 1112,
+      "h": 76,
+      "yB": 1112
+    },
+    {
+      "yA": 1212,
+      "h": 56,
+      "yB": 1212
+    },
+    {
+      "yA": 1552,
+      "h": 76,
+      "yB": 1552
+    },
+    {
+      "yA": 2192,
+      "h": 216,
+      "yB": 2192
+    },
+    {
+      "yA": 2632,
+      "h": 256,
+      "yB": 2632
+    },
+    {
+      "yA": 3452,
+      "h": 136,
+      "yB": 3452
+    },
+    {
+      "yA": 3932,
+      "h": 196,
+      "yB": 3932
+    },
+    {
+      "yA": 4312,
+      "h": 116,
+      "yB": 4312
+    },
+    {
+      "yA": 4452,
+      "h": 36,
+      "yB": 4452
+    },
+    {
+      "yA": 4852,
+      "h": 196,
+      "yB": 4852
+    },
+    {
+      "yA": 5132,
+      "h": 36,
+      "yB": 5132
+    }
+  ],
+  "maskedRows": 1480,
+  "textPct": 17.49,
+  "textBoxes": 122,
+  "textPixels": 310106,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 19.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 32.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 10.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5185,
+      "pct": 10.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.08,
+    "differingPixels": 498133,
+    "compared": {
+      "width": 1440,
+      "height": 3808,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1628,
+        "shift": -48,
+        "cumulative": -48
+      },
+      {
+        "y": 2192,
+        "shift": 48,
+        "cumulative": 0
+      },
+      {
+        "y": 2888,
+        "shift": 37,
+        "cumulative": 37
+      },
+      {
+        "y": 3409,
+        "shift": -37,
+        "cumulative": 0
+      },
+      {
+        "y": 5185,
+        "shift": 18,
+        "cumulative": 18
+      }
+    ],
+    "maxOffset": 48,
+    "totalShift": 188,
+    "insertedRows": 103,
+    "deletedRows": 85,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 12.4,
+        "unaligned": 19.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 14.5,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 17.3,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 9.5,
+        "unaligned": 32.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 15.3,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 18.3,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.9,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5185,
+        "pct": 31.3,
+        "unaligned": 10.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-loesungen-elektromobilitaet/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 52,
+    "totalShift": 188,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 188px total — −48px at y=1628, +48px at y=2192, +37px at y=2888, −37px at y=3409, +18px at y=5185 (bound 52px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.21%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/elektromobilitaet"
+  }
+}

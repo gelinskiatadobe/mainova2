@@ -1,0 +1,1764 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T21:34:48.263Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "http://localhost:3011",
+    "edsHostOverride": "http://localhost:3011",
+    "only": [
+      "de-ihre-mainova-karriere",
+      "de-loesungen-energieberater-finden",
+      "de-tarife-mainova-aqua-classic",
+      "de-wohnungswirtschaft-hausverwaltungen",
+      "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+      "de-wohnungswirtschaft",
+      "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+      "de-tarife-erdgas",
+      "de-loesungen-elektromobilitaet",
+      "de-loesungen-energieausweis-erstellen",
+      "de-loesungen-photovoltaik-beratung",
+      "de-mainova-erfahrungen",
+      "de-tarife-waerme"
+    ]
+  },
+  "totals": {
+    "pages": 13,
+    "pass": 6,
+    "pixelOnlyPass": 7,
+    "overridePass": 0,
+    "fail": 7,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 6,
+    "failHeight": 2,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 13,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 3,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 6,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 6,
+    "referenceUnstable": 0,
+    "passWithOverrides": 6
+  },
+  "rows": [
+    {
+      "slug": "de-ihre-mainova-karriere",
+      "path": "/de/ihre-mainova/karriere",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 27.56,
+      "textPct": 24.57,
+      "heightDelta": 108,
+      "originH": 9193,
+      "edsH": 9085,
+      "alignedPct": 13.46,
+      "alignedUsed": true,
+      "totalShift": 620,
+      "steps": [
+        {
+          "y": 171,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 927,
+          "shift": 30,
+          "cumulative": 29
+        },
+        {
+          "y": 1194,
+          "shift": 1,
+          "cumulative": 30
+        },
+        {
+          "y": 1379,
+          "shift": -57,
+          "cumulative": -27
+        },
+        {
+          "y": 2093,
+          "shift": -1,
+          "cumulative": -28
+        },
+        {
+          "y": 2295,
+          "shift": 1,
+          "cumulative": -27
+        },
+        {
+          "y": 2498,
+          "shift": 36,
+          "cumulative": 9
+        },
+        {
+          "y": 2604,
+          "shift": -1,
+          "cumulative": 8
+        },
+        {
+          "y": 2872,
+          "shift": 1,
+          "cumulative": 9
+        },
+        {
+          "y": 3482,
+          "shift": 16,
+          "cumulative": 25
+        },
+        {
+          "y": 4834,
+          "shift": 55,
+          "cumulative": 80
+        },
+        {
+          "y": 5691,
+          "shift": -303,
+          "cumulative": -223
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 459,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 13.46% (unaligned 27.56%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:32.8%",
+        "1500-2000:39.5%",
+        "2000-2500:40.8%",
+        "2500-3000:25.7%",
+        "3000-3500:23.8%",
+        "3500-4000:38.6%",
+        "4000-4500:66.5%",
+        "4500-5000:38.6%",
+        "5000-5500:27.3%",
+        "5500-6000:52.1%",
+        "7500-8000:24.6%",
+        "8500-9000:31.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-elektromobilitaet",
+      "path": "/de/loesungen/elektromobilitaet",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.41,
+      "textPct": 23.13,
+      "heightDelta": -79,
+      "originH": 6158,
+      "edsH": 6237,
+      "alignedPct": 5.03,
+      "alignedUsed": true,
+      "totalShift": 99,
+      "steps": [
+        {
+          "y": 280,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1661,
+          "shift": 11,
+          "cumulative": 10
+        },
+        {
+          "y": 1891,
+          "shift": -1,
+          "cumulative": 9
+        },
+        {
+          "y": 2015,
+          "shift": -5,
+          "cumulative": 4
+        },
+        {
+          "y": 2443,
+          "shift": 56,
+          "cumulative": 60
+        },
+        {
+          "y": 2912,
+          "shift": -1,
+          "cumulative": 59
+        },
+        {
+          "y": 3145,
+          "shift": 16,
+          "cumulative": 75
+        },
+        {
+          "y": 3280,
+          "shift": -1,
+          "cumulative": 74
+        },
+        {
+          "y": 3898,
+          "shift": 5,
+          "cumulative": 79
+        },
+        {
+          "y": 4470,
+          "shift": -1,
+          "cumulative": 78
+        },
+        {
+          "y": 5761,
+          "shift": 1,
+          "cumulative": 79
+        }
+      ],
+      "offsetBound": 62,
+      "offsetTolerance": 307,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 99px total, largest step 56px (strict bound 62px, tolerance 307px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:33%",
+        "1500-2000:19.1%",
+        "3000-3500:37%",
+        "3500-4000:39.8%",
+        "4000-4500:46.5%",
+        "4500-5000:21.5%",
+        "5500-6000:25.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-energieausweis-erstellen",
+      "path": "/de/loesungen/energieausweis-erstellen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.66,
+      "textPct": 21.9,
+      "heightDelta": -41,
+      "originH": 6118,
+      "edsH": 6159,
+      "alignedPct": 4.15,
+      "alignedUsed": true,
+      "totalShift": 165,
+      "steps": [
+        {
+          "y": 169,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 566,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 943,
+          "shift": -23,
+          "cumulative": -23
+        },
+        {
+          "y": 1515,
+          "shift": -1,
+          "cumulative": -24
+        },
+        {
+          "y": 1861,
+          "shift": 1,
+          "cumulative": -23
+        },
+        {
+          "y": 2484,
+          "shift": 76,
+          "cumulative": 53
+        },
+        {
+          "y": 3285,
+          "shift": -14,
+          "cumulative": 39
+        },
+        {
+          "y": 4167,
+          "shift": 24,
+          "cumulative": 63
+        },
+        {
+          "y": 4262,
+          "shift": 1,
+          "cumulative": 64
+        },
+        {
+          "y": 4576,
+          "shift": -22,
+          "cumulative": 42
+        },
+        {
+          "y": 5719,
+          "shift": -1,
+          "cumulative": 41
+        }
+      ],
+      "offsetBound": 61,
+      "offsetTolerance": 305,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Roboto",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Roboto",
+        "offsets within the roster tolerance: 165px total, largest step 76px (strict bound 61px, tolerance 305px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5500-6000:20.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-energieberater-finden",
+      "path": "/de/loesungen/energieberater-finden",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.67,
+      "textPct": 17.34,
+      "heightDelta": -2,
+      "originH": 6667,
+      "edsH": 6669,
+      "alignedPct": 3.16,
+      "alignedUsed": true,
+      "totalShift": 100,
+      "steps": [
+        {
+          "y": 554,
+          "shift": -21,
+          "cumulative": -21
+        },
+        {
+          "y": 790,
+          "shift": 11,
+          "cumulative": -10
+        },
+        {
+          "y": 2022,
+          "shift": 7,
+          "cumulative": -3
+        },
+        {
+          "y": 2848,
+          "shift": 33,
+          "cumulative": 30
+        },
+        {
+          "y": 3334,
+          "shift": -23,
+          "cumulative": 7
+        },
+        {
+          "y": 3898,
+          "shift": -5,
+          "cumulative": 2
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 333,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 100px total, largest step 33px (strict bound 67px, tolerance 333px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:17.5%",
+        "1000-1500:23.9%",
+        "3000-3500:23.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-photovoltaik-beratung",
+      "path": "/de/loesungen/photovoltaik-beratung",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.09,
+      "textPct": 17.64,
+      "heightDelta": -46,
+      "originH": 9147,
+      "edsH": 9193,
+      "alignedPct": 1.06,
+      "alignedUsed": true,
+      "totalShift": 54,
+      "steps": [
+        {
+          "y": 169,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 673,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 1267,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 2867,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 3945,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 3999,
+          "shift": 9,
+          "cumulative": 7
+        },
+        {
+          "y": 4541,
+          "shift": 15,
+          "cumulative": 22
+        },
+        {
+          "y": 5730,
+          "shift": 24,
+          "cumulative": 46
+        }
+      ],
+      "offsetBound": 91,
+      "offsetTolerance": 457,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:15.1%",
+        "6000-6500:29.2%",
+        "6500-7000:38.6%",
+        "7000-7500:33.6%",
+        "8500-9000:21%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-mainova-erfahrungen",
+      "path": "/de/mainova-erfahrungen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.74,
+      "textPct": 28.24,
+      "heightDelta": -139,
+      "originH": 6285,
+      "edsH": 6424,
+      "alignedPct": 7.93,
+      "alignedUsed": true,
+      "totalShift": 185,
+      "steps": [
+        {
+          "y": 1100,
+          "shift": 47,
+          "cumulative": 47
+        },
+        {
+          "y": 1511,
+          "shift": 96,
+          "cumulative": 143
+        },
+        {
+          "y": 3818,
+          "shift": 18,
+          "cumulative": 161
+        },
+        {
+          "y": 4691,
+          "shift": -16,
+          "cumulative": 145
+        },
+        {
+          "y": 4765,
+          "shift": -6,
+          "cumulative": 139
+        },
+        {
+          "y": 6086,
+          "shift": 1,
+          "cumulative": 140
+        },
+        {
+          "y": 6244,
+          "shift": -1,
+          "cumulative": 139
+        }
+      ],
+      "offsetBound": 63,
+      "offsetTolerance": 314,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 185px total, largest step 96px (strict bound 63px, tolerance 314px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:19.9%",
+        "2000-2500:15.8%",
+        "2500-3000:26.8%",
+        "3000-3500:18%",
+        "4000-4500:19.3%",
+        "4500-5000:41.9%",
+        "6000-6285:46.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-tarife-erdgas",
+      "path": "/de/tarife/erdgas",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 22.47,
+      "textPct": 25.7,
+      "heightDelta": -24,
+      "originH": 7388,
+      "edsH": 7412,
+      "alignedPct": 2.64,
+      "alignedUsed": true,
+      "totalShift": 138,
+      "steps": [
+        {
+          "y": 166,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 790,
+          "shift": -30,
+          "cumulative": -31
+        },
+        {
+          "y": 2163,
+          "shift": 1,
+          "cumulative": -30
+        },
+        {
+          "y": 2655,
+          "shift": -1,
+          "cumulative": -31
+        },
+        {
+          "y": 2809,
+          "shift": 1,
+          "cumulative": -30
+        },
+        {
+          "y": 3576,
+          "shift": -1,
+          "cumulative": -31
+        },
+        {
+          "y": 4086,
+          "shift": 1,
+          "cumulative": -30
+        },
+        {
+          "y": 4232,
+          "shift": -1,
+          "cumulative": -31
+        },
+        {
+          "y": 4529,
+          "shift": 1,
+          "cumulative": -30
+        },
+        {
+          "y": 5932,
+          "shift": -22,
+          "cumulative": -52
+        },
+        {
+          "y": 6718,
+          "shift": 76,
+          "cumulative": 24
+        },
+        {
+          "y": 7188,
+          "shift": -1,
+          "cumulative": 23
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 369,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 138px total, largest step 76px (strict bound 74px, tolerance 369px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:16.7%",
+        "1500-2000:54.8%",
+        "2500-3000:36.5%",
+        "3500-4000:35.8%",
+        "4000-4500:36.9%",
+        "4500-5000:23.5%",
+        "5000-5500:41.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-tarife-mainova-aqua-classic",
+      "path": "/de/tarife/mainova-aqua-classic",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 31.55,
+      "textPct": 36.94,
+      "heightDelta": 111,
+      "originH": 7492,
+      "edsH": 7381,
+      "alignedPct": 6.19,
+      "alignedUsed": true,
+      "totalShift": 363,
+      "steps": [
+        {
+          "y": 323,
+          "shift": -50,
+          "cumulative": -50
+        },
+        {
+          "y": 753,
+          "shift": -19,
+          "cumulative": -69
+        },
+        {
+          "y": 1385,
+          "shift": 9,
+          "cumulative": -60
+        },
+        {
+          "y": 1772,
+          "shift": 20,
+          "cumulative": -40
+        },
+        {
+          "y": 3665,
+          "shift": -132,
+          "cumulative": -172
+        },
+        {
+          "y": 4008,
+          "shift": -13,
+          "cumulative": -185
+        },
+        {
+          "y": 4259,
+          "shift": 12,
+          "cumulative": -173
+        },
+        {
+          "y": 5346,
+          "shift": -22,
+          "cumulative": -195
+        },
+        {
+          "y": 6144,
+          "shift": 8,
+          "cumulative": -187
+        },
+        {
+          "y": 6822,
+          "shift": 76,
+          "cumulative": -111
+        },
+        {
+          "y": 7293,
+          "shift": 1,
+          "cumulative": -110
+        },
+        {
+          "y": 7451,
+          "shift": -1,
+          "cumulative": -111
+        }
+      ],
+      "offsetBound": 75,
+      "offsetTolerance": 374,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 363px total, largest step 132px (strict bound 75px, tolerance 374px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:18%",
+        "1000-1500:22.5%",
+        "1500-2000:31.4%",
+        "2000-2500:48.9%",
+        "2500-3000:36.3%",
+        "3000-3500:22.3%",
+        "3500-4000:29.4%",
+        "4000-4500:46%",
+        "4500-5000:58%",
+        "5000-5500:30.5%",
+        "5500-6000:52.2%",
+        "6000-6500:30.2%",
+        "7000-7381:35.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-tarife-waerme",
+      "path": "/de/tarife/waerme",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 26.31,
+      "textPct": 20.94,
+      "heightDelta": -192,
+      "originH": 7861,
+      "edsH": 8053,
+      "alignedPct": 19.5,
+      "alignedUsed": true,
+      "totalShift": 312,
+      "steps": [
+        {
+          "y": 1278,
+          "shift": -11,
+          "cumulative": -11
+        },
+        {
+          "y": 1502,
+          "shift": 1,
+          "cumulative": -10
+        },
+        {
+          "y": 1589,
+          "shift": 10,
+          "cumulative": 0
+        },
+        {
+          "y": 1769,
+          "shift": 5,
+          "cumulative": 5
+        },
+        {
+          "y": 2691,
+          "shift": 20,
+          "cumulative": 25
+        },
+        {
+          "y": 5082,
+          "shift": -49,
+          "cumulative": -24
+        },
+        {
+          "y": 6417,
+          "shift": 140,
+          "cumulative": 116
+        },
+        {
+          "y": 7191,
+          "shift": 76,
+          "cumulative": 192
+        }
+      ],
+      "offsetBound": 79,
+      "offsetTolerance": 393,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 19.5% (unaligned 26.31%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:56.7%",
+        "2500-3000:17.5%",
+        "3500-4000:25.6%",
+        "4000-4500:52.1%",
+        "4500-5000:47.4%",
+        "5000-5500:18.4%",
+        "5500-6000:47.1%",
+        "6000-6500:33.9%",
+        "6500-7000:24.9%",
+        "7500-7861:57.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft",
+      "path": "/de/wohnungswirtschaft",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 33.27,
+      "textPct": 31.97,
+      "heightDelta": -672,
+      "originH": 7793,
+      "edsH": 8465,
+      "alignedPct": 33.13,
+      "alignedUsed": true,
+      "totalShift": 948,
+      "steps": [
+        {
+          "y": 169,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 494,
+          "shift": -20,
+          "cumulative": -21
+        },
+        {
+          "y": 648,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 702,
+          "shift": 9,
+          "cumulative": -11
+        },
+        {
+          "y": 1514,
+          "shift": -68,
+          "cumulative": -79
+        },
+        {
+          "y": 2504,
+          "shift": -29,
+          "cumulative": -108
+        },
+        {
+          "y": 3016,
+          "shift": -20,
+          "cumulative": -128
+        },
+        {
+          "y": 3889,
+          "shift": 128,
+          "cumulative": 0
+        },
+        {
+          "y": 7021,
+          "shift": 369,
+          "cumulative": 369
+        },
+        {
+          "y": 7793,
+          "shift": 303,
+          "cumulative": 672
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 389,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Roboto",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 33.13% (unaligned 33.27%) > 10%",
+        "Δh -672px > 5% of 7793"
+      ],
+      "notes": [
+        "font-dead-on-source:Roboto",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:15.2%",
+        "1500-2000:17.1%",
+        "2500-3000:30%",
+        "3000-3500:45.2%",
+        "3500-4000:42.5%",
+        "4000-4500:17.2%",
+        "4500-5000:46%",
+        "5000-5500:45.1%",
+        "5500-6000:45.9%",
+        "6000-6500:80.4%",
+        "6500-7000:44.8%",
+        "7000-7500:15.5%",
+        "7500-7793:72.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+      "path": "/de/wohnungswirtschaft/bautraeger-immobilienentwickler",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 40.84,
+      "textPct": 43.54,
+      "heightDelta": -757,
+      "originH": 8294,
+      "edsH": 9051,
+      "alignedPct": 39.18,
+      "alignedUsed": true,
+      "totalShift": 1243,
+      "steps": [
+        {
+          "y": 2548,
+          "shift": -80,
+          "cumulative": -80
+        },
+        {
+          "y": 2756,
+          "shift": -120,
+          "cumulative": -200
+        },
+        {
+          "y": 3973,
+          "shift": 191,
+          "cumulative": -9
+        },
+        {
+          "y": 4567,
+          "shift": 163,
+          "cumulative": 154
+        },
+        {
+          "y": 5269,
+          "shift": -43,
+          "cumulative": 111
+        },
+        {
+          "y": 7227,
+          "shift": 289,
+          "cumulative": 400
+        },
+        {
+          "y": 8294,
+          "shift": 357,
+          "cumulative": 757
+        }
+      ],
+      "offsetBound": 83,
+      "offsetTolerance": 414,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Roboto",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 39.18% (unaligned 40.84%) > 10%",
+        "Δh -757px > 5% of 8294"
+      ],
+      "notes": [
+        "font-dead-on-source:Roboto",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:16.9%",
+        "2500-3000:45.8%",
+        "3000-3500:56.4%",
+        "3500-4000:55.7%",
+        "5000-5500:34.8%",
+        "5500-6000:71.3%",
+        "6000-6500:85.4%",
+        "6500-7000:83.6%",
+        "7000-7500:91.9%",
+        "7500-8000:31.2%",
+        "8000-8294:72.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-hausverwaltungen",
+      "path": "/de/wohnungswirtschaft/hausverwaltungen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 28.95,
+      "textPct": 36.95,
+      "heightDelta": 90,
+      "originH": 10440,
+      "edsH": 10350,
+      "alignedPct": 9.34,
+      "alignedUsed": true,
+      "totalShift": 684,
+      "steps": [
+        {
+          "y": 167,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 547,
+          "shift": -20,
+          "cumulative": -21
+        },
+        {
+          "y": 684,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 805,
+          "shift": 9,
+          "cumulative": -11
+        },
+        {
+          "y": 1163,
+          "shift": 20,
+          "cumulative": 9
+        },
+        {
+          "y": 1272,
+          "shift": 1,
+          "cumulative": 10
+        },
+        {
+          "y": 1796,
+          "shift": 46,
+          "cumulative": 56
+        },
+        {
+          "y": 2277,
+          "shift": 15,
+          "cumulative": 71
+        },
+        {
+          "y": 3360,
+          "shift": -89,
+          "cumulative": -18
+        },
+        {
+          "y": 3653,
+          "shift": -30,
+          "cumulative": -48
+        },
+        {
+          "y": 3819,
+          "shift": -1,
+          "cumulative": -49
+        },
+        {
+          "y": 4443,
+          "shift": -119,
+          "cumulative": -168
+        }
+      ],
+      "offsetBound": 104,
+      "offsetTolerance": 522,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 21 step(s), 684px total — −1px at y=167, −20px at y=547, +1px at y=684, +9px at y=805, +20px at y=1163, +1px at y=1272, … 15 more (bound 104px) — over the roster tolerance 522px"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:18.2%",
+        "2000-2500:26%",
+        "2500-3000:29.3%",
+        "5000-5500:44.1%",
+        "5500-6000:84.3%",
+        "6000-6500:60.4%",
+        "6500-7000:28.2%",
+        "7000-7500:15.4%",
+        "7500-8000:68.6%",
+        "8000-8500:65.3%",
+        "8500-9000:43.2%",
+        "10000-10350:26.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+      "path": "/de/wohnungswirtschaft/wohnungsbaugesellschaften",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 25.33,
+      "textPct": 29.88,
+      "heightDelta": 441,
+      "originH": 10024,
+      "edsH": 9583,
+      "alignedPct": 23.72,
+      "alignedUsed": true,
+      "totalShift": 441,
+      "steps": [
+        {
+          "y": 6506,
+          "shift": -264,
+          "cumulative": -264
+        },
+        {
+          "y": 6859,
+          "shift": -81,
+          "cumulative": -345
+        },
+        {
+          "y": 7372,
+          "shift": -55,
+          "cumulative": -400
+        },
+        {
+          "y": 9983,
+          "shift": -41,
+          "cumulative": -441
+        }
+      ],
+      "offsetBound": 100,
+      "offsetTolerance": 501,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 23.72% (unaligned 25.33%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:16.5%",
+        "1000-1500:26.2%",
+        "1500-2000:16.8%",
+        "5000-5500:23.9%",
+        "5500-6000:44%",
+        "6000-6500:21.5%",
+        "6500-7000:37.6%",
+        "7000-7500:34.8%",
+        "7500-8000:41.6%",
+        "8000-8500:70.8%",
+        "8500-9000:22.9%",
+        "9000-9500:34.2%",
+        "9500-9583:92.3%"
+      ],
+      "error": null
+    }
+  ]
+}

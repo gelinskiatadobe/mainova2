@@ -1,0 +1,291 @@
+{
+  "a": "stardust/replica/gates/all-360/de-tarife/origin.png",
+  "b": "stardust/replica/gates/all-360/de-tarife/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8961,
+    "mode": "overlap"
+  },
+  "heightDelta": -70,
+  "differingPixels": 259642,
+  "pct": 8.05,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-tarife/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.97,
+  "textBoxes": 129,
+  "textPixels": 502962,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 5.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 29.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 17.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 14.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 10
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3.6
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 9
+    },
+    {
+      "y0": 8500,
+      "y1": 8961,
+      "pct": 24.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.03,
+    "differingPixels": 98828,
+    "compared": {
+      "width": 360,
+      "height": 9055,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 169,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 900,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 3055,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4758,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 5540,
+        "shift": 14,
+        "cumulative": 14
+      },
+      {
+        "y": 6228,
+        "shift": 2,
+        "cumulative": 16
+      },
+      {
+        "y": 6602,
+        "shift": -22,
+        "cumulative": -6
+      },
+      {
+        "y": 8291,
+        "shift": 76,
+        "cumulative": 70
+      }
+    ],
+    "maxOffset": 70,
+    "totalShift": 118,
+    "insertedRows": 94,
+    "deletedRows": 24,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.5,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.7,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.1,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.9,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 9.5,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 2.9,
+        "unaligned": 29.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2,
+        "unaligned": 17.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 6,
+        "unaligned": 14.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 10
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 13.2,
+        "unaligned": 9
+      },
+      {
+        "y0": 8500,
+        "y1": 8961,
+        "pct": 0,
+        "unaligned": 24.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-tarife/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 90,
+    "totalShift": 118,
+    "pass": false
+  },
+  "reason": "offsets: 8 step(s), 118px total — −1px at y=169, +1px at y=900, −1px at y=3055, +1px at y=4758, +14px at y=5540, +2px at y=6228, … 2 more (bound 90px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.live/de/tarife"
+  }
+}

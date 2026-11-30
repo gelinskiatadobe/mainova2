@@ -1,0 +1,814 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T04:43:23.576Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen",
+  "at": "2026-11-23T18:55:28.919Z",
+  "docH": 5772
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/service-unternehmen",
+  "at": "2026-11-24T04:43:23.511Z",
+  "docH": 5772
+ },
+ "results": [
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#31644"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:frau und mann mittleren alters schauen a",
+       "role": "image",
+       "text": "frau und mann mittleren alters schauen auf ein tablet und la",
+       "edsText": "frau und mann mittleren alters schauen auf ein tablet und la",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mainova newsletter und kundenmagazin",
+       "role": "heading",
+       "text": "mainova newsletter und kundenmagazin",
+       "edsText": "mainova newsletter und kundenmagazin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#mainova-newsletter-und-kundenmagazin",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:nichts mehr verpassen mit dem mainova ke",
+       "role": "text",
+       "text": "nichts mehr verpassen mit dem mainova keyaccount newsletter.",
+       "edsText": "nichts mehr verpassen mit dem mainova keyaccount newsletter.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:aktuelles für unternehmen",
+       "role": "link",
+       "text": "aktuelles für unternehmen",
+       "edsText": "aktuelles für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 376,
+        "w": 194,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 376,
+        "w": 194,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 376,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 376,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 648,
+       "w": 328,
+       "h": 432
+      },
+      "eds": {
+       "x": 16,
+       "y": 647,
+       "w": 328,
+       "h": 432
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#20488"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:wissen & hilfe für unternehmen",
+       "role": "image",
+       "text": "wissen & hilfe für unternehmen",
+       "edsText": "wissen & hilfe für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:informationen für geschäftskunden",
+       "role": "heading",
+       "text": "informationen für geschäftskunden",
+       "edsText": "informationen für geschäftskunden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#informationen-für-geschäftskunden",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:unter wissen & hilfe finden unternehmen ",
+       "role": "text",
+       "text": "unter wissen & hilfe finden unternehmen detailinfos zu relev",
+       "edsText": "unter wissen & hilfe finden unternehmen detailinfos zu relev",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 80
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:wissen & hilfe für unternehmen",
+       "role": "link",
+       "text": "wissen & hilfe für unternehmen",
+       "edsText": "wissen & hilfe für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 336,
+        "w": 226,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 336,
+        "w": 226,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 336,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 336,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 1104,
+       "w": 328,
+       "h": 392
+      },
+      "eds": {
+       "x": 16,
+       "y": 1103,
+       "w": 328,
+       "h": 392
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#25378"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:buehne_fuer_unternehmen_tarife",
+       "role": "image",
+       "text": "buehne_fuer_unternehmen_tarife",
+       "edsText": "buehne_fuer_unternehmen_tarife",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:tarife für unternehmen",
+       "role": "heading",
+       "text": "tarife für unternehmen",
+       "edsText": "tarife für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#tarife-für-unternehmen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:flexibel und bedarfsgerecht: mainova ver",
+       "role": "text",
+       "text": "flexibel und bedarfsgerecht: mainova versorgt unternehmen mi",
+       "edsText": "flexibel und bedarfsgerecht: mainova versorgt unternehmen mi",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 80
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:strom- und erdgas-tarife",
+       "role": "link",
+       "text": "strom- und erdgas-tarife",
+       "edsText": "strom- und erdgas-tarife",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 336,
+        "w": 182,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 336,
+        "w": 182,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 336,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 336,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 1520,
+       "w": 328,
+       "h": 391
+      },
+      "eds": {
+       "x": 16,
+       "y": 1519,
+       "w": 328,
+       "h": 391
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 21,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

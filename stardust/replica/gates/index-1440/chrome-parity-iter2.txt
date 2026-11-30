@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.mainova.de/de/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-11-23T09:03:28.196Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 10 paired of 10/10 texts, 4/4 icons
+  region live:  header — outermost <header>, box 0,0 1440×97; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×97; selector body > header
+
+■ footer: ✓ parity — 38 paired of 38/38 texts, 35/35 icons
+  region live:  footer — outermost <footer>, box 0,4205 1440×952; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,4428 1440×952; selector body > footer
+  advisory     REGION OFFSET: page Δy +223px (4205→4428) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T15:10:34.687Z",
+  "url": "https://www.mainova.de/de/stromanbieter-leipzig",
+  "width": 360,
+  "vh": 900,
+  "height": 9127,
+  "settle": true,
+  "chunks": 11,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9127,
+    "pct": 1.94,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    9127,
+    9127
+  ],
+  "noiseFloor": 0.04,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1332,
+      "h": 36,
+      "pct": 1.1
+    },
+    {
+      "y": 1772,
+      "h": 76,
+      "pct": 7.3
+    }
+  ],
+  "variableShare": 1.23,
+  "maskArg": "1332:36,1772:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T15:11:16.568Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

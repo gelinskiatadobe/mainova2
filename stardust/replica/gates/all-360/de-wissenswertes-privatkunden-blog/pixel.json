@@ -1,0 +1,307 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wissenswertes-privatkunden-blog/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wissenswertes-privatkunden-blog/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8751,
+    "mode": "overlap"
+  },
+  "heightDelta": 241,
+  "differingPixels": 820835,
+  "pct": 26.06,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-wissenswertes-privatkunden-blog/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.27,
+  "textBoxes": 170,
+  "textPixels": 566983,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 20.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 24.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 34.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 30.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 31.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 34.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 42.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 42.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 55.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 53.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 9.2
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 10.1
+    },
+    {
+      "y0": 8500,
+      "y1": 8751,
+      "pct": 87.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.84,
+    "differingPixels": 189240,
+    "compared": {
+      "width": 360,
+      "height": 9003,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 166,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2466,
+        "shift": -11,
+        "cumulative": -12
+      },
+      {
+        "y": 3044,
+        "shift": -11,
+        "cumulative": -23
+      },
+      {
+        "y": 3446,
+        "shift": 1,
+        "cumulative": -22
+      },
+      {
+        "y": 3617,
+        "shift": -11,
+        "cumulative": -33
+      },
+      {
+        "y": 3988,
+        "shift": -1,
+        "cumulative": -34
+      },
+      {
+        "y": 4367,
+        "shift": 9,
+        "cumulative": -25
+      },
+      {
+        "y": 4745,
+        "shift": -11,
+        "cumulative": -36
+      },
+      {
+        "y": 5097,
+        "shift": 1,
+        "cumulative": -35
+      },
+      {
+        "y": 5278,
+        "shift": -11,
+        "cumulative": -46
+      },
+      {
+        "y": 5894,
+        "shift": -12,
+        "cumulative": -58
+      },
+      {
+        "y": 6719,
+        "shift": -183,
+        "cumulative": -241
+      }
+    ],
+    "maxOffset": 241,
+    "totalShift": 263,
+    "insertedRows": 11,
+    "deletedRows": 252,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.4,
+        "unaligned": 4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.8,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 8.4,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10.1,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.7,
+        "unaligned": 24.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6.6,
+        "unaligned": 34.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 7.8,
+        "unaligned": 30.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6,
+        "unaligned": 31.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 7.4,
+        "unaligned": 34.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 5.1,
+        "unaligned": 42.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.7,
+        "unaligned": 42.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 43.5,
+        "unaligned": 55.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.3,
+        "unaligned": 53.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 10.1
+      },
+      {
+        "y0": 8500,
+        "y1": 8992,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wissenswertes-privatkunden-blog/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 90,
+    "totalShift": 263,
+    "pass": false
+  },
+  "reason": "offsets: 12 step(s), 263px total — −1px at y=166, −11px at y=2466, −11px at y=3044, +1px at y=3446, −11px at y=3617, −1px at y=3988, … 6 more (bound 90px)"
+}

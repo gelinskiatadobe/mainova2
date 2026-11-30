@@ -1,0 +1,1454 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 92,
+    "concurrency": 3,
+    "originRedirect": {
+      "from": "http://www.mainova.de",
+      "to": "https://www.mainova.de"
+    }
+  },
+  "consent": {
+    "method": "stored-state",
+    "note": "cmp (Tealium CONSENTMGR) consent accepted once via #grant_full_submit button and persisted to the live storage state; second crawl ran with consent given. First crawl (consent not dismissed) superseded. Screenshots of the second crawl still show the dialog (stored consent not honoured across the crawl pool); gate instruments pass --dismiss \"#grant_full_submit button\".",
+    "acceptSelector": "#grant_full_submit button"
+  },
+  "favicon": {
+    "url": "https://www.mainova.de/resource/blob/20342/f8b1632c8c914a7da1635c0b8140a402/00-seite-fuer-zuhause-home-favicon.ico",
+    "file": "assets/favicon.ico"
+  },
+  "crawl": {
+    "failures": [
+      {
+        "url": "http://www.mainova.de/de/0",
+        "slug": "de-0",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      },
+      {
+        "url": "http://www.mainova.de/de/1",
+        "slug": "de-1",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      },
+      {
+        "url": "http://www.mainova.de/de/4",
+        "slug": "de-4",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      },
+      {
+        "url": "http://www.mainova.de/de/5",
+        "slug": "de-5",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      },
+      {
+        "url": "http://www.mainova.de/de/6",
+        "slug": "de-6",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      },
+      {
+        "url": "http://www.mainova.de/de/7",
+        "slug": "de-7",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      },
+      {
+        "url": "http://www.mainova.de/de/wissenswertes/1",
+        "slug": "de-wissenswertes-1",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      },
+      {
+        "url": "http://www.mainova.de/de/wissenswertes/4",
+        "slug": "de-wissenswertes-4",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "note": "planned URL answers 404 on the source (first crawl, 2026-11-23); out of delivery"
+      }
+    ],
+    "degraded": [],
+    "pageTimeoutMs": 120000,
+    "recaptured": [
+      {
+        "slug": "de-wissenswertes-privatkunden-blog",
+        "note": "goto timeout in the batch; recaptured alone (--wait slow, consent accepted)"
+      },
+      {
+        "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+        "note": "goto timeout in the batch; recaptured alone (--wait slow, consent accepted)"
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+        "note": "goto timeout in the batch; recaptured alone (--wait slow, consent accepted)"
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-referenzen",
+        "note": "goto timeout in the batch; recaptured alone (--wait slow, consent accepted)"
+      }
+    ],
+    "droppedDuplicates": [
+      {
+        "url": "http://www.mainova.de/de",
+        "note": "same page as https://www.mainova.de/de/ (slug de); plan slug de kept"
+      }
+    ]
+  },
+  "captureGaps": {
+    "roots": [
+      {
+        "root": "/de",
+        "slug": "de",
+        "linked": 103,
+        "uncaptured": [
+          "/de/ihre-mainova/ueber-uns/engagement",
+          "/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt",
+          "/de/ihre-mainova/ueber-uns/investor-relations",
+          "/de/ihre-mainova/ueber-uns/profil/compliance",
+          "/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+          "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen",
+          "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme",
+          "/de/loesungen/elektromobilitaet/ladestationen",
+          "/de/loesungen/elektromobilitaet/thg-quote-verkaufen",
+          "/de/loesungen/elektromobilitaet/wallbox-kaufen",
+          "/de/onlineservice/login",
+          "/de/onlineservice/uc01/ihre-abschlagsplaene",
+          "/de/onlineservice/uc03/zaehlerstand",
+          "/de/onlineservice/uc10-1/registrierung",
+          "/de/onlineservice/uc12-1/zugangsdaten-anfordern",
+          "/de/onlineservice/uc21/dokumente",
+          "/de/onlineservice/uc28/meine-kundendaten",
+          "/de/onlineservice/uc50-1/zaehlerstand-erfassen",
+          "/de/service/services-ohne-login/chatbot",
+          "/de/service/services-ohne-login/kuendigung",
+          "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz",
+          "/de/service/services-ohne-login/mainova-abschlagsrechner",
+          "/de/service/services-ohne-login/notruf",
+          "/de/service/services-ohne-login/paragraph-22-enfg",
+          "/de/service/services-ohne-login/steuerbare-verbrauchseinrichtungen",
+          "/de/service/services-ohne-login/umzugshilfe",
+          "/de/service/services-ohne-login/widerrufsformular",
+          "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+          "/de/service/services-ohne-login/zahlung-und-bankverbindung",
+          "/de/service/services-vor-ort/main-info-mobil",
+          "/de/service/services-vor-ort/sicherheit-an-der-haustuer",
+          "/de/service/weitere-angebote/freundschaftswerbung",
+          "/de/service/weitere-angebote/mainova-app",
+          "/de/service/weitere-angebote/mainova-newsletter",
+          "/de/service/weitere-angebote/mainova-pulse",
+          "/de/tarife/erdgas/ersatzversorgung-erdgas",
+          "/de/tarife/erdgas/mainova-erdgas-balance",
+          "/de/tarife/erdgas/mainova-erdgas-classic",
+          "/de/tarife/erdgas/mainova-erdgas-direkt",
+          "/de/tarife/erdgas/mainova-erdgas-extra",
+          "/de/tarife/strom/autostrom",
+          "/de/tarife/strom/dynamischer-tarif",
+          "/de/tarife/strom/ersatzversorgung-strom",
+          "/de/tarife/strom/mainova-oeko-option",
+          "/de/tarife/strom/mainova-strom-classic",
+          "/de/tarife/strom/mainova-strom-direkt",
+          "/de/tarife/strom/mainova-strom-extra",
+          "/de/tarife/strom/mainova-strom-kombi",
+          "/de/tarife/strom/mainova-strom-waermepumpe",
+          "/de/tarife/strom/solarstrom-fuer-mieter",
+          "/de/tarife/waerme/anschlussleistung-fuer-fernwaerme",
+          "/de/wissenswertes/faq/erklaervideo-zum-onlineservice-63536",
+          "/de/wissenswertes/privatkunden-blog",
+          "/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508",
+          "/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946",
+          "/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348",
+          "/de/wissenswertes/ratgeber/energiesparen",
+          "/de/wissenswertes/ratgeber/foerdermittelauskunft",
+          "/de/wissenswertes/ratgeber/hilfsangebote",
+          "/de/wissenswertes/ratgeber/mainova-service-pin",
+          "/de/wissenswertes/ratgeber/marktlokations-id",
+          "/de/wissenswertes/ratgeber/preisfakten",
+          "/de/wissenswertes/ratgeber/rechnungserklaerung",
+          "/de/wissenswertes/ratgeber/strom-gas-anmelden",
+          "/de/wissenswertes/ratgeber/stromzaehler-gaszaehler-ablesen",
+          "/de/wissenswertes/ratgeber/wasserqualitaet-und-wasserhaerte-mainova-trinkwasser"
+        ]
+      }
+    ],
+    "detail": "uncaptured first-level targets: de 66"
+  },
+  "dynamicSurface": {
+    "pages": 88,
+    "pagesWithSameSiteData": 88,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ab.mainova.de",
+        "path": "/v/{n}",
+        "query": [],
+        "resourceType": "other",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://ab.mainova.de/v/212",
+        "pages": 88,
+        "examples": [
+          "de",
+          "index",
+          "de-barrierefreiheit"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "portal.epilot.cloud",
+        "path": "/locales/de/entity.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://portal.epilot.cloud/locales/de/entity.json",
+        "pages": 1,
+        "examples": [
+          "de-loesungen-beratungsanfrage-energieloesung"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "journey-config.sls.epilot.io",
+        "path": "/v1/journey/configuration/{uuid}",
+        "query": [
+          "source"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://journey-config.sls.epilot.io/v1/journey/configuration/3e728874-50c3-4992-9492-0d4656094e4b",
+        "pages": 1,
+        "examples": [
+          "de-loesungen-beratungsanfrage-energieloesung"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "design-builder-api.sls.epilot.io",
+        "path": "/v1/designs/{uuid}/parse",
+        "query": [
+          "orgId",
+          "theme"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://design-builder-api.sls.epilot.io/v1/designs/3b4c7e80-2ed6-11eb-a01d-57b5b7931343/parse",
+        "pages": 1,
+        "examples": [
+          "de-loesungen-beratungsanfrage-energieloesung"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "browser-intake-datadoghq.eu",
+        "path": "/api/v2/rum",
+        "query": [
+          "batch_time",
+          "dd-api-key",
+          "dd-evp-origin",
+          "dd-evp-origin-version",
+          "dd-request-id",
+          "ddsource",
+          "ddtags"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://browser-intake-datadoghq.eu/api/v2/rum",
+        "pages": 1,
+        "examples": [
+          "de-loesungen-beratungsanfrage-energieloesung"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 87,
+        "examples": [
+          "de",
+          "index",
+          "de-barrierefreiheit"
+        ]
+      },
+      {
+        "host": "journey.epilot.io",
+        "pages": 1,
+        "examples": [
+          "de-loesungen-beratungsanfrage-energieloesung"
+        ]
+      },
+      {
+        "host": "embed.journey.epilot.io",
+        "pages": 1,
+        "examples": [
+          "de-loesungen-beratungsanfrage-energieloesung"
+        ]
+      },
+      {
+        "host": "www.datadoghq-browser-agent.com",
+        "pages": 1,
+        "examples": [
+          "de-loesungen-beratungsanfrage-energieloesung"
+        ]
+      },
+      {
+        "host": "tags.tiqcdn.com",
+        "pages": 1,
+        "examples": [
+          "de-onlineservice-dashboard"
+        ]
+      },
+      {
+        "host": "mainova-gvl.mehrwerk.de",
+        "pages": 1,
+        "examples": [
+          "de-tarife-mainova-extrawelt"
+        ]
+      },
+      {
+        "host": "cdnjs.cloudflare.com",
+        "pages": 1,
+        "examples": [
+          "de-tarife-mainova-extrawelt"
+        ]
+      },
+      {
+        "host": "www.google-analytics.com",
+        "pages": 1,
+        "examples": [
+          "de-tarife-mainova-extrawelt"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 88,
+        "examples": [
+          "de",
+          "index",
+          "de-barrierefreiheit"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/20342-137114",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 2,
+        "examples": [
+          "de",
+          "index"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/82420-87314",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "Auswahl PLZ",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-befundpruefung-zaehlerstaende"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/71952-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-das-kostet-strom-in-frankfurt"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/154532-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-energieversorger-offenbach"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/24428-25382",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-fuer-unternehmen"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/89282-89282",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "isCustomer",
+          "subject",
+          "onlineServiceIssue",
+          "identification",
+          "803625289",
+          "meterNo",
+          "1193007133",
+          "ibanLegitimation",
+          "2034734394",
+          "1949877916",
+          "changePersonalData",
+          "billingZip"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-ihr-kontakt-zu-mainova-89282"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/159374-137114",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-ihr-stromanbieter-in-ihrer-region"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/24432-89282",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "isCustomer",
+          "subject",
+          "onlineServiceIssue",
+          "identification",
+          "803625289",
+          "meterNo",
+          "1193007133",
+          "ibanLegitimation",
+          "2034734394",
+          "1949877916",
+          "changePersonalData",
+          "billingZip"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-kontakt"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/148676-149654",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-mainova-erfahrungen"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/160156-154674",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "locationZip",
+          "locationCity",
+          "locationStreet",
+          "locationHouseNo",
+          "Lagezusatz",
+          "tenantSalutation",
+          "tenantTitle",
+          "tenantFirstName",
+          "tenantLastName",
+          "tenantCompanyName",
+          "rentalStartDate",
+          "division"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-nutzerwechsel-melden"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/156562-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-strom-aschaffenburg"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/90938-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-strom-hannover"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/154690-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-strom-mainz"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/80020-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-strom-muenchen"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/119346-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-augsburg"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/91292-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-berlin"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/119558-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-bielefeld"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/157696-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-darmstadt"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/123634-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-dresden"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/92050-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-hamburg"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/109274-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-leipzig"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/156296-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-stromanbieter-wiesbaden"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/26724-26808",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-tarife"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/148098-148098",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "salutation",
+          "firstName",
+          "lastName",
+          "1099599344",
+          "Ihr Feedback",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-wir-freuen-uns-auf-ihr-feedback-148098"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/htav/check/164658-145526",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "street",
+          "houseNo",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-wohnungswirtschaft"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/149912-149930",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "isCustomer",
+          "subject",
+          "division",
+          "consumption",
+          "onlineServiceIssue",
+          "803625289",
+          "meterNo",
+          "1193007133",
+          "ibanLegitimation",
+          "2034734394",
+          "1949877916",
+          "changePersonalData"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-fuer-unternehmen-kontaktformular-gwk"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/25378-25382",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-fuer-unternehmen-tarife"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/90928-90452",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "Identifikation",
+          "Zählernummer",
+          "IBAN",
+          "Geburtsdatum alt",
+          "36586054",
+          "IBAN 2",
+          "email",
+          "salutation",
+          "firstName",
+          "lastName",
+          "companyName",
+          "zip"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-kontakt-zugangsdaten-anfordern"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/20372-37232",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "selectValue",
+          "message.long",
+          "salutation",
+          "firstName",
+          "lastName",
+          "phone",
+          "email",
+          "accountId",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-loesungen-energieberater-finden"
+        ]
+      },
+      {
+        "action": "https://sso.mainova.de/auth/realms/mainova_onlineservice/login-actions/authenticate",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-onlineservice-dashboard"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/26840-29398",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[GAS]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-tarife-erdgas"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/27130-27216",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[WATER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-tarife-mainova-aqua-classic"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/26838-29400",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[CAR_POWER]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-tarife-strom"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/htav/check/153120-145526",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "street",
+          "houseNo",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-tarife-waerme"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/164666-66832",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "zipAndCity",
+          "consumptions[ELECTRICITY]",
+          "consumptions[GAS]",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-wohnungswirtschaft-hausverwaltungen"
+        ]
+      },
+      {
+        "action": "https://www.mainova.de/de/cfsrq/58578-171238",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "salutation",
+          "firstName",
+          "lastName",
+          "companyName",
+          "phone",
+          "email",
+          "message",
+          "acceptTerms",
+          "ncformfield"
+        ],
+        "pages": 1,
+        "examples": [
+          "de-fuer-unternehmen-loesungen-energie-contracting"
+        ]
+      }
+    ]
+  },
+  "visionCheck": [
+    {
+      "slug": "de-barrierefreiheit",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-befundpruefung-zaehlerstaende",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-das-kostet-strom-in-frankfurt",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-datenschutz",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-energie-fuer-junge-koepfe",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-energieversorger-offenbach",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fernwaerme-stellenangebote",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-kontaktformular-gwk",
+      "verdict": "suspect",
+      "notes": "form body not rendered in the capture (envelope icon only)"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-referenzen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-service-unternehmen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen-tarife",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-fuer-unternehmen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-ihr-kontakt-zu-mainova-89282",
+      "verdict": "suspect",
+      "notes": "form body not rendered in the capture"
+    },
+    {
+      "slug": "de-ihr-stromanbieter-in-ihrer-region",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-ihre-mainova-karriere",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-ihre-mainova-politische-positionen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-ihre-mainova-presse",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-ihre-mainova-ueber-uns",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-ihre-mainova",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-impressum",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-karriere-verteiler",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-kontakt-servicecenter",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-kontakt-zugangsdaten-anfordern",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-kontakt",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen-beratungsanfrage-energieloesung",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen-elektromobilitaet",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen-energieausweis-erstellen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen-energieberater-finden",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen-home-energy-management-system",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen-photovoltaik-beratung",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen-waermepumpe",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-loesungen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-mainova-erfahrungen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-mainova-plus-teilnahmebedingungen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-nutzerwechsel-melden",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-nutzungsbedingungen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-onlineservice-dashboard",
+      "verdict": "suspect",
+      "notes": "login widget under the consent dialog; near-empty utility page"
+    },
+    {
+      "slug": "de-service-kundenservice-online",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-service-plus",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-service-services-ohne-login",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-service-services-vor-ort",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-service-weitere-angebote",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-service",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-strom-aschaffenburg",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-strom-hannover",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-strom-mainz",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-strom-muenchen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-augsburg",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-berlin",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-bielefeld",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-darmstadt",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-dresden",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-hamburg",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-leipzig",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromanbieter-wiesbaden",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-suche",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-tarife-erdgas",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-tarife-mainova-aqua-classic",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-tarife-mainova-extrawelt",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-tarife-strom",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-tarife-waerme",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-tarife",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-tealium-visitor-id-61206",
+      "verdict": "suspect",
+      "notes": "near-empty utility page (visitor-id widget)"
+    },
+    {
+      "slug": "de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "verdict": "suspect",
+      "notes": "near-empty page: H1 only"
+    },
+    {
+      "slug": "de-wir-freuen-uns-auf-ihr-feedback-148098",
+      "verdict": "suspect",
+      "notes": "feedback form top under the consent dialog; no headings"
+    },
+    {
+      "slug": "de-wissenswertes-energie-kompakt",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wissenswertes-faq",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wissenswertes-podcast",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wissenswertes-privatkunden-blog",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wissenswertes-ratgeber",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wissenswertes",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wohnungswirtschaft-hausverwaltungen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wohnungswirtschaft-immonews",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-wohnungswirtschaft",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de-zaehlerstand-mitteilen",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "de",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    },
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "content rendered; consent dialog (Tealium CONSENTMGR) overlays the first viewport in the screenshot only — page text records are clean"
+    }
+  ]
+}

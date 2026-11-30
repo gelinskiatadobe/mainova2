@@ -1,0 +1,327 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wohnungswirtschaft-bautraeger-immobilienentwickler/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wohnungswirtschaft-bautraeger-immobilienentwickler/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9222,
+    "mode": "overlap"
+  },
+  "heightDelta": -9,
+  "differingPixels": 553543,
+  "pct": 16.67,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft-bautraeger-immobilienentwickler/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.09,
+  "textBoxes": 180,
+  "textPixels": 696352,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 16.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 14.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 18.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 34
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 18.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 15.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 10.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 19.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 28.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 21.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 22.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 26.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 13.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 6.1
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 9.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9222,
+      "pct": 5.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.89,
+    "differingPixels": 96425,
+    "compared": {
+      "width": 360,
+      "height": 9271,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 554,
+        "shift": -21,
+        "cumulative": -21
+      },
+      {
+        "y": 692,
+        "shift": 1,
+        "cumulative": -20
+      },
+      {
+        "y": 779,
+        "shift": 10,
+        "cumulative": -10
+      },
+      {
+        "y": 1422,
+        "shift": -10,
+        "cumulative": -20
+      },
+      {
+        "y": 3909,
+        "shift": 22,
+        "cumulative": 2
+      },
+      {
+        "y": 4491,
+        "shift": 13,
+        "cumulative": 15
+      },
+      {
+        "y": 4983,
+        "shift": -6,
+        "cumulative": 9
+      },
+      {
+        "y": 5378,
+        "shift": 1,
+        "cumulative": 10
+      },
+      {
+        "y": 5825,
+        "shift": -1,
+        "cumulative": 9
+      },
+      {
+        "y": 6302,
+        "shift": 1,
+        "cumulative": 10
+      },
+      {
+        "y": 6450,
+        "shift": -1,
+        "cumulative": 9
+      },
+      {
+        "y": 9023,
+        "shift": 1,
+        "cumulative": 10
+      },
+      {
+        "y": 9181,
+        "shift": -1,
+        "cumulative": 9
+      }
+    ],
+    "maxOffset": 21,
+    "totalShift": 89,
+    "insertedRows": 49,
+    "deletedRows": 40,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.3,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 6.8,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.7,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.4,
+        "unaligned": 14.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 34
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 9.1,
+        "unaligned": 18.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 8.9,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.6,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.5,
+        "unaligned": 19.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 2.9,
+        "unaligned": 28.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.8,
+        "unaligned": 21.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 2.1,
+        "unaligned": 22.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 5,
+        "unaligned": 26.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.7,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.7,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.1,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9222,
+        "pct": 0.9,
+        "unaligned": 5.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft-bautraeger-immobilienentwickler/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 92,
+    "totalShift": 89,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/bautraeger-immobilienentwickler"
+  }
+}

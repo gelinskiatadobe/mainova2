@@ -1,0 +1,75 @@
+{
+  "slug": "de-service-plus",
+  "type": "listing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [],
+  "widgets": [],
+  "slotsFilled": [
+    "div",
+    "spacer",
+    "container--module",
+    "spacer",
+    "container--module",
+    "spacer",
+    "container--module",
+    "spacer",
+    "container--module",
+    "spacer"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "55896c60ffc3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Mainova Plus: Vorteilswelt exklusiv für Kundinnen und Kunden",
+    "description": null,
+    "canonical": null,
+    "lang": null
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Mainova Plus: Vorteilswelt exklusiv für Kundinnen und Kunden",
+    "url": "https://www.mainova.de/de/service/plus"
+  },
+  "migratedAt": "2026-11-23T17:26:20Z",
+  "designMdSha": "6e3935d81524",
+  "designJsonSha": "518176fda2cd",
+  "sourceCurrentSha": "34de907e2bc7",
+  "sourceProposedSha": "1dcbd2636b42",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/service/plus/vorteilswelt-angebote",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-newsletter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/plus/gemeinsam-durchblicken-online-seminare-von-mainova",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/service/plus/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "de/service/plus/_meta.json",
+  "driverVersion": "1"
+}

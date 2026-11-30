@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T19-32-33-127Z",
+          "at": "2026-11-23T19:32:33.129Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T20-46-58-590Z",
+          "at": "2026-11-23T20:46:58.595Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T21-41-13-106Z",
+          "at": "2026-11-23T21:41:13.106Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T03-21-46-784Z",
+          "at": "2026-11-24T03:21:46.795Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-24T04-22-08-865Z",
+          "at": "2026-11-24T04:22:08.874Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "content MISSING 2 = authored carousel slide 7 offscreen at capture (in served DOM); pixel aligned 8.12% Δh 258 clip 0 — override gates/all-1440/overrides.json",
+          "at": "2026-11-23T20:51:34.625Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

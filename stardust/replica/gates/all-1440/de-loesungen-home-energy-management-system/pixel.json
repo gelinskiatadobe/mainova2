@@ -1,0 +1,296 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-loesungen-home-energy-management-system/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-loesungen-home-energy-management-system/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8983,
+    "mode": "overlap"
+  },
+  "heightDelta": -105,
+  "differingPixels": 1499810,
+  "pct": 11.59,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-loesungen-home-energy-management-system/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 25.15,
+  "textBoxes": 239,
+  "textPixels": 1755971,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 7.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 11.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 19.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 6.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 8.5
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 40.7
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 23.3
+    },
+    {
+      "y0": 8500,
+      "y1": 8983,
+      "pct": 19.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.81,
+    "differingPixels": 499987,
+    "compared": {
+      "width": 1440,
+      "height": 9109,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 976,
+        "shift": -20,
+        "cumulative": -20
+      },
+      {
+        "y": 2470,
+        "shift": 9,
+        "cumulative": -11
+      },
+      {
+        "y": 2650,
+        "shift": -1,
+        "cumulative": -12
+      },
+      {
+        "y": 2975,
+        "shift": 1,
+        "cumulative": -11
+      },
+      {
+        "y": 3331,
+        "shift": 59,
+        "cumulative": 48
+      },
+      {
+        "y": 5081,
+        "shift": 10,
+        "cumulative": 58
+      },
+      {
+        "y": 5242,
+        "shift": 7,
+        "cumulative": 65
+      },
+      {
+        "y": 5929,
+        "shift": 30,
+        "cumulative": 95
+      },
+      {
+        "y": 7225,
+        "shift": 10,
+        "cumulative": 105
+      }
+    ],
+    "maxOffset": 105,
+    "totalShift": 147,
+    "insertedRows": 126,
+    "deletedRows": 21,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 11.7,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.9,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7.5,
+        "unaligned": 7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.9,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 12,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 6.1,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 9.2,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4.1,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 8.1,
+        "unaligned": 19.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.3,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.5,
+        "unaligned": 40.7
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 23.3
+      },
+      {
+        "y0": 8500,
+        "y1": 8983,
+        "pct": 0,
+        "unaligned": 19.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-loesungen-home-energy-management-system/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 90,
+    "totalShift": 147,
+    "pass": false
+  },
+  "reason": "offsets: 9 step(s), 147px total — −20px at y=976, +9px at y=2470, −1px at y=2650, +1px at y=2975, +59px at y=3331, +10px at y=5081, … 3 more (bound 90px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/home-energy-management-system"
+  }
+}

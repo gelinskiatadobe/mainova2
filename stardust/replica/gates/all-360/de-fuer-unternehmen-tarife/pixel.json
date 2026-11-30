@@ -1,0 +1,221 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-tarife/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-tarife/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5377,
+    "mode": "overlap"
+  },
+  "heightDelta": 11,
+  "differingPixels": 320121,
+  "pct": 16.65,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-tarife/diff.png",
+  "masks": [
+    {
+      "yA": 672,
+      "h": 36,
+      "yB": 672
+    }
+  ],
+  "maskedRows": 36,
+  "textPct": 21.9,
+  "textBoxes": 72,
+  "textPixels": 275156,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 26.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 36.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 18.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 27.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 19.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5377,
+      "pct": 7.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.51,
+    "differingPixels": 28981,
+    "compared": {
+      "width": 360,
+      "height": 5344,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 169,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 637,
+        "shift": -10,
+        "cumulative": -11
+      },
+      {
+        "y": 1357,
+        "shift": -1,
+        "cumulative": -12
+      },
+      {
+        "y": 1877,
+        "shift": 1,
+        "cumulative": -11
+      },
+      {
+        "y": 2287,
+        "shift": -1,
+        "cumulative": -12
+      },
+      {
+        "y": 2741,
+        "shift": 1,
+        "cumulative": -11
+      },
+      {
+        "y": 5188,
+        "shift": -1,
+        "cumulative": -12
+      },
+      {
+        "y": 5349,
+        "shift": 1,
+        "cumulative": -11
+      }
+    ],
+    "maxOffset": 12,
+    "totalShift": 17,
+    "insertedRows": 3,
+    "deletedRows": 14,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.6,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.3,
+        "unaligned": 26.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.6,
+        "unaligned": 36.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.7,
+        "unaligned": 18.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.8,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.5,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.5,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5388,
+        "pct": 0.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-tarife/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 17,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/tarife"
+  }
+}

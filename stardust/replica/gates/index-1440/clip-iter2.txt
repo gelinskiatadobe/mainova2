@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/index-proposed.html @ 1440px — docH 5380, 116 text nodes, 91 controls (HTTP 200, chrome)
+  🔴 CONTROL CLIPPED        ×6     in div.articles__img  div.articles > article.articles__item > div.articles__img > a  ""  cut 4px
+Clipped: 6 (text clipped 0, text hidden 0, controls hidden 0, controls clipped 6; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/index-1440/clip-iter2.json

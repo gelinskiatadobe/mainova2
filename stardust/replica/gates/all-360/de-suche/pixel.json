@@ -1,0 +1,102 @@
+{
+  "a": "stardust/replica/gates/all-360/de-suche/origin.png",
+  "b": "stardust/replica/gates/all-360/de-suche/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1918,
+    "mode": "overlap"
+  },
+  "heightDelta": 48,
+  "differingPixels": 75243,
+  "pct": 10.9,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-suche/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.17,
+  "textBoxes": 25,
+  "textPixels": 53628,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 12.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 11.7
+    },
+    {
+      "y0": 1500,
+      "y1": 1918,
+      "pct": 17.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.92,
+    "differingPixels": 27717,
+    "compared": {
+      "width": 360,
+      "height": 1966,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 513,
+        "shift": -48,
+        "cumulative": -48
+      }
+    ],
+    "maxOffset": 48,
+    "totalShift": 48,
+    "insertedRows": 0,
+    "deletedRows": 48,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 12.4,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 1500,
+        "y1": 1966,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-suche/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 20,
+    "totalShift": 48,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 48px total — −48px at y=513 (bound 20px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/suche"
+  }
+}

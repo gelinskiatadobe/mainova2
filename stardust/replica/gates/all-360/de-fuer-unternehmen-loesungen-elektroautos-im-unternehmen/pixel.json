@@ -1,0 +1,305 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7127,
+    "mode": "overlap"
+  },
+  "heightDelta": -14,
+  "differingPixels": 567687,
+  "pct": 23.02,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/diff.png",
+  "masks": [
+    {
+      "yA": 1072,
+      "h": 276,
+      "yB": 1072
+    }
+  ],
+  "maskedRows": 276,
+  "textPct": 21.3,
+  "textBoxes": 114,
+  "textPixels": 439863,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 10.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 44.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 34.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 37.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 35.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 32.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 34.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 37.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 10.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 10.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 5.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 12.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7127,
+      "pct": 2.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.23,
+    "differingPixels": 80141,
+    "compared": {
+      "width": 360,
+      "height": 6893,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 161,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1348,
+        "shift": 31,
+        "cumulative": 30
+      },
+      {
+        "y": 1784,
+        "shift": -1,
+        "cumulative": 29
+      },
+      {
+        "y": 1924,
+        "shift": 1,
+        "cumulative": 30
+      },
+      {
+        "y": 2198,
+        "shift": -1,
+        "cumulative": 29
+      },
+      {
+        "y": 2340,
+        "shift": 1,
+        "cumulative": 30
+      },
+      {
+        "y": 3978,
+        "shift": -1,
+        "cumulative": 29
+      },
+      {
+        "y": 4120,
+        "shift": 1,
+        "cumulative": 30
+      },
+      {
+        "y": 4417,
+        "shift": -1,
+        "cumulative": 29
+      },
+      {
+        "y": 4576,
+        "shift": 6,
+        "cumulative": 35
+      },
+      {
+        "y": 4809,
+        "shift": -1,
+        "cumulative": 34
+      },
+      {
+        "y": 4952,
+        "shift": 1,
+        "cumulative": 35
+      },
+      {
+        "y": 5381,
+        "shift": 2,
+        "cumulative": 37
+      },
+      {
+        "y": 5564,
+        "shift": -16,
+        "cumulative": 21
+      },
+      {
+        "y": 5638,
+        "shift": -6,
+        "cumulative": 15
+      },
+      {
+        "y": 6728,
+        "shift": -1,
+        "cumulative": 14
+      }
+    ],
+    "maxOffset": 37,
+    "totalShift": 72,
+    "insertedRows": 43,
+    "deletedRows": 29,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.5,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 11.8,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 44.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.2,
+        "unaligned": 34.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.7,
+        "unaligned": 37.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.5,
+        "unaligned": 35.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.3,
+        "unaligned": 32.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.1,
+        "unaligned": 34.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2.8,
+        "unaligned": 37.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.8,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 6,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.6,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.8,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7127,
+        "pct": 0,
+        "unaligned": 2.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 71,
+    "totalShift": 72,
+    "pass": false
+  },
+  "reason": "offsets: 16 step(s), 72px total — −1px at y=161, +31px at y=1348, −1px at y=1784, +1px at y=1924, −1px at y=2198, +1px at y=2340, … 10 more (bound 71px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 3.17%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen"
+  }
+}

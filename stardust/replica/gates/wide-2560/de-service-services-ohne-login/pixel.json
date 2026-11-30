@@ -1,0 +1,186 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-service-services-ohne-login/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-service-services-ohne-login/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5663,
+    "mode": "overlap"
+  },
+  "heightDelta": 37,
+  "differingPixels": 1348661,
+  "pct": 9.3,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-service-services-ohne-login/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 18.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 15.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 16
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 18.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.5
+    },
+    {
+      "y0": 5500,
+      "y1": 5663,
+      "pct": 24
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.78,
+    "differingPixels": 113521,
+    "compared": {
+      "width": 2560,
+      "height": 5700,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1718,
+        "shift": -37,
+        "cumulative": -37
+      }
+    ],
+    "maxOffset": 37,
+    "totalShift": 37,
+    "insertedRows": 0,
+    "deletedRows": 37,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.5,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.6,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 16
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 5500,
+        "y1": 5700,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-service-services-ohne-login/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 57,
+    "totalShift": 37,
+    "pass": true
+  },
+  "reason": null
+}

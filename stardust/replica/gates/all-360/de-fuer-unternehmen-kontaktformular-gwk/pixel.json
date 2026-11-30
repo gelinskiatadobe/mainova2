@@ -1,0 +1,102 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-kontaktformular-gwk/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-kontaktformular-gwk/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1806,
+    "mode": "overlap"
+  },
+  "heightDelta": 72,
+  "differingPixels": 97672,
+  "pct": 15.02,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-kontaktformular-gwk/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.47,
+  "textBoxes": 28,
+  "textPixels": 69830,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 8.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 16.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 13.4
+    },
+    {
+      "y0": 1500,
+      "y1": 1806,
+      "pct": 25.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.66,
+    "differingPixels": 38266,
+    "compared": {
+      "width": 360,
+      "height": 1878,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 398,
+        "shift": -72,
+        "cumulative": -72
+      }
+    ],
+    "maxOffset": 72,
+    "totalShift": 72,
+    "insertedRows": 0,
+    "deletedRows": 72,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 14.9,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 6.4,
+        "unaligned": 16.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 1500,
+        "y1": 1878,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-kontaktformular-gwk/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 19,
+    "totalShift": 72,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 72px total — −72px at y=398 (bound 19px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/kontaktformular-gwk"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-referenzen/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-referenzen/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5076,
+    "mode": "overlap"
+  },
+  "heightDelta": 3,
+  "differingPixels": 1117238,
+  "pct": 8.6,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-referenzen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 27.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5076,
+      "pct": 1.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.04,
+    "differingPixels": 533485,
+    "compared": {
+      "width": 2560,
+      "height": 5163,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 954,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1044,
+        "shift": -10,
+        "cumulative": -11
+      },
+      {
+        "y": 3370,
+        "shift": -24,
+        "cumulative": -35
+      },
+      {
+        "y": 3653,
+        "shift": -23,
+        "cumulative": -58
+      },
+      {
+        "y": 3815,
+        "shift": -16,
+        "cumulative": -74
+      },
+      {
+        "y": 3887,
+        "shift": -10,
+        "cumulative": -84
+      },
+      {
+        "y": 4205,
+        "shift": -3,
+        "cumulative": -87
+      },
+      {
+        "y": 4963,
+        "shift": 84,
+        "cumulative": -3
+      }
+    ],
+    "maxOffset": 87,
+    "totalShift": 171,
+    "insertedRows": 84,
+    "deletedRows": 87,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.5,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.3,
+        "unaligned": 12.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.3,
+        "unaligned": 2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 10.1,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.2,
+        "unaligned": 27.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 14.7,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5079,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-referenzen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 51,
+    "totalShift": 171,
+    "pass": false
+  },
+  "reason": "offsets: 8 step(s), 171px total — −1px at y=954, −10px at y=1044, −24px at y=3370, −23px at y=3653, −16px at y=3815, −10px at y=3887, … 2 more (bound 51px)"
+}

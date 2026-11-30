@@ -1,0 +1,881 @@
+{
+  "generatedAt": "2026-11-24T06:22:56.500Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "http://www.mainova.de/",
+    "liveHost": "main--67dd1727--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 92,
+    "prototyped": 90,
+    "deployed": 90,
+    "optimised": 0
+  },
+  "stageExclusive": {
+    "identified": 2,
+    "prototyped": 0,
+    "deployed": 90,
+    "optimised": 0
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "stage": "deployed",
+      "templateId": "index",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-onlineservice-dashboard",
+      "path": "/auth/realms/mainova_onlineservice/protocol/openid-connect/auth",
+      "stage": "identified",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "de",
+      "path": "/de/",
+      "stage": "deployed",
+      "templateId": "landing",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-barrierefreiheit",
+      "path": "/de/barrierefreiheit",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-befundpruefung-zaehlerstaende",
+      "path": "/de/befundpruefung-zaehlerstaende",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-das-kostet-strom-in-frankfurt",
+      "path": "/de/das-kostet-strom-in-frankfurt",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-datenschutz",
+      "path": "/de/datenschutz",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-energie-fuer-junge-koepfe",
+      "path": "/de/energie-fuer-junge-koepfe",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-energieversorger-offenbach",
+      "path": "/de/energieversorger-offenbach",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fernwaerme-stellenangebote",
+      "path": "/de/fernwaerme-stellenangebote",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen",
+      "path": "/de/fuer-unternehmen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog",
+      "path": "/de/fuer-unternehmen/blog",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+      "path": "/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+      "path": "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+      "path": "/de/fuer-unternehmen/blog/green-energy-summit-148710",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-kontaktformular-gwk",
+      "path": "/de/fuer-unternehmen/kontaktformular-gwk",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen",
+      "path": "/de/fuer-unternehmen/loesungen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "path": "/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+      "path": "/de/fuer-unternehmen/loesungen/energie-contracting",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+      "path": "/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "path": "/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "path": "/de/fuer-unternehmen/loesungen/energieeffizienz-steigern",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-referenzen",
+      "path": "/de/fuer-unternehmen/loesungen/referenzen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-service-unternehmen",
+      "path": "/de/fuer-unternehmen/service-unternehmen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-fuer-unternehmen-tarife",
+      "path": "/de/fuer-unternehmen/tarife",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-ihr-kontakt-zu-mainova-89282",
+      "path": "/de/ihr-kontakt-zu-mainova-89282",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-ihr-stromanbieter-in-ihrer-region",
+      "path": "/de/ihr-stromanbieter-in-ihrer-region",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-ihre-mainova",
+      "path": "/de/ihre-mainova",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-ihre-mainova-karriere",
+      "path": "/de/ihre-mainova/karriere",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-karriere-verteiler",
+      "path": "/de/ihre-mainova/karriere",
+      "stage": "identified",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "path": "/de/ihre-mainova/nachhaltigkeit-bei-mainova",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-ihre-mainova-politische-positionen",
+      "path": "/de/ihre-mainova/politische-positionen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-ihre-mainova-presse",
+      "path": "/de/ihre-mainova/presse",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-ihre-mainova-ueber-uns",
+      "path": "/de/ihre-mainova/ueber-uns",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-impressum",
+      "path": "/de/impressum",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "path": "/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-kontakt",
+      "path": "/de/kontakt",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-kontakt-servicecenter",
+      "path": "/de/kontakt/servicecenter",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-kontakt-zugangsdaten-anfordern",
+      "path": "/de/kontakt/zugangsdaten-anfordern",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen",
+      "path": "/de/loesungen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen-beratungsanfrage-energieloesung",
+      "path": "/de/loesungen/beratungsanfrage-energieloesung",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen-elektromobilitaet",
+      "path": "/de/loesungen/elektromobilitaet",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen-energieausweis-erstellen",
+      "path": "/de/loesungen/energieausweis-erstellen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen-energieberater-finden",
+      "path": "/de/loesungen/energieberater-finden",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen-home-energy-management-system",
+      "path": "/de/loesungen/home-energy-management-system",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen-photovoltaik-beratung",
+      "path": "/de/loesungen/photovoltaik-beratung",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-loesungen-waermepumpe",
+      "path": "/de/loesungen/waermepumpe",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-mainova-erfahrungen",
+      "path": "/de/mainova-erfahrungen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-mainova-plus-teilnahmebedingungen",
+      "path": "/de/mainova-plus-teilnahmebedingungen",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-nutzerwechsel-melden",
+      "path": "/de/nutzerwechsel-melden",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-nutzungsbedingungen",
+      "path": "/de/nutzungsbedingungen",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-service",
+      "path": "/de/service",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-service-kundenservice-online",
+      "path": "/de/service/kundenservice-online",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-service-plus",
+      "path": "/de/service/plus",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-service-services-ohne-login",
+      "path": "/de/service/services-ohne-login",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-service-services-vor-ort",
+      "path": "/de/service/services-vor-ort",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-service-weitere-angebote",
+      "path": "/de/service/weitere-angebote",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-strom-aschaffenburg",
+      "path": "/de/strom-aschaffenburg",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-strom-hannover",
+      "path": "/de/strom-hannover",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-strom-mainz",
+      "path": "/de/strom-mainz",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-strom-muenchen",
+      "path": "/de/strom-muenchen",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-augsburg",
+      "path": "/de/stromanbieter-augsburg",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-berlin",
+      "path": "/de/stromanbieter-berlin",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-bielefeld",
+      "path": "/de/stromanbieter-bielefeld",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-darmstadt",
+      "path": "/de/stromanbieter-darmstadt",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-dresden",
+      "path": "/de/stromanbieter-dresden",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-hamburg",
+      "path": "/de/stromanbieter-hamburg",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-leipzig",
+      "path": "/de/stromanbieter-leipzig",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromanbieter-wiesbaden",
+      "path": "/de/stromanbieter-wiesbaden",
+      "stage": "deployed",
+      "templateId": "city",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "path": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-suche",
+      "path": "/de/suche",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-tarife",
+      "path": "/de/tarife",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-tarife-erdgas",
+      "path": "/de/tarife/erdgas",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-tarife-mainova-aqua-classic",
+      "path": "/de/tarife/mainova-aqua-classic",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-tarife-mainova-extrawelt",
+      "path": "/de/tarife/mainova-extrawelt",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-tarife-strom",
+      "path": "/de/tarife/strom",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-tarife-waerme",
+      "path": "/de/tarife/waerme",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-tealium-visitor-id-61206",
+      "path": "/de/tealium-visitor-id-61206",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "path": "/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wir-freuen-uns-auf-ihr-feedback-148098",
+      "path": "/de/wir-freuen-uns-auf-ihr-feedback-148098",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wissenswertes",
+      "path": "/de/wissenswertes",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wissenswertes-energie-kompakt",
+      "path": "/de/wissenswertes/energie-kompakt",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wissenswertes-faq",
+      "path": "/de/wissenswertes/faq",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wissenswertes-podcast",
+      "path": "/de/wissenswertes/podcast",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wissenswertes-privatkunden-blog",
+      "path": "/de/wissenswertes/privatkunden-blog",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wissenswertes-ratgeber",
+      "path": "/de/wissenswertes/ratgeber",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wohnungswirtschaft",
+      "path": "/de/wohnungswirtschaft",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+      "path": "/de/wohnungswirtschaft/bautraeger-immobilienentwickler",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wohnungswirtschaft-hausverwaltungen",
+      "path": "/de/wohnungswirtschaft/hausverwaltungen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wohnungswirtschaft-immonews",
+      "path": "/de/wohnungswirtschaft/immonews",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+      "path": "/de/wohnungswirtschaft/wohnungsbaugesellschaften",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-zaehlerstand-mitteilen",
+      "path": "/de/zaehlerstand-mitteilen",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    }
+  ],
+  "templates": [
+    {
+      "id": "article",
+      "archetype": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+      "pageCount": 3,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 3,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "city",
+      "archetype": "de-das-kostet-strom-in-frankfurt",
+      "pageCount": 14,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 14,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "form",
+      "archetype": "de-fuer-unternehmen-kontaktformular-gwk",
+      "pageCount": 11,
+      "stages": {
+        "identified": 1,
+        "prototyped": 0,
+        "deployed": 10,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "index",
+      "archetype": "index",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "landing",
+      "archetype": "de",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "listing",
+      "archetype": "de-fuer-unternehmen",
+      "pageCount": 22,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 22,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "program",
+      "archetype": "de-befundpruefung-zaehlerstaende",
+      "pageCount": 33,
+      "stages": {
+        "identified": 1,
+        "prototyped": 0,
+        "deployed": 32,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "static",
+      "archetype": "de-barrierefreiheit",
+      "pageCount": 7,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 7,
+        "optimised": 0
+      }
+    }
+  ],
+  "blocks": {
+    "total": 8,
+    "converted": 0
+  },
+  "quality": {
+    "overall": 65,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 96,
+      "content-conversion": null,
+      "ai-search": 0,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 90,
+      "P3": 1
+    },
+    "history": [
+      65
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "platform-migration": 91,
+      "out-of-scope": 14
+    },
+    "byAutofix": {
+      "pending": 91
+    }
+  }
+}

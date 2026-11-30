@@ -1,0 +1,211 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5680,
+    "mode": "overlap"
+  },
+  "heightDelta": 65,
+  "differingPixels": 1317257,
+  "pct": 16.1,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.77,
+  "textBoxes": 115,
+  "textPixels": 723935,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 34.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 26.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 14.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 9.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 48
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.4
+    },
+    {
+      "y0": 5500,
+      "y1": 5680,
+      "pct": 36.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.42,
+    "differingPixels": 283948,
+    "compared": {
+      "width": 1440,
+      "height": 5760,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1142,
+        "shift": -15,
+        "cumulative": -15
+      },
+      {
+        "y": 1397,
+        "shift": -1,
+        "cumulative": -16
+      },
+      {
+        "y": 2089,
+        "shift": -16,
+        "cumulative": -32
+      },
+      {
+        "y": 3299,
+        "shift": 15,
+        "cumulative": -17
+      },
+      {
+        "y": 3834,
+        "shift": -45,
+        "cumulative": -62
+      },
+      {
+        "y": 4871,
+        "shift": -3,
+        "cumulative": -65
+      }
+    ],
+    "maxOffset": 65,
+    "totalShift": 95,
+    "insertedRows": 15,
+    "deletedRows": 80,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.8,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.6,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.2,
+        "unaligned": 34.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 26.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.4,
+        "unaligned": 14.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 10.4,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.2,
+        "unaligned": 5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.4,
+        "unaligned": 48
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 5500,
+        "y1": 5745,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 57,
+    "totalShift": 95,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 95px total — −15px at y=1142, −1px at y=1397, −16px at y=2089, +15px at y=3299, −45px at y=3834, −3px at y=4871 (bound 57px)"
+}

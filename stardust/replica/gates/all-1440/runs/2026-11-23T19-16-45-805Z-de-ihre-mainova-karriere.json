@@ -1,0 +1,1327 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T19:16:45.804Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-ihre-mainova-karriere",
+      "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "de-ihre-mainova-politische-positionen",
+      "de-ihre-mainova-ueber-uns",
+      "de-kontakt-servicecenter",
+      "de-loesungen-elektromobilitaet",
+      "de-loesungen-energieausweis-erstellen",
+      "de-loesungen-energieberater-finden",
+      "de-loesungen-home-energy-management-system",
+      "de-loesungen-photovoltaik-beratung",
+      "de-mainova-erfahrungen",
+      "de-fernwaerme-stellenangebote",
+      "de-befundpruefung-zaehlerstaende"
+    ]
+  },
+  "totals": {
+    "pages": 13,
+    "pass": 0,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 11,
+    "error": 2,
+    "probeErrors": 0,
+    "failPixel": 7,
+    "failHeight": 6,
+    "failClip": 0,
+    "failContent": 6,
+    "failUnits": 2,
+    "unitsNotDeclared": 11,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 1,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 3,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 2,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-befundpruefung-zaehlerstaende",
+      "path": "/de/befundpruefung-zaehlerstaende",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.01,
+      "textPct": 25.09,
+      "heightDelta": -190,
+      "originH": 5511,
+      "edsH": 5701,
+      "alignedPct": 6.11,
+      "alignedUsed": true,
+      "totalShift": 214,
+      "steps": [
+        {
+          "y": 2564,
+          "shift": 33,
+          "cumulative": 33
+        },
+        {
+          "y": 3689,
+          "shift": 169,
+          "cumulative": 202
+        },
+        {
+          "y": 4449,
+          "shift": -12,
+          "cumulative": 190
+        }
+      ],
+      "offsetBound": 55,
+      "offsetTolerance": 275,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 3 hidden 0 missing 6"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 214px total, largest step 169px (strict bound 55px, tolerance 275px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 33,
+        "off": 3,
+        "hidden": 0,
+        "missing": 6,
+        "errors": 0,
+        "requiredOff": 9
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-befundpruefung-zaehlerstaende",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:18.6%",
+        "4000-4500:48.4%",
+        "4500-5000:38.9%",
+        "5000-5500:17.3%",
+        "5500-5511:93.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fernwaerme-stellenangebote",
+      "path": "/de/fernwaerme-stellenangebote",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.42,
+      "textPct": 21.12,
+      "heightDelta": -588,
+      "originH": 7368,
+      "edsH": 7956,
+      "alignedPct": 14.9,
+      "alignedUsed": true,
+      "totalShift": 964,
+      "steps": [
+        {
+          "y": 88,
+          "shift": 8,
+          "cumulative": 8
+        },
+        {
+          "y": 1370,
+          "shift": -15,
+          "cumulative": -7
+        },
+        {
+          "y": 2104,
+          "shift": -41,
+          "cumulative": -48
+        },
+        {
+          "y": 3281,
+          "shift": 48,
+          "cumulative": 0
+        },
+        {
+          "y": 3532,
+          "shift": 31,
+          "cumulative": 31
+        },
+        {
+          "y": 4480,
+          "shift": -1,
+          "cumulative": 30
+        },
+        {
+          "y": 4896,
+          "shift": -16,
+          "cumulative": 14
+        },
+        {
+          "y": 5131,
+          "shift": -1,
+          "cumulative": 13
+        },
+        {
+          "y": 5209,
+          "shift": -47,
+          "cumulative": -34
+        },
+        {
+          "y": 5538,
+          "shift": -24,
+          "cumulative": -58
+        },
+        {
+          "y": 5707,
+          "shift": -7,
+          "cumulative": -65
+        },
+        {
+          "y": 5929,
+          "shift": -20,
+          "cumulative": -85
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 368,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 14.9% (unaligned 15.42%) > 10%",
+        "Δh -588px > 5% of 7368",
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 8,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-fernwaerme-stellenangebote",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:23.6%",
+        "2500-3000:16%",
+        "6000-6500:46.1%",
+        "7000-7368:53.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihre-mainova-karriere",
+      "path": "/de/ihre-mainova/karriere",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "content"
+      ],
+      "unwaived": [
+        "capture",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 7681 vs 6894 after priming; not frozen (stardust/replica/gates/all-1440/de-ihre-mainova-karriere/reference-unstable.json)",
+        "content MISSING 16 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 16,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 22,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 7681 vs 6894 after priming; not frozen (stardust/replica/gates/all-1440/de-ihre-mainova-karriere/reference-unstable.json)"
+    },
+    {
+      "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "path": "/de/ihre-mainova/nachhaltigkeit-bei-mainova",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 39.14,
+      "textPct": 49.37,
+      "heightDelta": -514,
+      "originH": 5548,
+      "edsH": 6062,
+      "alignedPct": 15.53,
+      "alignedUsed": true,
+      "totalShift": 514,
+      "steps": [
+        {
+          "y": 1107,
+          "shift": 138,
+          "cumulative": 138
+        },
+        {
+          "y": 2082,
+          "shift": 60,
+          "cumulative": 198
+        },
+        {
+          "y": 3341,
+          "shift": 119,
+          "cumulative": 317
+        },
+        {
+          "y": 4504,
+          "shift": 23,
+          "cumulative": 340
+        },
+        {
+          "y": 5082,
+          "shift": 1,
+          "cumulative": 341
+        },
+        {
+          "y": 5208,
+          "shift": 37,
+          "cumulative": 378
+        },
+        {
+          "y": 5548,
+          "shift": 136,
+          "cumulative": 514
+        }
+      ],
+      "offsetBound": 55,
+      "offsetTolerance": 277,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 15.53% (unaligned 39.14%) > 10%",
+        "Δh -514px > 5% of 5548"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:49.5%",
+        "2000-2500:66.9%",
+        "2500-3000:55.3%",
+        "3000-3500:35.2%",
+        "3500-4000:49.6%",
+        "4000-4500:44%",
+        "4500-5000:80.1%",
+        "5000-5500:29.8%",
+        "5500-5548:93.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihre-mainova-politische-positionen",
+      "path": "/de/ihre-mainova/politische-positionen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 22.45,
+      "textPct": 20.33,
+      "heightDelta": -537,
+      "originH": 3997,
+      "edsH": 4534,
+      "alignedPct": 22.45,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 22.45% > 10%",
+        "Δh -537px > 5% of 3997"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-ihre-mainova-politische-positionen",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:29%",
+        "3000-3500:83.8%",
+        "3500-3997:33.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-ihre-mainova-ueber-uns",
+      "path": "/de/ihre-mainova/ueber-uns",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 28.14,
+      "textPct": 38.53,
+      "heightDelta": -67,
+      "originH": 4565,
+      "edsH": 4632,
+      "alignedPct": 6.86,
+      "alignedUsed": true,
+      "totalShift": 247,
+      "steps": [
+        {
+          "y": 1164,
+          "shift": 156,
+          "cumulative": 156
+        },
+        {
+          "y": 1703,
+          "shift": -6,
+          "cumulative": 150
+        },
+        {
+          "y": 3531,
+          "shift": -83,
+          "cumulative": 67
+        },
+        {
+          "y": 4238,
+          "shift": -1,
+          "cumulative": 66
+        },
+        {
+          "y": 4565,
+          "shift": 1,
+          "cumulative": 67
+        }
+      ],
+      "offsetBound": 46,
+      "offsetTolerance": 228,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 5 step(s), 247px total — +156px at y=1164, −6px at y=1703, −83px at y=3531, −1px at y=4238, +1px at y=4565 (bound 46px) — over the roster tolerance 228px"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-ihre-mainova-ueber-uns",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:24.4%",
+        "1500-2000:60.1%",
+        "2000-2500:41.7%",
+        "2500-3000:63.3%",
+        "3000-3500:28.9%",
+        "3500-4000:15.4%",
+        "4500-4565:78.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-kontakt-servicecenter",
+      "path": "/de/kontakt/servicecenter",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.41,
+      "textPct": 20.06,
+      "heightDelta": -47,
+      "originH": 4650,
+      "edsH": 4697,
+      "alignedPct": 9.59,
+      "alignedUsed": true,
+      "totalShift": 47,
+      "steps": [
+        {
+          "y": 3632,
+          "shift": 47,
+          "cumulative": 47
+        }
+      ],
+      "offsetBound": 47,
+      "offsetTolerance": 232,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 2 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-kontakt-servicecenter",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:15.4%",
+        "3000-3500:43%",
+        "4500-4650:31.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-elektromobilitaet",
+      "path": "/de/loesungen/elektromobilitaet",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.78,
+      "textPct": 18.98,
+      "heightDelta": -180,
+      "originH": 5185,
+      "edsH": 5365,
+      "alignedPct": 15.78,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Roboto",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 15.78% > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:Roboto",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 1480,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.21%)",
+      "reference": "stardust/replica/gates/all-1440/de-loesungen-elektromobilitaet",
+      "noiseFloor": 1.21,
+      "variableRows": 1480,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:37.2%",
+        "2000-2500:16.7%",
+        "3000-3500:19.6%",
+        "4000-4500:16.9%",
+        "5000-5185:22.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-energieausweis-erstellen",
+      "path": "/de/loesungen/energieausweis-erstellen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.76,
+      "textPct": 16.63,
+      "heightDelta": -1248,
+      "originH": 5044,
+      "edsH": 6292,
+      "alignedPct": 9.76,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "height",
+        "content"
+      ],
+      "unwaived": [
+        "height",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "Δh -1248px > 5% of 5044",
+        "content MISSING 2 / HIDDEN 0 (+1 control state)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 832,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.32%)",
+      "reference": "stardust/replica/gates/all-1440/de-loesungen-energieausweis-erstellen",
+      "noiseFloor": 0.32,
+      "variableRows": 832,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:18.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-energieberater-finden",
+      "path": "/de/loesungen/energieberater-finden",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "content"
+      ],
+      "unwaived": [
+        "capture",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 5513 vs 5896 after priming; not frozen (stardust/replica/gates/all-1440/de-loesungen-energieberater-finden/reference-unstable.json)",
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 5513 vs 5896 after priming; not frozen (stardust/replica/gates/all-1440/de-loesungen-energieberater-finden/reference-unstable.json)"
+    },
+    {
+      "slug": "de-loesungen-home-energy-management-system",
+      "path": "/de/loesungen/home-energy-management-system",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 26.58,
+      "textPct": 27.02,
+      "heightDelta": -2580,
+      "originH": 8983,
+      "edsH": 11563,
+      "alignedPct": 26.58,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 26.58% > 10%",
+        "Δh -2580px > 5% of 8983",
+        "content MISSING 2 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 29,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-loesungen-home-energy-management-system",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:33.2%",
+        "1000-1500:18.6%",
+        "1500-2000:48.4%",
+        "2500-3000:49.8%",
+        "3000-3500:30.6%",
+        "5000-5500:19.3%",
+        "5500-6000:23.2%",
+        "7500-8000:29.6%",
+        "8000-8500:88.7%",
+        "8500-8983:79.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-loesungen-photovoltaik-beratung",
+      "path": "/de/loesungen/photovoltaik-beratung",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.68,
+      "textPct": 13.64,
+      "heightDelta": -411,
+      "originH": 6705,
+      "edsH": 7116,
+      "alignedPct": 10.44,
+      "alignedUsed": true,
+      "totalShift": 411,
+      "steps": [
+        {
+          "y": 4555,
+          "shift": 400,
+          "cumulative": 400
+        },
+        {
+          "y": 6705,
+          "shift": 11,
+          "cumulative": 411
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 335,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 10.44% (unaligned 13.68%) > 10%",
+        "Δh -411px > 5% of 6705"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-loesungen-photovoltaik-beratung",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:29.9%",
+        "5500-6000:61.1%",
+        "6000-6500:35.1%",
+        "6500-6705:40.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-mainova-erfahrungen",
+      "path": "/de/mainova-erfahrungen",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.12,
+      "textPct": 23.34,
+      "heightDelta": -197,
+      "originH": 4793,
+      "edsH": 4990,
+      "alignedPct": 6.8,
+      "alignedUsed": true,
+      "totalShift": 197,
+      "steps": [
+        {
+          "y": 1167,
+          "shift": 12,
+          "cumulative": 12
+        },
+        {
+          "y": 1510,
+          "shift": 20,
+          "cumulative": 32
+        },
+        {
+          "y": 2974,
+          "shift": 151,
+          "cumulative": 183
+        },
+        {
+          "y": 3632,
+          "shift": 10,
+          "cumulative": 193
+        },
+        {
+          "y": 3841,
+          "shift": 4,
+          "cumulative": 197
+        }
+      ],
+      "offsetBound": 48,
+      "offsetTolerance": 239,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 197px total, largest step 151px (strict bound 48px, tolerance 239px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 20,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 136,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.14%)",
+      "reference": "stardust/replica/gates/all-1440/de-mainova-erfahrungen",
+      "noiseFloor": 0.14,
+      "variableRows": 136,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:36.1%",
+        "4500-4793:28.6%"
+      ],
+      "error": null
+    }
+  ]
+}

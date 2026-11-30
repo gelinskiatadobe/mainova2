@@ -1,0 +1,96 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T15:32:58.648Z",
+  "url": "https://www.mainova.de/de/stromanbieter-hamburg",
+  "width": 360,
+  "vh": 900,
+  "height": 8366,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8366,
+    "pct": 2.47,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8366,
+    7965
+  ],
+  "noiseFloor": 19.86,
+  "heightSpread": 401,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1332,
+      "h": 36,
+      "pct": 1.1
+    },
+    {
+      "y": 1772,
+      "h": 76,
+      "pct": 7.3
+    },
+    {
+      "y": 1872,
+      "h": 36,
+      "pct": 10.2
+    },
+    {
+      "y": 3232,
+      "h": 2656,
+      "pct": 90.2
+    },
+    {
+      "y": 5952,
+      "h": 2013,
+      "pct": 100
+    }
+  ],
+  "variableShare": 60.48,
+  "maskArg": "1332:36,1772:76,1872:36,3232:2656,5952:2013",
+  "stable": false,
+  "reason": "heights 8366 vs 7965",
+  "frozenAt": "2026-11-23T15:33:50.074Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

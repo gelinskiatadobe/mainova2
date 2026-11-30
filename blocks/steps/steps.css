@@ -1,0 +1,318 @@
+/*
+ * steps — source .module-steps.module-steps-horizontal.module-steps__image-standard
+ * (.module-step-teaser, .image-box, .step-bubble, .module-step-text) + .module-buttons.
+ * Values from oeb.css .module-steps*, .module-step*, .module-headline.
+ */
+main > .section.steps-container {
+  background-color: var(--color-white);
+}
+
+main > .section.steps-container:has(.steps.grey) {
+  background-color: var(--color-aqua-haze);
+}
+
+/* section head (source .module-introbox > .module-headline) */
+main > .section.steps-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.steps-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.steps {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.steps .steps-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.steps .steps-item {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 15px);
+  max-width: 320px;
+  margin-left: 15px;
+}
+
+.steps .steps-image {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.steps .steps-image picture {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 90%;
+  max-width: 250px;
+}
+
+.steps .steps-image img {
+  display: inline;
+  width: 90%;
+  max-width: 250px;
+  height: auto;
+}
+
+.steps .steps-bubble-wrapper {
+  position: absolute;
+  top: 90px;
+  left: -15px;
+  z-index: 3;
+}
+
+.steps .steps-bubble {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 2px solid #0000;
+  border-radius: 23px;
+  background-color: var(--color-mainova-newblue);
+}
+
+.steps .steps-count {
+  color: var(--color-white);
+  font-family: var(--semi-font-family);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.steps .steps-text {
+  margin: 13px 0;
+  padding: 0 0 20px;
+  overflow-wrap: break-word;
+}
+
+.steps .steps-text :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-size: 1rem;
+  line-height: 19px;
+}
+
+.steps .steps-text :is(p, li) {
+  margin: 14px 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.steps .steps-text ul {
+  margin: 14px 0;
+  padding: 0 0 0 30px;
+}
+
+.steps .steps-text li {
+  margin: 0 0 8px;
+  line-height: 24px;
+}
+
+.steps .steps-text a:any-link {
+  color: var(--color-mainova-red);
+}
+
+/* button row (source .module-buttons__align-center): full width on phones */
+.steps .steps-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.steps .steps-buttons p {
+  margin: 0;
+}
+
+.steps .steps-buttons a.button:any-link {
+  width: 100%;
+}
+
+@media (width >= 768px) {
+  .steps-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .steps .steps-item {
+    margin-left: 0;
+  }
+
+  .steps .steps-image :is(picture, img) {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .steps .steps-bubble-wrapper {
+    top: 120px;
+    left: -18px;
+  }
+
+  .steps .steps-bubble {
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+  }
+
+  .steps .steps-count {
+    font-size: 2.25rem;
+  }
+
+  .steps .steps-text {
+    margin: 20px 0 25px;
+  }
+
+  .steps .steps-text :is(h2, h3, h4) {
+    font-size: 1.75rem;
+    line-height: 32px;
+  }
+
+  .steps .steps-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .steps .steps-buttons a.button:any-link {
+    width: auto;
+  }
+}
+
+@media (width >= 1024px) {
+  .steps .steps-list {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-around;
+  }
+
+  .steps .steps-item {
+    width: 29%;
+    margin: 0 10px;
+  }
+
+  /* connector line from each step to the next (source .image-box:after) */
+  .steps .steps-image::after {
+    content: "";
+    position: absolute;
+    top: 90px;
+    left: 50%;
+    z-index: 1;
+    width: 320px;
+    min-width: 360px;
+    height: 3px;
+    background-color: var(--color-alto);
+  }
+
+  .steps .steps-item:last-child .steps-image::after {
+    background: none;
+  }
+}
+
+/* in-page link (source .link-arrow-down-red): red down arrow before the text */
+.steps .steps-text a[href^="#"] {
+  position: relative;
+  padding-left: 28px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.steps .steps-text a[href^="#"]::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-mainova-red);
+  mask-image: url("/icons/pfeil-oben-outline.svg");
+  mask-size: 24px 24px;
+  transform: rotate(180deg);
+}
+
+/* document / phone links (source .link-download-red, .link-telephone-red): red icon before */
+.steps .steps-text a[href*=".pdf"],
+.steps .steps-text a[href^="tel:"] {
+  position: relative;
+  padding-left: 28px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.steps .steps-text a[href*=".pdf"]::before,
+.steps .steps-text a[href^="tel:"]::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-mainova-red);
+  mask-image: url("/icons/dokument-download-outline.svg");
+  mask-size: 24px 24px;
+}
+
+.steps .steps-text a[href^="tel:"]::before {
+  mask-image: url("/icons/telefon-kontakt-outline.svg");
+}
+
+/* variant circle (source .module-steps__image-circle): round crop of the step image,
+   centred under 1024 px, number bubble 40 px in from the image's left edge */
+.steps.circle .steps-image {
+  justify-content: center;
+  max-width: 250px;
+}
+
+.steps.circle .steps-image img {
+  width: 100%;
+  clip-path: circle(70px);
+}
+
+.steps.circle .steps-bubble-wrapper {
+  top: 90px;
+  left: 40px;
+  z-index: 3;
+}
+
+.steps.circle .steps-item {
+  align-items: center;
+}
+
+@media (width >= 768px) {
+  .steps.circle .steps-image {
+    max-width: 320px;
+  }
+
+  .steps.circle .steps-image img {
+    clip-path: circle(90px);
+  }
+
+  .steps.circle .steps-bubble-wrapper {
+    top: 110px;
+    left: 40px;
+  }
+}
+
+@media (width >= 1024px) {
+  .steps.circle .steps-item {
+    align-items: normal;
+  }
+
+  .steps.circle .steps-image::after {
+    top: 85px;
+    left: 40%;
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T20:18:59.156Z",
+  "url": "https://www.mainova.de/de/service/kundenservice-online",
+  "width": 1440,
+  "vh": 900,
+  "height": 8949,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8282,
+    "pct": 28.58,
+    "heightDelta": -667
+  },
+  "captures": 2,
+  "heights": [
+    8949,
+    8949
+  ],
+  "noiseFloor": 0.02,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 76,
+      "pct": 3.2
+    }
+  ],
+  "variableShare": 0.85,
+  "maskArg": "812:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T20:19:50.339Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,104 @@
+/*
+ * campaign-stage — source .module-stage-campaign (oeb.css; measured on
+ * /de/nutzerwechsel-melden at 1440 / 1024 / 360).
+ */
+main > .section.campaign-stage-container {
+  padding: 0 0 32px;
+}
+
+main > .section.campaign-stage-container > div {
+  max-width: none;
+}
+
+.campaign-stage {
+  display: flex;
+  flex-direction: column;
+}
+
+.campaign-stage .campaign-stage-image {
+  line-height: 0;
+}
+
+.campaign-stage .campaign-stage-image picture,
+.campaign-stage .campaign-stage-image img {
+  display: block;
+  width: 100%;
+}
+
+.campaign-stage .campaign-stage-image img {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.campaign-stage .campaign-stage-image p {
+  margin: 0;
+}
+
+.campaign-stage .campaign-stage-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: -16px 0 0;
+  padding: 24px 16px;
+  border-radius: 16px;
+  background-color: var(--color-white);
+  color: var(--color-mainova-blue);
+}
+
+.campaign-stage .campaign-stage-content h1 {
+  margin: 0 0 8px;
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+.campaign-stage .campaign-stage-content p {
+  margin: 0;
+  font-family: var(--semi-font-family);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.campaign-stage .campaign-stage-content strong {
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+}
+
+@media (width >= 1024px) {
+  main > .section.campaign-stage-container {
+    padding: 24px 32px 48px;
+  }
+
+  .campaign-stage {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .campaign-stage .campaign-stage-image {
+    flex: 0 0 56%;
+    margin: 0 -64px 0 0;
+  }
+
+  .campaign-stage .campaign-stage-image img {
+    height: 650px;
+    aspect-ratio: auto;
+    border-radius: 16px;
+  }
+
+  .campaign-stage .campaign-stage-content {
+    flex: 1 1 auto;
+    margin: 0;
+    padding: 32px;
+  }
+
+  .campaign-stage .campaign-stage-content h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+  }
+
+  .campaign-stage .campaign-stage-content p {
+    font-size: 1.125rem;
+  }
+}

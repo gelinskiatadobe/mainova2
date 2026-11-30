@@ -1,0 +1,227 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-wohnungswirtschaft/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-wohnungswirtschaft/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6047,
+    "mode": "overlap"
+  },
+  "heightDelta": -331,
+  "differingPixels": 1704903,
+  "pct": 19.58,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-wohnungswirtschaft/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 24.78,
+  "textBoxes": 196,
+  "textPixels": 1151113,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 18.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 29
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 31.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 45.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 59
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11
+    },
+    {
+      "y0": 6000,
+      "y1": 6047,
+      "pct": 94.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 13.6,
+    "differingPixels": 1256227,
+    "compared": {
+      "width": 1440,
+      "height": 6414,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2143,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 2559,
+        "shift": -1,
+        "cumulative": -25
+      },
+      {
+        "y": 2649,
+        "shift": -10,
+        "cumulative": -35
+      },
+      {
+        "y": 4055,
+        "shift": 359,
+        "cumulative": 324
+      },
+      {
+        "y": 5082,
+        "shift": 7,
+        "cumulative": 331
+      },
+      {
+        "y": 5721,
+        "shift": 1,
+        "cumulative": 332
+      },
+      {
+        "y": 6046,
+        "shift": -1,
+        "cumulative": 331
+      }
+    ],
+    "maxOffset": 332,
+    "totalShift": 403,
+    "insertedRows": 367,
+    "deletedRows": 36,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.7,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.4,
+        "unaligned": 18.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 24.3,
+        "unaligned": 29
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7.3,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 46.4,
+        "unaligned": 31.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 28.2,
+        "unaligned": 45.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5.5,
+        "unaligned": 59
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.6,
+        "unaligned": 11
+      },
+      {
+        "y0": 6000,
+        "y1": 6047,
+        "pct": 2.6,
+        "unaligned": 94.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-wohnungswirtschaft/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 60,
+    "totalShift": 403,
+    "pass": false
+  },
+  "reason": "pixel aligned 13.6% (unaligned 19.58%) > 10%"
+}

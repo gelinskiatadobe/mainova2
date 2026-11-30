@@ -1,0 +1,174 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-tarife-erdgas/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-tarife-erdgas/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4699,
+    "mode": "overlap"
+  },
+  "heightDelta": -470,
+  "differingPixels": 2761065,
+  "pct": 22.95,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-tarife-erdgas/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 26.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 67
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 43.8
+    },
+    {
+      "y0": 4500,
+      "y1": 4699,
+      "pct": 38.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 19.23,
+    "differingPixels": 2544043,
+    "compared": {
+      "width": 2560,
+      "height": 5169,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2183,
+        "shift": 269,
+        "cumulative": 269
+      },
+      {
+        "y": 3339,
+        "shift": 131,
+        "cumulative": 400
+      },
+      {
+        "y": 4699,
+        "shift": 70,
+        "cumulative": 470
+      }
+    ],
+    "maxOffset": 470,
+    "totalShift": 470,
+    "insertedRows": 470,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 12.8,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 12.2,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 37.6,
+        "unaligned": 25.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 16.4,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 41,
+        "unaligned": 26.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 15.8,
+        "unaligned": 67
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.6,
+        "unaligned": 43.8
+      },
+      {
+        "y0": 4500,
+        "y1": 4699,
+        "pct": 52.1,
+        "unaligned": 38.7
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-tarife-erdgas/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 470,
+    "pass": false
+  },
+  "reason": "pixel aligned 19.23% (unaligned 22.95%) > 10%"
+}

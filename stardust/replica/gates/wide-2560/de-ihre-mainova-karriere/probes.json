@@ -1,0 +1,64 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-24T01:45:04.640Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 7,
+   "offPage": 21,
+   "textNodes": 152,
+   "controls": 95,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-slide > div.carousel-body > p > strong",
+    "text": "telefon:",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-slide > div.carousel-body > p > a",
+    "text": "069 213-25935",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-slide > div.carousel-body > p > a",
+    "text": "069 213-25935",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#christoph-arendt",
+    "text": "christoph arendt",
+    "cutMin": 64,
+    "cutMax": 64
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

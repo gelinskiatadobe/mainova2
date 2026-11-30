@@ -1,0 +1,116 @@
+/*
+ * faq-tabs — source .tabs > .tabs-wrapper.tabs--contentpage (+ .tabs__content):
+ * white pill of tabs on the grey band, the active tab aqua-haze; each panel is an
+ * accordion block. Values from oeb.css .tabs*, .tabs--contentpage*, .module-headline.
+ */
+main > .section.faq-tabs-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.faq-tabs-container:has(.faq-tabs.white) {
+  background-color: var(--color-white);
+}
+
+/* section head (source .module-introbox > .module-headline) */
+main > .section.faq-tabs-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.faq-tabs-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.faq-tabs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.faq-tabs .faq-tabs-list {
+  display: inline-flex;
+  flex-flow: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin: 31px 0 24px;
+  padding: 5px;
+  border-radius: 28px;
+  background: var(--color-white);
+}
+
+.faq-tabs.white .faq-tabs-list {
+  background: var(--color-aqua-haze);
+}
+
+.faq-tabs .faq-tabs-tab {
+  display: flex;
+  flex: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 49px;
+  padding: 0 28px;
+  border-radius: 50px;
+  background: none;
+  color: var(--color-mainova-blue);
+  cursor: pointer;
+  font-family: var(--heading-font-family);
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  white-space: nowrap;
+}
+
+.faq-tabs .faq-tabs-tab :is(p, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.faq-tabs .faq-tabs-tab:hover {
+  color: var(--color-mainova-newblue);
+}
+
+.faq-tabs .faq-tabs-tab.is-active {
+  background: var(--color-aqua-haze);
+  color: var(--color-mainova-blue);
+}
+
+.faq-tabs.white .faq-tabs-tab.is-active {
+  background: var(--color-white);
+}
+
+.faq-tabs .faq-tabs-tab:focus-visible {
+  outline: 3px solid var(--color-mainova-blue);
+  outline-offset: 3px;
+}
+
+.faq-tabs .faq-tabs-panel {
+  width: 100%;
+}
+
+.faq-tabs .faq-tabs-panel[hidden] {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .faq-tabs-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .faq-tabs .faq-tabs-list {
+    flex-wrap: nowrap;
+    width: auto;
+    margin-top: 29px;
+    border-radius: 50px;
+  }
+
+  .faq-tabs .faq-tabs-tab {
+    flex: 0;
+  }
+}

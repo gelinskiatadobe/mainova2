@@ -1,0 +1,219 @@
+{
+  "a": "stardust/replica/gates/all-360/de-service-services-vor-ort/origin.png",
+  "b": "stardust/replica/gates/all-360/de-service-services-vor-ort/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5138,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 41272,
+  "pct": 2.23,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-service-services-vor-ort/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 5.11,
+  "textBoxes": 66,
+  "textPixels": 238866,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5138,
+      "pct": 0.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.9,
+    "differingPixels": 16596,
+    "compared": {
+      "width": 360,
+      "height": 5143,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 170,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 647,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 1525,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3127,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 3381,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3523,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 4740,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4940,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 5098,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 9,
+    "insertedRows": 4,
+    "deletedRows": 5,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.2,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.8,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5139,
+        "pct": 0.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-service-services-vor-ort/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 51,
+    "totalShift": 9,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.live/de/service/services-vor-ort"
+  }
+}

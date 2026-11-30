@@ -1,0 +1,265 @@
+{
+  "a": "stardust/replica/gates/all-360/de-tarife-waerme/origin.png",
+  "b": "stardust/replica/gates/all-360/de-tarife-waerme/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7861,
+    "mode": "overlap"
+  },
+  "heightDelta": -192,
+  "differingPixels": 744453,
+  "pct": 26.31,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-tarife-waerme/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.94,
+  "textBoxes": 143,
+  "textPixels": 532439,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 13
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 56.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 17.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 25.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 52.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 47.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 18.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 47.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 33.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 24.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 10.4
+    },
+    {
+      "y0": 7500,
+      "y1": 7861,
+      "pct": 57.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 19.5,
+    "differingPixels": 569593,
+    "compared": {
+      "width": 360,
+      "height": 8113,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1278,
+        "shift": -11,
+        "cumulative": -11
+      },
+      {
+        "y": 1502,
+        "shift": 1,
+        "cumulative": -10
+      },
+      {
+        "y": 1589,
+        "shift": 10,
+        "cumulative": 0
+      },
+      {
+        "y": 1769,
+        "shift": 5,
+        "cumulative": 5
+      },
+      {
+        "y": 2691,
+        "shift": 20,
+        "cumulative": 25
+      },
+      {
+        "y": 5082,
+        "shift": -49,
+        "cumulative": -24
+      },
+      {
+        "y": 6417,
+        "shift": 140,
+        "cumulative": 116
+      },
+      {
+        "y": 7191,
+        "shift": 76,
+        "cumulative": 192
+      }
+    ],
+    "maxOffset": 192,
+    "totalShift": 312,
+    "insertedRows": 252,
+    "deletedRows": 60,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 13,
+        "unaligned": 13
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.5,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.2,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 55.8,
+        "unaligned": 56.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 14.2,
+        "unaligned": 17.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 21.8,
+        "unaligned": 25.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 33.5,
+        "unaligned": 52.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 28.1,
+        "unaligned": 47.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 22.4,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 39.6,
+        "unaligned": 47.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 46.7,
+        "unaligned": 33.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 24.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 13.2,
+        "unaligned": 10.4
+      },
+      {
+        "y0": 7500,
+        "y1": 7861,
+        "pct": 0,
+        "unaligned": 57.7
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-tarife-waerme/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 79,
+    "totalShift": 312,
+    "pass": false
+  },
+  "reason": "pixel aligned 19.5% (unaligned 26.31%) > 10%"
+}

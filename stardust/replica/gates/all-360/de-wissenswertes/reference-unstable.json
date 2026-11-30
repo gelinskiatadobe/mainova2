@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T21:05:05.816Z",
+  "url": "https://www.mainova.de/de/wissenswertes",
+  "width": 360,
+  "vh": 900,
+  "height": 6951,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6951,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6951,
+    7056
+  ],
+  "noiseFloor": 46.46,
+  "heightSpread": 105,
+  "outside": 0.23,
+  "variable": [
+    {
+      "y": 0,
+      "h": 1568,
+      "pct": 99.6
+    },
+    {
+      "y": 1592,
+      "h": 5356,
+      "pct": 100
+    }
+  ],
+  "variableShare": 99.61,
+  "maskArg": "0:1568,1592:5356",
+  "stable": false,
+  "reason": "heights 6951 vs 7056",
+  "frozenAt": "2026-11-23T21:05:44.800Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,153 @@
+/*
+ * services — source .module-services (max 1152 px): tiles of 33 % with 32 px gaps from
+ * 1024 px, the newblue label bar (93 %, −15 px over the image, min-height 50 px),
+ * a 28 / 32 px white round arrow. Images are hidden below 1024 px (source parity).
+ * Values from oeb.css .module-services*.
+ */
+main > .section.services-container {
+  background-color: var(--color-white);
+}
+
+main > .section.services-container:has(.services.grey) {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.services-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.services-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.services {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.services .services-item {
+  position: relative;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.services .services-image {
+  display: none;
+}
+
+.services .services-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .25s ease-in-out;
+}
+
+.services .services-label {
+  position: relative;
+  display: block;
+  width: 280px;
+  min-height: 50px;
+  margin-bottom: 10px;
+  padding: 10px 10px 10px 5px;
+  background-color: var(--color-mainova-newblue);
+  line-height: 1;
+  transition: transform .25s ease-in-out;
+}
+
+.services .services-label p {
+  margin: 0;
+}
+
+.services .services-label a:any-link {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  color: var(--color-white);
+  font-family: var(--heading-font-family);
+  font-size: 1.125rem;
+  text-decoration: none;
+}
+
+.services .services-label a:any-link::after {
+  content: none;
+}
+
+.services .services-arrow {
+  display: flex;
+  flex: none;
+  order: 2;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-left: auto;
+  border-radius: 14px;
+  background-color: var(--color-white);
+}
+
+.services .services-arrow .icon {
+  --icon-fill-color: var(--color-mainova-red);
+  --icon-size: 20px;
+}
+
+.services .services-item:hover .services-label {
+  transform: translateY(-5px);
+}
+
+@media (width >= 768px) {
+  .services-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .services {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  .services .services-item {
+    width: 33%;
+    margin: 0 32px 0 0;
+  }
+
+  .services .services-item:last-child {
+    margin: 0 auto;
+  }
+
+  .services .services-image {
+    display: block;
+  }
+
+  .services .services-image:hover img {
+    transform: scale(1.1);
+  }
+
+  .services .services-label {
+    width: 93%;
+    margin: -15px auto 0;
+    line-height: 1.1;
+  }
+
+  .services .services-label a:any-link {
+    font-size: 1.25rem;
+  }
+
+  .services .services-arrow {
+    width: 32px;
+    height: 32px;
+    border-radius: 16px;
+  }
+}

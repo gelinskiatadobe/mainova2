@@ -1,0 +1,158 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-service-plus/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-service-plus/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4064,
+    "mode": "overlap"
+  },
+  "heightDelta": -597,
+  "differingPixels": 6977762,
+  "pct": 67.07,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-service-plus/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 21.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 84.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 84.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 58.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 63.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 83.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 93.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 43
+    },
+    {
+      "y0": 4000,
+      "y1": 4064,
+      "pct": 98.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 63.89,
+    "differingPixels": 7623438,
+    "compared": {
+      "width": 2560,
+      "height": 4661,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3332,
+        "shift": 377,
+        "cumulative": 377
+      },
+      {
+        "y": 4064,
+        "shift": 220,
+        "cumulative": 597
+      }
+    ],
+    "maxOffset": 597,
+    "totalShift": 597,
+    "insertedRows": 597,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 21.1,
+        "unaligned": 21.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 84.6,
+        "unaligned": 84.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 84.7,
+        "unaligned": 84.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 58.8,
+        "unaligned": 58.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 63.6,
+        "unaligned": 63.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 83.6,
+        "unaligned": 83.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 78.4,
+        "unaligned": 93.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.5,
+        "unaligned": 43
+      },
+      {
+        "y0": 4000,
+        "y1": 4064,
+        "pct": 99.1,
+        "unaligned": 98.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-service-plus/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 41,
+    "totalShift": 597,
+    "pass": false
+  },
+  "reason": "pixel aligned 63.89% (unaligned 67.07%) > 10%"
+}

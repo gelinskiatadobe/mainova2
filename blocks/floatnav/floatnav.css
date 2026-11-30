@@ -1,0 +1,80 @@
+/*
+ * floatnav — source floating navigation (back to top + context button).
+ * Ported from the gated prototype (stardust/prototypes/shared/chrome.css § Floating navigation).
+ */
+main > .section.floatnav-container {
+  padding: 0;
+}
+
+.floatnav {
+  position: fixed;
+  right: 8px;
+  bottom: 8px;
+  z-index: 8;
+}
+
+.floatnav .floatnav-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.floatnav .floatnav-top[hidden] {
+  display: none;
+}
+
+.floatnav .floatnav-top-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  min-width: 60px;
+  height: 60px;
+  margin-bottom: 16px;
+  border: 0;
+  border-radius: 100%;
+  background: var(--color-white);
+  box-shadow: 0 0 15px #33333326;
+  cursor: pointer;
+  transition: transform .3s ease-out;
+}
+
+.floatnav .floatnav-top-btn:hover {
+  transform: translateY(-4px);
+}
+
+.floatnav .floatnav-toggle p {
+  margin: 0;
+}
+
+.floatnav .floatnav-toggle a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--color-mainova-blue);
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  transition: transform .3s ease-out;
+}
+
+.floatnav .floatnav-toggle a:hover {
+  text-decoration: none;
+}
+
+.floatnav .floatnav-toggle .icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+@media (width >= 768px) {
+  .floatnav {
+    right: 24px;
+    bottom: 24px;
+  }
+}

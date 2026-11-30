@@ -1,0 +1,487 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-23T13:24:53.882Z",
+  "url": "https://www.mainova.de/de/stromanbieter-berlin",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.mainova.de/de/stromanbieter-berlin",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 7853,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 41
+   },
+   {
+    "stack": "source-sans-bold, sans-serif",
+    "n": 24
+   },
+   {
+    "stack": "source-sans-semi, sans-serif",
+    "n": 12
+   }
+  ],
+  "loadedFaces": [
+   "source-sans-semi 600 normal",
+   "source-sans-bold 700 normal",
+   "Roboto 400 normal",
+   "Mouseflow Open Sans 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/20 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 20,
+    "roles": {
+     "p": 10,
+     "label": 2,
+     "span": 1,
+     "link": 7
+    },
+    "sample": "Von der Main-Metropole an die Spree: Setzen Sie in Berlin auf die Stromversorgu…"
+   },
+   {
+    "key": "14/21 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "p": 2,
+     "link": 7
+    },
+    "sample": "Kleiner Tipp: On top zu Ihrem Ökostromtarif profitieren Sie als Kunde in Berlin…"
+   },
+   {
+    "key": "28/33.6 700 source-sans-bold",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "h2": 6,
+     "h3": 1
+    },
+    "sample": "Berlin, Berlin – wir liefern nach Berlin!"
+   },
+   {
+    "key": "18/27 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Für Zuhause"
+   },
+   {
+    "key": "14/21 700 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "Energie von A bis Z verstehen"
+   },
+   {
+    "key": "18/24 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "button": 1,
+     "span": 4
+    },
+    "sample": "Strom"
+   },
+   {
+    "key": "18/21.6 700 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "Berlin: Tradition, Vielfalt, Innovation"
+   },
+   {
+    "key": "18/27 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "button": 4
+    },
+    "sample": "Wie melde ich Strom in Berlin an?"
+   },
+   {
+    "key": "18/24 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "Erdgas"
+   },
+   {
+    "key": "20/26 700 source-sans-bold",
+    "fontSize": 20,
+    "lineHeight": 26,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Energiewende Award 2026 – Strom, Wärme, Energiewende"
+   },
+   {
+    "key": "18/50 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 50,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "label": 2
+    },
+    "sample": "Tarife & Angebote"
+   },
+   {
+    "key": "16/22 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "field": 1,
+     "span": 1
+    },
+    "sample": "PLZ"
+   },
+   {
+    "key": "14/16.1 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 16.1,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 2
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   },
+   {
+    "key": "28/32 700 source-sans-bold",
+    "fontSize": 28,
+    "lineHeight": 32,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Mainova Blog"
+   },
+   {
+    "key": "24/24 700 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Ihr Stromanbieter in Berlin"
+   },
+   {
+    "key": "18/20.7 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 20.7,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   },
+   {
+    "key": "16/22 700 Roboto",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "Jahresverbrauch in kWh"
+   },
+   {
+    "key": "16/24 700 Roboto",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Strompreis berechnen"
+   },
+   {
+    "key": "12/18 400 Roboto",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "© 2026 Mainova AG"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 44, 119)",
+    "n": 28
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 23
+   },
+   {
+    "color": "rgb(216, 33, 48)",
+    "n": 11
+   },
+   {
+    "color": "rgb(77, 77, 77)",
+    "n": 10
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 3
+   },
+   {
+    "color": "rgb(51, 51, 51)",
+    "n": 3
+   },
+   {
+    "color": "rgb(51, 86, 146)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 16,
+   "right": 16,
+   "content": 328,
+   "leftCommon": {
+    "x": 16,
+    "n": 30
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":68,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":""},
+  {"i":1,"region":"main","y":68,"h":439,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div#91294.container--full-width","firstText":"Ihr Stromanbieter in Berlin"},
+  {"i":2,"region":"main","y":507,"h":465,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#91296.container.container--grey","firstText":"Berlin, Berlin – wir liefern nach Berlin!"},
+  {"i":3,"region":"main","y":972,"h":832,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#26808.container.container--full-width","firstText":"Jetzt passenden Tarif finden"},
+  {"i":4,"region":"main","y":1804,"h":1004,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#91298.container.container--grey","firstText":"Ökostrom in Berlin – 100 % Strom aus erneuerbaren Energien.…"},
+  {"i":5,"region":"main","y":2808,"h":496,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#114918.container.container--white","firstText":"Unsere Auszeichnungen"},
+  {"i":6,"region":"main","y":3303,"h":673,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#91300.container.container--grey","firstText":"Häufige Fragen zu Ihrem Strom in Berlin"},
+  {"i":7,"region":"main","y":3977,"h":1436,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#91312.container.container--white","firstText":"Zu Mainova wechseln? Tipptopp!"},
+  {"i":8,"region":"main","y":5413,"h":455,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#94480.container.container--grey","firstText":"Strom von Mainova – nicht nur in Berlin eine gute Wahl"},
+  {"i":9,"region":"main","y":5867,"h":561,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#74058.container.container--white","firstText":"Mainova Blog"},
+  {"i":10,"region":"footer","y":6428,"h":1424,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"Für Zuhause"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Mainova (Link zur Startseite)","x":9,"y":14,"w":100,"h":28,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[87,24],"src":"https://www.mainova.de/resource/crblob/100574/224e25bf80e7a932c8f1cb892d2f5988/mainova-logo-2-svg-data.svg","href":"/de"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":201,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":241,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":281,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":318,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Mainova-Stromtarife für Berlin","x":0,"y":68,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[320,180],"src":"https://www.mainova.de/resource/image/91704/landscape_ratio16x9/320/180/7826f99fef71e1a147147df54ebc1403/57CFB0C21D09A86F9133851D3D33A3E2/buehne-strom-berlin.avif"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Ihr Stromanbieter in Berlin","x":38,"y":273,"w":284,"h":24,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Von der Main-Metropole an die Spree: Setzen Sie in Berlin auf die Stromversorgu…","x":32,"y":331,"w":296,"h":80,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Berlin, Berlin – wir liefern nach Berlin!","x":16,"y":543,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Eine maßgeschneiderte Versorgung mit Strom und Gas und hohe Verbraucherfreundli…","x":16,"y":632,"w":328,"h":184,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":9},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":125,"y":732,"w":24,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":16.1,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Für Sie in Berlin heißt es jetzt: Online-Tarifberater starten, Verbrauchspreis …","x":16,"y":836,"w":328,"h":80,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":4},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Jetzt passenden Tarif finden","x":16,"y":1008,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Strom","x":56,"y":1137,"w":120,"h":64,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":78,"y":1157,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Erdgas","x":184,"y":1137,"w":120,"h":64,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":204,"y":1157,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Autostrom","x":56,"y":1209,"w":248,"h":64,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":125,"y":1229,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Wärmestrom","x":56,"y":1281,"w":248,"h":64,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":116,"y":1301,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"PLZ","x":56,"y":1369,"w":25,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"PLZ","x":56,"y":1398,"w":248,"h":54,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 86, 146)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"Personenanzahl im Haushalt","x":56,"y":1476,"w":248,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":77,"y":1520,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":123,"y":1520,"w":30,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"2 Personen","x":157,"y":1521,"w":80,"h":22,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":259,"y":1520,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Jahresverbrauch in kWh","x":56,"y":1583,"w":149,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Jahresverbrauch in kWh","x":56,"y":1612,"w":248,"h":54,"fontFamily":"Roboto","fontSize":16,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Strompreis berechnen","x":56,"y":1690,"w":248,"h":54,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Ökostrom in Berlin – 100 % Strom aus erneuerbaren Energien. Jut wa?","x":16,"y":1840,"w":328,"h":142,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Hey Berlin, ganz kurz vorweg! Ob klassischer Tarif mit Preisgarantie nach Wahl,…","x":16,"y":1996,"w":328,"h":240,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":12},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Berlin: Tradition, Vielfalt, Innovation","x":16,"y":2256,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Vom geschichtsträchtigen Reichstag über ein buntes Musik- und Kunstangebot bis …","x":16,"y":2292,"w":328,"h":240,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":12},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Unternehmensbereich","x":16,"y":2514,"w":137,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/ihre-mainova"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Mit uns vernetzen Sie sich richtig: Im Jahr 2021 wurde das Berliner Stromnetz e…","x":16,"y":2552,"w":328,"h":200,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":10},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Unsere Auszeichnungen","x":16,"y":2844,"w":328,"h":42,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":44,"y":2915,"w":120,"h":138,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[120,138],"src":"https://www.mainova.de/img/fit/147656/120/160/5d50891efa577b3e0631c4f55fb6637e/C0BBD8C7CE4CC2E35FDA5FE5BFFD6554/servicequalitaet-trusted-shops-v4-mit-rand.avif","href":"https://www.trustedshops.de/bewertung/info_X61031E283C48FA4801191D09D3CA811A.html"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Energiewende Award 2026/27: Gewinner als Top-Energieversorger in der Kategorie …","x":197,"y":2915,"w":118,"h":160,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[118,160],"src":"https://www.mainova.de/img/fit/170194/120/160/b6465221da061fff19f604b86d9f44e6/F2D5BA062385819184E5541B63615C44/ewa-siegel-energiewende-2026-27.avif","href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"h3","text":"Energiewende Award 2026 – Strom, Wärme, Energiewende","x":196,"y":2915,"w":120,"h":160,"fontFamily":"source-sans-bold","fontSize":20,"lineHeight":26,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Preissieger Mainova Siegel von Focus Money","x":133,"y":3107,"w":94,"h":159,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[94,160],"src":"https://www.mainova.de/img/fit/164474/120/160/423f67484b6b01ee05675537aeaff9f4/D2148FCABE8F6F3BC9F7B3841E4F29E5/focus-money-unternehmen-des-jahres-2026.avif","href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"h3","text":"Unternehmen des Jahres 2026 Deutschland Test","x":120,"y":3107,"w":120,"h":160,"fontFamily":"source-sans-bold","fontSize":20,"lineHeight":26,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/ihre-mainova/ueber-uns/profil/servicequalitaet"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Häufige Fragen zu Ihrem Strom in Berlin","x":16,"y":3339,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"button","role":"button","text":"Wie melde ich Strom in Berlin an?","x":49,"y":3471,"w":262,"h":54,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":3482,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":6,"region":"main","kind":"control","tag":"button","role":"button","text":"Welcher Strom ist in Berlin am günstigsten?","x":49,"y":3575,"w":262,"h":54,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":3586,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":6,"region":"main","kind":"control","tag":"button","role":"button","text":"Wie viel Strom verbrauchen zwei Personen im Jahr?","x":49,"y":3679,"w":262,"h":81,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":3703,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":6,"region":"main","kind":"control","tag":"button","role":"button","text":"Was muss ich beim Wechsel meines Anbieters beachten?","x":49,"y":3810,"w":262,"h":81,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":3834,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Zu Mainova wechseln? Tipptopp!","x":16,"y":4013,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Kleiner Tipp: On top zu Ihrem Ökostromtarif profitieren Sie als Kunde in Berlin…","x":16,"y":4102,"w":328,"h":66,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 77, 77)","lines":3},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":304,"y":4102,"w":24,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":16.1,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":16,"y":4198,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/172144/landscape_ratio16x9/690/388/dc7cdc5e1dd31fd0b23e88a56273c71d/D31604F8E849A511D5F399768526BDA8/bild-buehne-mainova-plus.avif","href":"/de/service/plus"},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Mainova Plus","x":16,"y":4402,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Jeden Tag mehr erleben mit exklusiven Vorteilen, saisonalen Angeboten und regio…","x":16,"y":4434,"w":295,"h":120,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":6},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":4574,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/plus"},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Vorteilswelt entdecken","x":16,"y":4574,"w":170,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/service/plus"},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":"link","text":"Eine Frau in einem gestreiften Pullover sitzt entspannt in einem Sessel, hält e…","x":16,"y":4654,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/147252/landscape_ratio16x9/690/388/b3a72f766b5b9266d83549118f0c932f/80D57082DD9D0DCFF809B96B22D6D553/strom-anmelden-kopie.avif","href":"/de/wissenswertes/ratgeber/strom-gas-anmelden"},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Anbieterwechsel","x":16,"y":4858,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Ausgezeichnete Versorgung, attraktive Mehrwerte: Wer sich neu für Mainova entsc…","x":16,"y":4890,"w":295,"h":120,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":6},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":5030,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/wissenswertes/ratgeber/strom-gas-anmelden"},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Informieren und wechseln","x":16,"y":5030,"w":189,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/wissenswertes/ratgeber/strom-gas-anmelden"},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":"link","text":"Mainova App","x":16,"y":5110,"w":109,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,0],"src":"https://www.mainova.de/resource/image/162796/landscape_ratio16x9/690/388/19b6aebdf562d55d735ba3c545209b95/FBEA4DB0409EB8AA6A8F5939428E640D/bild-buehne-appseite.avif","href":"/de/service/weitere-angebote/mainova-app"},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Mainova App – Energie von überall regeln","x":16,"y":5146,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"In Sachen Energie immer alles im Griff! Unterwegs das Kundenkonto verwalten, de…","x":16,"y":5178,"w":295,"h":100,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":5},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":5298,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/weitere-angebote/mainova-app"},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Die Mainova App entdecken","x":16,"y":5298,"w":201,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/service/weitere-angebote/mainova-app"},
+  {"section":8,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Strom von Mainova – nicht nur in Berlin eine gute Wahl","x":16,"y":5449,"w":328,"h":109,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":3},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"An Ihrem Wohnort gut versorgt: Mainova bietet Ihnen passenden Strom nicht nur i…","x":16,"y":5571,"w":328,"h":200,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":10},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Hamburg","x":83,"y":5713,"w":58,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/stromanbieter-hamburg"},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Leipzig","x":147,"y":5713,"w":44,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/stromanbieter-leipzig"},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Dresden","x":198,"y":5713,"w":52,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/stromanbieter-dresden"},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Hannover","x":255,"y":5713,"w":60,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/strom-hannover"},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"München","x":16,"y":5733,"w":58,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/strom-muenchen"},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Alle Städte und Regionen im Überblick","x":16,"y":5793,"w":265,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/ihr-stromanbieter-in-ihrer-region"},
+  {"section":9,"region":"main","kind":"image","tag":"picture","role":"link","text":"Eine Person in einem roten Pullover benutzt ein Tablet in einem Raum mit großen…","x":0,"y":5903,"w":360,"h":240,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[738,492],"src":"https://www.mainova.de/resource/image/75830/landscape_ratio3x2/738/492/8f652c3fa70b78ca8c3c3e3282385a6b/93AC1DBBA7E45ED81D44656D7CAE8675/bild-blog-privatkunden.avif","href":"/de/wissenswertes/privatkunden-blog"},
+  {"section":9,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Mainova Blog","x":16,"y":6175,"w":328,"h":32,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"Hier geht schnell ein Licht auf! In unserem Blog beleuchten wir regelmäßig span…","x":16,"y":6217,"w":328,"h":63,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":3},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"Energie von A bis Z verstehen","x":16,"y":6316,"w":260,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/wissenswertes/privatkunden-blog"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6474,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Zuhause","x":16,"y":6472,"w":119,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6518,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Unternehmen","x":16,"y":6517,"w":161,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6563,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Über Mainova","x":16,"y":6561,"w":130,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6607,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/karriere"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":16,"y":6606,"w":87,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/karriere"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6652,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":16,"y":6650,"w":163,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":6696,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/presse"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Presse","x":16,"y":6695,"w":75,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/presse"},
+  {"section":10,"region":"footer","kind":"text","tag":"span","role":null,"text":"Kundenservice","x":16,"y":6759,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"OnlineService","x":16,"y":6803,"w":153,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/onlineservice/dashboard"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQ & Hilfecenter","x":16,"y":6867,"w":179,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/wissenswertes/faq"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Zählerstand erfassen","x":16,"y":6931,"w":201,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"},
+  {"section":10,"region":"footer","kind":"text","tag":"span","role":null,"text":"Zählerstand übermitteln:","x":16,"y":7007,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"0800 0004263","x":16,"y":7047,"w":129,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"tel:08000004263"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":7047,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:08000004263"},
+  {"section":10,"region":"footer","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":151,"y":7047,"w":24,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":20.7,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Mainova Newsletter","x":16,"y":7106,"w":191,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/weitere-angebote/mainova-newsletter"},
+  {"section":10,"region":"footer","kind":"text","tag":"span","role":null,"text":"Folgen Sie uns auf","x":16,"y":7235,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":12,"y":7275,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/MainovaAG"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":52,"y":7275,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://twitter.com/MainovaService"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":92,"y":7275,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/mainova"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":132,"y":7275,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/mainovaag/"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":172,"y":7275,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.tiktok.com/@mainovaag"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":212,"y":7275,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/mainovaag"},
+  {"section":10,"region":"footer","kind":"text","tag":"span","role":null,"text":"Mainova App","x":16,"y":7330,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"image","tag":"picture","role":"link","text":"android","x":16,"y":7370,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90406/de16e8773b4fc92e0a177ad69c39e76b/A4EDDE66695FBAFDFF7D86BE858DA32D/logo-play-store.avif","href":"https://play.google.com/store/apps/details?id=de.mainova.mainova.app"},
+  {"section":10,"region":"footer","kind":"image","tag":"picture","role":"link","text":"apple","x":154,"y":7370,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90408/369be46f6cd51f3901e7cc602ffbb27f/20BC2A8D6D647D74A11E2C495CF4F2E1/logo-apple-store.avif","href":"https://apps.apple.com/de/app/mainova-app/id1590992330"},
+  {"section":10,"region":"footer","kind":"text","tag":"label","role":null,"text":"Tarife & Angebote","x":16,"y":7481,"w":328,"h":50,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"label","role":null,"text":"Services & Informationen","x":16,"y":7531,"w":328,"h":51,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Mainova AG","x":16,"y":7811,"w":107,"h":18,"fontFamily":"Roboto","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":7649,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/impressum"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":8,"y":7649,"w":94,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/impressum"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":114,"y":7649,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/datenschutz"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz","x":114,"y":7649,"w":102,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/datenschutz"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":7695,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vertrag kündigen","x":8,"y":7695,"w":130,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":150,"y":7695,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"● Vertrag widerrufen ●","x":150,"y":7695,"w":172,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":7741,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/barrierefreiheit"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Barrierefreiheit","x":8,"y":7741,"w":116,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/barrierefreiheit"}
+ ]
+}

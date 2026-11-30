@@ -1,0 +1,235 @@
+/*
+ * text-columns — source .module-imgtext__wrapper-two-columns > .module-imgtext__twocolumns
+ * (two .text-box halves) + .module-imgtext__wrapper-two-columns-buttons.
+ * Values from oeb.css .module-imgtext*, .text-box*, .module-headline, .module-buttons.
+ */
+main > .section.text-columns-container {
+  background-color: var(--color-white);
+}
+
+main > .section.text-columns-container:has(.text-columns.grey) {
+  background-color: var(--color-aqua-haze);
+}
+
+/* section head (source .module-headline) */
+main > .section.text-columns-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.text-columns-container .default-content-wrapper :is(h1, h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.text-columns {
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.text-columns .text-columns-row {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-columns .text-columns-col {
+  display: flow-root;
+  width: 100%;
+  margin: 10px 0 20px;
+  text-align: left;
+}
+
+.text-columns .text-columns-text :is(h2, h3, h4) {
+  margin: 0 0 14px;
+  color: var(--color-mainova-blue);
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+
+.text-columns .text-columns-text :is(p, ul, ol) {
+  margin: 1em 0 20px;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 20px;
+}
+
+.text-columns .text-columns-text :is(h2, h3, h4) + :is(p, ul, ol) {
+  margin-top: 0;
+}
+
+.text-columns .text-columns-text a:any-link {
+  color: var(--color-mainova-red);
+}
+
+/* lists: source .text-box ul.check (blue check marks) */
+.text-columns .text-columns-text :is(ul, ol) {
+  padding: 0 30px 0 0;
+  list-style: none;
+}
+
+.text-columns .text-columns-text li {
+  position: relative;
+  left: 30px;
+  display: block;
+  margin-bottom: 6px;
+  line-height: 18px;
+  text-indent: -20px;
+}
+
+.text-columns .text-columns-text ul li::before {
+  content: "";
+  position: relative;
+  top: 5px;
+  left: -7px;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background-color: var(--color-mainova-newblue);
+  mask-image: url("/icons/haken-outline.svg");
+  mask-repeat: no-repeat;
+  mask-size: 20px 20px;
+}
+
+.text-columns .text-columns-text ol {
+  counter-reset: li;
+}
+
+.text-columns .text-columns-text ol li {
+  counter-increment: li;
+  text-indent: -16px;
+}
+
+.text-columns .text-columns-text ol li::before {
+  content: counter(li) ". ";
+  position: relative;
+  left: -6px;
+  display: inline-block;
+  width: 16px;
+  color: var(--color-mainova-newblue);
+  text-indent: 0;
+}
+
+.text-columns .text-columns-text .tip {
+  vertical-align: middle;
+}
+
+/* image column (source .module-imgtext__img inside a .text-box paragraph) */
+.text-columns .text-columns-media {
+  padding: 14px 0 25px;
+  overflow: hidden;
+}
+
+.text-columns .text-columns-media :is(p, picture) {
+  display: block;
+  margin: 0;
+}
+
+.text-columns .text-columns-media img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+}
+
+/* button row (source .module-buttons__align-center): full width on phones */
+.text-columns .text-columns-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  margin: 25px 0 -16px;
+}
+
+.text-columns .text-columns-buttons p {
+  margin: 0;
+}
+
+.text-columns .text-columns-buttons a.button:any-link {
+  width: 100%;
+}
+
+@media (width >= 768px) {
+  .text-columns-container .default-content-wrapper :is(h1, h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .text-columns .text-columns-row {
+    flex-direction: row;
+  }
+
+  .text-columns .text-columns-col {
+    width: 50%;
+    margin: 10px 0 40px;
+  }
+
+  .text-columns .text-columns-col:first-child {
+    padding-right: 60px;
+  }
+
+  /* one text column (source .module-imgtext__wrapper): 760 px, centred */
+  .text-columns .text-columns-text:only-child {
+    width: 100%;
+    max-width: 760px;
+    margin-inline: auto;
+    padding-right: 0;
+  }
+
+  .text-columns .text-columns-text :is(h2, h3, h4) {
+    margin-bottom: 16px;
+    font-size: 1.75rem;
+  }
+
+  .text-columns .text-columns-text :is(p, ul, ol) {
+    margin-bottom: 32px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .text-columns .text-columns-text li {
+    margin-bottom: 8px;
+    line-height: 24px;
+  }
+
+  .text-columns .text-columns-media {
+    padding: 16px 0 40px;
+  }
+
+  .text-columns .text-columns-buttons {
+    flex-direction: row;
+    justify-content: center;
+    margin: 25px 0 0;
+  }
+
+  .text-columns .text-columns-buttons a.button:any-link {
+    width: auto;
+  }
+}
+
+/* tel: and PDF download links (source .link-telephone-red / .link-download-red): 24 px red icon */
+.text-columns .text-columns-text a:any-link:is([href^="tel:"], p > [href$=".pdf"]:only-child) {
+  position: relative;
+  padding-left: 28px;
+}
+
+.text-columns .text-columns-text a:any-link[href^="tel:"] {
+  white-space: nowrap;
+}
+
+.text-columns .text-columns-text a:any-link:is([href^="tel:"], p > [href$=".pdf"]:only-child)::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-mainova-red);
+  mask: url("/icons/telefon-kontakt-outline.svg") center / 24px 24px no-repeat;
+}
+
+.text-columns .text-columns-text p > a:any-link[href$=".pdf"]:only-child::before {
+  mask-image: url("/icons/dokument-download-outline.svg");
+}

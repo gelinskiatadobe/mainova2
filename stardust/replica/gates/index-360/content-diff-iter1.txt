@@ -1,0 +1,28 @@
+[live-session] waiting to pace live navigations to www.mainova.de (7500 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 78 text nodes — 21 headings, 0 eyebrows, 12 CTAs, 45 body; 14 img
+  build: 78 text nodes — 21 headings, 0 eyebrows, 12 CTAs, 45 body; 14 img
+  editable texts (outermost h*/p/ul/ol): source 37 / build 36
+  attributes (placeholder/aria-label/title): source 11 / build 11; icons: source 32 / build 32
+  accepted (invisible, nothing lost): 1 SAME IMAGE — "servicequalitaet-trusted-shops-v4-mit-rand.png ↔ 147656-scale-50-servicequalitaet-trusted-shops-v4-mit-rand.png"
+root "header"
+  source: 183 text nodes — 0 headings, 0 eyebrows, 114 CTAs, 69 body; 21 img
+  build: 183 text nodes — 0 headings, 0 eyebrows, 114 CTAs, 69 body; 21 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 17 / build 17; icons: source 95 / build 95
+root "footer"
+  source: 41 text nodes — 0 headings, 0 eyebrows, 31 CTAs, 10 body; 2 img
+  build: 41 text nodes — 0 headings, 0 eyebrows, 31 CTAs, 10 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 5
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 36 / build 36
+
+Findings: 6 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 0, auto 1) · advisory 6
+  🟡 EDITABLE COUNT [main]: build has 36 outermost editable element(s) vs 37 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "interessenten 069 80088077 zusätzliche i" is at "069 80088077 zusätzliche informationen v" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "bestandskunden 069 800880000 zusätzliche" is at "069 800880000 zusätzliche informationen " in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "zählerstand übermitteln 0800 0004263 zus" is at "0800 0004263 zusätzliche informationen v" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "telefon 0800 5533388 zusätzliche informa" is at "0800 5533388 zusätzliche informationen v" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "telefon 069 213 - 88110" is at "069 213 - 88110" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

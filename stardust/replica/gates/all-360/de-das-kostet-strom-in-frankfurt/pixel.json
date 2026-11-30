@@ -1,0 +1,259 @@
+{
+  "a": "stardust/replica/gates/all-360/de-das-kostet-strom-in-frankfurt/origin.png",
+  "b": "stardust/replica/gates/all-360/de-das-kostet-strom-in-frankfurt/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6626,
+    "mode": "overlap"
+  },
+  "heightDelta": -23,
+  "differingPixels": 245209,
+  "pct": 11.66,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-das-kostet-strom-in-frankfurt/diff.png",
+  "masks": [
+    {
+      "yA": 1192,
+      "h": 36,
+      "yB": 1192
+    },
+    {
+      "yA": 3152,
+      "h": 236,
+      "yB": 3152
+    },
+    {
+      "yA": 3652,
+      "h": 236,
+      "yB": 3652
+    },
+    {
+      "yA": 4652,
+      "h": 276,
+      "yB": 4652
+    }
+  ],
+  "maskedRows": 784,
+  "textPct": 16.4,
+  "textBoxes": 146,
+  "textPixels": 532637,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 14
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 14.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 21.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 5.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 19.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 15.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6626,
+      "pct": 3.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.92,
+    "differingPixels": 40000,
+    "compared": {
+      "width": 360,
+      "height": 5795,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 177,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1924,
+        "shift": 5,
+        "cumulative": 4
+      },
+      {
+        "y": 2682,
+        "shift": 20,
+        "cumulative": 24
+      },
+      {
+        "y": 6227,
+        "shift": -1,
+        "cumulative": 23
+      },
+      {
+        "y": 6427,
+        "shift": 1,
+        "cumulative": 24
+      },
+      {
+        "y": 6585,
+        "shift": -1,
+        "cumulative": 23
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 29,
+    "insertedRows": 26,
+    "deletedRows": 3,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.1,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.4,
+        "unaligned": 5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.6,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 14
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 10.4,
+        "unaligned": 14.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.8,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1,
+        "unaligned": 21.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.5,
+        "unaligned": 19.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.7,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6626,
+        "pct": 0.8,
+        "unaligned": 3.7
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-das-kostet-strom-in-frankfurt/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 66,
+    "totalShift": 29,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 9.16%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/das-kostet-strom-in-frankfurt"
+  }
+}

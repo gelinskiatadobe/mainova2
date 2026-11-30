@@ -1,0 +1,181 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:59:43.122Z",
+  "url": "https://www.mainova.de/de/wohnungswirtschaft/hausverwaltungen",
+  "width": 360,
+  "vh": 900,
+  "height": 10608,
+  "settle": true,
+  "chunks": 12,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 10608,
+    "pct": 0.44,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    10608,
+    9651
+  ],
+  "noiseFloor": 26.05,
+  "heightSpread": 957,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 492,
+      "h": 76,
+      "pct": 9.3
+    },
+    {
+      "y": 812,
+      "h": 96,
+      "pct": 14.3
+    },
+    {
+      "y": 1372,
+      "h": 36,
+      "pct": 1.4
+    },
+    {
+      "y": 1572,
+      "h": 76,
+      "pct": 7.4
+    },
+    {
+      "y": 1672,
+      "h": 36,
+      "pct": 10.2
+    },
+    {
+      "y": 1832,
+      "h": 56,
+      "pct": 6.7
+    },
+    {
+      "y": 1912,
+      "h": 896,
+      "pct": 100
+    },
+    {
+      "y": 2852,
+      "h": 136,
+      "pct": 22.9
+    },
+    {
+      "y": 3032,
+      "h": 196,
+      "pct": 37
+    },
+    {
+      "y": 3272,
+      "h": 196,
+      "pct": 44.8
+    },
+    {
+      "y": 3492,
+      "h": 216,
+      "pct": 31.6
+    },
+    {
+      "y": 3752,
+      "h": 116,
+      "pct": 25.4
+    },
+    {
+      "y": 3912,
+      "h": 196,
+      "pct": 26.2
+    },
+    {
+      "y": 4152,
+      "h": 196,
+      "pct": 40.2
+    },
+    {
+      "y": 4372,
+      "h": 196,
+      "pct": 43.5
+    },
+    {
+      "y": 4632,
+      "h": 116,
+      "pct": 28.2
+    },
+    {
+      "y": 4792,
+      "h": 216,
+      "pct": 39.7
+    },
+    {
+      "y": 5032,
+      "h": 216,
+      "pct": 33
+    },
+    {
+      "y": 5292,
+      "h": 216,
+      "pct": 44.7
+    },
+    {
+      "y": 5552,
+      "h": 596,
+      "pct": 96.4
+    },
+    {
+      "y": 6172,
+      "h": 736,
+      "pct": 87.2
+    },
+    {
+      "y": 6932,
+      "h": 2719,
+      "pct": 99.5
+    }
+  ],
+  "variableShare": 78.07,
+  "maskArg": "492:76,812:96,1372:36,1572:76,1672:36,1832:56,1912:896,2852:136,3032:196,3272:196,3492:216,3752:116,3912:196,4152:196,4372:196,4632:116,4792:216,5032:216,5292:216,5552:596,6172:736,6932:2719",
+  "stable": false,
+  "reason": "heights 10608 vs 9651",
+  "frozenAt": "2026-11-24T00:00:35.455Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

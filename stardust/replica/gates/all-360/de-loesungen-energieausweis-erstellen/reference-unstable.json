@@ -1,0 +1,82 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:25:13.442Z",
+  "url": "https://www.mainova.de/de/loesungen/energieausweis-erstellen",
+  "width": 360,
+  "vh": 900,
+  "height": 6108,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6118,
+    "pct": 1.95,
+    "heightDelta": 10
+  },
+  "captures": 2,
+  "heights": [
+    6108,
+    6118
+  ],
+  "noiseFloor": 1.77,
+  "heightSpread": 10,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4612,
+      "h": 36,
+      "pct": 5.8
+    },
+    {
+      "y": 4672,
+      "h": 316,
+      "pct": 50
+    },
+    {
+      "y": 5012,
+      "h": 1096,
+      "pct": 50
+    }
+  ],
+  "variableShare": 23.71,
+  "maskArg": "4612:36,4672:316,5012:1096",
+  "stable": false,
+  "reason": "heights 6108 vs 6118",
+  "frozenAt": "2026-11-23T23:25:50.359Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

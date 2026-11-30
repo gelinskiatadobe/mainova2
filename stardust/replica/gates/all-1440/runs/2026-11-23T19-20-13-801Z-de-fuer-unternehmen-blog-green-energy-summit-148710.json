@@ -1,0 +1,184 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T19:20:13.801Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "http://localhost:3041",
+    "edsHostOverride": "http://localhost:3041",
+    "only": [
+      "de-fuer-unternehmen-blog-green-energy-summit-148710"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+      "path": "/de/fuer-unternehmen/blog/green-energy-summit-148710",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.49,
+      "textPct": 20.68,
+      "heightDelta": -46,
+      "originH": 6684,
+      "edsH": 6730,
+      "alignedPct": 3.87,
+      "alignedUsed": true,
+      "totalShift": 212,
+      "steps": [
+        {
+          "y": 0,
+          "shift": -57,
+          "cumulative": -57
+        },
+        {
+          "y": 2190,
+          "shift": -9,
+          "cumulative": -66
+        },
+        {
+          "y": 2420,
+          "shift": 9,
+          "cumulative": -57
+        },
+        {
+          "y": 2851,
+          "shift": 6,
+          "cumulative": -51
+        },
+        {
+          "y": 3427,
+          "shift": -1,
+          "cumulative": -52
+        },
+        {
+          "y": 4373,
+          "shift": -16,
+          "cumulative": -68
+        },
+        {
+          "y": 4893,
+          "shift": 29,
+          "cumulative": -39
+        },
+        {
+          "y": 5289,
+          "shift": 1,
+          "cumulative": -38
+        },
+        {
+          "y": 6445,
+          "shift": 83,
+          "cumulative": 45
+        },
+        {
+          "y": 6684,
+          "shift": 1,
+          "cumulative": 46
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 334,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 212px total, largest step 83px (strict bound 67px, tolerance 334px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:16.8%",
+        "500-1000:27.7%",
+        "1000-1500:20.5%",
+        "1500-2000:16.1%",
+        "2000-2500:31.8%",
+        "4500-5000:16.6%",
+        "5500-6000:23.2%",
+        "6500-6684:25%"
+      ],
+      "error": null
+    }
+  ]
+}

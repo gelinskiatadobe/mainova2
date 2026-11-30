@@ -1,0 +1,188 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wissenswertes-faq/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wissenswertes-faq/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4639,
+    "mode": "overlap"
+  },
+  "heightDelta": -73,
+  "differingPixels": 271413,
+  "pct": 16.25,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-wissenswertes-faq/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 24.54,
+  "textBoxes": 84,
+  "textPixels": 252440,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 11.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 62.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 20.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 26.3
+    },
+    {
+      "y0": 4500,
+      "y1": 4639,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.35,
+    "differingPixels": 126017,
+    "compared": {
+      "width": 360,
+      "height": 4764,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2315,
+        "shift": 108,
+        "cumulative": 108
+      },
+      {
+        "y": 2348,
+        "shift": 1,
+        "cumulative": 109
+      },
+      {
+        "y": 3027,
+        "shift": -52,
+        "cumulative": 57
+      },
+      {
+        "y": 3215,
+        "shift": 15,
+        "cumulative": 72
+      },
+      {
+        "y": 4242,
+        "shift": 1,
+        "cumulative": 73
+      }
+    ],
+    "maxOffset": 109,
+    "totalShift": 177,
+    "insertedRows": 125,
+    "deletedRows": 52,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 11.4,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.3,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.7,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.8,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 20.6,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.2,
+        "unaligned": 62.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 14.7,
+        "unaligned": 20.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.8,
+        "unaligned": 26.3
+      },
+      {
+        "y0": 4500,
+        "y1": 4639,
+        "pct": 0,
+        "unaligned": 3.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wissenswertes-faq/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 46,
+    "totalShift": 177,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 177px total — +108px at y=2315, +1px at y=2348, −52px at y=3027, +15px at y=3215, +1px at y=4242 (bound 46px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/faq"
+  }
+}

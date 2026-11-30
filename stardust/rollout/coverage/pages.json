@@ -1,0 +1,3867 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-23T10:52:14.586Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-24T05:38:45.972Z",
+  "pages": [
+    {
+      "slug": "de",
+      "path": "/de/",
+      "title": "Mainova AG – Bundesweite Energieversorgung aus Frankfurt",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a8179a78a4a81848f21dcaa9724ff7e563d971b04128f9b24a3b3208d18d8928",
+        "currentStatePath": "stardust/current/pages/de.json",
+        "sourceUrl": "https://www.mainova.de/de/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/",
+        "deployedAt": "2026-11-23T13:34:25.964Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.7,
+          "heightDelta": 2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "units off 5 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-barrierefreiheit",
+      "path": "/de/barrierefreiheit",
+      "title": "Barrierefreiheitserklärung – rechtliche Informationen der Mainova AG",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:79f2ec8b20bb00db5282ca7a719e53b6567650cf8ccfcdf630da766589e589bc",
+        "currentStatePath": "stardust/current/pages/de-barrierefreiheit.json",
+        "sourceUrl": "https://www.mainova.de/de/barrierefreiheit"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/barrierefreiheit",
+        "deployedAt": "2026-11-23T17:45:47.808Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-befundpruefung-zaehlerstaende",
+      "path": "/de/befundpruefung-zaehlerstaende",
+      "title": "Befundprüfung Zählerstände",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dd26eb2e6b2d66dd84dd367d7e172e46084ba386a328894e1f9d41ef83dfb217",
+        "currentStatePath": "stardust/current/pages/de-befundpruefung-zaehlerstaende.json",
+        "sourceUrl": "https://www.mainova.de/de/befundpruefung-zaehlerstaende"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/befundpruefung-zaehlerstaende",
+        "deployedAt": "2026-11-23T17:09:57.266Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.35,
+          "heightDelta": -148,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "offsets: 19 step(s), 366px total — −1px at y=174, −17px at y=379, −6px at y=594, −46px at y=1057, +16px at y=1599, −1px at y=1814, … 13 more (bound 65px) — over the roster tolerance 327px",
+            "units off 17 hidden 0 missing 6"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-das-kostet-strom-in-frankfurt",
+      "path": "/de/das-kostet-strom-in-frankfurt",
+      "title": "Stromanbieter Frankfurt: Mainova Strom für jeden Bedarf",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e2ea9f75333ca120f780ef8335791692f22e16d31fc1b3b1f5c56ab799ce9e46",
+        "currentStatePath": "stardust/current/pages/de-das-kostet-strom-in-frankfurt.json",
+        "sourceUrl": "https://www.mainova.de/de/das-kostet-strom-in-frankfurt"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/das-kostet-strom-in-frankfurt",
+        "deployedAt": "2026-11-23T14:11:30.812Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.66,
+          "heightDelta": -23,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-datenschutz",
+      "path": "/de/datenschutz",
+      "title": "Datenschutz – rechtliche Informationen der Mainova AG",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:81bfff6242902f185a4401e02b1fb591b25649db8a0ef25e88fc81d818609c56",
+        "currentStatePath": "stardust/current/pages/de-datenschutz.json",
+        "sourceUrl": "https://www.mainova.de/de/datenschutz"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/datenschutz",
+        "deployedAt": "2026-11-23T17:45:47.877Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.93,
+          "heightDelta": 356,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-energie-fuer-junge-koepfe",
+      "path": "/de/energie-fuer-junge-koepfe",
+      "title": "So fördern wir Bildung, Sport und Kultur | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:780b220b2dd6c0874f73dbbc0d47abf6368dbd814ac105b42c05c861eb0b3c71",
+        "currentStatePath": "stardust/current/pages/de-energie-fuer-junge-koepfe.json",
+        "sourceUrl": "https://www.mainova.de/de/energie-fuer-junge-koepfe"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/energie-fuer-junge-koepfe",
+        "deployedAt": "2026-11-23T17:09:57.420Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 27.87,
+          "heightDelta": 83,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 2 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-energieversorger-offenbach",
+      "path": "/de/energieversorger-offenbach",
+      "title": "Energieversorger Offenbach: Mainova Tarifangebote nach Maß",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7e16837a14337548aa2109b8d24369cef36b3ac3dbbe68a071acf75a22075e7e",
+        "currentStatePath": "stardust/current/pages/de-energieversorger-offenbach.json",
+        "sourceUrl": "https://www.mainova.de/de/energieversorger-offenbach"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/energieversorger-offenbach",
+        "deployedAt": "2026-11-23T14:11:30.866Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.28,
+          "heightDelta": -10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fernwaerme-stellenangebote",
+      "path": "/de/fernwaerme-stellenangebote",
+      "title": "Fernwärme Stellenangebote",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8f93be506b2f36f2223079757433ebd38d91ab050a536b92f5a5903bae07ed03",
+        "currentStatePath": "stardust/current/pages/de-fernwaerme-stellenangebote.json",
+        "sourceUrl": "https://www.mainova.de/de/fernwaerme-stellenangebote"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fernwaerme-stellenangebote",
+        "deployedAt": "2026-11-23T17:09:57.569Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 36.42,
+          "heightDelta": 398,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 4 hidden 0 missing 2"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen",
+      "path": "/de/fuer-unternehmen",
+      "title": "Mainova AG – Strom, Erdgas, Wasser, Wärme für Unternehmen",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6e2726f728d82e070c7ddafcdb026bb34721cae809b694f897b339afecfac229",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen",
+        "deployedAt": "2026-11-23T17:35:42.002Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 46.84,
+          "heightDelta": 94,
+          "clipped": 0,
+          "content": {
+            "missing": 6,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 23,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 46.84% > 10%",
+            "content MISSING 6 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog",
+      "path": "/de/fuer-unternehmen/blog",
+      "title": "Energieversorgung im Blick – Mainova Geschäftskunden-Blog",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:19640c52ad27890d284cbddb4ad37655215fa47a53fc66f67c8f5ef49a79d651",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/blog"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog",
+        "deployedAt": "2026-11-23T17:35:42.073Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 29.16,
+          "heightDelta": 68,
+          "clipped": 0,
+          "content": {
+            "missing": 6,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 6 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+      "path": "/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+      "title": "Abwärme aus dem Rechenzentrum als Energiequelle | Mainova",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ab0e5e987538d1876b43a7b3dc03e7aa2fc687d27db2d252f6ca63c4e6bfdac0",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+        "deployedAt": "2026-11-23T19:27:22.354Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.7,
+          "heightDelta": 35,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+      "path": "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+      "title": "Den Energieverbrauch in Unternehmen senken: Mainova Tipps",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b779c22c68b36098edd2e900f4eed03a56ce3a9c6e7d68783a890d4dcd41a1f2",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+        "deployedAt": "2026-11-23T18:22:28.746Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.43,
+          "heightDelta": 34,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+      "path": "/de/fuer-unternehmen/blog/green-energy-summit-148710",
+      "title": "Mainova Green Energy Summit 2026 | Seminare & Anmeldung",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:97a0bbd7ed7c2efcccf98aa58d6f66e053e88c6f022a60b59be702e9317b3f3a",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog-green-energy-summit-148710.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/blog/green-energy-summit-148710"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/green-energy-summit-148710",
+        "deployedAt": "2026-11-23T19:27:22.428Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 29.78,
+          "heightDelta": 117,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-kontaktformular-gwk",
+      "path": "/de/fuer-unternehmen/kontaktformular-gwk",
+      "title": "Kontakt für Geschäftskunden",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:295d1dd9ec9fedafb3303900214461397f0d8de51c244934588b843283fe7bc4",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-kontaktformular-gwk.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/kontaktformular-gwk"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/kontaktformular-gwk",
+        "deployedAt": "2026-11-23T19:41:29.542Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.02,
+          "heightDelta": 72,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen",
+      "path": "/de/fuer-unternehmen/loesungen",
+      "title": "Lösungen für Unternehmen – Mainova Energielösungen",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b1cf94153d8f60955ba9057eb6e972a8f9f0ed1fa7a2864fa0a940226d5a0cb7",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/loesungen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen",
+        "deployedAt": "2026-11-23T17:35:42.135Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 22.38,
+          "heightDelta": 92,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "path": "/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+      "title": "Elektroautos im Unternehmen: jetzt informieren | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f5a2e862a4a0e367aa1e9a98ce6bfe952898b29c86b95c58db018ef673c4d6d5",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+        "deployedAt": "2026-11-23T17:09:57.678Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.02,
+          "heightDelta": -14,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+      "path": "/de/fuer-unternehmen/loesungen/energie-contracting",
+      "title": "Energie-Contracting: die passende Anlage für jeden Bedarf",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f676295f664d4f0fd0161da7137a6716f3dc4bcd35be28cdbbabdb3380c96ec5",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energie-contracting.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energie-contracting"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/energie-contracting",
+        "deployedAt": "2026-11-23T17:09:57.779Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.17,
+          "heightDelta": -20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 13 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+      "path": "/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen",
+      "title": "Energie selbst erzeugen – Mainova Unternehmenslösungen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:98c272350a193d399ad722bda406c364549accb58921ae0bb44b923866660f46",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energie-selbst-erzeugen.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen",
+        "deployedAt": "2026-11-23T17:09:57.881Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24,
+          "heightDelta": 60,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "path": "/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+      "title": "Energiebeschaffung und -vermarktung | Mainova Lösungen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:59ccd2a66cc37a043cc897dcbfc2195e9b1633a75ceab402dff4d1c76d4fc232",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+        "deployedAt": "2026-11-23T17:09:57.988Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.64,
+          "heightDelta": 34,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "units off 2 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "path": "/de/fuer-unternehmen/loesungen/energieeffizienz-steigern",
+      "title": "Energieeffizienz steigern – Mainova Unternehmenslösungen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:873ff3364a62603ce8b57c2884bd726f6968caeebaf36bd46fe8fcc08800c49f",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energieeffizienz-steigern.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energieeffizienz-steigern"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/energieeffizienz-steigern",
+        "deployedAt": "2026-11-23T17:09:58.100Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.05,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-referenzen",
+      "path": "/de/fuer-unternehmen/loesungen/referenzen",
+      "title": "Referenzen – Mainova Energielösungen im Einsatz",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:97f6c8bc594ed78cf95489b1454245038e70d2e545d4f2265aee854e66f873c6",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-referenzen.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/loesungen/referenzen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/referenzen",
+        "deployedAt": "2026-11-23T17:09:58.216Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.49,
+          "heightDelta": 7,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-service-unternehmen",
+      "path": "/de/fuer-unternehmen/service-unternehmen",
+      "title": "Service für Unternehmen – alle Mainova Serviceleistungen",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7bd69ac076aaaa629d650649aa8501aca09f866a4147d34bc7a3b5f9d3ba9a28",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-service-unternehmen.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/service-unternehmen",
+        "deployedAt": "2026-11-23T17:35:42.200Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.54,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fuer-unternehmen-tarife",
+      "path": "/de/fuer-unternehmen/tarife",
+      "title": "Tarife für Unternehmen – Energieversorgung durch Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d7b6e5e4ce7e5ed1b041e3aea0e859e6666339bbdfa592a31d239b12fab5f22c",
+        "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-tarife.json",
+        "sourceUrl": "https://www.mainova.de/de/fuer-unternehmen/tarife"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/tarife",
+        "deployedAt": "2026-11-23T17:09:58.318Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.65,
+          "heightDelta": 11,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihr-kontakt-zu-mainova-89282",
+      "path": "/de/ihr-kontakt-zu-mainova-89282",
+      "title": "Ihr Kontakt zu Mainova",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5fdb093398bbdb7ca009751f0c02c0ce11691372a89dd49ddbc07ea332201666",
+        "currentStatePath": "stardust/current/pages/de-ihr-kontakt-zu-mainova-89282.json",
+        "sourceUrl": "https://www.mainova.de/de/ihr-kontakt-zu-mainova-89282"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihr-kontakt-zu-mainova-89282",
+        "deployedAt": "2026-11-23T19:41:29.644Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.31,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihr-stromanbieter-in-ihrer-region",
+      "path": "/de/ihr-stromanbieter-in-ihrer-region",
+      "title": "Stromanbieter in Ihrer Region – Mainova",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3902ee3206da72408222e74652e71440a3e18b797c3544e54e1b2837a4696486",
+        "currentStatePath": "stardust/current/pages/de-ihr-stromanbieter-in-ihrer-region.json",
+        "sourceUrl": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihr-stromanbieter-in-ihrer-region",
+        "deployedAt": "2026-11-23T17:35:42.268Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 37.82,
+          "heightDelta": 233,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 6,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 3 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihre-mainova",
+      "path": "/de/ihre-mainova",
+      "title": "Über Mainova | Ihr Energieversorger aus Frankfurt",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4371a652202e2ff8097300cbae45792e6331b13a2116c9508b5085997e20cc0c",
+        "currentStatePath": "stardust/current/pages/de-ihre-mainova.json",
+        "sourceUrl": "https://www.mainova.de/de/ihre-mainova"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova",
+        "deployedAt": "2026-11-23T17:35:42.335Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.69,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihre-mainova-karriere",
+      "path": "/de/ihre-mainova/karriere",
+      "title": "Karriere bei Mainova – aktuelle Jobs und Infos für Bewerber",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:471c4f86c32b7c88dda7a74ebcf74ffcafe16e837f2189982e4e09a9c8fc84a3",
+        "currentStatePath": "stardust/current/pages/de-ihre-mainova-karriere.json",
+        "sourceUrl": "https://www.mainova.de/de/ihre-mainova/karriere"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/karriere",
+        "deployedAt": "2026-11-23T18:57:43.136Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 27.56,
+          "heightDelta": 108,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 13.46% (unaligned 27.56%) > 10%"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "path": "/de/ihre-mainova/nachhaltigkeit-bei-mainova",
+      "title": "Informationen zu Umwelt-, Sozial- & Governance-Themen (ESG)",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:99b7255366e7e75e670728e40c2ab881378126b259c81384e51b0f57a91cc839",
+        "currentStatePath": "stardust/current/pages/de-ihre-mainova-nachhaltigkeit-bei-mainova.json",
+        "sourceUrl": "https://www.mainova.de/de/ihre-mainova/nachhaltigkeit-bei-mainova"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/nachhaltigkeit-bei-mainova",
+        "deployedAt": "2026-11-23T18:57:43.256Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 38.52,
+          "heightDelta": -160,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihre-mainova-politische-positionen",
+      "path": "/de/ihre-mainova/politische-positionen",
+      "title": "Public Affairs bei Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:37843634573f4bb3d8d180a3a642b2023fd972d2baf99823f1683ad5085a2f8f",
+        "currentStatePath": "stardust/current/pages/de-ihre-mainova-politische-positionen.json",
+        "sourceUrl": "https://www.mainova.de/de/ihre-mainova/politische-positionen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/politische-positionen",
+        "deployedAt": "2026-11-23T18:57:43.357Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.88,
+          "heightDelta": -91,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihre-mainova-presse",
+      "path": "/de/ihre-mainova/presse",
+      "title": "Presse: Informationen & Pressematerial für Journalisten | Mainova AG",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cbb51bba4414385133fdff2fe4160f37cc016d902b6a4148e04956950ce606fc",
+        "currentStatePath": "stardust/current/pages/de-ihre-mainova-presse.json",
+        "sourceUrl": "https://www.mainova.de/de/ihre-mainova/presse"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/presse",
+        "deployedAt": "2026-11-23T17:35:42.405Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 31.43,
+          "heightDelta": 79,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ihre-mainova-ueber-uns",
+      "path": "/de/ihre-mainova/ueber-uns",
+      "title": "Über uns – die Mainova stellt sich vor",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:20233dd5239553670274d630a0404c6f4ce290b0b29514f69c029646063a2bf9",
+        "currentStatePath": "stardust/current/pages/de-ihre-mainova-ueber-uns.json",
+        "sourceUrl": "https://www.mainova.de/de/ihre-mainova/ueber-uns"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/ihre-mainova/ueber-uns",
+        "deployedAt": "2026-11-23T18:57:43.483Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.56,
+          "heightDelta": -28,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-impressum",
+      "path": "/de/impressum",
+      "title": "Impressum – rechtliche Informationen der Mainova AG",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:73e2c7b2c54db810ab21ee63e207521adbb5761cf2d37408604222636d2fed0b",
+        "currentStatePath": "stardust/current/pages/de-impressum.json",
+        "sourceUrl": "https://www.mainova.de/de/impressum"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/impressum",
+        "deployedAt": "2026-11-23T16:59:52.315Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.11,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "path": "/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "title": "Jetzt Verfügbarkeit des Tarifs prüfen",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e844becf5788e4dfd99c4ac18dc67db8bbecf231b0c15642e26df93f1862b4ce",
+        "currentStatePath": "stardust/current/pages/de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536.json",
+        "sourceUrl": "https://www.mainova.de/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+        "deployedAt": "2026-11-23T19:41:30.100Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.7,
+          "heightDelta": 19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-kontakt",
+      "path": "/de/kontakt",
+      "title": "Ihr Kontakt zu Mainova – praktisches Online-Kontaktformular",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aa8b48f00bc565b05bfdb7057f55224d857d2fb94719c39b37f26d443e37c9a4",
+        "currentStatePath": "stardust/current/pages/de-kontakt.json",
+        "sourceUrl": "https://www.mainova.de/de/kontakt"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/kontakt",
+        "deployedAt": "2026-11-23T18:56:00.895Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.22,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-kontakt-servicecenter",
+      "path": "/de/kontakt/servicecenter",
+      "title": "Informationen zum Besuch des Mainova ServiceCenters",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:53004db6e1f494771a6806224832b4ba932b10a281a19e394873cee49eedc751",
+        "currentStatePath": "stardust/current/pages/de-kontakt-servicecenter.json",
+        "sourceUrl": "https://www.mainova.de/de/kontakt/servicecenter"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/kontakt/servicecenter",
+        "deployedAt": "2026-11-23T18:57:43.605Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.54,
+          "heightDelta": 33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-kontakt-zugangsdaten-anfordern",
+      "path": "/de/kontakt/zugangsdaten-anfordern",
+      "title": "Zugangsdaten anfordern",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:78ff633f984264b2f7f29f17a110c303e22b93715bc11144d901a19a9fb78a3c",
+        "currentStatePath": "stardust/current/pages/de-kontakt-zugangsdaten-anfordern.json",
+        "sourceUrl": "https://www.mainova.de/de/kontakt/zugangsdaten-anfordern"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/kontakt/zugangsdaten-anfordern",
+        "deployedAt": "2026-11-23T19:41:29.882Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.74,
+          "heightDelta": -60,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen",
+      "path": "/de/loesungen",
+      "title": "Lösungen – Mainova Energielösungen für Privatkunden",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:29028b22346089f80e6fa6ef22890b296ff5a86f05559b857049f97c46fc4a6a",
+        "currentStatePath": "stardust/current/pages/de-loesungen.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen",
+        "deployedAt": "2026-11-23T17:35:42.470Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.85,
+          "heightDelta": -2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen-beratungsanfrage-energieloesung",
+      "path": "/de/loesungen/beratungsanfrage-energieloesung",
+      "title": "Beratungsanfrage für Ihre Energielösung",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:97ef2b95d7791fee55b3823ab289d320b2d620b4bde8a122b86e08d4fea831e2",
+        "currentStatePath": "stardust/current/pages/de-loesungen-beratungsanfrage-energieloesung.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen/beratungsanfrage-energieloesung"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/beratungsanfrage-energieloesung",
+        "deployedAt": "2026-11-23T19:41:30.205Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.74,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen-elektromobilitaet",
+      "path": "/de/loesungen/elektromobilitaet",
+      "title": "Elektromobilität: das E-Auto zu Hause und unterwegs laden",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:55dd81214725e331211b407b09e4cd6cb8ac5d7d0e7f05daf41029b42768f055",
+        "currentStatePath": "stardust/current/pages/de-loesungen-elektromobilitaet.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen/elektromobilitaet"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/elektromobilitaet",
+        "deployedAt": "2026-11-23T18:57:43.705Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.89,
+          "heightDelta": -79,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen-energieausweis-erstellen",
+      "path": "/de/loesungen/energieausweis-erstellen",
+      "title": "Energieausweis erstellen: mit nur wenigen Klicks | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:38b823aaed4540acc8bbc9d0849ca10fc7d09063f2096856735ed08220347978",
+        "currentStatePath": "stardust/current/pages/de-loesungen-energieausweis-erstellen.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen/energieausweis-erstellen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/energieausweis-erstellen",
+        "deployedAt": "2026-11-23T18:57:43.815Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.77,
+          "heightDelta": -154,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen-energieberater-finden",
+      "path": "/de/loesungen/energieberater-finden",
+      "title": "Energieberater in Frankfurt finden – Mainova Energieberatung",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a8ede029c9e8182b3b931237a1218ec38ed959fd672de7af2ba3473abbae159e",
+        "currentStatePath": "stardust/current/pages/de-loesungen-energieberater-finden.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen/energieberater-finden"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/energieberater-finden",
+        "deployedAt": "2026-11-23T18:57:43.923Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.91,
+          "heightDelta": 142,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen-home-energy-management-system",
+      "path": "/de/loesungen/home-energy-management-system",
+      "title": "Dynamikmanager-Option: unser smartes HEMS | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:818a271be4fb92f1c5a5702462f8d8d56f0d887d90611dbd190b783253ee5ef0",
+        "currentStatePath": "stardust/current/pages/de-loesungen-home-energy-management-system.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen/home-energy-management-system"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/home-energy-management-system",
+        "deployedAt": "2026-11-23T18:57:44.021Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.19,
+          "heightDelta": -65,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen-photovoltaik-beratung",
+      "path": "/de/loesungen/photovoltaik-beratung",
+      "title": "Photovoltaik: Beratung & Produktinfos | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7522ea63103d94736841b4723bb238ce5548ee2bf9d6aa736c5a413f9d0364ff",
+        "currentStatePath": "stardust/current/pages/de-loesungen-photovoltaik-beratung.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen/photovoltaik-beratung"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/photovoltaik-beratung",
+        "deployedAt": "2026-11-23T18:57:44.125Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.72,
+          "heightDelta": -56,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-loesungen-waermepumpe",
+      "path": "/de/loesungen/waermepumpe",
+      "title": "Wärmepumpe für zu Hause | Beratung & Antworten auf Ihre Fragen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fc28e075b23066b31f6bdcee75cbad6f7d872bc566aef029dc3b07cecdceda4d",
+        "currentStatePath": "stardust/current/pages/de-loesungen-waermepumpe.json",
+        "sourceUrl": "https://www.mainova.de/de/loesungen/waermepumpe"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/waermepumpe",
+        "deployedAt": "2026-11-23T14:14:23.721Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.85,
+          "heightDelta": 4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 1"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-mainova-erfahrungen",
+      "path": "/de/mainova-erfahrungen",
+      "title": "Mainova Erfahrungen: Das sagen Kundinnen und Kunden",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b7a223913c7c6327175bff7d110b0c77174d18247ae21049d207caa96066b2c9",
+        "currentStatePath": "stardust/current/pages/de-mainova-erfahrungen.json",
+        "sourceUrl": "https://www.mainova.de/de/mainova-erfahrungen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/mainova-erfahrungen",
+        "deployedAt": "2026-11-23T18:57:44.224Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.74,
+          "heightDelta": -139,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-mainova-plus-teilnahmebedingungen",
+      "path": "/de/mainova-plus-teilnahmebedingungen",
+      "title": "Mainova Plus Teilnahmebedingungen",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:42b21c833cf99ec1263d76815fc4a85698c0f9028fc0ffaf68a58c827c33a7e2",
+        "currentStatePath": "stardust/current/pages/de-mainova-plus-teilnahmebedingungen.json",
+        "sourceUrl": "https://www.mainova.de/de/mainova-plus-teilnahmebedingungen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/mainova-plus-teilnahmebedingungen",
+        "deployedAt": "2026-11-23T17:45:47.944Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.43,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-nutzerwechsel-melden",
+      "path": "/de/nutzerwechsel-melden",
+      "title": "Nutzerwechsel melden",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2af94a221fac559d907d87e73638f062780fad9441e64a58d3818f3b49459348",
+        "currentStatePath": "stardust/current/pages/de-nutzerwechsel-melden.json",
+        "sourceUrl": "https://www.mainova.de/de/nutzerwechsel-melden"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/nutzerwechsel-melden",
+        "deployedAt": "2026-11-23T19:41:29.991Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.52,
+          "heightDelta": 134,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-nutzungsbedingungen",
+      "path": "/de/nutzungsbedingungen",
+      "title": "Nutzungsbedingungen und Datenschutz – Mainova OnlineService",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5eb1d994d0cbf5d1bfa9268240659bc2d955440603bc6b3cf1a6c5c4acb1d118",
+        "currentStatePath": "stardust/current/pages/de-nutzungsbedingungen.json",
+        "sourceUrl": "https://www.mainova.de/de/nutzungsbedingungen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/nutzungsbedingungen",
+        "deployedAt": "2026-11-23T17:45:48.013Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.92,
+          "heightDelta": -18,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-service",
+      "path": "/de/service",
+      "title": "Service für Privatkunden | Alle Mainova Serviceangebote",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8c428ba4c1910c5b12b18438108c1735bad47b3ece8d1950f71bbf1476fc0c72",
+        "currentStatePath": "stardust/current/pages/de-service.json",
+        "sourceUrl": "https://www.mainova.de/de/service"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/service",
+        "deployedAt": "2026-11-23T17:04:20.837Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.7,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-service-kundenservice-online",
+      "path": "/de/service/kundenservice-online",
+      "title": "Mainova Kundenservice | Jetzt bequem online nutzen!",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ccc3f1fa47d84e542cb07939be4803722226dba5482d6a0d68b6323998c76715",
+        "currentStatePath": "stardust/current/pages/de-service-kundenservice-online.json",
+        "sourceUrl": "https://www.mainova.de/de/service/kundenservice-online"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/service/kundenservice-online",
+        "deployedAt": "2026-11-23T19:28:27.382Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 32.2,
+          "heightDelta": -234,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-service-plus",
+      "path": "/de/service/plus",
+      "title": "Mainova Plus: Vorteilswelt exklusiv für Kundinnen und Kunden",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:92f9b460c3d4afebe1b09c5356087a44c4e603d85aee9777374c138da38d1dd5",
+        "currentStatePath": "stardust/current/pages/de-service-plus.json",
+        "sourceUrl": "https://www.mainova.de/de/service/plus"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/service/plus",
+        "deployedAt": "2026-11-23T17:35:42.535Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 27.72,
+          "heightDelta": 152,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-service-services-ohne-login",
+      "path": "/de/service/services-ohne-login",
+      "title": "Services ohne Login | Mainova Angebote für Privatkunden",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0c5656cd08a4510194079b278785b44653d73cf819aacdf8058df1beb88eebaf",
+        "currentStatePath": "stardust/current/pages/de-service-services-ohne-login.json",
+        "sourceUrl": "https://www.mainova.de/de/service/services-ohne-login"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/service/services-ohne-login",
+        "deployedAt": "2026-11-23T17:35:42.609Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 27.14,
+          "heightDelta": 51,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-service-services-vor-ort",
+      "path": "/de/service/services-vor-ort",
+      "title": "Services vor Ort | Mainova Serviceangebote für Privatkunden",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9eb1e6f599b9f5942407487872eca13fde983197335dd9f35bc3b79eb9d0d743",
+        "currentStatePath": "stardust/current/pages/de-service-services-vor-ort.json",
+        "sourceUrl": "https://www.mainova.de/de/service/services-vor-ort"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/service/services-vor-ort",
+        "deployedAt": "2026-11-23T19:15:29.534Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.23,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-service-weitere-angebote",
+      "path": "/de/service/weitere-angebote",
+      "title": "Weitere Angebote von Mainova | Vorteile für Kunden",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b36996382b8d3d3b83c87d5ffdea3ee892b7605b39cac583c1fa5ed98e10bbc1",
+        "currentStatePath": "stardust/current/pages/de-service-weitere-angebote.json",
+        "sourceUrl": "https://www.mainova.de/de/service/weitere-angebote"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/service/weitere-angebote",
+        "deployedAt": "2026-11-23T19:15:29.660Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.37,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-strom-aschaffenburg",
+      "path": "/de/strom-aschaffenburg",
+      "title": "Strom Aschaffenburg: Mainova Strom im Wunschtarif",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ff9c5980d0f5e7d84cbba419db1c92f7268be02d754705dd6460120bfe067445",
+        "currentStatePath": "stardust/current/pages/de-strom-aschaffenburg.json",
+        "sourceUrl": "https://www.mainova.de/de/strom-aschaffenburg"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/strom-aschaffenburg",
+        "deployedAt": "2026-11-23T14:11:30.920Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.9,
+          "heightDelta": 19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-strom-hannover",
+      "path": "/de/strom-hannover",
+      "title": "Stromanbieter Hannover: Jetzt Strom bei Mainova anmelden!",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1261422d7dcbbb65edf17831276871919c876b1467cd135d26703eb4ec835c16",
+        "currentStatePath": "stardust/current/pages/de-strom-hannover.json",
+        "sourceUrl": "https://www.mainova.de/de/strom-hannover"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/strom-hannover",
+        "deployedAt": "2026-11-23T14:11:30.981Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.71,
+          "heightDelta": 26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-strom-mainz",
+      "path": "/de/strom-mainz",
+      "title": "Strom Mainz: Mainova Tarif berechnen & wechseln",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:36c1f05ac6ed87cb43550b45b21251b27bf3c420ab22f8e5a8b09ca8c177e3a6",
+        "currentStatePath": "stardust/current/pages/de-strom-mainz.json",
+        "sourceUrl": "https://www.mainova.de/de/strom-mainz"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/strom-mainz",
+        "deployedAt": "2026-11-23T14:11:31.034Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.9,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-strom-muenchen",
+      "path": "/de/strom-muenchen",
+      "title": "Stromanbieter in München gesucht? Jetzt zu Mainova wechseln!",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fde03bb1716ceb39ea39d72de464cdd4507c8405fe8b51829c2b25ee2d71a249",
+        "currentStatePath": "stardust/current/pages/de-strom-muenchen.json",
+        "sourceUrl": "https://www.mainova.de/de/strom-muenchen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/strom-muenchen",
+        "deployedAt": "2026-11-23T14:11:31.091Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.48,
+          "heightDelta": 5,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-augsburg",
+      "path": "/de/stromanbieter-augsburg",
+      "title": "Ihr Stromanbieter in Augsburg: einfach zu Mainova wechseln",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8028538739956a6b72b1cdacc212fd197e439cb36ab0aeacf89abc08094331a2",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-augsburg.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-augsburg"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-augsburg",
+        "deployedAt": "2026-11-23T14:11:31.146Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.54,
+          "heightDelta": 64,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 6,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-berlin",
+      "path": "/de/stromanbieter-berlin",
+      "title": "Stromanbieter Berlin: Strom nach Bedarf von Mainova",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:181a667ef66e7c92b3c4741fb9b1214107387cc6cbeac2e6d9d9c79a90abfab2",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-berlin.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-berlin"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-berlin",
+        "deployedAt": "2026-11-23T13:36:45.217Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.78,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-bielefeld",
+      "path": "/de/stromanbieter-bielefeld",
+      "title": "Stromanbieter in Bielefeld gesucht? Mainova ist für Sie da!",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:56f85cd4a48ef178411b1e84f15c77bb5eafeb14723277ed2d69579faff8c16d",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-bielefeld.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-bielefeld"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-bielefeld",
+        "deployedAt": "2026-11-23T14:11:31.201Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.72,
+          "heightDelta": 67,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-darmstadt",
+      "path": "/de/stromanbieter-darmstadt",
+      "title": "Stromanbieter Darmstadt: rundum gut versorgt | Mainova",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:883fb87c85efafa1958520ec1061b98f8758ab2f876ca68c3e26107fe4f9b275",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-darmstadt.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-darmstadt"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-darmstadt",
+        "deployedAt": "2026-11-23T14:11:31.252Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.29,
+          "heightDelta": 3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-dresden",
+      "path": "/de/stromanbieter-dresden",
+      "title": "Ihr Stromanbieter in Dresden – jetzt zu Mainova wechseln",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1e0e2146848b29190fc0c40adfd15b2b05c17381ec357d6b00f518735a3368fc",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-dresden.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-dresden"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-dresden",
+        "deployedAt": "2026-11-23T14:11:31.310Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.68,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-hamburg",
+      "path": "/de/stromanbieter-hamburg",
+      "title": "Ihr Stromanbieter in Hamburg: fair versorgt mit Mainova",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:98e62e6652a85c5e9d2f8a5e4b500966c4b0cc182262328d53d9637f8462576c",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-hamburg.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-hamburg"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-hamburg",
+        "deployedAt": "2026-11-23T14:11:31.363Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.87,
+          "heightDelta": 41,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-leipzig",
+      "path": "/de/stromanbieter-leipzig",
+      "title": "Strom Leipzig: Ihr servicestarker Stromanbieter | Mainova",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c17f0cfae0e051a6047f285115602c5d1259ab6b6334a9c51acb1649706eb8ca",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-leipzig.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-leipzig"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-leipzig",
+        "deployedAt": "2026-11-23T14:11:31.415Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.33,
+          "heightDelta": 4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromanbieter-wiesbaden",
+      "path": "/de/stromanbieter-wiesbaden",
+      "title": "Stromanbieter Wiesbaden: zu Mainova wechseln & profitieren",
+      "templateId": "city",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f455204c743405356e05a1330408fcbd9d5c1da50e2b6c7e6721db7a6664e50a",
+        "currentStatePath": "stardust/current/pages/de-stromanbieter-wiesbaden.json",
+        "sourceUrl": "https://www.mainova.de/de/stromanbieter-wiesbaden"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-wiesbaden",
+        "deployedAt": "2026-11-23T14:11:31.468Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.28,
+          "heightDelta": 2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "path": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "title": "Stromkennzeichnung – der Mainova Strommix im Überblick",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:07e1169ff3b1429c95813342a4c0333ed4c4d5fdd08bc017fce45c12e11a3ffa",
+        "currentStatePath": "stardust/current/pages/de-stromkennzeichnung-der-mainova-strommix-im-ueberblick.json",
+        "sourceUrl": "https://www.mainova.de/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+        "deployedAt": "2026-11-23T17:45:48.091Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.27,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-suche",
+      "path": "/de/suche",
+      "title": "Suche – Suchfunktion innerhalb der Mainova Webseite",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c78b15fbb75d47c0213faefe597814407cf876a97e7f99af1deaeb5889f05b02",
+        "currentStatePath": "stardust/current/pages/de-suche.json",
+        "sourceUrl": "https://www.mainova.de/de/suche"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/suche",
+        "deployedAt": "2026-11-23T19:41:30.406Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.9,
+          "heightDelta": 48,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-tarife",
+      "path": "/de/tarife",
+      "title": "Tarife fürs Zuhause: Energieversorgung durch Mainova",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:01b4abc073ed50bfa525c8b681671b9ef075e503a8d5b2a7a153b05e5a12fef1",
+        "currentStatePath": "stardust/current/pages/de-tarife.json",
+        "sourceUrl": "https://www.mainova.de/de/tarife"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/tarife",
+        "deployedAt": "2026-11-23T19:15:29.778Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.05,
+          "heightDelta": -70,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-tarife-erdgas",
+      "path": "/de/tarife/erdgas",
+      "title": "Passende Erdgastarife für zu Hause: jetzt wechseln | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:328736ba69cd8afc399d9f0fd8209248530140be23e3ae65186d2c8412edf85d",
+        "currentStatePath": "stardust/current/pages/de-tarife-erdgas.json",
+        "sourceUrl": "https://www.mainova.de/de/tarife/erdgas"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/tarife/erdgas",
+        "deployedAt": "2026-11-23T19:28:27.494Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 22.47,
+          "heightDelta": -24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-tarife-mainova-aqua-classic",
+      "path": "/de/tarife/mainova-aqua-classic",
+      "title": "Trinkwasserversorgung für die Frankfurter Region | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:05f33c81843137fe20601bb385a751e2d897bfdaadc9d6578e2d29c457c0f7dc",
+        "currentStatePath": "stardust/current/pages/de-tarife-mainova-aqua-classic.json",
+        "sourceUrl": "https://www.mainova.de/de/tarife/mainova-aqua-classic"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/tarife/mainova-aqua-classic",
+        "deployedAt": "2026-11-23T19:28:27.627Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 31.55,
+          "heightDelta": 111,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-tarife-mainova-extrawelt",
+      "path": "/de/tarife/mainova-extrawelt",
+      "title": "Mainova Extrawelt: Elektrogerät registrieren",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e3268ec2ac96f9554b1f5089658bd0256bfa289f5bb83180b3db639a84f9e5dd",
+        "currentStatePath": "stardust/current/pages/de-tarife-mainova-extrawelt.json",
+        "sourceUrl": "https://www.mainova.de/de/tarife/mainova-extrawelt"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/tarife/mainova-extrawelt",
+        "deployedAt": "2026-11-23T19:28:27.742Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.58,
+          "heightDelta": -100,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-tarife-strom",
+      "path": "/de/tarife/strom",
+      "title": "Stromtarife für zu Hause: jetzt wechseln | Mainova",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5dd46fb24120d8ce6552f22f815077b678c63b4934044839e828c8e4bcfeaecc",
+        "currentStatePath": "stardust/current/pages/de-tarife-strom.json",
+        "sourceUrl": "https://www.mainova.de/de/tarife/strom"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/tarife/strom",
+        "deployedAt": "2026-11-23T19:15:29.897Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 33.28,
+          "heightDelta": -168,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-tarife-waerme",
+      "path": "/de/tarife/waerme",
+      "title": "Mainova Fernwärme für zu Hause: zukunftssicher heizen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cd796a7b74b7d670be7532555c03e89bb435c782dbbf0554c879f13d7cadedc1",
+        "currentStatePath": "stardust/current/pages/de-tarife-waerme.json",
+        "sourceUrl": "https://www.mainova.de/de/tarife/waerme"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/tarife/waerme",
+        "deployedAt": "2026-11-23T19:28:27.841Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 26.31,
+          "heightDelta": -192,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 19.5% (unaligned 26.31%) > 10%"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-tealium-visitor-id-61206",
+      "path": "/de/tealium-visitor-id-61206",
+      "title": "Tealium Visitor-ID",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a56fe5ce4484845aa244d78ab77a5b427de2bd202e23edc69b8939f393fb6066",
+        "currentStatePath": "stardust/current/pages/de-tealium-visitor-id-61206.json",
+        "sourceUrl": "https://www.mainova.de/de/tealium-visitor-id-61206"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/tealium-visitor-id-61206",
+        "deployedAt": "2026-11-23T17:45:48.159Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.51,
+          "heightDelta": 20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "path": "/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "title": "Weitere Angebote rund ums Energiesparen im Alltag",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:66108b4eb4cfbf0a987ff4562b6e020b32b6de122f69ff3f07e46ebd498588c9",
+        "currentStatePath": "stardust/current/pages/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198.json",
+        "sourceUrl": "https://www.mainova.de/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+        "deployedAt": "2026-11-23T19:41:30.303Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.05,
+          "heightDelta": -30,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wir-freuen-uns-auf-ihr-feedback-148098",
+      "path": "/de/wir-freuen-uns-auf-ihr-feedback-148098",
+      "title": "Wir freuen uns auf Ihr Feedback!",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ce1cd44d210e55ec7071c1711ebe8aba8ea00ffa607f0eca40d402b8d39e58b8",
+        "currentStatePath": "stardust/current/pages/de-wir-freuen-uns-auf-ihr-feedback-148098.json",
+        "sourceUrl": "https://www.mainova.de/de/wir-freuen-uns-auf-ihr-feedback--148098"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/wir-freuen-uns-auf-ihr-feedback-148098",
+        "deployedAt": "2026-11-23T19:41:29.760Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.76,
+          "heightDelta": 76,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wissenswertes",
+      "path": "/de/wissenswertes",
+      "title": "Wissenswertes: Tipps & Infos rund um Ihre Energie | Mainova",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f28ce7251f1782bd6689ca03d2a9b81103f9e199d72e1b1cdf61989cac4afb9e",
+        "currentStatePath": "stardust/current/pages/de-wissenswertes.json",
+        "sourceUrl": "https://www.mainova.de/de/wissenswertes"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes",
+        "deployedAt": "2026-11-23T19:15:30.068Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.64,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wissenswertes-energie-kompakt",
+      "path": "/de/wissenswertes/energie-kompakt",
+      "title": "Mainova Energie Kompakt | Videoreihe zu Energiethemen",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e73d42d386d490219cb87560c0bf9488bf10160ae2db52fa7bb0f8da08fa3d33",
+        "currentStatePath": "stardust/current/pages/de-wissenswertes-energie-kompakt.json",
+        "sourceUrl": "https://www.mainova.de/de/wissenswertes/energie-kompakt"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/energie-kompakt",
+        "deployedAt": "2026-11-23T19:15:30.197Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.79,
+          "heightDelta": 33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wissenswertes-faq",
+      "path": "/de/wissenswertes/faq",
+      "title": "FAQ & Hilfecenter: Antworten auf Ihre Fragen | Mainova",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:caa2d7467e1c6c4d1d645691ddc91a95d782363314f100bfaa3ffeffa4331c06",
+        "currentStatePath": "stardust/current/pages/de-wissenswertes-faq.json",
+        "sourceUrl": "https://www.mainova.de/de/wissenswertes/faq"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/faq",
+        "deployedAt": "2026-11-23T19:15:30.326Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.25,
+          "heightDelta": -73,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wissenswertes-podcast",
+      "path": "/de/wissenswertes/podcast",
+      "title": "Energie-Podcast „Energieimpulse“ | Mainova Podcast",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4119fea8da665078ca60257d328063966f5d7871494011af9779635123fe73e9",
+        "currentStatePath": "stardust/current/pages/de-wissenswertes-podcast.json",
+        "sourceUrl": "https://www.mainova.de/de/wissenswertes/podcast"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/podcast",
+        "deployedAt": "2026-11-23T19:15:30.434Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 25.85,
+          "heightDelta": 93,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wissenswertes-privatkunden-blog",
+      "path": "/de/wissenswertes/privatkunden-blog",
+      "title": "Energie von A bis Z verstehen – Mainova Energie-Blog",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f1d8c4dc1bc8ac1dc558a74494d0fcb398e807a7e45f9359ae48fb8d5ec6e8f6",
+        "currentStatePath": "stardust/current/pages/de-wissenswertes-privatkunden-blog.json",
+        "sourceUrl": "https://www.mainova.de/de/wissenswertes/privatkunden-blog"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/privatkunden-blog",
+        "deployedAt": "2026-11-23T19:15:30.562Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 26.06,
+          "heightDelta": 241,
+          "clipped": 0,
+          "content": {
+            "missing": 6,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 6 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wissenswertes-ratgeber",
+      "path": "/de/wissenswertes/ratgeber",
+      "title": "Mainova Ratgeber: Energiewissen, das ankommt",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:84e9924925c091fc377a6d79c7d2f1c54be194a7a67fafd499f074864ae1d7fb",
+        "currentStatePath": "stardust/current/pages/de-wissenswertes-ratgeber.json",
+        "sourceUrl": "https://www.mainova.de/de/wissenswertes/ratgeber"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/wissenswertes/ratgeber",
+        "deployedAt": "2026-11-23T19:15:30.696Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.56,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wohnungswirtschaft",
+      "path": "/de/wohnungswirtschaft",
+      "title": "Lösungen & Services für die Wohnungswirtschaft",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a3327536877690043cd7ef2b14311444a3a9513c3b416a5af3de75c1deffb1ad",
+        "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft.json",
+        "sourceUrl": "https://www.mainova.de/de/wohnungswirtschaft"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft",
+        "deployedAt": "2026-11-23T19:28:27.954Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.49,
+          "heightDelta": 7,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+      "path": "/de/wohnungswirtschaft/bautraeger-immobilienentwickler",
+      "title": "Bauträger & Immobilienentwickler: Energielösungen für Ihr Projekt",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cc6a034a8a3a76959bfff5fcc752a4f04c5a6bdec7341baa27f1e0a34c4e8235",
+        "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-bautraeger-immobilienentwickler.json",
+        "sourceUrl": "https://www.mainova.de/de/wohnungswirtschaft/bautraeger-immobilienentwickler"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/bautraeger-immobilienentwickler",
+        "deployedAt": "2026-11-23T19:28:28.056Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.67,
+          "heightDelta": -9,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wohnungswirtschaft-hausverwaltungen",
+      "path": "/de/wohnungswirtschaft/hausverwaltungen",
+      "title": "Für Hausverwaltungen: Services & Dienstleistungen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cfe7350e29d3e2fec5a2ac931e6ddfe0d7f384c5f8a8c681706ebaa5359fc0ca",
+        "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-hausverwaltungen.json",
+        "sourceUrl": "https://www.mainova.de/de/wohnungswirtschaft/hausverwaltungen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/hausverwaltungen",
+        "deployedAt": "2026-11-23T19:28:28.154Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.75,
+          "heightDelta": -12,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wohnungswirtschaft-immonews",
+      "path": "/de/wohnungswirtschaft/immonews",
+      "title": "ImmoNews",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:848b4f252c13ab9cb7e2bb539177dfd29f65f0aaea49a6f129282aa46d64dd0b",
+        "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-immonews.json",
+        "sourceUrl": "https://www.mainova.de/de/wohnungswirtschaft/immonews"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.live/de/wohnungswirtschaft/immonews",
+        "deployedAt": "2026-11-23T19:15:30.845Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.43,
+          "heightDelta": -33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+      "path": "/de/wohnungswirtschaft/wohnungsbaugesellschaften",
+      "title": "Für Wohnungsbaugesellschaften: Services & Lösungen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a76ffc0b331dd3f18a13ce8a97cc0959a84efcc0b5d7e7c1f7dabb898c04bfdd",
+        "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-wohnungsbaugesellschaften.json",
+        "sourceUrl": "https://www.mainova.de/de/wohnungswirtschaft/wohnungsbaugesellschaften"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/wohnungsbaugesellschaften",
+        "deployedAt": "2026-11-23T19:28:28.256Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.73,
+          "heightDelta": -30,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "de-zaehlerstand-mitteilen",
+      "path": "/de/zaehlerstand-mitteilen",
+      "title": "Den Zählerstand termingerecht erfassen | Mainova",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b0a9c1909a145f887f3a6ffbdb1f2f4e718ec448f2cada0e6fe1a90983ac16a1",
+        "currentStatePath": "stardust/current/pages/de-zaehlerstand-mitteilen.json",
+        "sourceUrl": "https://www.mainova.de/de/zaehlerstand-mitteilen"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/de/zaehlerstand-mitteilen",
+        "deployedAt": "2026-11-23T19:28:28.360Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.39,
+          "heightDelta": 44,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Mainova AG – Bundesweite Energieversorgung aus Frankfurt",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:b6f67cd403daecd52581dbc0a437a76dee62bbb2bb3c74b3a5c91d48e4dbc82c",
+        "sourceUrl": "https://www.mainova.de/"
+      },
+      "blocks": [
+        "stage",
+        "tariff-calculator",
+        "facts",
+        "awards",
+        "duo",
+        "blog-teaser",
+        "contact",
+        "floatnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--67dd1727--aemcoder.aem.page/",
+        "deployedAt": "2026-11-24T05:18:32.013Z",
+        "verifiedAt": "2026-11-24T05:38:45.972Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 51.77,
+          "heightDelta": -1217,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 51.77% > 10%",
+            "Δh -1217px > 5% of 6620",
+            "units off 2 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-24T05:25:03.393Z"
+        }
+      }
+    }
+  ]
+}

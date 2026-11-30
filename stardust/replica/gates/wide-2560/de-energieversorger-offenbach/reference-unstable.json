@@ -1,0 +1,97 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-24T00:51:07.387Z",
+  "url": "https://www.mainova.de/de/energieversorger-offenbach",
+  "width": 2560,
+  "vh": 900,
+  "height": 7509,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7347,
+    "pct": 10.46,
+    "heightDelta": -162
+  },
+  "captures": 2,
+  "heights": [
+    7509,
+    7347
+  ],
+  "noiseFloor": 10.46,
+  "heightSpread": 162,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 76,
+      "pct": 1.8
+    },
+    {
+      "y": 1612,
+      "h": 76,
+      "pct": 0.6
+    },
+    {
+      "y": 2732,
+      "h": 396,
+      "pct": 11.2
+    },
+    {
+      "y": 3172,
+      "h": 116,
+      "pct": 11.6
+    },
+    {
+      "y": 3312,
+      "h": 2676,
+      "pct": 45
+    },
+    {
+      "y": 6012,
+      "h": 1335,
+      "pct": 100
+    }
+  ],
+  "variableShare": 63.63,
+  "maskArg": "812:76,1612:76,2732:396,3172:116,3312:2676,6012:1335",
+  "stable": false,
+  "reason": "heights 7509 vs 7347",
+  "frozenAt": "2026-11-24T00:52:13.648Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

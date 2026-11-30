@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T13-29-43-164Z",
+          "at": "2026-11-23T13:29:43.165Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.957Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T03-21-46-784Z",
+          "at": "2026-11-24T03:21:46.785Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-22-08-865Z",
+          "at": "2026-11-24T04:22:08.865Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "de serves the same document as index; pixel 0.54% Δh 0 clip 0 content 0; units off 3 = source richtext <span> inline rects vs EDS <p> (Δw 5-8, Δh 3, same lines) — the residual class accepted on index-1440 (gates/index-1440/rounds.json); blocks unchanged",
+          "at": "2026-11-23T13:34:05.460Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

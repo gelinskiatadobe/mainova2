@@ -1,0 +1,90 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics plan",
+    "writtenAt": "2026-11-23T08:59:00.310Z",
+    "input": "stardust/current/_dynamics.json",
+    "martech": "stardust/martech"
+  },
+  "productionHosts": [
+    "www.mainova.de"
+  ],
+  "consent": {
+    "cmp": null,
+    "model": "per-tag",
+    "categories": [],
+    "ruleSets": 0,
+    "consentMode": null,
+    "note": "The CMP is the Tealium consent manager inside utag.js (not a separate CMP script): leave consent.cmp null; the tag manager gates its own tags by tcat category."
+  },
+  "routes": [
+    {
+      "id": "tealium-sync",
+      "vendor": "Tealium iQ",
+      "src": "https://tags.mainova.de/mainova.de/prod/utag.sync.js",
+      "boot": null,
+      "category": null,
+      "cmpGroups": [],
+      "enabled": false,
+      "note": "first-party CNAME of Tealium iQ (account mainova.de, profile prod); synchronous head script on every page"
+    },
+    {
+      "id": "tealium",
+      "vendor": "Tealium iQ",
+      "src": "https://tags.mainova.de/mainova.de/prod/utag.js",
+      "boot": null,
+      "category": null,
+      "cmpGroups": [],
+      "enabled": false,
+      "note": "loads the Tealium consent manager (CONSENTMGR cookie, consent_prompt) and every tag, each gated by its own tcat consent category; Google Tag Manager (utag_105) is injected by it"
+    },
+    {
+      "id": "varify",
+      "vendor": "Varify.io",
+      "src": "https://ab.mainova.de/varify.js",
+      "boot": null,
+      "category": null,
+      "cmpGroups": [],
+      "enabled": false,
+      "note": "A/B testing (first-party CNAME ab.mainova.de); loaded in the head on every page"
+    }
+  ],
+  "otherTags": [
+    "tag manager: Google Tag Manager"
+  ],
+  "tagManagers": [
+    "Tealium iQ (tags.mainova.de)",
+    "Google Tag Manager (via Tealium tag 105)"
+  ],
+  "dataLayers": [
+    "dataLayer",
+    "utag_data"
+  ],
+  "tagNotes": {
+    "Tealium iQ": {
+      "rules": [],
+      "dataElements": [
+        {
+          "name": "utag_data",
+          "selectors": [],
+          "source": "inline utag_data object on every page",
+          "from": "stardust/current/pages/de.html (inline script utag_data)"
+        }
+      ],
+      "notes": [
+        "utag.loader.cfg lists 30+ tags, each with a tcat consent category and a utag.cond load/send condition; conditions read page variables, not URL paths of the old site — re-check them against the new page paths before go-live (from: stardust/martech/tags/tealium-utag.js utag.loader.cfg)",
+        "Tag 105 (tid 7143) loads Google gtag/GTM (from: stardust/martech/tags/tealium-utag.js utag.loader.cfg[105])",
+        "Consent stored in the CONSENTMGR cookie; banner button #grant_full_submit (from: stardust/martech/tags/tealium-utag.js, stardust/current/pages/de.html)"
+      ],
+      "from": "stardust/martech/tags/tealium-utag.js"
+    }
+  },
+  "rewrite": {
+    "library": null,
+    "rules": [],
+    "dataElements": [],
+    "dataLayer": [],
+    "dataLayerPaths": []
+  },
+  "aemMartech": null,
+  "target": null
+}

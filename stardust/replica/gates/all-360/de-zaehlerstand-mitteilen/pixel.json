@@ -1,0 +1,293 @@
+{
+  "a": "stardust/replica/gates/all-360/de-zaehlerstand-mitteilen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-zaehlerstand-mitteilen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7268,
+    "mode": "overlap"
+  },
+  "heightDelta": 44,
+  "differingPixels": 402550,
+  "pct": 15.39,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-zaehlerstand-mitteilen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.88,
+  "textBoxes": 190,
+  "textPixels": 754612,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 14.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 13.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 16.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 13.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 32
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 37.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 5.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 13.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7268,
+      "pct": 18.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.83,
+    "differingPixels": 182924,
+    "compared": {
+      "width": 360,
+      "height": 7442,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 741,
+        "shift": 10,
+        "cumulative": 10
+      },
+      {
+        "y": 1053,
+        "shift": 20,
+        "cumulative": 30
+      },
+      {
+        "y": 1189,
+        "shift": 8,
+        "cumulative": 38
+      },
+      {
+        "y": 2550,
+        "shift": -172,
+        "cumulative": -134
+      },
+      {
+        "y": 2786,
+        "shift": -1,
+        "cumulative": -135
+      },
+      {
+        "y": 3526,
+        "shift": 1,
+        "cumulative": -134
+      },
+      {
+        "y": 3614,
+        "shift": 9,
+        "cumulative": -125
+      },
+      {
+        "y": 4086,
+        "shift": 20,
+        "cumulative": -105
+      },
+      {
+        "y": 4161,
+        "shift": 1,
+        "cumulative": -104
+      },
+      {
+        "y": 4248,
+        "shift": 10,
+        "cumulative": -94
+      },
+      {
+        "y": 4680,
+        "shift": 20,
+        "cumulative": -74
+      },
+      {
+        "y": 4843,
+        "shift": 10,
+        "cumulative": -64
+      },
+      {
+        "y": 5295,
+        "shift": 20,
+        "cumulative": -44
+      },
+      {
+        "y": 7112,
+        "shift": -1,
+        "cumulative": -45
+      },
+      {
+        "y": 7273,
+        "shift": 1,
+        "cumulative": -44
+      }
+    ],
+    "maxOffset": 135,
+    "totalShift": 304,
+    "insertedRows": 130,
+    "deletedRows": 174,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 14.9,
+        "unaligned": 14.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.3,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.3,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 8.7,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 11.9,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 36.1,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 5.9,
+        "unaligned": 16.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 5.7,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 3.9,
+        "unaligned": 32
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 37.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.7,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.2,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7312,
+        "pct": 0.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-zaehlerstand-mitteilen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 73,
+    "totalShift": 304,
+    "pass": false
+  },
+  "reason": "offsets: 15 step(s), 304px total — +10px at y=741, +20px at y=1053, +8px at y=1189, −172px at y=2550, −1px at y=2786, +1px at y=3526, … 9 more (bound 73px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/zaehlerstand-mitteilen"
+  }
+}

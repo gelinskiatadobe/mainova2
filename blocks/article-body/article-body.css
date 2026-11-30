@@ -1,0 +1,341 @@
+/*
+ * article-body — source .module-imgtext__wrapper > .module-imgtext > .text-box on blog
+ * articles. Values lifted from oeb.css .module-imgtext, .text-box (h/ol/ul/li, .check,
+ * .anchor-box), .module-imgtext__img, .float--left, .link-arrow-red, .link-arrow-down-red.
+ * Paragraphs keep the UA 1em top margin of the source (p margin-bottom only is set there).
+ */
+.article-body {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* the column's own .text-box margins: 10 px above the first block (inside the source's
+   flex wrapper, so it adds to the intro's 32 px), 20 / 40 px below the last */
+.article-intro-wrapper + .article-body-wrapper .article-body {
+  padding-top: 10px;
+}
+
+.article-body-wrapper:last-child .article-body {
+  margin-bottom: 20px;
+}
+
+/* a teaser between two article-body blocks (source .module-imgtext .module-teaser margin) */
+.article-body-wrapper:has(+ .teaser-wrapper) .article-body {
+  margin-bottom: 24px;
+}
+
+/* + 15 px: the source CTA sits on a text line box below the teaser's button */
+.teaser-wrapper + .article-body-wrapper .article-body {
+  margin-top: 39px;
+}
+
+.article-body .article-body-text {
+  color: var(--color-tundora);
+  text-align: left;
+}
+
+.article-body .article-body-text p {
+  margin: 1em 0 20px;
+  font-size: .875rem;
+  line-height: 20px;
+}
+
+.article-body .article-body-text :is(ul, ol) {
+  margin: 1em 0 20px;
+  padding: 0 30px 0 0;
+  list-style: none;
+}
+
+.article-body .article-body-text li {
+  position: relative;
+  left: 30px;
+  display: block;
+  margin-bottom: 6px;
+  font-size: .875rem;
+  line-height: 18px;
+}
+
+.article-body .article-body-text ol {
+  counter-reset: li;
+}
+
+.article-body .article-body-text ol li {
+  counter-increment: li;
+  color: var(--color-tundora);
+  text-indent: -16px;
+}
+
+.article-body .article-body-text ol li::before {
+  content: counter(li) ". ";
+  position: relative;
+  left: -6px;
+  display: inline-block;
+  width: 16px;
+  color: var(--color-mainova-newblue);
+  text-indent: 0;
+}
+
+.article-body .article-body-text ul li {
+  text-indent: -5px;
+}
+
+.article-body .article-body-text ul li::before {
+  content: "";
+  position: relative;
+  top: -2px;
+  left: -13px;
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--color-mainova-newblue);
+}
+
+.article-body .article-body-text :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  line-height: 1.2;
+}
+
+.article-body .article-body-text h2 {
+  font-size: 1.75rem;
+}
+
+.article-body .article-body-text :is(h3, h4) {
+  font-size: 1.125rem;
+}
+
+.article-body .article-body-text a:any-link {
+  color: var(--color-mainova-red);
+  font-size: .875rem;
+  line-height: 20px;
+}
+
+/* pictures (source .module-imgtext__img: inline picture on the text line box, full
+   column width) */
+.article-body .article-body-text picture {
+  display: inline;
+}
+
+.article-body .article-body-text picture img {
+  display: inline;
+  position: relative;
+  width: 100%;
+  height: auto;
+  vertical-align: baseline;
+}
+
+.article-body .article-body-text .article-body-lead p {
+  margin: 0;
+}
+
+/* picture in a heading (source .float--left) */
+.article-body .article-body-float picture {
+  display: inline-block;
+  max-height: fit-content;
+  margin: 0 0 20px;
+  overflow: hidden;
+}
+
+/* captioned picture (source .float--left + .module-imgtext__img-details) */
+.article-body .article-body-figure strong {
+  position: relative;
+  top: -5px;
+  display: block;
+  width: fit-content;
+  padding: 16px;
+  background-color: var(--color-aqua-haze);
+  color: var(--color-mainova-blue);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+/* topic box (source .text-box .anchor-box + .link-arrow-down-red) */
+.article-body .article-body-text .article-body-anchors :is(ul, ol) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 12px 0;
+}
+
+.article-body .article-body-text .article-body-anchors li {
+  width: 100%;
+  text-indent: -30px;
+}
+
+.article-body .article-body-text .article-body-anchors li::before {
+  content: none;
+  display: none;
+}
+
+.article-body :is(.article-body-anchors, .article-body-link) a:any-link {
+  position: relative;
+  padding-left: 28px;
+  font-family: var(--body-font-family);
+  font-style: normal;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.article-body :is(.article-body-anchors, .article-body-link) a:any-link::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-mainova-red);
+  mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m14.75 11.47-4.44-4.44a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06L13.16 12l-3.91 3.91c-.29.29-.29.77 0 1.06s.77.29 1.06 0l4.44-4.44c.3-.28.33-.74.05-1.04-.01-.01-.02-.02-.05-.02'/%3E%3C/svg%3E");
+}
+
+.article-body .article-body-anchors a:any-link::before {
+  mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 19.26a.75.75 0 0 1-.53-.22L7.03 14.6a.754.754 0 0 1 0-1.06c.29-.29.77-.29 1.06 0L12 17.45l3.91-3.91c.29-.29.77-.29 1.06 0s.29.77 0 1.06l-4.44 4.44a.75.75 0 0 1-.53.22m0-3.75c-.41 0-.75-.34-.75-.75V5.49c0-.41.34-.75.75-.75s.75.34.75.75v9.26c0 .41-.34.75-.75.75Z'/%3E%3C/svg%3E");
+}
+
+.article-body :is(.article-body-anchors, .article-body-link) a:hover {
+  text-decoration: underline;
+}
+
+/* check list (source .text-box .check): the authored :haken-outline: icon is the marker */
+.article-body .article-body-text .article-body-check li {
+  text-indent: -20px;
+}
+
+.article-body .article-body-text .article-body-check li::before {
+  content: none;
+  display: none;
+}
+
+.article-body .article-body-text .article-body-check li .icon {
+  --icon-fill-color: var(--color-mainova-newblue);
+
+  position: relative;
+  top: 5px;
+  left: -7px;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  text-indent: 0;
+}
+
+.article-body .article-body-text .article-body-check li .icon :is(svg, img) {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.article-body .article-body-text .tip {
+  vertical-align: middle;
+}
+
+/* a teaser inside the article column (source .module-imgtext .module-teaser): column
+   width on phones, the column's p rhythm — scoped overrides, block request filed */
+.article-body-container .teaser-wrapper .teaser {
+  margin: 0;
+}
+
+.article-body-container .teaser-wrapper .teaser .teaser-text {
+  margin-bottom: 22px;
+}
+
+.article-body-container .teaser-wrapper .teaser .teaser-text p {
+  line-height: 20px;
+}
+
+@media (width >= 768px) {
+  .article-body-wrapper:last-child .article-body {
+    margin-bottom: 40px;
+  }
+
+  .article-body-wrapper:has(+ .teaser-wrapper) .article-body {
+    margin-bottom: 48px;
+  }
+
+  .teaser-wrapper + .article-body-wrapper .article-body {
+    margin-top: 63px;
+  }
+
+  .article-body .article-body-text p {
+    margin-bottom: 32px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .article-body .article-body-text :is(ul, ol) {
+    margin-bottom: 32px;
+  }
+
+  .article-body .article-body-text a:any-link {
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .article-body .article-body-text li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .article-body .article-body-text h2 {
+    font-size: 3rem;
+  }
+
+  .article-body .article-body-text h3 {
+    font-size: 1.75rem;
+  }
+
+  .article-body .article-body-text h4 {
+    font-size: 1.5rem;
+  }
+
+  .article-body .article-body-float picture {
+    display: block;
+    float: left;
+    max-width: 334px;
+    margin: 10px 40px 10px 0;
+  }
+
+  .article-body .article-body-figure p {
+    float: left;
+    width: 334px;
+    margin: 10px 40px 10px 0;
+  }
+
+  .article-body .article-body-figure p picture {
+    float: none;
+    margin: 0;
+  }
+
+  .article-body .article-body-figure strong {
+    top: -50px;
+    width: auto;
+    margin: 20px 15px 0;
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .article-body .article-body-text .article-body-anchors :is(ul, ol) {
+    margin: 12px 0;
+  }
+
+  /* a teaser inside the article column takes the column's 48 px h2 (source .text-box h2
+     wins over .module-teaser__item-headline) — scoped override, block request filed */
+  .article-body-container .teaser-wrapper .teaser :is(h2, h3) {
+    font-size: 3rem;
+  }
+
+  /* ... and the column's p margin (32 px) inside the teaser's 40 px .text-box */
+  .article-body-container .teaser-wrapper .teaser {
+    margin: 0 auto;
+  }
+
+  .article-body-container .teaser-wrapper .teaser .teaser-text {
+    margin-bottom: 48px;
+  }
+
+  .article-body-container .teaser-wrapper .teaser .teaser-text p {
+    line-height: 24px;
+  }
+}

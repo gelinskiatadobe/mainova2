@@ -1,0 +1,60 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": "scripts/scripts.js + scripts/aem.js (adobe/aem-boilerplate vintage in this repo)",
+  "blockWrapperClass": "block",
+  "blockWrapping": "div.section > div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container; default content in div.default-content-wrapper",
+  "buttonClasses": "a.button.primary | a.button.secondary | a.button.accent inside p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonStyles": "a.button.primary = source .btn--primary (red pill, 44px); a.button.secondary = .btn--secondary (white, red border); a.button.accent = primary at .btn--large size (54px). Code-built buttons use .btn .btn-primary | .btn-secondary | .btn-large | .btn-on-dark",
+  "fragmentScriptPolicy": "loadFragment decorates with decorateMain + loadSections (blocks inside fragments run)",
+  "sectionMetadata": "not processed client-side by this aem.js vintage — do not rely on section-metadata styles; blocks carry their own variants",
+  "emptySectionCollapse": true,
+  "emptySectionRule": "main > .section:empty { display: none }",
+  "lang": "de (scripts.js sets document.documentElement.lang)",
+  "tokens": {
+    "file": "styles/styles.css :root",
+    "colors": "--color-mainova-blue #002c77, --color-mainova-newblue #0097d3, --color-mainova-red #d82130, --color-tamarillo #a20c18, --color-aqua-haze #f0f5f7, --color-tundora #4d4d4d (body text), --color-alto #d9d9d9, --color-white, and the rest of the source :root palette verbatim",
+    "spacing": "--space-1..--space-20 (4/8/12/16/24/32/40/48/60/64/80 px)",
+    "easing": "--ease-std cubic-bezier(.5, .02, .5, 1)",
+    "fonts": "--body-font-family roboto; --heading-font-family source-sans-bold; --semi-font-family source-sans-semi (faces in styles/fonts.css, files in /fonts)"
+  },
+  "typography": "body Roboto 16px/1.5 #4d4d4d; h1-h6 source-sans-bold, #002c77, line-height 1.2, margin 0; p margin 0 0 1em; links #d82130 no underline (underline on hover); ul list-style none",
+  "primitives": {
+    "icon": "span.icon[data-icon-name] or authored :name: (span.icon.icon-<name>) → inline SVG via scripts/ui.js inlineIcons(); 24px, fill = --icon-fill-color; modifiers .size-m (32) .size-l (40) .fill-blue .fill-newblue .fill-red .fill-white; files /icons/<name>.svg (source icon set, kebab-case)",
+    "tooltip": "scripts/ui.js createTip(nodes, {variant}) → button.tip (+ .tip-on-dark/.tip-light) with a .tip-bubble holding the moved authored nodes; author the content as a blockquote after the element it explains",
+    "arrowLink": "scripts/ui.js decorateArrowLink(a) → a.arrow-link (red chevron + .arrow-link-text with animated underline)",
+    "visuallyHidden": ".visually-hidden"
+  },
+  "container": {
+    "maxWidth": "1152px (--container-max)",
+    "sectionBand": "main > .section padding 36px 16px; ≥768 60px 24px; ≥1024 60px 32px; inner divs max-width 1152px centred; .grey = --color-aqua-haze, .white, .full-width = no padding / no cap"
+  },
+  "breakpoints": {
+    "direction": "mobile-first (min-width only; npm run lint:breakpoints enforces)",
+    "minWidths": [480, 768, 1024, 1240, 1440, 1680, 1920],
+    "chromeSwitches": "768 (desktop header/footer), 1024, 1240"
+  },
+  "header": {
+    "block": "blocks/header (document /nav)",
+    "height": { "360": 68, "768+": 97 },
+    "reserved": "body > header min-height var(--header-height) (68 / 97)",
+    "position": "static (not sticky)",
+    "zIndex": "portal-nav 101, main-nav 11, logo 102, flyouts inside main-nav",
+    "searchAction": "https://www.mainova.de/de/suche (interim, GET query)",
+    "mainId": "header.js sets main#main-content for the skip link"
+  },
+  "footer": {
+    "block": "blocks/footer (document /footer)",
+    "height": { "360": 1424, "1440": 952 },
+    "position": "body flex column, footer margin-top auto"
+  },
+  "chromeDocuments": {
+    "/nav": "brand link, portal list, 4 mega-menu sections (h2/h3), OnlineService, Kontakt, Suche; Robots noindex",
+    "/footer": "8 sections (portal, 2 service boxes, social, apps, 2 link groups, legal); Robots noindex",
+    "media": "https://content.da.live/aemcoder/67dd1727/media/chrome/*"
+  },
+  "notIncluded": [
+    "campaign announcement bar (authored-volatile, accepted in stardust/replica/accepted.json)",
+    "floating navigation (chatbot / back to top) — page-level, not chrome"
+  ]
+}

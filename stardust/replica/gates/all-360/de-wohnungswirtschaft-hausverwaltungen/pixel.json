@@ -1,0 +1,405 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wohnungswirtschaft-hausverwaltungen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wohnungswirtschaft-hausverwaltungen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 10608,
+    "mode": "overlap"
+  },
+  "heightDelta": -12,
+  "differingPixels": 639820,
+  "pct": 16.75,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft-hausverwaltungen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.71,
+  "textBoxes": 204,
+  "textPixels": 823082,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 18.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 26
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 29.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 22.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 11.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 14.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 33.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 20.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 16.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 11.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 27.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 25.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 23.8
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 6.5
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 6.7
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 11.5
+    },
+    {
+      "y0": 10500,
+      "y1": 10608,
+      "pct": 2.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.82,
+    "differingPixels": 147660,
+    "compared": {
+      "width": 360,
+      "height": 10739,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 167,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 547,
+        "shift": -20,
+        "cumulative": -21
+      },
+      {
+        "y": 684,
+        "shift": 1,
+        "cumulative": -20
+      },
+      {
+        "y": 805,
+        "shift": 9,
+        "cumulative": -11
+      },
+      {
+        "y": 1163,
+        "shift": 20,
+        "cumulative": 9
+      },
+      {
+        "y": 1272,
+        "shift": 1,
+        "cumulative": 10
+      },
+      {
+        "y": 1796,
+        "shift": 46,
+        "cumulative": 56
+      },
+      {
+        "y": 2277,
+        "shift": 15,
+        "cumulative": 71
+      },
+      {
+        "y": 2968,
+        "shift": -29,
+        "cumulative": 42
+      },
+      {
+        "y": 3819,
+        "shift": -1,
+        "cumulative": 41
+      },
+      {
+        "y": 3848,
+        "shift": -29,
+        "cumulative": 12
+      },
+      {
+        "y": 4702,
+        "shift": -1,
+        "cumulative": 11
+      },
+      {
+        "y": 4729,
+        "shift": -29,
+        "cumulative": -18
+      },
+      {
+        "y": 6390,
+        "shift": 22,
+        "cumulative": 4
+      },
+      {
+        "y": 6972,
+        "shift": 14,
+        "cumulative": 18
+      },
+      {
+        "y": 7464,
+        "shift": -6,
+        "cumulative": 12
+      },
+      {
+        "y": 7842,
+        "shift": -1,
+        "cumulative": 11
+      },
+      {
+        "y": 8321,
+        "shift": 1,
+        "cumulative": 12
+      },
+      {
+        "y": 8805,
+        "shift": -1,
+        "cumulative": 11
+      },
+      {
+        "y": 8953,
+        "shift": 1,
+        "cumulative": 12
+      },
+      {
+        "y": 10408,
+        "shift": -1,
+        "cumulative": 11
+      },
+      {
+        "y": 10569,
+        "shift": 1,
+        "cumulative": 12
+      }
+    ],
+    "maxOffset": 71,
+    "totalShift": 250,
+    "insertedRows": 131,
+    "deletedRows": 119,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.8,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.6,
+        "unaligned": 18.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.4,
+        "unaligned": 12.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 10,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 11.4,
+        "unaligned": 26
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.9,
+        "unaligned": 29.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 22.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6.1,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.3,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 14.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 33.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 8,
+        "unaligned": 20.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 5.8,
+        "unaligned": 16.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.6,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 2.7,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 1.6,
+        "unaligned": 25.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.9,
+        "unaligned": 23.8
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.4,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.7,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.2,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 10500,
+        "y1": 10608,
+        "pct": 0.9,
+        "unaligned": 2.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wohnungswirtschaft-hausverwaltungen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 106,
+    "totalShift": 250,
+    "pass": false
+  },
+  "reason": "offsets: 22 step(s), 250px total — −1px at y=167, −20px at y=547, +1px at y=684, +9px at y=805, +20px at y=1163, +1px at y=1272, … 16 more (bound 106px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/hausverwaltungen"
+  }
+}

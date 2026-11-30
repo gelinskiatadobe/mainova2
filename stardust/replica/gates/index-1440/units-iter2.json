@@ -1,0 +1,3472 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-23T09:39:21.715Z",
+  "tol": 4,
+  "n": 6,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/",
+  "at": "2026-11-23T09:33:45.060Z",
+  "docH": 5380
+ },
+ "eds": {
+  "url": "http://localhost:8791/index-proposed.html",
+  "at": "2026-11-23T09:39:21.662Z",
+  "docH": 5380
+ },
+ "results": [
+  {
+   "sel": ".module-key-facts__card=.facts__card",
+   "family": "key-facts-card",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-key-facts.module-key-facts--is-linked > div#145872 > a.module-key-facts__card"
+     },
+     "eds": {
+      "path": "div.facts > div.facts__item > a.facts__card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:engagement",
+       "role": "heading",
+       "text": "engagement",
+       "edsText": "engagement",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30
+       },
+       "eds": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30,
+        "sel": "h3.facts__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      },
+      {
+       "key": "text:genießen sie unsere lebenswerte region! ",
+       "role": "text",
+       "text": "genießen sie unsere lebenswerte region! wir engagieren uns f",
+       "edsText": "genießen sie unsere lebenswerte region! wir engagieren uns f",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 134,
+        "w": 208,
+        "h": 107
+       },
+       "eds": {
+        "x": 24,
+        "y": 134,
+        "w": 208,
+        "h": 107,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "box:div.btn.btn--link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 14,
+        "y": 259,
+        "w": 174,
+        "h": 28
+       },
+       "eds": {
+        "x": 14,
+        "y": 261,
+        "w": 174,
+        "h": 28,
+        "sel": "span.facts__link",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 261,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 263,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:engagement entdecken",
+       "role": "text",
+       "text": "engagement entdecken",
+       "edsText": "engagement entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 263,
+        "w": 146,
+        "h": 21
+       },
+       "eds": {
+        "x": 40,
+        "y": 265,
+        "w": 146,
+        "h": 21,
+        "sel": "span.facts__link-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "eds": {
+       "x": 144,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-key-facts.module-key-facts--is-linked > div#145874 > a.module-key-facts__card"
+     },
+     "eds": {
+      "path": "div.facts > div.facts__item > a.facts__card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:tarifvielfalt",
+       "role": "heading",
+       "text": "tarifvielfalt",
+       "edsText": "tarifvielfalt",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30
+       },
+       "eds": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30,
+        "sel": "h3.facts__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      },
+      {
+       "key": "text:strom, gas, wärme, wasser: mit unseren t",
+       "role": "text",
+       "text": "strom, gas, wärme, wasser: mit unseren tarifen und lösungen ",
+       "edsText": "strom, gas, wärme, wasser: mit unseren tarifen und lösungen ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 133,
+        "w": 216,
+        "h": 110
+       },
+       "eds": {
+        "x": 24,
+        "y": 133,
+        "w": 216,
+        "h": 110,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "box:div.btn.btn--link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 14,
+        "y": 259,
+        "w": 154,
+        "h": 28
+       },
+       "eds": {
+        "x": 14,
+        "y": 261,
+        "w": 154,
+        "h": 28,
+        "sel": "span.facts__link",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 261,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 263,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:tarifvielfalt ansehen",
+       "role": "text",
+       "text": "tarifvielfalt ansehen",
+       "edsText": "tarifvielfalt ansehen",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 263,
+        "w": 126,
+        "h": 21
+       },
+       "eds": {
+        "x": 40,
+        "y": 265,
+        "w": 126,
+        "h": 21,
+        "sel": "span.facts__link-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 440,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "eds": {
+       "x": 440,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-key-facts.module-key-facts--is-linked > div#145876 > a.module-key-facts__card"
+     },
+     "eds": {
+      "path": "div.facts > div.facts__item > a.facts__card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:vorteilsprogramm",
+       "role": "heading",
+       "text": "vorteilsprogramm",
+       "edsText": "vorteilsprogramm",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30
+       },
+       "eds": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30,
+        "sel": "h3.facts__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      },
+      {
+       "key": "text:jeden tag mehr erleben mit exklusiven vo",
+       "role": "text",
+       "text": "jeden tag mehr erleben mit exklusiven vorteilen, saisonalen ",
+       "edsText": "jeden tag mehr erleben mit exklusiven vorteilen, saisonalen ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 134,
+        "w": 209,
+        "h": 107
+       },
+       "eds": {
+        "x": 24,
+        "y": 134,
+        "w": 209,
+        "h": 107,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "box:div.btn.btn--link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 14,
+        "y": 259,
+        "w": 199,
+        "h": 28
+       },
+       "eds": {
+        "x": 14,
+        "y": 261,
+        "w": 199,
+        "h": 28,
+        "sel": "span.facts__link",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 261,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 263,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:mainova plus kennenlernen",
+       "role": "text",
+       "text": "mainova plus kennenlernen",
+       "edsText": "mainova plus kennenlernen",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 263,
+        "w": 171,
+        "h": 21
+       },
+       "eds": {
+        "x": 40,
+        "y": 265,
+        "w": 171,
+        "h": 21,
+        "sel": "span.facts__link-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "eds": {
+       "x": 736,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.module-key-facts.module-key-facts--is-linked > div#145878 > a.module-key-facts__card"
+     },
+     "eds": {
+      "path": "div.facts > div.facts__item > a.facts__card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 56,
+        "h": 56,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:serviceangebot",
+       "role": "heading",
+       "text": "serviceangebot",
+       "edsText": "serviceangebot",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30
+       },
+       "eds": {
+        "x": 24,
+        "y": 87,
+        "w": 216,
+        "h": 30,
+        "sel": "h3.facts__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      },
+      {
+       "key": "text:profitieren sie von service- und info-an",
+       "role": "text",
+       "text": "profitieren sie von service- und info-angeboten nach maß! re",
+       "edsText": "profitieren sie von service- und info-angeboten nach maß! re",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 134,
+        "w": 215,
+        "h": 107
+       },
+       "eds": {
+        "x": 24,
+        "y": 134,
+        "w": 215,
+        "h": 107,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "box:div.btn.btn--link#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 14,
+        "y": 259,
+        "w": 123,
+        "h": 28
+       },
+       "eds": {
+        "x": 14,
+        "y": 261,
+        "w": 123,
+        "h": 28,
+        "sel": "span.facts__link",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 261,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 263,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:service erleben",
+       "role": "text",
+       "text": "service erleben",
+       "edsText": "service erleben",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 263,
+        "w": 95,
+        "h": 21
+       },
+       "eds": {
+        "x": 40,
+        "y": 265,
+        "w": 95,
+        "h": 21,
+        "sel": "span.facts__link-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1032,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "eds": {
+       "x": 1032,
+       "y": 894,
+       "w": 264,
+       "h": 316
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-article__item=.articles__item",
+   "family": "article-teaser",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#93946"
+     },
+     "eds": {
+      "path": "section.band.band--grey > div.articles > article.articles__item"
+     },
+     "rows": [
+      {
+       "key": "image:luftansicht frankfurt, in der mitte flie",
+       "role": "image",
+       "text": "luftansicht frankfurt, in der mitte fließt vertikal der main",
+       "edsText": "luftansicht frankfurt, in der mitte fließt vertikal der main",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:versorgungssicherheit frankfurt",
+       "role": "heading",
+       "text": "versorgungssicherheit frankfurt",
+       "edsText": "versorgungssicherheit frankfurt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67,
+        "sel": "h3.articles__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2,
+        "sel": "div.articles__rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:wärmepumpen, ladepunkte, neue rechenzent",
+       "role": "text",
+       "text": "wärmepumpen, ladepunkte, neue rechenzentren & co: schon heut",
+       "edsText": "wärmepumpen, ladepunkte, neue rechenzentren & co: schon heut",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 317,
+        "w": 325,
+        "h": 136
+       },
+       "eds": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 140,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 1,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:blogbeitrag lesen",
+       "role": "link",
+       "text": "blogbeitrag lesen",
+       "edsText": "blogbeitrag lesen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 475,
+        "w": 136,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 475,
+        "w": 136,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 475,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 475,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1805,
+       "w": 363,
+       "h": 530
+      },
+      "eds": {
+       "x": 144,
+       "y": 1805,
+       "w": 363,
+       "h": 530
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#146326"
+     },
+     "eds": {
+      "path": "section.band.band--grey > div.articles > article.articles__item"
+     },
+     "rows": [
+      {
+       "key": "image:kneipenwirt in frankfurt",
+       "role": "image",
+       "text": "kneipenwirt in frankfurt",
+       "edsText": "kneipenwirt in frankfurt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:es geht voran - energiezukunft in frankf",
+       "role": "heading",
+       "text": "es geht voran - energiezukunft in frankfurt",
+       "edsText": "es geht voran - energiezukunft in frankfurt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67,
+        "sel": "h3.articles__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2,
+        "sel": "div.articles__rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mainova macht frankfurts energieversorgu",
+       "role": "text",
+       "text": "mainova macht frankfurts energieversorgung fit für die zukun",
+       "edsText": "mainova macht frankfurts energieversorgung fit für die zukun",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 317,
+        "w": 323,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 3,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:hier bauen wir an frankfurts energiezuku",
+       "role": "link",
+       "text": "hier bauen wir an frankfurts energiezukunft",
+       "edsText": "hier bauen wir an frankfurts energiezukunft",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 415,
+        "w": 300,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 415,
+        "w": 300,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 415,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 415,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 539,
+       "y": 1805,
+       "w": 363,
+       "h": 530
+      },
+      "eds": {
+       "x": 539,
+       "y": 1805,
+       "w": 363,
+       "h": 530
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#140156"
+     },
+     "eds": {
+      "path": "section.band.band--grey > div.articles > article.articles__item"
+     },
+     "rows": [
+      {
+       "key": "image:frankfurt skyline am abend mit lichtern",
+       "role": "image",
+       "text": "frankfurt skyline am abend mit lichtern",
+       "edsText": "frankfurt skyline am abend mit lichtern",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mehr fernwärme für frankfurt",
+       "role": "heading",
+       "text": "mehr fernwärme für frankfurt",
+       "edsText": "mehr fernwärme für frankfurt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67,
+        "sel": "h3.articles__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2,
+        "sel": "div.articles__rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:zuverlässig und wartungsarm: informieren",
+       "role": "text",
+       "text": "zuverlässig und wartungsarm: informieren sie sich über die v",
+       "edsText": "zuverlässig und wartungsarm: informieren sie sich über die v",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 60
+       },
+       "eds": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:wärme für frankfurt",
+       "role": "link",
+       "text": "wärme für frankfurt",
+       "edsText": "wärme für frankfurt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 395,
+        "w": 153,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 395,
+        "w": 153,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 395,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 395,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 933,
+       "y": 1805,
+       "w": 363,
+       "h": 530
+      },
+      "eds": {
+       "x": 933,
+       "y": 1805,
+       "w": 363,
+       "h": 530
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#20476"
+     },
+     "eds": {
+      "path": "section.band.band--grey > div.articles > article.articles__item"
+     },
+     "rows": [
+      {
+       "key": "image:frau und kind vor rechenschieber",
+       "role": "image",
+       "text": "frau und kind vor rechenschieber",
+       "edsText": "frau und kind vor rechenschieber",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:preisfakten",
+       "role": "heading",
+       "text": "preisfakten",
+       "edsText": "preisfakten",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3.articles__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.articles__rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:als verlässlicher energiepartner an ihre",
+       "role": "text",
+       "text": "als verlässlicher energiepartner an ihrer seite: wir erläute",
+       "edsText": "als verlässlicher energiepartner an ihrer seite: wir erläute",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 80
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:die preisfakten im detail",
+       "role": "link",
+       "text": "die preisfakten im detail",
+       "edsText": "die preisfakten im detail",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 382,
+        "w": 181,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 181,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 382,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2367,
+       "w": 363,
+       "h": 477
+      },
+      "eds": {
+       "x": 144,
+       "y": 2367,
+       "w": 363,
+       "h": 477
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#125348"
+     },
+     "eds": {
+      "path": "section.band.band--grey > div.articles > article.articles__item"
+     },
+     "rows": [
+      {
+       "key": "image:junge menschen stehen in einer gruppe in",
+       "role": "image",
+       "text": "junge menschen stehen in einer gruppe in einem großen raum",
+       "edsText": "junge menschen stehen in einer gruppe in einem großen raum",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:karrierestart bei mainova",
+       "role": "heading",
+       "text": "karrierestart bei mainova",
+       "edsText": "karrierestart bei mainova",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 34,
+        "sel": "h3.articles__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.articles__rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:willkommen an bord: im august haben 50 n",
+       "role": "text",
+       "text": "willkommen an bord: im august haben 50 nachwuchskräfte ihre ",
+       "edsText": "willkommen an bord: im august haben 50 nachwuchskräfte ihre ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 282,
+        "w": 326,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:karrierestart bei mainova",
+       "role": "link",
+       "text": "karrierestart bei mainova",
+       "edsText": "karrierestart bei mainova",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 422,
+        "w": 185,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 422,
+        "w": 185,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 422,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 422,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 539,
+       "y": 2367,
+       "w": 363,
+       "h": 477
+      },
+      "eds": {
+       "x": 539,
+       "y": 2367,
+       "w": 363,
+       "h": 477
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#89508"
+     },
+     "eds": {
+      "path": "section.band.band--grey > div.articles > article.articles__item"
+     },
+     "rows": [
+      {
+       "key": "image:paar sitzt mit smartphone und tablet auf",
+       "role": "image",
+       "text": "paar sitzt mit smartphone und tablet auf sofa",
+       "edsText": "paar sitzt mit smartphone und tablet auf sofa",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:service, der einfach funktioniert",
+       "role": "heading",
+       "text": "service, der einfach funktioniert",
+       "edsText": "service, der einfach funktioniert",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67
+       },
+       "eds": {
+        "x": 0,
+        "y": 224,
+        "w": 363,
+        "h": 67,
+        "sel": "h3.articles__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 301,
+        "w": 32,
+        "h": 2,
+        "sel": "div.articles__rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:zählerstände online melden oder abschläg",
+       "role": "text",
+       "text": "zählerstände online melden oder abschläge bequem ändern – di",
+       "edsText": "zählerstände online melden oder abschläge bequem ändern – di",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 80
+       },
+       "eds": {
+        "x": 0,
+        "y": 315,
+        "w": 326,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:blogbeitrag lesen",
+       "role": "link",
+       "text": "blogbeitrag lesen",
+       "edsText": "blogbeitrag lesen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 415,
+        "w": 136,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 415,
+        "w": 136,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 415,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 415,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 933,
+       "y": 2367,
+       "w": 363,
+       "h": 477
+      },
+      "eds": {
+       "x": 933,
+       "y": 2367,
+       "w": 363,
+       "h": 477
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-teaser-two-col__item=.duo__item",
+   "family": "teaser-two-col",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#110338"
+     },
+     "eds": {
+      "path": "div.duo > div.duo__row > div.duo__item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "a.duo__img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:exklusiv für unsere kunden - immer beste",
+       "role": "heading",
+       "text": "exklusiv für unsere kunden - immer bestens informiert",
+       "edsText": "exklusiv für unsere kunden - immer bestens informiert",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 72
+       },
+       "eds": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 72,
+        "sel": "h3.duo__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/700",
+        "eds": "30/36/700"
+       }
+      },
+      {
+       "key": "text:im mainova newsletter informieren wir si",
+       "role": "text",
+       "text": "im mainova newsletter informieren wir sie regelmäßig über ak",
+       "edsText": "im mainova newsletter informieren wir sie regelmäßig über ak",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 437,
+        "w": 496,
+        "h": 67
+       },
+       "eds": {
+        "x": 32,
+        "y": 437,
+        "w": 496,
+        "h": 67,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "link:jetzt anmelden",
+       "role": "link",
+       "text": "jetzt anmelden",
+       "edsText": "jetzt anmelden",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 539,
+        "w": 157,
+        "h": 44
+       },
+       "eds": {
+        "x": 32,
+        "y": 539,
+        "w": 157,
+        "h": 44,
+        "sel": "a.btn.btn--secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 3061,
+       "w": 560,
+       "h": 660
+      },
+      "eds": {
+       "x": 144,
+       "y": 3061,
+       "w": 560,
+       "h": 660
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-teaser-two-col > div.module-teaser-two-col__wrapper > div#134878"
+     },
+     "eds": {
+      "path": "div.duo > div.duo__row > div.duo__item"
+     },
+     "rows": [
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "a.duo__img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:mann geht mit umzugskarton eine treppe h",
+       "role": "image",
+       "text": "mann geht mit umzugskarton eine treppe hinab",
+       "edsText": "mann geht mit umzugskarton eine treppe hinab",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:sie ziehen um – wir kümmern uns um ihre ",
+       "role": "heading",
+       "text": "sie ziehen um – wir kümmern uns um ihre energie!",
+       "edsText": "sie ziehen um – wir kümmern uns um ihre energie!",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 72
+       },
+       "eds": {
+        "x": 32,
+        "y": 347,
+        "w": 496,
+        "h": 72,
+        "sel": "h3.duo__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/700",
+        "eds": "30/36/700"
+       }
+      },
+      {
+       "key": "text:steht bei ihnen ein umzug an? nehmen sie",
+       "role": "text",
+       "text": "steht bei ihnen ein umzug an? nehmen sie mainova mit in ihr ",
+       "edsText": "steht bei ihnen ein umzug an? nehmen sie mainova mit in ihr ",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 438,
+        "w": 491,
+        "h": 109
+       },
+       "eds": {
+        "x": 32,
+        "y": 438,
+        "w": 491,
+        "h": 109,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "link:entspannter umziehen",
+       "role": "link",
+       "text": "entspannter umziehen",
+       "edsText": "entspannter umziehen",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 584,
+        "w": 201,
+        "h": 44
+       },
+       "eds": {
+        "x": 32,
+        "y": 584,
+        "w": 201,
+        "h": 44,
+        "sel": "a.btn.btn--secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/700",
+        "eds": "14/21/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 3061,
+       "w": 560,
+       "h": 660
+      },
+      "eds": {
+       "x": 736,
+       "y": 3061,
+       "w": 560,
+       "h": 660
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-trust__item=.trust__item",
+   "family": "trust-seal",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "section.band.band--white > div.trust > a.trust__item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 120,
+        "h": 145
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 120,
+        "h": 145,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 120,
+        "h": 138
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 120,
+        "h": 138,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 492,
+       "y": 1427,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 492,
+       "y": 1427,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "section.band.band--white > div.trust > a.trust__item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -3,
+        "w": 118,
+        "h": 167
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 118,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:energiewende award 2026/27: gewinner als",
+       "role": "image",
+       "text": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "edsText": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -3,
+        "w": 118,
+        "h": 160
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 118,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 660,
+       "y": 1427,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 660,
+       "y": 1427,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "section.band.band--white > div.trust > a.trust__item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -3,
+        "w": 94,
+        "h": 166
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 94,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:preissieger mainova siegel von focus mon",
+       "role": "image",
+       "text": "preissieger mainova siegel von focus money",
+       "edsText": "preissieger mainova siegel von focus money",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -3,
+        "w": 94,
+        "h": 159
+       },
+       "eds": {
+        "x": 0,
+        "y": -3,
+        "w": 94,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 828,
+       "y": 1427,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 828,
+       "y": 1427,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 15,
+  "within": 90,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

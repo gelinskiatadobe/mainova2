@@ -1,0 +1,136 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:58:12.327Z",
+  "url": "https://www.mainova.de/de/wohnungswirtschaft/bautraeger-immobilienentwickler",
+  "width": 360,
+  "vh": 900,
+  "height": 9222,
+  "settle": true,
+  "chunks": 11,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9222,
+    "pct": 0.4,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    9222,
+    9222
+  ],
+  "noiseFloor": 0.37,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 492,
+      "h": 76,
+      "pct": 9.4
+    },
+    {
+      "y": 1592,
+      "h": 56,
+      "pct": 8.8
+    },
+    {
+      "y": 1852,
+      "h": 56,
+      "pct": 10.3
+    },
+    {
+      "y": 2092,
+      "h": 56,
+      "pct": 8.7
+    },
+    {
+      "y": 2332,
+      "h": 56,
+      "pct": 11.2
+    },
+    {
+      "y": 2572,
+      "h": 56,
+      "pct": 8.8
+    },
+    {
+      "y": 2812,
+      "h": 76,
+      "pct": 10.4
+    },
+    {
+      "y": 3572,
+      "h": 56,
+      "pct": 8.9
+    },
+    {
+      "y": 7152,
+      "h": 76,
+      "pct": 16.3
+    },
+    {
+      "y": 7672,
+      "h": 76,
+      "pct": 14.2
+    },
+    {
+      "y": 8172,
+      "h": 176,
+      "pct": 8.4
+    },
+    {
+      "y": 8472,
+      "h": 56,
+      "pct": 6.9
+    },
+    {
+      "y": 9052,
+      "h": 36,
+      "pct": 6.6
+    }
+  ],
+  "variableShare": 9.85,
+  "maskArg": "492:76,1592:56,1852:56,2092:56,2332:56,2572:56,2812:76,3572:56,7152:76,7672:76,8172:176,8472:56,9052:36",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (Roboto vs none)",
+  "frozenAt": "2026-11-23T23:58:56.803Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

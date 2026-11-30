@@ -1,0 +1,847 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T04:42:54.416Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/referenzen",
+  "at": "2026-11-23T19:49:42.568Z",
+  "docH": 6727
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen/referenzen",
+  "at": "2026-11-24T04:42:54.348Z",
+  "docH": 6720
+ },
+ "results": [
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#74692"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:aktuelle veranstaltungen",
+       "role": "heading",
+       "text": "aktuelle veranstaltungen",
+       "edsText": "aktuelle veranstaltungen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#aktuelle-veranstaltungen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:tauschen sie sich vor ort auf messen und",
+       "role": "text",
+       "text": "tauschen sie sich vor ort auf messen und veranstaltungen mit",
+       "edsText": "tauschen sie sich vor ort auf messen und veranstaltungen mit",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:veranstaltungen",
+       "role": "link",
+       "text": "veranstaltungen",
+       "edsText": "veranstaltungen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 356,
+        "w": 130,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 356,
+        "w": 130,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 356,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 356,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 3068,
+       "w": 328,
+       "h": 412
+      },
+      "eds": {
+       "x": 16,
+       "y": 3059,
+       "w": 328,
+       "h": 412
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#65816"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:stromtarife für gewerbe, mittelstand, gr",
+       "role": "image",
+       "text": "stromtarife für gewerbe, mittelstand, großunternehmen und im",
+       "edsText": "stromtarife für gewerbe, mittelstand, großunternehmen und im",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mediathek für unternehmen",
+       "role": "heading",
+       "text": "mediathek für unternehmen",
+       "edsText": "mediathek für unternehmen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#mediathek-für-unternehmen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:aktuelle themen aus der energiebranche: ",
+       "role": "text",
+       "text": "aktuelle themen aus der energiebranche: co -bepreisung, mark",
+       "edsText": "aktuelle themen aus der energiebranche: co -bepreisung, mark",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 60
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 5,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 280,
+        "y": 244,
+        "w": 6,
+        "h": 13
+       },
+       "eds": {
+        "x": 280,
+        "y": 244,
+        "w": 7,
+        "h": 14,
+        "sel": "sub",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 1,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/0/400",
+        "eds": "12/20/400"
+       }
+      },
+      {
+       "key": "link:kompakte informationen",
+       "role": "link",
+       "text": "kompakte informationen",
+       "edsText": "kompakte informationen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 316,
+        "w": 183,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 321,
+        "w": 183,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 5,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 316,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 321,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 5,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 3504,
+       "w": 328,
+       "h": 372
+      },
+      "eds": {
+       "x": 16,
+       "y": 3495,
+       "w": 328,
+       "h": 377
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 5
+     },
+     "summary": {
+      "elements": 8,
+      "within": 5,
+      "off": 1,
+      "displaced": 2,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#61106"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.block > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:bild_teaser_blogseite",
+       "role": "image",
+       "text": "bild_teaser_blogseite",
+       "edsText": "bild_teaser_blogseite",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:geschäftskunden blog",
+       "role": "heading",
+       "text": "geschäftskunden blog",
+       "edsText": "geschäftskunden blog",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#geschäftskunden-blog",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:kompakt informiert: wissenswertes zur en",
+       "role": "text",
+       "text": "kompakt informiert: wissenswertes zur energieversorgung in u",
+       "edsText": "kompakt informiert: wissenswertes zur energieversorgung in u",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:energieversorgung im blick",
+       "role": "link",
+       "text": "energieversorgung im blick",
+       "edsText": "energieversorgung im blick",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 296,
+        "w": 197,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 296,
+        "w": 197,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 296,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 296,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 3900,
+       "w": 328,
+       "h": 351
+      },
+      "eds": {
+       "x": 16,
+       "y": 3896,
+       "w": 328,
+       "h": 351
+      },
+      "dx": 0,
+      "dy": -4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 19,
+  "off": 1,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 1
+ }
+}

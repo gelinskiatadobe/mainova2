@@ -1,0 +1,213 @@
+/*
+ * imgtext — source .module-imgtext (text-only) in .module-imgtext__wrapper:
+ * 760 px reading column, centred .module-headline head, .text-box rhythm.
+ * Values lifted from the source CSS (oeb.css .module-imgtext, .text-box, .module-headline).
+ */
+main > .section.imgtext-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.imgtext-container:has(.imgtext.white) {
+  background-color: var(--color-white);
+}
+
+main > .section.imgtext-container > .default-content-wrapper {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.imgtext-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.imgtext {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.imgtext .imgtext-text {
+  margin: 14px 0 20px;
+  text-align: left;
+}
+
+.imgtext .imgtext-text :is(p, ul, ol) {
+  margin: 0 0 20px;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 20px;
+}
+
+.imgtext .imgtext-text :is(h2, h3, h4) {
+  margin: 0 0 14px;
+  color: var(--color-mainova-blue);
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+
+/* inline picture (source .module-imgtext__img, float--none / float--left) */
+.imgtext .imgtext-text .imgtext-img {
+  overflow: hidden;
+  line-height: 0;
+}
+
+.imgtext .imgtext-text .imgtext-img img {
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+}
+
+.imgtext.float-left .imgtext-text .imgtext-img,
+.imgtext.float-right .imgtext-text .imgtext-img {
+  display: inline-block;
+  margin: 0 0 20px;
+}
+
+/* primary button after the text (source .module-buttons, align-left) */
+.imgtext .imgtext-text p.button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding-top: 10px;
+}
+
+.imgtext .imgtext-text p.button-wrapper a.button {
+  margin: 0;
+}
+
+.imgtext .imgtext-text a:any-link {
+  color: var(--color-mainova-red);
+}
+
+/* tel: links (source .link-telephone-red): 28 px inset, 24 px red phone icon, no wrap */
+.imgtext .imgtext-text a:any-link[href^="tel:"] {
+  position: relative;
+  padding-left: 28px;
+  white-space: nowrap;
+}
+
+.imgtext .imgtext-text a:any-link[href^="tel:"]::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-mainova-red);
+  mask: url("/icons/telefon-kontakt-outline.svg") center / 24px 24px no-repeat;
+}
+
+/* source .link-arrow-red: the chevron is a pseudo-element, the line box stays the text's
+   (20 px / 24 px) — keep the 24 px icon from growing it */
+.imgtext .imgtext-text .imgtext-link .arrow-link {
+  display: flex;
+  width: fit-content;
+  height: 20px;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.imgtext .imgtext-text :is(ul, ol) {
+  padding: 0 30px 0 0;
+  list-style: none;
+}
+
+.imgtext .imgtext-text li {
+  position: relative;
+  left: 30px;
+  display: block;
+  margin-bottom: 6px;
+  line-height: 18px;
+}
+
+.imgtext .imgtext-text ol {
+  counter-reset: li;
+}
+
+.imgtext .imgtext-text ol li {
+  counter-increment: li;
+  text-indent: -16px;
+}
+
+.imgtext .imgtext-text ol li::before {
+  content: counter(li) ". ";
+  position: relative;
+  left: -6px;
+  display: inline-block;
+  width: 16px;
+  color: var(--color-mainova-newblue);
+  text-indent: 0;
+}
+
+.imgtext .imgtext-text ul li {
+  text-indent: -5px;
+}
+
+.imgtext .imgtext-text ul li::before {
+  content: "";
+  position: relative;
+  top: -2px;
+  left: -13px;
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--color-mainova-newblue);
+}
+
+@media (width >= 768px) {
+  .imgtext-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .imgtext .imgtext-text {
+    margin: 16px 0 40px;
+  }
+
+  .imgtext .imgtext-text :is(p, ul, ol) {
+    margin-bottom: 32px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .imgtext .imgtext-text :is(h2, h3, h4) {
+    margin-bottom: 16px;
+    font-size: 1.75rem;
+  }
+
+  .imgtext .imgtext-text li {
+    margin-bottom: 8px;
+    line-height: 24px;
+  }
+
+  .imgtext .imgtext-text .imgtext-link .arrow-link {
+    height: 24px;
+  }
+
+  .imgtext .imgtext-text h4 {
+    font-size: 1.5rem;
+  }
+
+  .imgtext.float-left .imgtext-text .imgtext-img {
+    float: left;
+    max-width: 334px;
+    margin: 10px 40px 10px 0;
+  }
+
+  .imgtext.float-right .imgtext-text .imgtext-img {
+    float: right;
+    max-width: 334px;
+    margin: 10px 0 10px 40px;
+  }
+
+  .imgtext .imgtext-text p.button-wrapper {
+    justify-content: flex-start;
+    padding-top: 15px;
+  }
+}

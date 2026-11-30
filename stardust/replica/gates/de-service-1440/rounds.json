@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T16-56-31-766Z",
+          "at": "2026-11-23T16:56:31.766Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.965Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T03-21-46-784Z",
+          "at": "2026-11-24T03:21:46.793Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-22-08-865Z",
+          "at": "2026-11-24T04:22:08.873Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units off 1 is the source <p><span class=cf0> inline-rect measurement (Energie, die rundum Spaß macht copy: span 487x64 vs EDS p 496x67, same 3 lines, type 16/22 identical); not reproducible in DA-authored markup. Pixel aligned 0.18% (1.41%), dh 1, clip 0, content 0. Evidence: gates/all-1440/de-service/units.json",
+          "at": "2026-11-23T17:03:12.372Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

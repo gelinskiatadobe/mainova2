@@ -1,0 +1,162 @@
+/*
+ * content-tabs — source .tabs > .tabs-wrapper.tabs--contentpage + .tabs__content:
+ * the pill of tabs (white on the grey band, aqua-haze on the white band), then one
+ * panel per tab (contact-person or text-columns, loaded by the block).
+ * Values from oeb.css .tabs*, .tabs--contentpage*, .module-introbox, .module-headline.
+ */
+main > .section.content-tabs-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.content-tabs-container:has(.content-tabs.white) {
+  background-color: var(--color-white);
+}
+
+/* section head (source .module-introbox > .module-headline) */
+main > .section.content-tabs-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.content-tabs-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.content-tabs-container .default-content-wrapper p {
+  margin: 14px 0 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.content-tabs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content-tabs .content-tabs-list {
+  display: inline-flex;
+  flex-flow: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin: 0 0 24px;
+  padding: 5px;
+  border-radius: 28px;
+  background: var(--color-white);
+}
+
+.content-tabs.white .content-tabs-list {
+  background: var(--color-aqua-haze);
+}
+
+.content-tabs-container .default-content-wrapper + .content-tabs-wrapper .content-tabs-list {
+  margin-top: 31px;
+}
+
+.content-tabs .content-tabs-tab {
+  display: flex;
+  flex: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 49px;
+  padding: 0 28px;
+  border-radius: 50px;
+  background: none;
+  color: var(--color-mainova-blue);
+  cursor: pointer;
+  font-family: var(--heading-font-family);
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  white-space: nowrap;
+}
+
+.content-tabs .content-tabs-tab p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.content-tabs .content-tabs-tab:hover {
+  color: var(--color-mainova-newblue);
+}
+
+.content-tabs .content-tabs-tab.is-active {
+  background: var(--color-aqua-haze);
+  color: var(--color-mainova-blue);
+}
+
+.content-tabs.white .content-tabs-tab.is-active {
+  background: var(--color-white);
+}
+
+.content-tabs .content-tabs-tab:focus-visible {
+  outline: 3px solid var(--color-mainova-blue);
+  outline-offset: 3px;
+}
+
+.content-tabs .content-tabs-panel {
+  width: 100%;
+}
+
+.content-tabs .content-tabs-panel[hidden] {
+  display: none;
+}
+
+/* panel head (source .module-contact > .module-introbox) */
+.content-tabs .content-tabs-head {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.content-tabs .content-tabs-head :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.content-tabs .content-tabs-head :is(p, ul) {
+  margin: 14px 0 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.content-tabs .content-tabs-head ul {
+  padding: 0;
+  list-style-position: inside;
+}
+
+@media (width >= 768px) {
+  .content-tabs-container .default-content-wrapper :is(h2, h3),
+  .content-tabs .content-tabs-head :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .content-tabs .content-tabs-list {
+    flex-wrap: nowrap;
+    width: auto;
+    border-radius: 50px;
+  }
+
+  .content-tabs .content-tabs-tab {
+    flex: 0;
+  }
+
+  .content-tabs-container .default-content-wrapper + .content-tabs-wrapper .content-tabs-list {
+    margin-top: 29px;
+  }
+
+  .content-tabs .content-tabs-head :is(p, ul) {
+    font-size: 1rem;
+  }
+}

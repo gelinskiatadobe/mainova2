@@ -1,0 +1,2776 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-11-23T17:45:54Z",
+    "stardustVersion": "0.46.3"
+  },
+  "site": {
+    "originUrl": "https://www.mainova.de",
+    "extractedAt": "2026-11-23T08:41:05.254Z",
+    "pageCap": 100,
+    "totalDiscovered": 379,
+    "crawled": 92,
+    "planned": 100,
+    "sourceNotFound": [
+      "http://www.mainova.de/de/0",
+      "http://www.mainova.de/de/1",
+      "http://www.mainova.de/de/4",
+      "http://www.mainova.de/de/5",
+      "http://www.mainova.de/de/6",
+      "http://www.mainova.de/de/7",
+      "http://www.mainova.de/de/wissenswertes/1",
+      "http://www.mainova.de/de/wissenswertes/4"
+    ],
+    "captureGaps": [
+      {
+        "root": "/de",
+        "slug": "de",
+        "linked": 103,
+        "uncaptured": [
+          "/de/ihre-mainova/ueber-uns/engagement",
+          "/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt",
+          "/de/ihre-mainova/ueber-uns/investor-relations",
+          "/de/ihre-mainova/ueber-uns/profil/compliance",
+          "/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+          "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen",
+          "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme",
+          "/de/loesungen/elektromobilitaet/ladestationen",
+          "/de/loesungen/elektromobilitaet/thg-quote-verkaufen",
+          "/de/loesungen/elektromobilitaet/wallbox-kaufen",
+          "/de/onlineservice/login",
+          "/de/onlineservice/uc01/ihre-abschlagsplaene",
+          "/de/onlineservice/uc03/zaehlerstand",
+          "/de/onlineservice/uc10-1/registrierung",
+          "/de/onlineservice/uc12-1/zugangsdaten-anfordern",
+          "/de/onlineservice/uc21/dokumente",
+          "/de/onlineservice/uc28/meine-kundendaten",
+          "/de/onlineservice/uc50-1/zaehlerstand-erfassen",
+          "/de/service/services-ohne-login/chatbot",
+          "/de/service/services-ohne-login/kuendigung",
+          "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz",
+          "/de/service/services-ohne-login/mainova-abschlagsrechner",
+          "/de/service/services-ohne-login/notruf",
+          "/de/service/services-ohne-login/paragraph-22-enfg",
+          "/de/service/services-ohne-login/steuerbare-verbrauchseinrichtungen",
+          "/de/service/services-ohne-login/umzugshilfe",
+          "/de/service/services-ohne-login/widerrufsformular",
+          "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+          "/de/service/services-ohne-login/zahlung-und-bankverbindung",
+          "/de/service/services-vor-ort/main-info-mobil",
+          "/de/service/services-vor-ort/sicherheit-an-der-haustuer",
+          "/de/service/weitere-angebote/freundschaftswerbung",
+          "/de/service/weitere-angebote/mainova-app",
+          "/de/service/weitere-angebote/mainova-newsletter",
+          "/de/service/weitere-angebote/mainova-pulse",
+          "/de/tarife/erdgas/ersatzversorgung-erdgas",
+          "/de/tarife/erdgas/mainova-erdgas-balance",
+          "/de/tarife/erdgas/mainova-erdgas-classic",
+          "/de/tarife/erdgas/mainova-erdgas-direkt",
+          "/de/tarife/erdgas/mainova-erdgas-extra",
+          "/de/tarife/strom/autostrom",
+          "/de/tarife/strom/dynamischer-tarif",
+          "/de/tarife/strom/ersatzversorgung-strom",
+          "/de/tarife/strom/mainova-oeko-option",
+          "/de/tarife/strom/mainova-strom-classic",
+          "/de/tarife/strom/mainova-strom-direkt",
+          "/de/tarife/strom/mainova-strom-extra",
+          "/de/tarife/strom/mainova-strom-kombi",
+          "/de/tarife/strom/mainova-strom-waermepumpe",
+          "/de/tarife/strom/solarstrom-fuer-mieter",
+          "/de/tarife/waerme/anschlussleistung-fuer-fernwaerme",
+          "/de/wissenswertes/faq/erklaervideo-zum-onlineservice-63536",
+          "/de/wissenswertes/privatkunden-blog",
+          "/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508",
+          "/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946",
+          "/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348",
+          "/de/wissenswertes/ratgeber/energiesparen",
+          "/de/wissenswertes/ratgeber/foerdermittelauskunft",
+          "/de/wissenswertes/ratgeber/hilfsangebote",
+          "/de/wissenswertes/ratgeber/mainova-service-pin",
+          "/de/wissenswertes/ratgeber/marktlokations-id",
+          "/de/wissenswertes/ratgeber/preisfakten",
+          "/de/wissenswertes/ratgeber/rechnungserklaerung",
+          "/de/wissenswertes/ratgeber/strom-gas-anmelden",
+          "/de/wissenswertes/ratgeber/stromzaehler-gaszaehler-ablesen",
+          "/de/wissenswertes/ratgeber/wasserqualitaet-und-wasserhaerte-mainova-trinkwasser"
+        ]
+      }
+    ],
+    "captureGapsDecision": "scope debt: the page scope is fixed by the run plan (100 selected of 379); uncaptured /de/* targets stay on the source"
+  },
+  "direction": {
+    "resolvedAt": "2026-11-23T08:57:14Z",
+    "phrase": "replica — keep the current design",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-23T08:41:05.254Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "de-barrierefreiheit",
+      "url": "https://www.mainova.de/de/barrierefreiheit",
+      "title": "Barrierefreiheitserklärung – rechtliche Informationen der Mainova AG",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:27.048Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T17:45:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-barrierefreiheit.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/barrierefreiheit/index.html"
+    },
+    {
+      "slug": "de-befundpruefung-zaehlerstaende",
+      "url": "https://www.mainova.de/de/befundpruefung-zaehlerstaende",
+      "title": "Befundprüfung Zählerstände",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:33.590Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-befundpruefung-zaehlerstaende.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-das-kostet-strom-in-frankfurt",
+      "url": "https://www.mainova.de/de/das-kostet-strom-in-frankfurt",
+      "title": "Stromanbieter Frankfurt: Mainova Strom für jeden Bedarf",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:35.838Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:23Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-das-kostet-strom-in-frankfurt.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/das-kostet-strom-in-frankfurt/index.html"
+    },
+    {
+      "slug": "de-datenschutz",
+      "url": "https://www.mainova.de/de/datenschutz",
+      "title": "Datenschutz – rechtliche Informationen der Mainova AG",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:41.689Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T17:45:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-datenschutz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/datenschutz/index.html"
+    },
+    {
+      "slug": "de-energie-fuer-junge-koepfe",
+      "url": "https://www.mainova.de/de/energie-fuer-junge-koepfe",
+      "title": "So fördern wir Bildung, Sport und Kultur | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:51.416Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-energie-fuer-junge-koepfe.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-energieversorger-offenbach",
+      "url": "https://www.mainova.de/de/energieversorger-offenbach",
+      "title": "Energieversorger Offenbach: Mainova Tarifangebote nach Maß",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:55.314Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:23Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-energieversorger-offenbach.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/energieversorger-offenbach/index.html"
+    },
+    {
+      "slug": "de-fernwaerme-stellenangebote",
+      "url": "https://www.mainova.de/de/fernwaerme-stellenangebote",
+      "title": "Fernwärme Stellenangebote",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:57.538Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fernwaerme-stellenangebote.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+      "title": "Abwärme aus dem Rechenzentrum als Energiequelle | Mainova",
+      "type": "article",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:47.710Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+      "title": "Den Energieverbrauch in Unternehmen senken: Mainova Tipps",
+      "type": "article",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:56.535Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/blog/green-energy-summit-148710",
+      "title": "Mainova Green Energy Summit 2026 | Seminare & Anmeldung",
+      "type": "article",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:39:43.669Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog-green-energy-summit-148710.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-blog",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/blog",
+      "title": "Energieversorgung im Blick – Mainova Geschäftskunden-Blog",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:11.319Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-blog.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-kontaktformular-gwk",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/kontaktformular-gwk",
+      "title": "Kontakt für Geschäftskunden",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:12.755Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-kontaktformular-gwk.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+      "title": "Elektroautos im Unternehmen: jetzt informieren | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:36:43.080Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energie-contracting",
+      "title": "Energie-Contracting: die passende Anlage für jeden Bedarf",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:36:52.439Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energie-contracting.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen",
+      "title": "Energie selbst erzeugen – Mainova Unternehmenslösungen",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:39:58.695Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energie-selbst-erzeugen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+      "title": "Energiebeschaffung und -vermarktung | Mainova Lösungen",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:37:41.530Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energieeffizienz-steigern",
+      "title": "Energieeffizienz steigern – Mainova Unternehmenslösungen",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:37:49.579Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-energieeffizienz-steigern.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen-referenzen",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/referenzen",
+      "title": "Referenzen – Mainova Energielösungen im Einsatz",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:40:14.157Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen-referenzen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-loesungen",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen",
+      "title": "Lösungen für Unternehmen – Mainova Energielösungen",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:18.450Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-loesungen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-service-unternehmen",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/service-unternehmen",
+      "title": "Service für Unternehmen – alle Mainova Serviceleistungen",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:21.259Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-service-unternehmen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen-tarife",
+      "url": "https://www.mainova.de/de/fuer-unternehmen/tarife",
+      "title": "Tarife für Unternehmen – Energieversorgung durch Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:23.890Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen-tarife.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fuer-unternehmen",
+      "url": "https://www.mainova.de/de/fuer-unternehmen",
+      "title": "Mainova AG – Strom, Erdgas, Wasser, Wärme für Unternehmen",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:04.478Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fuer-unternehmen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihr-kontakt-zu-mainova-89282",
+      "url": "https://www.mainova.de/de/ihr-kontakt-zu-mainova-89282",
+      "title": "Ihr Kontakt zu Mainova",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:06.771Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihr-kontakt-zu-mainova-89282.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihr-stromanbieter-in-ihrer-region",
+      "url": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region",
+      "title": "Stromanbieter in Ihrer Region – Mainova",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:09.569Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihr-stromanbieter-in-ihrer-region.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihre-mainova-karriere",
+      "url": "https://www.mainova.de/de/ihre-mainova/karriere",
+      "title": "Karriere bei Mainova – aktuelle Jobs und Infos für Bewerber",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:30.228Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihre-mainova-karriere.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+      "url": "https://www.mainova.de/de/ihre-mainova/nachhaltigkeit-bei-mainova",
+      "title": "Informationen zu Umwelt-, Sozial- & Governance-Themen (ESG)",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:34.263Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihre-mainova-nachhaltigkeit-bei-mainova.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihre-mainova-politische-positionen",
+      "url": "https://www.mainova.de/de/ihre-mainova/politische-positionen",
+      "title": "Public Affairs bei Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:37.746Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihre-mainova-politische-positionen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihre-mainova-presse",
+      "url": "https://www.mainova.de/de/ihre-mainova/presse",
+      "title": "Presse: Informationen & Pressematerial für Journalisten | Mainova AG",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:40.533Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihre-mainova-presse.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihre-mainova-ueber-uns",
+      "url": "https://www.mainova.de/de/ihre-mainova/ueber-uns",
+      "title": "Über uns – die Mainova stellt sich vor",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:44.494Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihre-mainova-ueber-uns.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ihre-mainova",
+      "url": "https://www.mainova.de/de/ihre-mainova",
+      "title": "Über Mainova | Ihr Energieversorger aus Frankfurt",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:15.451Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ihre-mainova.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-impressum",
+      "url": "https://www.mainova.de/de/impressum",
+      "title": "Impressum – rechtliche Informationen der Mainova AG",
+      "type": "static",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:17.763Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-impressum.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "url": "https://www.mainova.de/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+      "title": "Jetzt Verfügbarkeit des Tarifs prüfen",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:21.240Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-karriere-verteiler",
+      "url": "https://www.mainova.de/de/ihre-mainova/karriere",
+      "title": "Karriere bei Mainova – aktuelle Jobs und Infos für Bewerber",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:27.041Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-karriere-verteiler.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-kontakt-servicecenter",
+      "url": "https://www.mainova.de/de/kontakt/servicecenter",
+      "title": "Informationen zum Besuch des Mainova ServiceCenters",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:48.523Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-kontakt-servicecenter.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-kontakt-zugangsdaten-anfordern",
+      "url": "https://www.mainova.de/de/kontakt/zugangsdaten-anfordern",
+      "title": "Zugangsdaten anfordern",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:50.482Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-kontakt-zugangsdaten-anfordern.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-kontakt",
+      "url": "https://www.mainova.de/de/kontakt",
+      "title": "Ihr Kontakt zu Mainova – praktisches Online-Kontaktformular",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:28.920Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-kontakt.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen-beratungsanfrage-energieloesung",
+      "url": "https://www.mainova.de/de/loesungen/beratungsanfrage-energieloesung",
+      "title": "Beratungsanfrage für Ihre Energielösung",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:54.369Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen-beratungsanfrage-energieloesung.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen-elektromobilitaet",
+      "url": "https://www.mainova.de/de/loesungen/elektromobilitaet",
+      "title": "Elektromobilität: das E-Auto zu Hause und unterwegs laden",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:59.180Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen-elektromobilitaet.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen-energieausweis-erstellen",
+      "url": "https://www.mainova.de/de/loesungen/energieausweis-erstellen",
+      "title": "Energieausweis erstellen: mit nur wenigen Klicks | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:00.972Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen-energieausweis-erstellen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen-energieberater-finden",
+      "url": "https://www.mainova.de/de/loesungen/energieberater-finden",
+      "title": "Energieberater in Frankfurt finden – Mainova Energieberatung",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:04.857Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen-energieberater-finden.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen-home-energy-management-system",
+      "url": "https://www.mainova.de/de/loesungen/home-energy-management-system",
+      "title": "Dynamikmanager-Option: unser smartes HEMS | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:10.940Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen-home-energy-management-system.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen-photovoltaik-beratung",
+      "url": "https://www.mainova.de/de/loesungen/photovoltaik-beratung",
+      "title": "Photovoltaik: Beratung & Produktinfos | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:13.375Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen-photovoltaik-beratung.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen-waermepumpe",
+      "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+      "title": "Wärmepumpe für zu Hause | Beratung & Antworten auf Ihre Fragen",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:15.794Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen-waermepumpe.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-loesungen",
+      "url": "https://www.mainova.de/de/loesungen",
+      "title": "Lösungen – Mainova Energielösungen für Privatkunden",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:31.317Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-loesungen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-mainova-erfahrungen",
+      "url": "https://www.mainova.de/de/mainova-erfahrungen",
+      "title": "Mainova Erfahrungen: Das sagen Kundinnen und Kunden",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:37.759Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-mainova-erfahrungen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-mainova-plus-teilnahmebedingungen",
+      "url": "https://www.mainova.de/de/mainova-plus-teilnahmebedingungen",
+      "title": "Mainova Plus Teilnahmebedingungen",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:41.741Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T17:45:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-mainova-plus-teilnahmebedingungen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/mainova-plus-teilnahmebedingungen/index.html"
+    },
+    {
+      "slug": "de-nutzerwechsel-melden",
+      "url": "https://www.mainova.de/de/nutzerwechsel-melden",
+      "title": "Nutzerwechsel melden",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:43.943Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-nutzerwechsel-melden.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-nutzungsbedingungen",
+      "url": "https://www.mainova.de/de/nutzungsbedingungen",
+      "title": "Nutzungsbedingungen und Datenschutz – Mainova OnlineService",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:47.385Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T17:45:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-nutzungsbedingungen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/nutzungsbedingungen/index.html"
+    },
+    {
+      "slug": "de-onlineservice-dashboard",
+      "url": "https://sso.mainova.de/auth/realms/mainova_onlineservice/protocol/openid-connect/auth?client_id=onlineservice&response_type=code&scope=openid&login=true&redirect_uri=https%3A%2F%2Fwww.mainova.de%2Fde%2Fonlineservice%2Fkeycloaklogincallback",
+      "title": "OnlineService | Meine Mainova | Zum Login",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:22.425Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-onlineservice-dashboard.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-service-kundenservice-online",
+      "url": "https://www.mainova.de/de/service/kundenservice-online",
+      "title": "Mainova Kundenservice | Jetzt bequem online nutzen!",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:24.289Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-service-kundenservice-online.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-service-plus",
+      "url": "https://www.mainova.de/de/service/plus",
+      "title": "Mainova Plus: Vorteilswelt exklusiv für Kundinnen und Kunden",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:26.211Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-service-plus.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-service-services-ohne-login",
+      "url": "https://www.mainova.de/de/service/services-ohne-login",
+      "title": "Services ohne Login | Mainova Angebote für Privatkunden",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:33.317Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-service-services-ohne-login.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-service-services-vor-ort",
+      "url": "https://www.mainova.de/de/service/services-vor-ort",
+      "title": "Services vor Ort | Mainova Serviceangebote für Privatkunden",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:34.526Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-service-services-vor-ort.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-service-weitere-angebote",
+      "url": "https://www.mainova.de/de/service/weitere-angebote",
+      "title": "Weitere Angebote von Mainova | Vorteile für Kunden",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:37.066Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-service-weitere-angebote.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-service",
+      "url": "https://www.mainova.de/de/service",
+      "title": "Service für Privatkunden | Alle Mainova Serviceangebote",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:52.645Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-service.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-strom-aschaffenburg",
+      "url": "https://www.mainova.de/de/strom-aschaffenburg",
+      "title": "Strom Aschaffenburg: Mainova Strom im Wunschtarif",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:55.114Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:23Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-strom-aschaffenburg.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/strom-aschaffenburg/index.html"
+    },
+    {
+      "slug": "de-strom-hannover",
+      "url": "https://www.mainova.de/de/strom-hannover",
+      "title": "Stromanbieter Hannover: Jetzt Strom bei Mainova anmelden!",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:31:58.331Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:23Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-strom-hannover.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/strom-hannover/index.html"
+    },
+    {
+      "slug": "de-strom-mainz",
+      "url": "https://www.mainova.de/de/strom-mainz",
+      "title": "Strom Mainz: Mainova Tarif berechnen & wechseln",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:03.610Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-strom-mainz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/strom-mainz/index.html"
+    },
+    {
+      "slug": "de-strom-muenchen",
+      "url": "https://www.mainova.de/de/strom-muenchen",
+      "title": "Stromanbieter in München gesucht? Jetzt zu Mainova wechseln!",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:06.450Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-strom-muenchen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/strom-muenchen/index.html"
+    },
+    {
+      "slug": "de-stromanbieter-augsburg",
+      "url": "https://www.mainova.de/de/stromanbieter-augsburg",
+      "title": "Ihr Stromanbieter in Augsburg: einfach zu Mainova wechseln",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:08.694Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-augsburg.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromanbieter-augsburg/index.html"
+    },
+    {
+      "slug": "de-stromanbieter-berlin",
+      "url": "https://www.mainova.de/de/stromanbieter-berlin",
+      "title": "Stromanbieter Berlin: Strom nach Bedarf von Mainova",
+      "type": "city",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:14.182Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-berlin.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-stromanbieter-bielefeld",
+      "url": "https://www.mainova.de/de/stromanbieter-bielefeld",
+      "title": "Stromanbieter in Bielefeld gesucht? Mainova ist für Sie da!",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:17.100Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-bielefeld.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromanbieter-bielefeld/index.html"
+    },
+    {
+      "slug": "de-stromanbieter-darmstadt",
+      "url": "https://www.mainova.de/de/stromanbieter-darmstadt",
+      "title": "Stromanbieter Darmstadt: rundum gut versorgt | Mainova",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:19.485Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-darmstadt.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromanbieter-darmstadt/index.html"
+    },
+    {
+      "slug": "de-stromanbieter-dresden",
+      "url": "https://www.mainova.de/de/stromanbieter-dresden",
+      "title": "Ihr Stromanbieter in Dresden – jetzt zu Mainova wechseln",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:25.535Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-dresden.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromanbieter-dresden/index.html"
+    },
+    {
+      "slug": "de-stromanbieter-hamburg",
+      "url": "https://www.mainova.de/de/stromanbieter-hamburg",
+      "title": "Ihr Stromanbieter in Hamburg: fair versorgt mit Mainova",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:28.159Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-hamburg.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromanbieter-hamburg/index.html"
+    },
+    {
+      "slug": "de-stromanbieter-leipzig",
+      "url": "https://www.mainova.de/de/stromanbieter-leipzig",
+      "title": "Strom Leipzig: Ihr servicestarker Stromanbieter | Mainova",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:30.243Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-leipzig.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromanbieter-leipzig/index.html"
+    },
+    {
+      "slug": "de-stromanbieter-wiesbaden",
+      "url": "https://www.mainova.de/de/stromanbieter-wiesbaden",
+      "title": "Stromanbieter Wiesbaden: zu Mainova wechseln & profitieren",
+      "type": "city",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:36.607Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-23T14:06:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T15:58:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromanbieter-wiesbaden.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromanbieter-wiesbaden/index.html"
+    },
+    {
+      "slug": "de-stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "url": "https://www.mainova.de/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "title": "Stromkennzeichnung – der Mainova Strommix im Überblick",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:38.548Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T17:45:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-stromkennzeichnung-der-mainova-strommix-im-ueberblick.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick/index.html"
+    },
+    {
+      "slug": "de-suche",
+      "url": "https://www.mainova.de/de/suche",
+      "title": "Suche – Suchfunktion innerhalb der Mainova Webseite",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:39.708Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-suche.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-tarife-erdgas",
+      "url": "https://www.mainova.de/de/tarife/erdgas",
+      "title": "Passende Erdgastarife für zu Hause: jetzt wechseln | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:44.102Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-tarife-erdgas.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-tarife-mainova-aqua-classic",
+      "url": "https://www.mainova.de/de/tarife/mainova-aqua-classic",
+      "title": "Trinkwasserversorgung für die Frankfurter Region | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:45.898Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-tarife-mainova-aqua-classic.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-tarife-mainova-extrawelt",
+      "url": "https://www.mainova.de/de/tarife/mainova-extrawelt",
+      "title": "Mainova Extrawelt: Elektrogerät registrieren",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:47.650Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-tarife-mainova-extrawelt.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-tarife-strom",
+      "url": "https://www.mainova.de/de/tarife/strom",
+      "title": "Stromtarife für zu Hause: jetzt wechseln | Mainova",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:54.854Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-tarife-strom.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-tarife-waerme",
+      "url": "https://www.mainova.de/de/tarife/waerme",
+      "title": "Mainova Fernwärme für zu Hause: zukunftssicher heizen",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:57.162Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-tarife-waerme.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-tarife",
+      "url": "https://www.mainova.de/de/tarife",
+      "title": "Tarife fürs Zuhause: Energieversorgung durch Mainova",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:47.519Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-tarife.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-tealium-visitor-id-61206",
+      "url": "https://www.mainova.de/de/tealium-visitor-id-61206",
+      "title": "Tealium Visitor-ID",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:48.965Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T17:45:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-tealium-visitor-id-61206.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/tealium-visitor-id-61206/index.html"
+    },
+    {
+      "slug": "de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "url": "https://www.mainova.de/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+      "title": "Weitere Angebote rund ums Energiesparen im Alltag",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:50.546Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wir-freuen-uns-auf-ihr-feedback-148098",
+      "url": "https://www.mainova.de/de/wir-freuen-uns-auf-ihr-feedback--148098",
+      "title": "Wir freuen uns auf Ihr Feedback!",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:57.237Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wir-freuen-uns-auf-ihr-feedback-148098.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wissenswertes-energie-kompakt",
+      "url": "https://www.mainova.de/de/wissenswertes/energie-kompakt",
+      "title": "Mainova Energie Kompakt | Videoreihe zu Energiethemen",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:34:58.238Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wissenswertes-energie-kompakt.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wissenswertes-faq",
+      "url": "https://www.mainova.de/de/wissenswertes/faq",
+      "title": "FAQ & Hilfecenter: Antworten auf Ihre Fragen | Mainova",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:10.144Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wissenswertes-faq.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wissenswertes-podcast",
+      "url": "https://www.mainova.de/de/wissenswertes/podcast",
+      "title": "Energie-Podcast „Energieimpulse“ | Mainova Podcast",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:15.453Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wissenswertes-podcast.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wissenswertes-privatkunden-blog",
+      "url": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+      "title": "Energie von A bis Z verstehen – Mainova Energie-Blog",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:39:13.644Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wissenswertes-privatkunden-blog.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wissenswertes-ratgeber",
+      "url": "https://www.mainova.de/de/wissenswertes/ratgeber",
+      "title": "Mainova Ratgeber: Energiewissen, das ankommt",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:21.745Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wissenswertes-ratgeber.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wissenswertes",
+      "url": "https://www.mainova.de/de/wissenswertes",
+      "title": "Wissenswertes: Tipps & Infos rund um Ihre Energie | Mainova",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:32:59.326Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wissenswertes.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+      "url": "https://www.mainova.de/de/wohnungswirtschaft/bautraeger-immobilienentwickler",
+      "title": "Bauträger & Immobilienentwickler: Energielösungen für Ihr Projekt",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:26.191Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-bautraeger-immobilienentwickler.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-hausverwaltungen",
+      "url": "https://www.mainova.de/de/wohnungswirtschaft/hausverwaltungen",
+      "title": "Für Hausverwaltungen: Services & Dienstleistungen",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:33.199Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-hausverwaltungen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-immonews",
+      "url": "https://www.mainova.de/de/wohnungswirtschaft/immonews",
+      "title": "ImmoNews",
+      "type": "listing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:36.369Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-immonews.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+      "url": "https://www.mainova.de/de/wohnungswirtschaft/wohnungsbaugesellschaften",
+      "title": "Für Wohnungsbaugesellschaften: Services & Lösungen",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:35:44.417Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft-wohnungsbaugesellschaften.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-wohnungswirtschaft",
+      "url": "https://www.mainova.de/de/wohnungswirtschaft",
+      "title": "Lösungen & Services für die Wohnungswirtschaft",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:02.429Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-wohnungswirtschaft.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-zaehlerstand-mitteilen",
+      "url": "https://www.mainova.de/de/zaehlerstand-mitteilen",
+      "title": "Den Zählerstand termingerecht erfassen | Mainova",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:33:08.247Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-zaehlerstand-mitteilen.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de",
+      "url": "https://www.mainova.de/de/",
+      "title": "Mainova AG – Bundesweite Energieversorgung aus Frankfurt",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:23.184Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-23T13:34:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/index.html"
+    },
+    {
+      "slug": "index",
+      "url": "https://www.mainova.de/",
+      "title": "Mainova AG – Bundesweite Energieversorgung aus Frankfurt",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-23T08:30:25.828Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-23T10:30:46Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-23T10:30:46Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    }
+  ],
+  "archetypes": {
+    "landing": "index",
+    "city": "de-stromanbieter-berlin",
+    "program": "de-loesungen-waermepumpe",
+    "listing": "de-service",
+    "article": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+    "static": "de-impressum",
+    "form": "de-kontakt"
+  },
+  "migrate": {
+    "at": "2026-11-23T17:26:20Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/de/barrierefreiheit",
+        "outputPath": "de/barrierefreiheit/index.html",
+        "slug": "de-barrierefreiheit",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/befundpruefung-zaehlerstaende",
+        "outputPath": "de/befundpruefung-zaehlerstaende/index.html",
+        "slug": "de-befundpruefung-zaehlerstaende",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/das-kostet-strom-in-frankfurt",
+        "outputPath": "de/das-kostet-strom-in-frankfurt/index.html",
+        "slug": "de-das-kostet-strom-in-frankfurt",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/datenschutz",
+        "outputPath": "de/datenschutz/index.html",
+        "slug": "de-datenschutz",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/energie-fuer-junge-koepfe",
+        "outputPath": "de/energie-fuer-junge-koepfe/index.html",
+        "slug": "de-energie-fuer-junge-koepfe",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/energieversorger-offenbach",
+        "outputPath": "de/energieversorger-offenbach/index.html",
+        "slug": "de-energieversorger-offenbach",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fernwaerme-stellenangebote",
+        "outputPath": "de/fernwaerme-stellenangebote/index.html",
+        "slug": "de-fernwaerme-stellenangebote",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502",
+        "outputPath": "de/fuer-unternehmen/blog/abwaerme-rechenzentrum-172502/index.html",
+        "slug": "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238",
+        "outputPath": "de/fuer-unternehmen/blog/energieverbrauch-senken-unternehmen-139238/index.html",
+        "slug": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/blog/green-energy-summit-148710",
+        "outputPath": "de/fuer-unternehmen/blog/green-energy-summit-148710/index.html",
+        "slug": "de-fuer-unternehmen-blog-green-energy-summit-148710",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/blog",
+        "outputPath": "de/fuer-unternehmen/blog/index.html",
+        "slug": "de-fuer-unternehmen-blog",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/kontaktformular-gwk",
+        "outputPath": "de/fuer-unternehmen/kontaktformular-gwk/index.html",
+        "slug": "de-fuer-unternehmen-kontaktformular-gwk",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen",
+        "outputPath": "de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen/index.html",
+        "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/loesungen/energie-contracting",
+        "outputPath": "de/fuer-unternehmen/loesungen/energie-contracting/index.html",
+        "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen",
+        "outputPath": "de/fuer-unternehmen/loesungen/energie-selbst-erzeugen/index.html",
+        "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung",
+        "outputPath": "de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung/index.html",
+        "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/loesungen/energieeffizienz-steigern",
+        "outputPath": "de/fuer-unternehmen/loesungen/energieeffizienz-steigern/index.html",
+        "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/loesungen/referenzen",
+        "outputPath": "de/fuer-unternehmen/loesungen/referenzen/index.html",
+        "slug": "de-fuer-unternehmen-loesungen-referenzen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/loesungen",
+        "outputPath": "de/fuer-unternehmen/loesungen/index.html",
+        "slug": "de-fuer-unternehmen-loesungen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/service-unternehmen",
+        "outputPath": "de/fuer-unternehmen/service-unternehmen/index.html",
+        "slug": "de-fuer-unternehmen-service-unternehmen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen/tarife",
+        "outputPath": "de/fuer-unternehmen/tarife/index.html",
+        "slug": "de-fuer-unternehmen-tarife",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/fuer-unternehmen",
+        "outputPath": "de/fuer-unternehmen/index.html",
+        "slug": "de-fuer-unternehmen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihr-kontakt-zu-mainova-89282",
+        "outputPath": "de/ihr-kontakt-zu-mainova-89282/index.html",
+        "slug": "de-ihr-kontakt-zu-mainova-89282",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihr-stromanbieter-in-ihrer-region",
+        "outputPath": "de/ihr-stromanbieter-in-ihrer-region/index.html",
+        "slug": "de-ihr-stromanbieter-in-ihrer-region",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihre-mainova/karriere",
+        "outputPath": "de/ihre-mainova/karriere/index.html",
+        "slug": "de-ihre-mainova-karriere",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihre-mainova/nachhaltigkeit-bei-mainova",
+        "outputPath": "de/ihre-mainova/nachhaltigkeit-bei-mainova/index.html",
+        "slug": "de-ihre-mainova-nachhaltigkeit-bei-mainova",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihre-mainova/politische-positionen",
+        "outputPath": "de/ihre-mainova/politische-positionen/index.html",
+        "slug": "de-ihre-mainova-politische-positionen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihre-mainova/presse",
+        "outputPath": "de/ihre-mainova/presse/index.html",
+        "slug": "de-ihre-mainova-presse",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihre-mainova/ueber-uns",
+        "outputPath": "de/ihre-mainova/ueber-uns/index.html",
+        "slug": "de-ihre-mainova-ueber-uns",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihre-mainova",
+        "outputPath": "de/ihre-mainova/index.html",
+        "slug": "de-ihre-mainova",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/impressum",
+        "outputPath": "de/impressum/index.html",
+        "slug": "de-impressum",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+        "outputPath": "de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536/index.html",
+        "slug": "de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/ihre-mainova/karriere",
+        "outputPath": "de/ihre-mainova/karriere/index.html",
+        "slug": "de-karriere-verteiler",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/kontakt/servicecenter",
+        "outputPath": "de/kontakt/servicecenter/index.html",
+        "slug": "de-kontakt-servicecenter",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/kontakt/zugangsdaten-anfordern",
+        "outputPath": "de/kontakt/zugangsdaten-anfordern/index.html",
+        "slug": "de-kontakt-zugangsdaten-anfordern",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/kontakt",
+        "outputPath": "de/kontakt/index.html",
+        "slug": "de-kontakt",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen/beratungsanfrage-energieloesung",
+        "outputPath": "de/loesungen/beratungsanfrage-energieloesung/index.html",
+        "slug": "de-loesungen-beratungsanfrage-energieloesung",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen/elektromobilitaet",
+        "outputPath": "de/loesungen/elektromobilitaet/index.html",
+        "slug": "de-loesungen-elektromobilitaet",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen/energieausweis-erstellen",
+        "outputPath": "de/loesungen/energieausweis-erstellen/index.html",
+        "slug": "de-loesungen-energieausweis-erstellen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen/energieberater-finden",
+        "outputPath": "de/loesungen/energieberater-finden/index.html",
+        "slug": "de-loesungen-energieberater-finden",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen/home-energy-management-system",
+        "outputPath": "de/loesungen/home-energy-management-system/index.html",
+        "slug": "de-loesungen-home-energy-management-system",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen/photovoltaik-beratung",
+        "outputPath": "de/loesungen/photovoltaik-beratung/index.html",
+        "slug": "de-loesungen-photovoltaik-beratung",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen/waermepumpe",
+        "outputPath": "de/loesungen/waermepumpe/index.html",
+        "slug": "de-loesungen-waermepumpe",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/loesungen",
+        "outputPath": "de/loesungen/index.html",
+        "slug": "de-loesungen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/mainova-erfahrungen",
+        "outputPath": "de/mainova-erfahrungen/index.html",
+        "slug": "de-mainova-erfahrungen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/mainova-plus-teilnahmebedingungen",
+        "outputPath": "de/mainova-plus-teilnahmebedingungen/index.html",
+        "slug": "de-mainova-plus-teilnahmebedingungen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/nutzerwechsel-melden",
+        "outputPath": "de/nutzerwechsel-melden/index.html",
+        "slug": "de-nutzerwechsel-melden",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/nutzungsbedingungen",
+        "outputPath": "de/nutzungsbedingungen/index.html",
+        "slug": "de-nutzungsbedingungen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/auth/realms/mainova_onlineservice/protocol/openid-connect/auth",
+        "outputPath": "auth/realms/mainova_onlineservice/protocol/openid-connect/auth/index.html",
+        "slug": "de-onlineservice-dashboard",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/service/kundenservice-online",
+        "outputPath": "de/service/kundenservice-online/index.html",
+        "slug": "de-service-kundenservice-online",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/service/plus",
+        "outputPath": "de/service/plus/index.html",
+        "slug": "de-service-plus",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/service/services-ohne-login",
+        "outputPath": "de/service/services-ohne-login/index.html",
+        "slug": "de-service-services-ohne-login",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/service/services-vor-ort",
+        "outputPath": "de/service/services-vor-ort/index.html",
+        "slug": "de-service-services-vor-ort",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/service/weitere-angebote",
+        "outputPath": "de/service/weitere-angebote/index.html",
+        "slug": "de-service-weitere-angebote",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/service",
+        "outputPath": "de/service/index.html",
+        "slug": "de-service",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/strom-aschaffenburg",
+        "outputPath": "de/strom-aschaffenburg/index.html",
+        "slug": "de-strom-aschaffenburg",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/strom-hannover",
+        "outputPath": "de/strom-hannover/index.html",
+        "slug": "de-strom-hannover",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/strom-mainz",
+        "outputPath": "de/strom-mainz/index.html",
+        "slug": "de-strom-mainz",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/strom-muenchen",
+        "outputPath": "de/strom-muenchen/index.html",
+        "slug": "de-strom-muenchen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-augsburg",
+        "outputPath": "de/stromanbieter-augsburg/index.html",
+        "slug": "de-stromanbieter-augsburg",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-berlin",
+        "outputPath": "de/stromanbieter-berlin/index.html",
+        "slug": "de-stromanbieter-berlin",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-bielefeld",
+        "outputPath": "de/stromanbieter-bielefeld/index.html",
+        "slug": "de-stromanbieter-bielefeld",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-darmstadt",
+        "outputPath": "de/stromanbieter-darmstadt/index.html",
+        "slug": "de-stromanbieter-darmstadt",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-dresden",
+        "outputPath": "de/stromanbieter-dresden/index.html",
+        "slug": "de-stromanbieter-dresden",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-hamburg",
+        "outputPath": "de/stromanbieter-hamburg/index.html",
+        "slug": "de-stromanbieter-hamburg",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-leipzig",
+        "outputPath": "de/stromanbieter-leipzig/index.html",
+        "slug": "de-stromanbieter-leipzig",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromanbieter-wiesbaden",
+        "outputPath": "de/stromanbieter-wiesbaden/index.html",
+        "slug": "de-stromanbieter-wiesbaden",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+        "outputPath": "de/stromkennzeichnung-der-mainova-strommix-im-ueberblick/index.html",
+        "slug": "de-stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/suche",
+        "outputPath": "de/suche/index.html",
+        "slug": "de-suche",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/tarife/erdgas",
+        "outputPath": "de/tarife/erdgas/index.html",
+        "slug": "de-tarife-erdgas",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/tarife/mainova-aqua-classic",
+        "outputPath": "de/tarife/mainova-aqua-classic/index.html",
+        "slug": "de-tarife-mainova-aqua-classic",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/tarife/mainova-extrawelt",
+        "outputPath": "de/tarife/mainova-extrawelt/index.html",
+        "slug": "de-tarife-mainova-extrawelt",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/tarife/strom",
+        "outputPath": "de/tarife/strom/index.html",
+        "slug": "de-tarife-strom",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/tarife/waerme",
+        "outputPath": "de/tarife/waerme/index.html",
+        "slug": "de-tarife-waerme",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/tarife",
+        "outputPath": "de/tarife/index.html",
+        "slug": "de-tarife",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/tealium-visitor-id-61206",
+        "outputPath": "de/tealium-visitor-id-61206/index.html",
+        "slug": "de-tealium-visitor-id-61206",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+        "outputPath": "de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198/index.html",
+        "slug": "de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wir-freuen-uns-auf-ihr-feedback--148098",
+        "outputPath": "de/wir-freuen-uns-auf-ihr-feedback--148098/index.html",
+        "slug": "de-wir-freuen-uns-auf-ihr-feedback-148098",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wissenswertes/energie-kompakt",
+        "outputPath": "de/wissenswertes/energie-kompakt/index.html",
+        "slug": "de-wissenswertes-energie-kompakt",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wissenswertes/faq",
+        "outputPath": "de/wissenswertes/faq/index.html",
+        "slug": "de-wissenswertes-faq",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wissenswertes/podcast",
+        "outputPath": "de/wissenswertes/podcast/index.html",
+        "slug": "de-wissenswertes-podcast",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wissenswertes/privatkunden-blog",
+        "outputPath": "de/wissenswertes/privatkunden-blog/index.html",
+        "slug": "de-wissenswertes-privatkunden-blog",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wissenswertes/ratgeber",
+        "outputPath": "de/wissenswertes/ratgeber/index.html",
+        "slug": "de-wissenswertes-ratgeber",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wissenswertes",
+        "outputPath": "de/wissenswertes/index.html",
+        "slug": "de-wissenswertes",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wohnungswirtschaft/bautraeger-immobilienentwickler",
+        "outputPath": "de/wohnungswirtschaft/bautraeger-immobilienentwickler/index.html",
+        "slug": "de-wohnungswirtschaft-bautraeger-immobilienentwickler",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wohnungswirtschaft/hausverwaltungen",
+        "outputPath": "de/wohnungswirtschaft/hausverwaltungen/index.html",
+        "slug": "de-wohnungswirtschaft-hausverwaltungen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wohnungswirtschaft/immonews",
+        "outputPath": "de/wohnungswirtschaft/immonews/index.html",
+        "slug": "de-wohnungswirtschaft-immonews",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wohnungswirtschaft/wohnungsbaugesellschaften",
+        "outputPath": "de/wohnungswirtschaft/wohnungsbaugesellschaften/index.html",
+        "slug": "de-wohnungswirtschaft-wohnungsbaugesellschaften",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/wohnungswirtschaft",
+        "outputPath": "de/wohnungswirtschaft/index.html",
+        "slug": "de-wohnungswirtschaft",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/zaehlerstand-mitteilen",
+        "outputPath": "de/zaehlerstand-mitteilen/index.html",
+        "slug": "de-zaehlerstand-mitteilen",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/",
+        "outputPath": "de/index.html",
+        "slug": "de",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 68,
+    "bundledAssets": [
+      "favicon.ico",
+      "fonts/roboto-bold.woff2",
+      "fonts/roboto-bolditalic.woff2",
+      "fonts/roboto-italic.woff2",
+      "fonts/roboto-regular.woff2",
+      "fonts/roboto-v20-latin-300.woff2",
+      "fonts/source-sans-pro-v11-latin-600.woff2",
+      "fonts/source-sans-pro-v11-latin-700.woff2",
+      "fonts/source-sans-pro-v11-latin-italic.woff2",
+      "index.css",
+      "index.js",
+      "mainova-logo-2-blue-svg-data.svg",
+      "mainova-logo-2-svg-data.svg",
+      "media/100386-3x2-601x400-blog-buehne-gassparen-vertriebskampagne.avif",
+      "media/102468-3x2-601x400-buehne-podcast-energiesparen-startseite.avif",
+      "media/110352-3x2-601x400-buehne-wissenswertes.avif",
+      "media/119768-3x2-601x400-buehne-waermepumpe-viessmann.avif",
+      "media/133264-16x9-468x263-buehne-umzug-neu.avif",
+      "media/133264-16x9-563x316-buehne-umzug-neu.avif",
+      "media/133264-16x9-690x388-buehne-umzug-neu.avif",
+      "media/139764-3x2-601x400-buehne-energie-kompakt-mit-gba.avif",
+      "media/143614-16x9-309x173-buehne-fernwaerme-frankfurt.avif",
+      "media/143614-16x9-372x209-buehne-fernwaerme-frankfurt.avif",
+      "media/143614-16x9-690x388-buehne-fernwaerme-frankfurt.avif",
+      "media/143616-3x2-601x400-buehne-faq.avif",
+      "media/145676-3x2-601x400-buehne-photovoltaik.avif",
+      "media/147656-fit-120x160-servicequalitaet-trusted-shops-v4-mit-rand.avif",
+      "media/147656-scale-120-servicequalitaet-trusted-shops-v4-mit-rand.png",
+      "media/147656-scale-50-servicequalitaet-trusted-shops-v4-mit-rand.png",
+      "media/164474-fit-120x160-focus-money-unternehmen-des-jahres-2026.avif",
+      "media/164968-16x9-309x173-buehne-es-geht-voran-neu.avif",
+      "media/164968-16x9-372x209-buehne-es-geht-voran-neu.avif",
+      "media/164968-16x9-690x388-buehne-es-geht-voran-neu.avif",
+      "media/166058-16x9-1029x578-header-bonus.avif",
+      "media/166058-16x9-320x180-header-bonus.avif",
+      "media/166058-27x10-1240x459-header-bonus.avif",
+      "media/166058-27x10-1661x615-header-bonus.avif",
+      "media/166058-27x10-1920x711-header-bonus.avif",
+      "media/170194-fit-120x160-ewa-siegel-energiewende-2026-27.avif",
+      "media/171110-16x9-309x173-blog-azubistart-2026.avif",
+      "media/171110-16x9-372x209-blog-azubistart-2026.avif",
+      "media/171110-16x9-690x388-blog-azubistart-2026.avif",
+      "media/172144-3x2-601x400-bild-buehne-mainova-plus.avif",
+      "media/20586-3x2-601x400-buehne-energieberatung.avif",
+      "media/23422-3x2-601x400-buehne-wasser.avif",
+      "media/27324-3x2-601x400-buehne-fuer-zuhause-loesungen.avif",
+      "media/31274-3x2-601x400-bild-energieausweis-erstellen.avif",
+      "media/41812-16x9-309x173-buehne-preisfakten.avif",
+      "media/41812-16x9-372x209-buehne-preisfakten.avif",
+      "media/41812-16x9-690x388-buehne-preisfakten.avif",
+      "media/58350-3x2-601x400-buehne-fuer-zuhause-tarife-komp.avif",
+      "media/73278-16x9-470x264-buehne-meinemainova.avif",
+      "media/73278-3x2-601x400-buehne-meinemainova.avif",
+      "media/75830-3x2-601x400-bild-blog-privatkunden.avif",
+      "media/89526-16x9-309x173-blog-buehne-kundenservice-20220127.avif",
+      "media/89526-16x9-372x209-blog-buehne-kundenservice-20220127.avif",
+      "media/89526-16x9-690x388-blog-buehne-kundenservice-20220127.avif",
+      "media/90644-16x9-309x173-buehne-gb-2022.avif",
+      "media/90644-16x9-372x209-buehne-gb-2022.avif",
+      "media/90644-16x9-690x388-buehne-gb-2022.avif",
+      "media/99530-16x9-468x263-buehne-permission-info.avif",
+      "media/99530-16x9-563x316-buehne-permission-info.avif",
+      "media/99530-16x9-690x388-buehne-permission-info.avif",
+      "media/logo-apple-store.avif",
+      "media/logo-play-store.avif",
+      "shared/base.css",
+      "shared/chrome.css",
+      "shared/chrome.js"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "de",
+        "file": "stardust/migrated/de/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "de-strom-mainz",
+        "file": "stardust/migrated/de/strom-mainz/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-das-kostet-strom-in-frankfurt",
+        "file": "stardust/migrated/de/das-kostet-strom-in-frankfurt/index.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "de-energieversorger-offenbach",
+        "file": "stardust/migrated/de/energieversorger-offenbach/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-strom-aschaffenburg",
+        "file": "stardust/migrated/de/strom-aschaffenburg/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-strom-hannover",
+        "file": "stardust/migrated/de/strom-hannover/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-strom-muenchen",
+        "file": "stardust/migrated/de/strom-muenchen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromanbieter-augsburg",
+        "file": "stardust/migrated/de/stromanbieter-augsburg/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromanbieter-bielefeld",
+        "file": "stardust/migrated/de/stromanbieter-bielefeld/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromanbieter-darmstadt",
+        "file": "stardust/migrated/de/stromanbieter-darmstadt/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromanbieter-dresden",
+        "file": "stardust/migrated/de/stromanbieter-dresden/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromanbieter-hamburg",
+        "file": "stardust/migrated/de/stromanbieter-hamburg/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromanbieter-leipzig",
+        "file": "stardust/migrated/de/stromanbieter-leipzig/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromanbieter-wiesbaden",
+        "file": "stardust/migrated/de/stromanbieter-wiesbaden/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-befundpruefung-zaehlerstaende",
+        "file": "stardust/migrated/de/befundpruefung-zaehlerstaende/index.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "de-energie-fuer-junge-koepfe",
+        "file": "stardust/migrated/de/energie-fuer-junge-koepfe/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fernwaerme-stellenangebote",
+        "file": "stardust/migrated/de/fernwaerme-stellenangebote/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+        "file": "stardust/migrated/de/fuer-unternehmen/loesungen/elektroautos-im-unternehmen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-energie-contracting",
+        "file": "stardust/migrated/de/fuer-unternehmen/loesungen/energie-contracting/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+        "file": "stardust/migrated/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+        "file": "stardust/migrated/de/fuer-unternehmen/loesungen/energiebeschaffung-und-vermarktung/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+        "file": "stardust/migrated/de/fuer-unternehmen/loesungen/energieeffizienz-steigern/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen-referenzen",
+        "file": "stardust/migrated/de/fuer-unternehmen/loesungen/referenzen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-tarife",
+        "file": "stardust/migrated/de/fuer-unternehmen/tarife/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-barrierefreiheit",
+        "file": "stardust/migrated/de/barrierefreiheit/index.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "de-datenschutz",
+        "file": "stardust/migrated/de/datenschutz/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-mainova-plus-teilnahmebedingungen",
+        "file": "stardust/migrated/de/mainova-plus-teilnahmebedingungen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-nutzungsbedingungen",
+        "file": "stardust/migrated/de/nutzungsbedingungen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+        "file": "stardust/migrated/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-tealium-visitor-id-61206",
+        "file": "stardust/migrated/de/tealium-visitor-id-61206/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen",
+        "file": "stardust/migrated/de/fuer-unternehmen/index.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "de-fuer-unternehmen-blog",
+        "file": "stardust/migrated/de/fuer-unternehmen/blog/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-loesungen",
+        "file": "stardust/migrated/de/fuer-unternehmen/loesungen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-fuer-unternehmen-service-unternehmen",
+        "file": "stardust/migrated/de/fuer-unternehmen/service-unternehmen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-ihr-stromanbieter-in-ihrer-region",
+        "file": "stardust/migrated/de/ihr-stromanbieter-in-ihrer-region/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-ihre-mainova",
+        "file": "stardust/migrated/de/ihre-mainova/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-ihre-mainova-presse",
+        "file": "stardust/migrated/de/ihre-mainova/presse/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-loesungen",
+        "file": "stardust/migrated/de/loesungen/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-service-plus",
+        "file": "stardust/migrated/de/service/plus/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-service-services-ohne-login",
+        "file": "stardust/migrated/de/service/services-ohne-login/index.html",
+        "assetsBundled": 1
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-11-23T17:26:20Z",
+      "rendered": [
+        "de-fuer-unternehmen",
+        "de-fuer-unternehmen-blog",
+        "de-fuer-unternehmen-loesungen",
+        "de-fuer-unternehmen-service-unternehmen",
+        "de-ihr-stromanbieter-in-ihrer-region",
+        "de-ihre-mainova",
+        "de-ihre-mainova-presse",
+        "de-loesungen",
+        "de-service-plus",
+        "de-service-services-ohne-login"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [],
+      "pages": 0,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "chrome": 3,
+          "headerBand": "0.08%",
+          "footerBand": "0.57%"
+        },
+        "1440": {
+          "chrome": 0,
+          "headerBand": "0.00%",
+          "footerBand": "0.28%"
+        },
+        "chrome": "header contract: 4 classed residuals at 390 (stardust/chrome/header-decisions.json)"
+      },
+      "startedAt": "2026-11-23T10:52:54.205Z",
+      "endedAt": "2026-11-23T12:34:10.818Z",
+      "verdict": "foundation: chrome 1440 0 deltas / 360 3, header band 0.00% / footer band 0.28% (1440), header 0.08% / footer 0.57% (360), nav+footer live"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "archetype": "index",
+      "startedAt": "2026-11-23T12:35:03.250Z",
+      "blocks": 8,
+      "endedAt": "2026-11-23T13:22:49.541Z",
+      "gates": {
+        "360": {
+          "pixel": "2.54% aligned",
+          "dh": 107,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.54%",
+          "dh": 0,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "crop": "header 0.00%/3.85% footer 0.00%/1.76% (1440/360)"
+      },
+      "verdict": "archetype-landing: pages 1/1 live, blocks 8, gate 1440 0.54% / 360 2.54%, requests 0 (both widths accept-residual at round cap: inline-span units, live campaign bar dh 107 at 360, live logo load in 360 header band)"
+    },
+    "archetype-city": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "city"
+      ],
+      "pages": 1,
+      "archetype": "de-stromanbieter-berlin",
+      "startedAt": "2026-11-23T13:23:08.471Z",
+      "blocks": 8,
+      "endedAt": "2026-11-23T13:53:39.571Z",
+      "gates": {
+        "360": {
+          "pixel": "0.72% aligned",
+          "dh": 0,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.38% aligned",
+          "dh": 1,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "crop": "header 1.40%/0.08% footer 0.00%/1.41% (1440/360)"
+      },
+      "verdict": "archetype-city: pages 1/1 live, blocks 8 (new 3, reused 5), gate 1440 0.38% / 360 0.72%, requests 0 (units residual: source inline span, override)"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "pages": 1,
+      "archetype": "de-loesungen-waermepumpe",
+      "startedAt": "2026-11-23T13:35:15.593Z",
+      "blocks": 9,
+      "endedAt": "2026-11-23T14:14:48.322Z",
+      "gates": {
+        "360": {
+          "pixel": "3.86% aligned",
+          "dh": -6,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "1.04% aligned",
+          "dh": 16,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "crop": "header 0.29%/0.08% footer 0.00%/1.41% (1440/360)"
+      },
+      "verdict": "archetype-program: pages 1/1 live, blocks 9 (new 5, reused 4), gate 1440 1.04% / 360 3.86%, requests 1 (units residual: lazy live images + inline span; teaser band 16px short at 1440; contact e-mail text visible at 1440)"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "pages": 1,
+      "archetype": "de-service",
+      "startedAt": "2026-11-23T16:38:54.580Z",
+      "blocks": 9,
+      "endedAt": "2026-11-23T17:05:13.988Z",
+      "gates": {
+        "360": {
+          "pixel": "0.67% aligned",
+          "dh": 0,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.18% aligned",
+          "dh": 1,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "crop": "header 1440 0.22% / 360 0.04%, footer 0.00%"
+      },
+      "verdict": "archetype-listing: pages 1/1 live, blocks 9 (new 3, reused 6), gate 1440 0.18% / 360 0.67%, requests 4"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "pages": 1,
+      "archetype": "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+      "startedAt": "2026-11-23T17:46:29.371Z",
+      "blocks": 8,
+      "endedAt": "2026-11-23T18:23:14.714Z",
+      "gates": {
+        "360": {
+          "pixel": "2.21% aligned (live-origin)",
+          "dh": 18,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "2.41% aligned",
+          "dh": 37,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "crop": "header 1440 1.40% / 360 0.08%, footer 1440 3.52% / 360 2.70% (business footer variant, foundation request)"
+      },
+      "verdict": "archetype-article: pages 1/1 live, blocks 8 (new 3, reused 5), gate 1440 2.41% / 360 2.21%, requests 3"
+    },
+    "archetype-static": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "static"
+      ],
+      "pages": 1,
+      "archetype": "de-impressum",
+      "startedAt": "2026-11-23T16:38:54.580Z",
+      "blocks": 4,
+      "endedAt": "2026-11-23T17:00:27.365Z",
+      "gates": {
+        "360": {
+          "pixel": "0.14%",
+          "dh": 0,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.08%",
+          "dh": 0,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "crop": "header 1440 1.40% / 360 0.08%, footer 0.00%"
+      },
+      "verdict": "archetype-static: pages 1/1 live, blocks 4 (new 1, reused 3), gate 1440 0.08% / 360 0.14%, requests 1"
+    },
+    "archetype-form": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "form"
+      ],
+      "pages": 1,
+      "archetype": "de-kontakt",
+      "startedAt": "2026-11-23T18:25:00.625Z",
+      "endedAt": "2026-11-23T18:57:31.568Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "pixel": "0.45% aligned",
+          "dh": 0,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.08% aligned",
+          "dh": 0,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "crop": "header 0.00%/0.08% footer 0.00%/0.00% (1440/360)",
+        "host": "previewed content served with the committed block code (aem up); preview-host confirmation re-run opens the form cluster unit after the checkpoint push"
+      },
+      "verdict": "archetype-form: pages 1/1 live, blocks 3 (new 0, reused 3), gate 1440 0.08% / 360 0.45%, requests 4"
+    },
+    "landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-23T13:23:08.471Z",
+      "blocks": 8,
+      "endedAt": "2026-11-23T13:35:06.151Z",
+      "gates": {
+        "360": {
+          "pixel": "1.19% aligned",
+          "dh": 2
+        },
+        "1440": {
+          "pixel": "0.54%",
+          "dh": 0
+        },
+        "crop": "chrome tier stitch-live"
+      },
+      "verdict": "landing: pages 1/1 live, blocks 8, gate 1440 0.54% / 360 1.19%, requests 0 (units residual: source inline spans vs EDS p, accepted with override)"
+    },
+    "city": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "city"
+      ],
+      "pages": 13,
+      "startedAt": "2026-11-23T13:53:50.134Z",
+      "blocks": 9,
+      "endedAt": "2026-11-23T16:37:40.126Z",
+      "gates": {
+        "360": {
+          "pixel": "worst 2.87% aligned (Aschaffenburg)",
+          "dh": "≤130"
+        },
+        "1440": {
+          "pixel": "worst 2.88% aligned (Aschaffenburg)",
+          "dh": "≤58"
+        },
+        "crop": "Darmstadt 1440 header 1.04% footer 0.00%"
+      },
+      "verdict": "city: pages 13/13 live, blocks 9, gate 1440 2.88% / 360 2.87%, requests 0 (units residuals overridden: archetype <p><span> copy + origin lazy images)"
+    },
+    "program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 31,
+      "startedAt": "2026-11-23T16:38:54.580Z",
+      "batches": {
+        "a": "gated except 2: 1440 9/10 pass/override, de-energie-fuer-junge-koepfe 1440 error (live height unstable 3274-4053, try --live-origin); 360 8/10 — re-gate energie-contracting (circle variant redeployed), befundpruefung-zaehlerstaende 360 fail (offset 350>327 lazy step images; aria-hidden teaser image link to check, no override yet)",
+        "b": "in-flight: 11 pages deployed+published after round-1 fixes (code pushed); no rows for current code — gate-all --only program-b slugs at 1440+360 (rounds left: 2), --live-origin for de-ihre-mainova-karriere, de-loesungen-energieberater-finden; overrides via stardust/.work/rollout/program-b/tools/override.mjs",
+        "c": "in-flight: 10 pages deployed+published, never gated — gate-all --only program-c slugs at 1440+360; extrawelt uses new embed block (form cluster also extended embed: check)"
+      },
+      "endedAt": "2026-11-23T21:44:56.645Z",
+      "blocks": 15,
+      "gates": {
+        "360": {
+          "pass": 19,
+          "override": 12,
+          "fail": 0,
+          "worst": "de-fernwaerme-stellenangebote 37.8% (override: short career footer, foundation request)"
+        },
+        "1440": {
+          "pass": 20,
+          "override": 11,
+          "fail": 0,
+          "worst": "de-energie-fuer-junge-koepfe 15.86% (override)"
+        },
+        "host": "preview (pushed code); block fixes gated on local aem up then pushed"
+      },
+      "verdict": "program: pages 31/31 live, blocks 15, gate 1440 31/31 (11 overrides) / 360 31/31 (12 overrides), 0 fail, requests 2 (short career footer, wohnungswirtschaft header nav)"
+    },
+    "listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "pages": 21,
+      "startedAt": "2026-11-23T17:05:13.988Z",
+      "batches": {
+        "a": "in-flight: 10 pages deployed+published; gate open — pass 1440 5/10, 360 5/10; fails: fuer-unternehmen (1440 10.3% + 9 missing JS-pager links, round 2 of 3; 360 offset sum 533>510), fuer-unternehmen/blog (6 missing pager/search links), ihr-stromanbieter-in-ihrer-region (lazy-image units 1440; 360 origin unstable), ihre-mainova (units 2, lazy images), loesungen 360 + services-ohne-login (p>span units). Next: after push re-gate all on preview (--live-origin where origin unstable), add overrides per precedent (pager content, units), one fix round fuer-unternehmen 1440, update-coverage --gate",
+        "b": "in-flight: 11 pages deployed+published; pass both widths 8/11; open: wissenswertes 360 (origin unstable, source images unloaded), podcast (offscreen carousel heading), privatkunden-blog (6 missing pager links; 360 origin unstable). Block commits cf5c325 5aff08e 8beb57f 1b161af need the push before preview re-gate"
+      },
+      "endedAt": "2026-11-23T21:42:52.352Z",
+      "blocks": 13,
+      "gates": {
+        "360": {
+          "pass": 15,
+          "override": 6,
+          "fail": 0,
+          "worst": "de-fuer-unternehmen 8.13% offsets 533>510 (override at round cap)"
+        },
+        "1440": {
+          "pass": 15,
+          "override": 6,
+          "fail": 0,
+          "worst": "de-fuer-unternehmen 11.06% aligned (override at round cap); de-ihr-stromanbieter-in-ihrer-region 30.01% raw, 2.24% vs loaded origin (override)"
+        },
+        "host": "preview (pushed code), --live-origin where origin unstable"
+      },
+      "verdict": "listing: pages 21/21 live, blocks 13 (1 new: faq-topics), gate 1440 21/21 / 360 21/21 (6 overrides each; worst de-fuer-unternehmen 11.06% @1440), requests 1 (carousel aqua-haze slide boxes on white sections)"
+    },
+    "article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-23T18:57:50.157Z",
+      "endedAt": "2026-11-23T20:19:30.893Z",
+      "blocks": 7,
+      "gates": {
+        "360": {
+          "pass": 2,
+          "override": 0,
+          "fail": 0,
+          "worst": "1.46%"
+        },
+        "1440": {
+          "pass": 2,
+          "override": 0,
+          "fail": 0,
+          "worst": "green-energy-summit 3.87%"
+        },
+        "host": "local aem up with committed block code; preview re-gate in gate-all after push"
+      },
+      "verdict": "article: pages 2/2 live, blocks 7 (0 new), gate 1440 3.87% / 360 1.46% (worst), requests 0"
+    },
+    "static": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "pages": 6,
+      "startedAt": "2026-11-23T17:00:39.465Z",
+      "blocks": 6,
+      "endedAt": "2026-11-23T17:46:29.371Z",
+      "gates": {
+        "360": {
+          "pass": 6,
+          "override": 0,
+          "fail": 0,
+          "worst": "de-stromkennzeichnung 1.37%, dh 0"
+        },
+        "1440": {
+          "pass": 6,
+          "override": 0,
+          "fail": 0,
+          "worst": "de-nutzungsbedingungen 2.02% aligned, dh -22"
+        }
+      },
+      "verdict": "static: pages 6/6 live, blocks 6, gate 1440 2.02% / 360 1.37% (worst), requests 5"
+    },
+    "form": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "form"
+      ],
+      "pages": 10,
+      "startedAt": "2026-11-23T18:57:50.157Z",
+      "endedAt": "2026-11-23T20:19:30.893Z",
+      "blocks": 13,
+      "gates": {
+        "360": {
+          "pass": 9,
+          "override": 0,
+          "fail": 0,
+          "worst": "kontaktformular-gwk 7.7%"
+        },
+        "1440": {
+          "pass": 9,
+          "override": 0,
+          "fail": 0,
+          "worst": "kontaktformular-gwk 7.2% (business footer, foundation request)"
+        },
+        "archetypePreview": "de-kontakt 1440 0.08% / 360 0.45% PASS on preview",
+        "host": "local aem up with committed block code; preview re-gate in gate-all after push",
+        "skipped": "/auth/realms/... (OnlineService login stays on its own host, dynamics row 12)"
+      },
+      "verdict": "form: pages 9/9 live, blocks 13 (2 new), gate 1440 7.2% / 360 7.7% (worst), requests 3"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 91,
+      "startedAt": "2026-11-23T21:45:07.114Z",
+      "endedAt": "2026-11-24T02:46:41.279Z",
+      "gates": {
+        "360": {
+          "pages": 90,
+          "pass": 57,
+          "overridePass": 33,
+          "fail": 0,
+          "error": 0,
+          "delivered": 90
+        },
+        "1440": {
+          "pages": 90,
+          "pass": 61,
+          "overridePass": 29,
+          "fail": 0,
+          "error": 0,
+          "delivered": 90
+        },
+        "wide": "2560 report: 57 PASS / 32 FAIL / 1 error of 90; 13 over 10% or off in height"
+      },
+      "verdict": "gate-all: 90/90 delivered at 1440 (61 pass + 29 override) and 360 (57 pass + 33 override, 10 unstable-reference rows re-gated with --live-origin); wide 2560px: 13 page(s) over 10% or off in height — de-fuer-unternehmen 44.88%, de-wissenswertes-podcast 40.87%, de-service-plus 63.89%, … (report); coverage --gate both widths, 0 flips; de-onlineservice-dashboard stays content-pending (own host)"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "program",
+        "listing",
+        "article",
+        "form",
+        "static",
+        "city"
+      ],
+      "pages": 36,
+      "startedAt": "2026-11-24T02:47:25.920Z",
+      "endedAt": "2026-11-24T05:16:19.011Z",
+      "gates": {
+        "360": {
+          "pass": 59,
+          "override": 31,
+          "fail": 0
+        },
+        "1440": {
+          "pass": 60,
+          "override": 30,
+          "fail": 0
+        },
+        "chrome": "4 chrome docs published (nav-business, footer-business, nav-wohnungswirtschaft, footer-career), 21 pages republished"
+      },
+      "verdict": "final: requests applied 7/1 residual, chrome docs 4 published, regated 36 pages, 1440 22/14/0, 360 25/11/0, coverage flips 0, commit 7f3cb42; table 1440 60/30/0, 360 59/31/0"
+    }
+  }
+}

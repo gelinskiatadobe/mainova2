@@ -1,0 +1,307 @@
+{
+  "a": "stardust/replica/gates/all-360/de-loesungen-photovoltaik-beratung/origin.png",
+  "b": "stardust/replica/gates/all-360/de-loesungen-photovoltaik-beratung/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9137,
+    "mode": "overlap"
+  },
+  "heightDelta": -56,
+  "differingPixels": 418432,
+  "pct": 12.72,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-loesungen-photovoltaik-beratung/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.92,
+  "textBoxes": 189,
+  "textPixels": 732549,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 6.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 15.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 7.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 8.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 30.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 40.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 37.3
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 15.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 6.7
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 23.1
+    },
+    {
+      "y0": 9000,
+      "y1": 9137,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.17,
+    "differingPixels": 38778,
+    "compared": {
+      "width": 360,
+      "height": 9197,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 169,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 673,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 1267,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 2867,
+        "shift": -1,
+        "cumulative": -3
+      },
+      {
+        "y": 3945,
+        "shift": 1,
+        "cumulative": -2
+      },
+      {
+        "y": 3999,
+        "shift": 9,
+        "cumulative": 7
+      },
+      {
+        "y": 4541,
+        "shift": 15,
+        "cumulative": 22
+      },
+      {
+        "y": 5730,
+        "shift": 24,
+        "cumulative": 46
+      },
+      {
+        "y": 6240,
+        "shift": 10,
+        "cumulative": 56
+      }
+    ],
+    "maxOffset": 56,
+    "totalShift": 64,
+    "insertedRows": 60,
+    "deletedRows": 4,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.2,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.2,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.6,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3,
+        "unaligned": 7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 5.2,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.3,
+        "unaligned": 30.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.2,
+        "unaligned": 40.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.2,
+        "unaligned": 37.3
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.5,
+        "unaligned": 15.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.7,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 23.1
+      },
+      {
+        "y0": 9000,
+        "y1": 9137,
+        "pct": 0,
+        "unaligned": 3.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-loesungen-photovoltaik-beratung/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 91,
+    "totalShift": 64,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/loesungen/photovoltaik-beratung"
+  }
+}

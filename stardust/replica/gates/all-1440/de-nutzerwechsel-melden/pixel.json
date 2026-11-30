@@ -1,0 +1,204 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-nutzerwechsel-melden/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-nutzerwechsel-melden/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5147,
+    "mode": "overlap"
+  },
+  "heightDelta": -41,
+  "differingPixels": 697220,
+  "pct": 9.41,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-nutzerwechsel-melden/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.73,
+  "textBoxes": 99,
+  "textPixels": 600777,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 15.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 17.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 23.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5147,
+      "pct": 27.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.89,
+    "differingPixels": 365681,
+    "compared": {
+      "width": 1440,
+      "height": 5190,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2872,
+        "shift": 9,
+        "cumulative": 9
+      },
+      {
+        "y": 3142,
+        "shift": 9,
+        "cumulative": 18
+      },
+      {
+        "y": 3298,
+        "shift": 24,
+        "cumulative": 42
+      },
+      {
+        "y": 3687,
+        "shift": -1,
+        "cumulative": 41
+      },
+      {
+        "y": 4821,
+        "shift": 1,
+        "cumulative": 42
+      },
+      {
+        "y": 5146,
+        "shift": -1,
+        "cumulative": 41
+      }
+    ],
+    "maxOffset": 42,
+    "totalShift": 45,
+    "insertedRows": 43,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.2,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 17.4,
+        "unaligned": 17.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.4,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.2,
+        "unaligned": 4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 15.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 23.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.5,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5147,
+        "pct": 1.5,
+        "unaligned": 27.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-nutzerwechsel-melden/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 51,
+    "totalShift": 45,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/nutzerwechsel-melden"
+  }
+}

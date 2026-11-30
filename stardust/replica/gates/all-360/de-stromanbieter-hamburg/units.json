@@ -1,0 +1,1450 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-23T23:51:37.622Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/stromanbieter-hamburg",
+  "at": "2026-11-23T15:40:25.049Z",
+  "docH": 8366
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-hamburg",
+  "at": "2026-11-23T23:51:37.571Z",
+  "docH": 8325
+ },
+ "results": [
+  {
+   "sel": ".module-accordion .collapsible-item=.accordion .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#92068"
+     },
+     "eds": {
+      "path": "div.accordion-wrapper > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wie melde ich strom in hamburg am einfac",
+       "role": "button",
+       "text": "wie melde ich strom in hamburg am einfachsten an?",
+       "edsText": "wie melde ich strom in hamburg am einfachsten an?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 26,
+        "w": 262,
+        "h": 81
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 262,
+        "h": 81,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 222,
+        "y": 51,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 222,
+        "y": 51,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 49,
+       "y": 3776,
+       "w": 262,
+       "h": 107
+      },
+      "eds": {
+       "x": 49,
+       "y": 3776,
+       "w": 262,
+       "h": 107
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#92070"
+     },
+     "eds": {
+      "path": "div.accordion-wrapper > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:was muss ich bei meinem wechsel zu maino",
+       "role": "button",
+       "text": "was muss ich bei meinem wechsel zu mainova beachten?",
+       "edsText": "was muss ich bei meinem wechsel zu mainova beachten?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 26,
+        "w": 262,
+        "h": 81
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 262,
+        "h": 81,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 222,
+        "y": 51,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 222,
+        "y": 51,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 49,
+       "y": 3907,
+       "w": 262,
+       "h": 107
+      },
+      "eds": {
+       "x": 49,
+       "y": 3907,
+       "w": 262,
+       "h": 107
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-accordion > div.collapsible.auto-init > div#92072"
+     },
+     "eds": {
+      "path": "div.accordion-wrapper > div.accordion.block > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wie funktioniert mein umzug nach oder in",
+       "role": "button",
+       "text": "wie funktioniert mein umzug nach oder innerhalb von hamburg?",
+       "edsText": "wie funktioniert mein umzug nach oder innerhalb von hamburg?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 26,
+        "w": 262,
+        "h": 108
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 262,
+        "h": 108,
+        "sel": "div.accordion-trigger",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 222,
+        "y": 64,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 222,
+        "y": 64,
+        "w": 32,
+        "h": 32,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 49,
+       "y": 4038,
+       "w": 262,
+       "h": 160
+      },
+      "eds": {
+       "x": 49,
+       "y": 4038,
+       "w": 262,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#171302"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mainova plus",
+       "role": "heading",
+       "text": "mainova plus",
+       "edsText": "mainova plus",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#mainova-plus",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:jeden tag mehr erleben mit exklusiven vo",
+       "role": "text",
+       "text": "jeden tag mehr erleben mit exklusiven vorteilen, saisonalen ",
+       "edsText": "jeden tag mehr erleben mit exklusiven vorteilen, saisonalen ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:vorteilswelt entdecken",
+       "role": "link",
+       "text": "vorteilswelt entdecken",
+       "edsText": "vorteilswelt entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 376,
+        "w": 170,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 376,
+        "w": 170,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 376,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 376,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 4542,
+       "w": 328,
+       "h": 432
+      },
+      "eds": {
+       "x": 16,
+       "y": 4542,
+       "w": 328,
+       "h": 432
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#70240"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:eine frau in einem gestreiften pullover ",
+       "role": "image",
+       "text": "eine frau in einem gestreiften pullover sitzt entspannt in e",
+       "edsText": "eine frau in einem gestreiften pullover sitzt entspannt in e",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:anbieterwechsel",
+       "role": "heading",
+       "text": "anbieterwechsel",
+       "edsText": "anbieterwechsel",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#anbieterwechsel",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:ausgezeichnete versorgung, attraktive me",
+       "role": "text",
+       "text": "ausgezeichnete versorgung, attraktive mehrwerte: wer sich ne",
+       "edsText": "ausgezeichnete versorgung, attraktive mehrwerte: wer sich ne",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:informieren und wechseln",
+       "role": "link",
+       "text": "informieren und wechseln",
+       "edsText": "informieren und wechseln",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 376,
+        "w": 189,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 376,
+        "w": 189,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 376,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 376,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 4999,
+       "w": 328,
+       "h": 432
+      },
+      "eds": {
+       "x": 16,
+       "y": 4998,
+       "w": 328,
+       "h": 432
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-threeitems > div.module-article__wrapper > div#20532"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:mainova app",
+       "role": "image",
+       "text": "mainova app",
+       "edsText": "mainova app",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 328,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:mainova app – energie von überall regeln",
+       "role": "heading",
+       "text": "mainova app – energie von überall regeln",
+       "edsText": "mainova app – energie von überall regeln",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 328,
+        "h": 22,
+        "sel": "h3#mainova-app--energie-von-überall-regeln",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:in sachen energie immer alles im griff! ",
+       "role": "text",
+       "text": "in sachen energie immer alles im griff! unterwegs das kunden",
+       "edsText": "in sachen energie immer alles im griff! unterwegs das kunden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 238,
+        "w": 272,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 295,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 23,
+       "dh": 4,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:die mainova app entdecken",
+       "role": "link",
+       "text": "die mainova app entdecken",
+       "edsText": "die mainova app entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 356,
+        "w": 201,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 356,
+        "w": 201,
+        "h": 24,
+        "sel": "a.arrow-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 356,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 356,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 5455,
+       "w": 328,
+       "h": 411
+      },
+      "eds": {
+       "x": 16,
+       "y": 5454,
+       "w": 328,
+       "h": 411
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 6,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-trust__item=.awards .awards-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 145
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 145,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.image-ratio#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 138
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 138,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 44,
+       "y": 3247,
+       "w": 120,
+       "h": 145
+      },
+      "eds": {
+       "x": 44,
+       "y": 3247,
+       "w": 120,
+       "h": 145
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 167
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:energiewende award 2026/27: gewinner als",
+       "role": "image",
+       "text": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "edsText": "energiewende award 2026/27: gewinner als top-energieversorge",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 160
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 118,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 196,
+       "y": 3247,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 196,
+       "y": 3247,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container--module > div.module-teaser-grid.module-trust > a.module-trust__item"
+     },
+     "eds": {
+      "path": "div.awards-wrapper > div.awards.block > a.awards-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 166
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 167,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:preissieger mainova siegel von focus mon",
+       "role": "image",
+       "text": "preissieger mainova siegel von focus money",
+       "edsText": "preissieger mainova siegel von focus money",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 159
+       },
+       "eds": {
+        "x": 13,
+        "y": 0,
+        "w": 94,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 120,
+       "y": 3439,
+       "w": 120,
+       "h": 160
+      },
+      "eds": {
+       "x": 120,
+       "y": 3439,
+       "w": 120,
+       "h": 160
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 32,
+  "off": 1,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 1
+ }
+}

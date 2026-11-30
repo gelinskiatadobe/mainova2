@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T20:12:47.771Z",
+  "url": "https://www.mainova.de/de/energie-fuer-junge-koepfe",
+  "width": 1440,
+  "vh": 900,
+  "height": 4053,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3989,
+    "pct": 16.38,
+    "heightDelta": -64
+  },
+  "captures": 2,
+  "heights": [
+    4053,
+    3333
+  ],
+  "noiseFloor": 33.52,
+  "heightSpread": 720,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1552,
+      "h": 756,
+      "pct": 74.7
+    },
+    {
+      "y": 2372,
+      "h": 961,
+      "pct": 100
+    }
+  ],
+  "variableShare": 51.52,
+  "maskArg": "1552:756,2372:961",
+  "stable": false,
+  "reason": "heights 4053 vs 3333",
+  "frozenAt": "2026-11-23T20:13:33.799Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "a": "stardust/replica/gates/all-360/de-wir-freuen-uns-auf-ihr-feedback-148098/origin.png",
+  "b": "stardust/replica/gates/all-360/de-wir-freuen-uns-auf-ihr-feedback-148098/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2226,
+    "mode": "overlap"
+  },
+  "heightDelta": 76,
+  "differingPixels": 102272,
+  "pct": 12.76,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-wir-freuen-uns-auf-ihr-feedback-148098/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.57,
+  "textBoxes": 28,
+  "textPixels": 66063,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 22
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2226,
+      "pct": 33.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.31,
+    "differingPixels": 35810,
+    "compared": {
+      "width": 360,
+      "height": 2310,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 566,
+        "shift": -84,
+        "cumulative": -84
+      },
+      {
+        "y": 798,
+        "shift": 8,
+        "cumulative": -76
+      }
+    ],
+    "maxOffset": 84,
+    "totalShift": 92,
+    "insertedRows": 8,
+    "deletedRows": 84,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 19.4,
+        "unaligned": 22
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 13.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2302,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-wir-freuen-uns-auf-ihr-feedback-148098/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 23,
+    "totalShift": 92,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 92px total — −84px at y=566, +8px at y=798 (bound 23px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wir-freuen-uns-auf-ihr-feedback-148098"
+  }
+}

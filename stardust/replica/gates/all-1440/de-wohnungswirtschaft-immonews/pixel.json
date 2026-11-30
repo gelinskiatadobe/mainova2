@@ -1,0 +1,167 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-immonews/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-immonews/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4267,
+    "mode": "overlap"
+  },
+  "heightDelta": 52,
+  "differingPixels": 1061387,
+  "pct": 17.27,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-immonews/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.45,
+  "textBoxes": 125,
+  "textPixels": 640710,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 17.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 15.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 16
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 19.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 25.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 35
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4267,
+      "pct": 20.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.84,
+    "differingPixels": 238811,
+    "compared": {
+      "width": 1440,
+      "height": 4319,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 285,
+        "shift": -30,
+        "cumulative": -30
+      },
+      {
+        "y": 1831,
+        "shift": -10,
+        "cumulative": -40
+      },
+      {
+        "y": 1955,
+        "shift": -12,
+        "cumulative": -52
+      }
+    ],
+    "maxOffset": 52,
+    "totalShift": 52,
+    "insertedRows": 0,
+    "deletedRows": 52,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.1,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.9,
+        "unaligned": 15.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.5,
+        "unaligned": 16
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.3,
+        "unaligned": 19.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.2,
+        "unaligned": 25.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 35
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4319,
+        "pct": 1.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-wohnungswirtschaft-immonews/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 43,
+    "totalShift": 52,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 52px total — −30px at y=285, −10px at y=1831, −12px at y=1955 (bound 43px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft/immonews"
+  }
+}

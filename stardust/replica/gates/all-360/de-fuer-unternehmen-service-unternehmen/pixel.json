@@ -1,0 +1,272 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-service-unternehmen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-service-unternehmen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5772,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 72545,
+  "pct": 3.54,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-service-unternehmen/diff.png",
+  "masks": [
+    {
+      "yA": 5272,
+      "h": 76,
+      "yB": 5272
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 5.53,
+  "textBoxes": 89,
+  "textPixels": 314418,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 5772,
+      "pct": 1.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.92,
+    "differingPixels": 39376,
+    "compared": {
+      "width": 360,
+      "height": 5709,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 167,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 738,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 886,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1194,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 1342,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1604,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2194,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2352,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2649,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2808,
+        "shift": 6,
+        "cumulative": 5
+      },
+      {
+        "y": 3041,
+        "shift": -1,
+        "cumulative": 4
+      },
+      {
+        "y": 3184,
+        "shift": 1,
+        "cumulative": 5
+      },
+      {
+        "y": 3615,
+        "shift": 1,
+        "cumulative": 6
+      },
+      {
+        "y": 4120,
+        "shift": -6,
+        "cumulative": 0
+      },
+      {
+        "y": 5573,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 5731,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 6,
+    "totalShift": 26,
+    "insertedRows": 13,
+    "deletedRows": 13,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.7,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.2,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.5,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.5,
+        "unaligned": 9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.9,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 7.4,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 5772,
+        "pct": 0.8,
+        "unaligned": 1.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-service-unternehmen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 58,
+    "totalShift": 26,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.27%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/service-unternehmen"
+  }
+}

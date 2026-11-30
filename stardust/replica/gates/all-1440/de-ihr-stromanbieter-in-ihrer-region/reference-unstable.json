@@ -1,0 +1,97 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T20:32:29.659Z",
+  "url": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region",
+  "width": 1440,
+  "vh": 900,
+  "height": 7398,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7398,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7398,
+    6146
+  ],
+  "noiseFloor": 28.33,
+  "heightSpread": 1252,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 952,
+      "h": 356,
+      "pct": 74.8
+    },
+    {
+      "y": 1332,
+      "h": 476,
+      "pct": 76.3
+    },
+    {
+      "y": 1832,
+      "h": 916,
+      "pct": 78.6
+    },
+    {
+      "y": 2772,
+      "h": 456,
+      "pct": 49
+    },
+    {
+      "y": 3252,
+      "h": 1536,
+      "pct": 56
+    },
+    {
+      "y": 4872,
+      "h": 1274,
+      "pct": 100
+    }
+  ],
+  "variableShare": 81.58,
+  "maskArg": "952:356,1332:476,1832:916,2772:456,3252:1536,4872:1274",
+  "stable": false,
+  "reason": "heights 7398 vs 6146",
+  "frozenAt": "2026-11-23T20:33:26.370Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

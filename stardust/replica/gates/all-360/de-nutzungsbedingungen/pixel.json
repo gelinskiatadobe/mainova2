@@ -1,0 +1,129 @@
+{
+  "a": "stardust/replica/gates/all-360/de-nutzungsbedingungen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-nutzungsbedingungen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2982,
+    "mode": "overlap"
+  },
+  "heightDelta": -18,
+  "differingPixels": 117193,
+  "pct": 10.92,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-nutzungsbedingungen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.84,
+  "textBoxes": 85,
+  "textPixels": 339721,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 14.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 17.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.3
+    },
+    {
+      "y0": 2500,
+      "y1": 2982,
+      "pct": 13
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.9,
+    "differingPixels": 9674,
+    "compared": {
+      "width": 360,
+      "height": 3000,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 261,
+        "shift": 4,
+        "cumulative": 4
+      },
+      {
+        "y": 734,
+        "shift": 14,
+        "cumulative": 18
+      }
+    ],
+    "maxOffset": 18,
+    "totalShift": 18,
+    "insertedRows": 18,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.5,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.8,
+        "unaligned": 14.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 17.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 2500,
+        "y1": 2982,
+        "pct": 0,
+        "unaligned": 13
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-nutzungsbedingungen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 30,
+    "totalShift": 18,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/nutzungsbedingungen"
+  }
+}

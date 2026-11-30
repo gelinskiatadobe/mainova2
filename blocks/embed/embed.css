@@ -1,0 +1,23 @@
+/* embed — source .module-iframe.iframe-100: full content width, fixed height */
+.embed .embed-frame iframe {
+  display: block;
+  width: 100%;
+  height: var(--embed-height-phone, var(--embed-height, 800px));
+  border: 0;
+}
+
+@media (width >= 768px) {
+  .embed .embed-frame iframe {
+    height: var(--embed-height, 800px);
+  }
+}
+
+.embed .embed-fallback,
+.embed .embed-height {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

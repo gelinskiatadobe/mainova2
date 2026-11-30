@@ -1,0 +1,672 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-24T01:11:55.975Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/energie-fuer-junge-koepfe",
+  "at": "2026-11-24T01:11:36.874Z",
+  "docH": 4302
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/energie-fuer-junge-koepfe",
+  "at": "2026-11-24T01:11:55.878Z",
+  "docH": 4556
+ },
+ "results": [
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-twoitems > div.module-article__wrapper > div#167718"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:frau lächelt frontal in die kamera",
+       "role": "image",
+       "text": "frau lächelt frontal in die kamera",
+       "edsText": "frau lächelt frontal in die kamera",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 300,
+        "w": 560,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 300,
+        "w": 560,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:marina bergner",
+       "role": "heading",
+       "text": "marina bergner",
+       "edsText": "marina bergner",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 335,
+        "w": 560,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 335,
+        "w": 560,
+        "h": 34,
+        "sel": "h3#marina-bergner",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 379,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 379,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:telefon:",
+       "role": "text",
+       "text": "telefon:",
+       "edsText": "telefon:",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 395,
+        "w": 52,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 395,
+        "w": 52,
+        "h": 16,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/700",
+        "eds": "14/20/700"
+       }
+      },
+      {
+       "key": "link:069",
+       "role": "link",
+       "text": "069",
+       "edsText": "069",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 415,
+        "w": 27,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 427,
+        "w": 24,
+        "h": 16,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 12,
+       "dw": -3,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:21383531",
+       "role": "link",
+       "text": "21383531",
+       "edsText": "21383531",
+       "byPosition": false,
+       "origin": {
+        "x": 27,
+        "y": 415,
+        "w": 63,
+        "h": 16
+       },
+       "eds": {
+        "x": 27,
+        "y": 427,
+        "w": 63,
+        "h": 16,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 12,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:e-mail:",
+       "role": "text",
+       "text": "e-mail:",
+       "edsText": "e-mail:",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 455,
+        "w": 45,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 459,
+        "w": 45,
+        "h": 16,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/700",
+        "eds": "14/20/700"
+       }
+      },
+      {
+       "key": "link:m.bergner@mainova.de",
+       "role": "link",
+       "text": "m.bergner@mainova.de",
+       "edsText": "m.bergner@mainova.de",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 475,
+        "w": 148,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 479,
+        "w": 148,
+        "h": 16,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 704,
+       "y": 2773,
+       "w": 560,
+       "h": 517
+      },
+      "eds": {
+       "x": 704,
+       "y": 3023,
+       "w": 560,
+       "h": 521
+      },
+      "dx": 0,
+      "dy": 250,
+      "dw": 0,
+      "dh": 4
+     },
+     "summary": {
+      "elements": 9,
+      "within": 7,
+      "off": 1,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-twoitems > div.module-article__wrapper > div#167720"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:man in einem sacko lächelt vor einer pfl",
+       "role": "image",
+       "text": "man in einem sacko lächelt vor einer pflanzenwand in die kam",
+       "edsText": "man in einem sacko lächelt vor einer pflanzenwand in die kam",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 560,
+        "h": 315,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 300,
+        "w": 560,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 300,
+        "w": 560,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "heading:fabian große",
+       "role": "heading",
+       "text": "fabian große",
+       "edsText": "fabian große",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 335,
+        "w": 560,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 335,
+        "w": 560,
+        "h": 34,
+        "sel": "h3#fabian-große",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 379,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 379,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:telefon:",
+       "role": "text",
+       "text": "telefon:",
+       "edsText": "telefon:",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 395,
+        "w": 52,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 395,
+        "w": 52,
+        "h": 16,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/700",
+        "eds": "14/20/700"
+       }
+      },
+      {
+       "key": "link:0170 4547059",
+       "role": "link",
+       "text": "0170 4547059",
+       "edsText": "0170 4547059",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 415,
+        "w": 90,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 415,
+        "w": 90,
+        "h": 16,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:e-mail:",
+       "role": "text",
+       "text": "e-mail:",
+       "edsText": "e-mail:",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 455,
+        "w": 45,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 447,
+        "w": 45,
+        "h": 16,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -8,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/700",
+        "eds": "14/20/700"
+       }
+      },
+      {
+       "key": "link:f.grosse@mainova.de",
+       "role": "link",
+       "text": "f.grosse@mainova.de",
+       "edsText": "f.grosse@mainova.de",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 475,
+        "w": 139,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 467,
+        "w": 139,
+        "h": 16,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -8,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "​",
+       "boxed": false,
+       "x": 0,
+       "y": 445,
+       "w": 504,
+       "h": 40,
+       "absY": 3468,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:​"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1296,
+       "y": 2773,
+       "w": 560,
+       "h": 517
+      },
+      "eds": {
+       "x": 1296,
+       "y": 3023,
+       "w": 560,
+       "h": 521
+      },
+      "dx": 0,
+      "dy": 250,
+      "dw": 0,
+      "dh": 4
+     },
+     "summary": {
+      "elements": 8,
+      "within": 6,
+      "off": 1,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 13,
+  "off": 2,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 2
+ }
+}

@@ -1,0 +1,253 @@
+{
+  "a": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5944,
+    "mode": "overlap"
+  },
+  "heightDelta": 92,
+  "differingPixels": 472673,
+  "pct": 22.38,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen/diff.png",
+  "masks": [
+    {
+      "yA": 5532,
+      "h": 76,
+      "yB": 5532
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 22.26,
+  "textBoxes": 100,
+  "textPixels": 352722,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 7.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 18.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 18.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 32.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 30.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 36.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 30.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 22.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 16
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 20.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.6
+    },
+    {
+      "y0": 5500,
+      "y1": 5944,
+      "pct": 21.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.61,
+    "differingPixels": 119004,
+    "compared": {
+      "width": 360,
+      "height": 5895,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 165,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 411,
+        "shift": -34,
+        "cumulative": -35
+      },
+      {
+        "y": 2235,
+        "shift": 1,
+        "cumulative": -34
+      },
+      {
+        "y": 2398,
+        "shift": 4,
+        "cumulative": -30
+      },
+      {
+        "y": 2624,
+        "shift": 1,
+        "cumulative": -29
+      },
+      {
+        "y": 3219,
+        "shift": -1,
+        "cumulative": -30
+      },
+      {
+        "y": 3333,
+        "shift": -44,
+        "cumulative": -74
+      },
+      {
+        "y": 4268,
+        "shift": 5,
+        "cumulative": -69
+      },
+      {
+        "y": 4473,
+        "shift": -16,
+        "cumulative": -85
+      },
+      {
+        "y": 4547,
+        "shift": -6,
+        "cumulative": -91
+      },
+      {
+        "y": 5713,
+        "shift": -1,
+        "cumulative": -92
+      }
+    ],
+    "maxOffset": 92,
+    "totalShift": 114,
+    "insertedRows": 11,
+    "deletedRows": 103,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.5,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.3,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.7,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.9,
+        "unaligned": 32.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.2,
+        "unaligned": 30.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.4,
+        "unaligned": 36.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 30.4,
+        "unaligned": 30.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.7,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 6.3,
+        "unaligned": 16
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2.9,
+        "unaligned": 20.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.5,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": null
+      },
+      {
+        "y0": 6000,
+        "y1": 6036,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-fuer-unternehmen-loesungen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 60,
+    "totalShift": 114,
+    "pass": false
+  },
+  "reason": "offsets: 11 step(s), 114px total — −1px at y=165, −34px at y=411, +1px at y=2235, +4px at y=2398, +1px at y=2624, −1px at y=3219, … 5 more (bound 60px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.27%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/loesungen"
+  }
+}

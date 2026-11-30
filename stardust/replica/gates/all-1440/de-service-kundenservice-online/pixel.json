@@ -1,0 +1,313 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-service-kundenservice-online/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-service-kundenservice-online/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8949,
+    "mode": "overlap"
+  },
+  "heightDelta": -157,
+  "differingPixels": 2588335,
+  "pct": 20.26,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-service-kundenservice-online/diff.png",
+  "masks": [
+    {
+      "yA": 812,
+      "h": 76,
+      "yB": 812
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 29.93,
+  "textBoxes": 198,
+  "textPixels": 1549892,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 34.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 37.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 26.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 49.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 24.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 23.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 5.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 33.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 27.8
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 32.8
+    },
+    {
+      "y0": 8500,
+      "y1": 8949,
+      "pct": 20.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.23,
+    "differingPixels": 552085,
+    "compared": {
+      "width": 1440,
+      "height": 9065,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1514,
+        "shift": 41,
+        "cumulative": 41
+      },
+      {
+        "y": 2313,
+        "shift": 60,
+        "cumulative": 101
+      },
+      {
+        "y": 3534,
+        "shift": -16,
+        "cumulative": 85
+      },
+      {
+        "y": 4488,
+        "shift": -2,
+        "cumulative": 83
+      },
+      {
+        "y": 5706,
+        "shift": -1,
+        "cumulative": 82
+      },
+      {
+        "y": 6144,
+        "shift": 11,
+        "cumulative": 93
+      },
+      {
+        "y": 6577,
+        "shift": 6,
+        "cumulative": 99
+      },
+      {
+        "y": 6989,
+        "shift": 73,
+        "cumulative": 172
+      },
+      {
+        "y": 7862,
+        "shift": -15,
+        "cumulative": 157
+      },
+      {
+        "y": 8622,
+        "shift": -1,
+        "cumulative": 156
+      },
+      {
+        "y": 8949,
+        "shift": 1,
+        "cumulative": 157
+      }
+    ],
+    "maxOffset": 172,
+    "totalShift": 227,
+    "insertedRows": 192,
+    "deletedRows": 35,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.1,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.4,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6.2,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.6,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10.9,
+        "unaligned": 34.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 37.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 26.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6.6,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.4,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 49.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.5,
+        "unaligned": 24.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 23.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.2,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 13.8,
+        "unaligned": 7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1,
+        "unaligned": 33.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 6.3,
+        "unaligned": 27.8
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.5,
+        "unaligned": 32.8
+      },
+      {
+        "y0": 8500,
+        "y1": 8949,
+        "pct": 0.7,
+        "unaligned": 20.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-service-kundenservice-online/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 89,
+    "totalShift": 227,
+    "pass": false
+  },
+  "reason": "offsets: 11 step(s), 227px total — +41px at y=1514, +60px at y=2313, −16px at y=3534, −2px at y=4488, −1px at y=5706, +11px at y=6144, … 5 more (bound 89px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.02%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/service/kundenservice-online"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "key-facts-card": {
+    "origin": ".module-key-facts__card",
+    "build": ".facts__card",
+    "eds": ".facts .facts-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "article-teaser": {
+    "origin": ".module-article__item",
+    "build": ".articles__item",
+    "eds": ".blog-teaser .blog-teaser-item",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "teaser-two-col": {
+    "origin": ".module-teaser-two-col__item",
+    "build": ".duo__item",
+    "eds": ".duo .duo-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "trust-seal": {
+    "origin": ".module-trust__item",
+    "build": ".trust__item",
+    "eds": ".awards .awards-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "faq-item": {
+    "origin": ".module-accordion .collapsible-item",
+    "build": ".accordion__item",
+    "eds": ".accordion .accordion-item",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "de-stromanbieter-berlin",
+      "de-stromanbieter-augsburg",
+      "de-stromanbieter-bielefeld",
+      "de-stromanbieter-dresden",
+      "de-stromanbieter-hamburg",
+      "de-stromanbieter-leipzig"
+    ]
+  },
+  "city-article-teaser": {
+    "origin": ".module-article__item",
+    "build": ".articles__item",
+    "eds": ".blog-teaser .blog-teaser-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-stromanbieter-berlin",
+      "de-energieversorger-offenbach",
+      "de-strom-aschaffenburg",
+      "de-strom-hannover",
+      "de-strom-mainz",
+      "de-stromanbieter-augsburg",
+      "de-stromanbieter-bielefeld",
+      "de-stromanbieter-darmstadt",
+      "de-stromanbieter-dresden",
+      "de-stromanbieter-hamburg",
+      "de-stromanbieter-leipzig",
+      "de-stromanbieter-wiesbaden"
+    ]
+  },
+  "city-trust-seal": {
+    "origin": ".module-trust__item",
+    "build": ".trust__item",
+    "eds": ".awards .awards-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-stromanbieter-berlin",
+      "de-strom-hannover",
+      "de-strom-muenchen",
+      "de-stromanbieter-augsburg",
+      "de-stromanbieter-bielefeld",
+      "de-stromanbieter-dresden",
+      "de-stromanbieter-hamburg",
+      "de-stromanbieter-leipzig"
+    ]
+  },
+  "program-step": {
+    "origin": ".module-step-teaser",
+    "build": ".steps__item",
+    "eds": ".steps .steps-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-loesungen-waermepumpe",
+      "de-befundpruefung-zaehlerstaende",
+      "de-fuer-unternehmen-loesungen-energie-contracting"
+    ]
+  },
+  "program-faq-item": {
+    "origin": ".module-accordion .collapsible-item",
+    "build": ".accordion__item",
+    "eds": ".faq-tabs .accordion-item",
+    "n": 10,
+    "required": true,
+    "pages": [
+      "de-loesungen-waermepumpe"
+    ]
+  },
+  "program-article-teaser": {
+    "origin": ".module-article__item",
+    "build": ".articles__item",
+    "eds": ".blog-teaser .blog-teaser-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-loesungen-waermepumpe",
+      "de-energie-fuer-junge-koepfe",
+      "de-fernwaerme-stellenangebote",
+      "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen",
+      "de-fuer-unternehmen-loesungen-energie-contracting",
+      "de-fuer-unternehmen-loesungen-energie-selbst-erzeugen",
+      "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung",
+      "de-fuer-unternehmen-loesungen-energieeffizienz-steigern",
+      "de-fuer-unternehmen-loesungen-referenzen"
+    ]
+  },
+  "static-teaser-two-col": {
+    "origin": ".module-teaser-two-col__item",
+    "build": ".duo__item",
+    "eds": ".duo .duo-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "de-impressum",
+      "de-datenschutz"
+    ]
+  },
+  "listing-teaser-two-col": {
+    "origin": ".module-teaser-two-col__item",
+    "build": ".duo__item",
+    "eds": ".duo .duo-item, .duo-light .duo-light-item",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "de-service",
+      "de-service-services-ohne-login"
+    ]
+  },
+  "listing-article-teaser": {
+    "origin": ".module-article__item",
+    "build": ".articles__item",
+    "eds": ".blog-teaser .blog-teaser-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-service",
+      "de-fuer-unternehmen-service-unternehmen",
+      "de-ihr-stromanbieter-in-ihrer-region",
+      "de-ihre-mainova",
+      "de-loesungen",
+      "de-service-services-ohne-login"
+    ]
+  },
+  "listing-trust-seal": {
+    "origin": ".module-trust__item",
+    "build": ".trust__item",
+    "eds": ".awards .awards-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-service",
+      "de-ihr-stromanbieter-in-ihrer-region"
+    ]
+  },
+  "article-teaser-two-col": {
+    "origin": ".module-teaser-two-col__item",
+    "build": ".duo__item",
+    "eds": ".duo .duo-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "de-fuer-unternehmen-blog-energieverbrauch-senken-unternehmen-139238",
+      "de-fuer-unternehmen-blog-abwaerme-rechenzentrum-172502"
+    ]
+  }
+}

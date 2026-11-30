@@ -1,0 +1,167 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-11-24T05:24:35.061Z",
+  "origin": "https://main--67dd1727--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "header mega menus + mobile drawer",
+   "id": "chrome-menus",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "20 × header nav [aria-expanded] (min 20)",
+   "thirdParty": "",
+   "ms": 2493,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header mega menus + mobile drawer",
+   "id": "chrome-menus",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "23 × header nav [aria-expanded] (min 1)",
+   "thirdParty": "",
+   "ms": 2307,
+   "environmentLimit": null
+  },
+  {
+   "feature": "tabs, tooltips, steppers",
+   "id": "ui-tabs-tooltips",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × [role=tab] (min 4)",
+   "thirdParty": "",
+   "ms": 2067,
+   "environmentLimit": null
+  },
+  {
+   "feature": "tabs, tooltips, steppers",
+   "id": "ui-tabs-tooltips",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × [role=tab] (min 3)",
+   "thirdParty": "",
+   "ms": 2133,
+   "environmentLimit": null
+  },
+  {
+   "feature": "tariff calculator",
+   "id": "tariff-calculator",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .tariff-calculator form[action*='www.mainova.de/de/onlineservice/uc34/tarifergebnis'] (min 1)",
+   "thirdParty": "",
+   "ms": 2121,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header search flyout",
+   "id": "search",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × header form[action='https://www.mainova.de/de/suche'] (min 1)",
+   "thirdParty": "",
+   "ms": 2193,
+   "environmentLimit": null
+  },
+  {
+   "feature": "contact / request forms",
+   "id": "contact-forms",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "40 × .request-form form input, .request-form form select, .request-form form textarea (min 30)",
+   "thirdParty": "",
+   "ms": 1997,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Epilot journey + Mehrwerk iframes",
+   "id": "embedded-journeys",
+   "class": "E",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × iframe[src^='https://journey.epilot.io/'] (min 1)",
+   "thirdParty": "journey.epilot.io:200×52 www.datadoghq-browser-agent.com:200×1 staging.epilot.cloud:200×1 portal.epilot.cloud:200×1 journey-config.sls.epilot.io:200×1 browser-intake-datadoghq.eu:202×3 design-builder-api.sls.epilot.io:200×1",
+   "ms": 61345,
+   "environmentLimit": "the Mehrwerk iframe throws `require is not defined` inside its own frame on the source too"
+  },
+  {
+   "feature": "Epilot journey + Mehrwerk iframes",
+   "id": "embedded-journeys",
+   "class": "E",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × iframe[src^='https://mainova-gvl.mehrwerk.de/'] (min 1)",
+   "thirdParty": "mainova-gvl.mehrwerk.de:200×7 www.googletagmanager.com:200×1 fonts.googleapis.com:200×1 www.google-analytics.com:200×1 fonts.gstatic.com:200×1 mainova-gvl.mehrwerk.de:404×1 cdnjs.cloudflare.com:200×2",
+   "ms": 4073,
+   "environmentLimit": "the Mehrwerk iframe throws `require is not defined` inside its own frame on the source too"
+  },
+  {
+   "feature": "YouTube video teasers",
+   "id": "video-players",
+   "class": "E",
+   "status": "done",
+   "type": "video-plays",
+   "pass": true,
+   "detail": "iframe/video: true · no <video> · playback requests 19 (ok)",
+   "thirdParty": "www.youtube-nocookie.com:200×14 fonts.gstatic.com:200×3 www.google.com:200×1 www.gstatic.com:200×1 www.youtube-nocookie.com:204×5 i.ytimg.com:200×4 yt3.ggpht.com:200×2 jnn-pa.googleapis.com:200×1 rr5---sn-qja5mc-5j.googlevideo.com:200×2",
+   "ms": 6168,
+   "environmentLimit": null
+  },
+  {
+   "feature": "blog / news card lists",
+   "id": "listings",
+   "class": "L",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "10 × main a[href*='/de/fuer-unternehmen/blog/'] (min 3)",
+   "thirdParty": "",
+   "ms": 2084,
+   "environmentLimit": null
+  },
+  {
+   "feature": "no uncaught exceptions on the archetypes",
+   "id": "page-errors",
+   "class": "-",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 7 page(s)",
+   "thirdParty": "",
+   "ms": 14848,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6192,
+   "environmentLimit": null
+  }
+ ]
+}

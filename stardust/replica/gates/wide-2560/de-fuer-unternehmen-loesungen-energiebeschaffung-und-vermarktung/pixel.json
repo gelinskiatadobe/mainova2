@@ -1,0 +1,216 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5898,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 1358954,
+  "pct": 9,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 16.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 27.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8.2
+    },
+    {
+      "y0": 5500,
+      "y1": 5898,
+      "pct": 6.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.89,
+    "differingPixels": 596541,
+    "compared": {
+      "width": 2560,
+      "height": 5997,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1295,
+        "shift": -15,
+        "cumulative": -15
+      },
+      {
+        "y": 1550,
+        "shift": -1,
+        "cumulative": -16
+      },
+      {
+        "y": 2242,
+        "shift": -16,
+        "cumulative": -32
+      },
+      {
+        "y": 3452,
+        "shift": 15,
+        "cumulative": -17
+      },
+      {
+        "y": 4548,
+        "shift": -45,
+        "cumulative": -62
+      },
+      {
+        "y": 5024,
+        "shift": -3,
+        "cumulative": -65
+      },
+      {
+        "y": 5783,
+        "shift": 84,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 65,
+    "totalShift": 179,
+    "insertedRows": 99,
+    "deletedRows": 80,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.6,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.2,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.3,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.6,
+        "unaligned": 3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 9.5,
+        "unaligned": 27.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.8,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 5500,
+        "y1": 5898,
+        "pct": 17.8,
+        "unaligned": 6.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 59,
+    "totalShift": 179,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 179px total — −15px at y=1295, −1px at y=1550, −16px at y=2242, +15px at y=3452, −45px at y=4548, −3px at y=5024, … 1 more (bound 59px)"
+}

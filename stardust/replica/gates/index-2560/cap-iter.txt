@@ -1,0 +1,19 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.mainova.de/de/
+  other    1 capped box(es) outside the section tier (in the JSON) — e.g. 851px body > div.modal > div.modal-inner
+  modules  8 sections: capped 1152 ×4, 1920 ×1, 928 ×1, 750 ×1 · full-bleed ×1
+  contentMaxWidth 1152px (module) · shellMaxWidth fluid · root #main-content
+build  http://localhost:8791/index-proposed.html
+  modules  8 sections: capped 1152 ×4, 1920 ×1, 928 ×1, 750 ×1 · full-bleed ×1
+  contentMaxWidth 1152px (module) · shellMaxWidth fluid · root #main-content
+rows
+  ✓ content cap: live 1152px = build 1152px (±20, shared module cap)
+  ✓ module 1/8: 1920px = 1920px
+  ✓ module 2/8: 928px = 928px
+  ✓ module 3/8: 1152px = 1152px
+  ✓ module 4/8: 1152px = 1152px
+  ✓ module 5/8: 1152px = 1152px
+  ✓ module 6/8: 1152px = 1152px
+  ✓ module 7/8: 750px = 750px
+  ✓ module 8/8: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

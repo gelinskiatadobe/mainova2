@@ -1,0 +1,91 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1470,
+    "mode": "overlap"
+  },
+  "heightDelta": -42,
+  "differingPixels": 198444,
+  "pct": 9.37,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.72,
+  "textBoxes": 60,
+  "textPixels": 239082,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 11.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1470,
+      "pct": 12
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.25,
+    "differingPixels": 92504,
+    "compared": {
+      "width": 1440,
+      "height": 1512,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 401,
+        "shift": 42,
+        "cumulative": 42
+      }
+    ],
+    "maxOffset": 42,
+    "totalShift": 42,
+    "insertedRows": 42,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 11.9,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1470,
+        "pct": 0,
+        "unaligned": 12
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-weitere-angebote-rund-ums-energiesparen-im-alltag-122198/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 15,
+    "totalShift": 42,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 42px total — +42px at y=401 (bound 15px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/weitere-angebote-rund-ums-energiesparen-im-alltag-122198"
+  }
+}

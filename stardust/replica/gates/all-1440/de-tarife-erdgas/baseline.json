@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T20:18:58.339Z",
+  "url": "https://www.mainova.de/de/tarife/erdgas",
+  "width": 1440,
+  "vh": 900,
+  "height": 5046,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5046,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5046,
+    5046
+  ],
+  "noiseFloor": 0.1,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1712,
+      "h": 196,
+      "pct": 4.8
+    }
+  ],
+  "variableShare": 3.88,
+  "maskArg": "1712:196",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T20:19:45.106Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

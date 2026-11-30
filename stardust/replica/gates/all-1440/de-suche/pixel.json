@@ -1,0 +1,107 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-suche/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-suche/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1557,
+    "mode": "overlap"
+  },
+  "heightDelta": 64,
+  "differingPixels": 235716,
+  "pct": 10.51,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-suche/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 19.06,
+  "textBoxes": 49,
+  "textPixels": 107520,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 14
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.3
+    },
+    {
+      "y0": 1500,
+      "y1": 1557,
+      "pct": 70.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.08,
+    "differingPixels": 118692,
+    "compared": {
+      "width": 1440,
+      "height": 1621,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 106,
+        "shift": -32,
+        "cumulative": -32
+      },
+      {
+        "y": 653,
+        "shift": -32,
+        "cumulative": -64
+      }
+    ],
+    "maxOffset": 64,
+    "totalShift": 64,
+    "insertedRows": 0,
+    "deletedRows": 64,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 6.9,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.6,
+        "unaligned": 14
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 1500,
+        "y1": 1621,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-suche/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 16,
+    "totalShift": 64,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 64px total — −32px at y=106, −32px at y=653 (bound 16px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/suche"
+  }
+}

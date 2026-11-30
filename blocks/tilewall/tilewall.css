@@ -1,0 +1,224 @@
+/*
+ * tilewall — source .module-tilewall (+ filter row, .module-introbox head).
+ * Values from oeb.css and source-spec de-fuer-unternehmen.
+ */
+main > .section.tilewall-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.tilewall-container:has(.tilewall.white) {
+  background-color: var(--color-white);
+}
+
+main > .section.tilewall-container > .default-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.tilewall-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.tilewall {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.tilewall .tilewall-filters {
+  display: none;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+  margin: 0 0 50px;
+  padding: 0;
+  list-style: none;
+}
+
+.tilewall .tilewall-filter-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 43px;
+  margin: 0 0 26px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-alto);
+  background: none;
+  color: var(--color-mainova-red);
+  font: inherit;
+  font-size: .875rem;
+  line-height: 21px;
+  cursor: pointer;
+}
+
+.tilewall .tilewall-filter-toggle[aria-expanded='true'] + .tilewall-filters {
+  display: flex;
+  margin-bottom: 26px;
+}
+
+.tilewall .tilewall-filters li {
+  padding: 7px 15px;
+  border: 1px solid var(--color-mainova-blue);
+  border-radius: 19px;
+  background-color: var(--color-white);
+  color: var(--color-mainova-blue);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 21px;
+}
+
+.tilewall .tilewall-wall {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.tilewall .tilewall-column {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 32px;
+  min-width: 0;
+}
+
+.tilewall .tilewall-tile {
+  background-color: var(--color-white);
+}
+
+.tilewall .tilewall-img {
+  line-height: 0;
+}
+
+.tilewall .tilewall-img img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.tilewall .tilewall-title {
+  position: relative;
+  margin-top: -36px;
+}
+
+.tilewall .tilewall-title :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+
+.tilewall .tilewall-toggle {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 24px;
+  border: 0;
+  background: var(--color-white);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tilewall .tilewall-chevron {
+  position: absolute;
+  right: 24px;
+  bottom: 14px;
+  width: 32px;
+  height: 32px;
+  color: var(--color-mainova-red);
+  fill: currentcolor;
+  transform: rotate(90deg);
+  transition: transform .2s;
+}
+
+.tilewall .tilewall-chevron :is(svg, img) {
+  width: 100%;
+  height: 100%;
+}
+
+.tilewall .is-open .tilewall-chevron {
+  transform: rotate(-90deg);
+}
+
+.tilewall .tilewall-filter-toggle .tilewall-chevron {
+  position: static;
+  width: 24px;
+  height: 24px;
+}
+
+.tilewall .tilewall-filter-toggle[aria-expanded='true'] .tilewall-chevron {
+  transform: rotate(-90deg);
+}
+
+.tilewall .tilewall-body {
+  display: none;
+  padding: 0 24px;
+}
+
+.tilewall .is-open .tilewall-body {
+  display: block;
+}
+
+.tilewall .tilewall-body p {
+  margin: 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 20px;
+}
+
+.tilewall .tilewall-body .tilewall-link {
+  display: flex;
+  margin-top: 8px;
+}
+
+@media (width >= 768px) {
+  .tilewall-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .tilewall .tilewall-filters {
+    display: flex;
+  }
+
+  .tilewall .tilewall-filter-toggle {
+    display: none;
+  }
+
+  .tilewall .tilewall-wall {
+    flex-flow: row wrap;
+  }
+
+  .tilewall .tilewall-tile {
+    padding-bottom: 31px;
+  }
+
+  .tilewall .tilewall-title {
+    margin-top: 6px;
+  }
+
+  .tilewall .tilewall-toggle {
+    padding: 16px 24px;
+    cursor: default;
+    pointer-events: none;
+  }
+
+  .tilewall .tilewall-chevron {
+    display: none;
+  }
+
+  .tilewall .tilewall-body,
+  .tilewall .is-open .tilewall-body {
+    display: block;
+  }
+}
+
+.tilewall .tilewall-column:empty {
+  display: none;
+}

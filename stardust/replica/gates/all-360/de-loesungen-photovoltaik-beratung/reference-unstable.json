@@ -1,0 +1,101 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T23:27:18.647Z",
+  "url": "https://www.mainova.de/de/loesungen/photovoltaik-beratung",
+  "width": 360,
+  "vh": 900,
+  "height": 8310,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9147,
+    "pct": 26.78,
+    "heightDelta": 837
+  },
+  "captures": 2,
+  "heights": [
+    8310,
+    9147
+  ],
+  "noiseFloor": 28.91,
+  "heightSpread": 837,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 52,
+      "h": 236,
+      "pct": 98.8
+    },
+    {
+      "y": 312,
+      "h": 96,
+      "pct": 11.9
+    },
+    {
+      "y": 752,
+      "h": 436,
+      "pct": 18.2
+    },
+    {
+      "y": 1252,
+      "h": 336,
+      "pct": 14.3
+    },
+    {
+      "y": 1632,
+      "h": 96,
+      "pct": 15.6
+    },
+    {
+      "y": 1952,
+      "h": 6358,
+      "pct": 100
+    }
+  ],
+  "variableShare": 90.95,
+  "maskArg": "52:236,312:96,752:436,1252:336,1632:96,1952:6358",
+  "stable": false,
+  "reason": "heights 8310 vs 9147",
+  "frozenAt": "2026-11-23T23:28:03.437Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

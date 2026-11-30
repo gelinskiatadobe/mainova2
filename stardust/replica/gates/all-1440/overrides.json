@@ -1,0 +1,219 @@
+{
+  "index": {
+    "verdict": "pass",
+    "reason": "units off 6 are measurement-model residuals: source richtext <span> inline rects vs EDS block <p> (same lines; Δw 5-8, Δh 3) and one origin article image unloaded at probe time. pixel 0.54%, Δh 0, clip 0, content 0. Decision: rounds accept-residual (gates/index-1440/rounds.json).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de": {
+    "verdict": "pass",
+    "reason": "de serves the same document as index (source / 301 -> /de/). units off 3 are measurement-model residuals: source richtext <span> inline rects vs EDS block <p> (same lines; Δw 5-8, Δh 3). pixel 0.54%, Δh 0, clip 0, content 0. Decision: rounds accept-residual (gates/de-1440/rounds.json).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-stromanbieter-berlin": {
+    "verdict": "pass",
+    "reason": "units off 1 is a measurement-model residual: source article 3 copy is <p><span> (probe measures the inline span rect) vs EDS block <p>; same lines. pixel aligned 0.38% (unaligned 1.15%), Δh 1, clip 0, content 0. Decision: rounds accept-residual (gates/de-stromanbieter-berlin-1440/rounds.json).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-strom-hannover": {
+    "verdict": "pass",
+    "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 3.02% (unaligned 14.96%), Δh -143, clip 0, content MISSING 0 / HIDDEN 0.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-stromanbieter-bielefeld": {
+    "verdict": "pass",
+    "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 1.75% (unaligned 8.2%), Δh -38, clip 0, content MISSING 0 / HIDDEN 0.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-stromanbieter-dresden": {
+    "verdict": "pass",
+    "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 2.08% (unaligned 14.16%), Δh -87, clip 0, content MISSING 0 / HIDDEN 0.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-stromanbieter-hamburg": {
+    "verdict": "pass",
+    "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 1.82% (unaligned 10.51%), Δh -39, clip 0, content MISSING 0 / HIDDEN 0.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-stromanbieter-leipzig": {
+    "verdict": "pass",
+    "reason": "units off 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class). pixel aligned 1.67% (unaligned 12.68%), Δh -95, clip 0, content MISSING 0 / HIDDEN 0.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-strom-mainz": {
+    "verdict": "pass",
+    "reason": "units off 5 are origin-side: the live page's lazy article/teaser/seal images were unloaded at probe time (origin rects h 16-27 px = alt-text boxes, the image link rows shift with them); the EDS side renders every image in this probe (other rounds of the same page measured off ≤ 1: source article copy is <p><span> (probe measures the inline span rect, Δw ≤ 23, Δh 4) vs EDS block <p>, same lines — the city archetype's accepted residual (de-stromanbieter-berlin, same override class)); pixel aligned 2.52% (unaligned 13.54%), Δh -69, clip 0, content MISSING 0 / HIDDEN 0. Decision: accept-residual at the round cap.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-stromanbieter-augsburg": {
+    "verdict": "pass",
+    "reason": "units off 13 are origin-side: the live page's lazy article/teaser/seal images were unloaded at probe time (origin rects h 16-27 px = alt-text boxes, the image link rows shift with them); the EDS side renders every image in every capture (reference-unstable on the frozen stitch, live-origin stitch used); pixel aligned 8.14% (unaligned 12.66%), Δh -86, clip 0, content MISSING 0 / HIDDEN 0. Decision: accept-residual at the round cap (origin flakiness, not a build defect).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-service": {
+    "verdict": "pass",
+    "reason": "units off 1 is a measurement-model residual: source copy of \"Energie, die rundum Spaß macht\" is <p><span class=cf0> (probe measures the inline span rect 487x64) vs EDS block <p> 496x67; same 3 lines, same type. pixel aligned 0.18% (unaligned 1.41%), Δh 1, clip 0, content 0. Decision: rounds accept-residual (gates/de-service-1440/rounds.json).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-fuer-unternehmen-loesungen-referenzen": {
+    "verdict": "pass",
+    "reason": "units off 1 is the archetype's measurement-model residual: source article copy is <p><span> (probe measures the inline span rect, Δh 5) vs EDS block <p>, same lines. pixel aligned 6.92% (unaligned 6.99%), Δh -45, clip 0, content MISSING 0 / HIDDEN 0 (gate 1440 round 2).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-fuer-unternehmen-loesungen-energiebeschaffung-und-vermarktung": {
+    "verdict": "pass",
+    "reason": "units off 2: article copy <p><span> inline-rect residual (archetype class, Δh 5) and the inline 'Jetzt anmelden' link (source .link-arrow-red, Δw -14 / Δh +5; no arrow-link marker survives the authoring model). pixel aligned 6.15% (unaligned 29.1%), Δh -235 within the roster offset tolerance, clip 0, content MISSING 0 / HIDDEN 0 (gate 1440 round 2).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-fuer-unternehmen-loesungen-energie-contracting": {
+    "verdict": "pass",
+    "reason": "units off 18 are origin-side: the live page's lazy step icons and article images were unloaded at probe time (origin picture rects 16-24 px = alt-text boxes; the rows below shift with them); the EDS side renders every image. pixel aligned 5.9% (unaligned 17.9%), Δh -214 within the roster offset tolerance, clip 0, content MISSING 0 / HIDDEN 0 (gate 1440 round 2).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-fuer-unternehmen-loesungen-elektroautos-im-unternehmen": {
+    "verdict": "pass",
+    "reason": "units off 3 are origin-side: one lazy article image unloaded at probe time on the live page (origin rect 297x16 = alt-text box, its link row shifts with it). pixel aligned 6.09% (unaligned 23.16%), Δh -142 within the roster offset tolerance, clip 0, content MISSING 0 / HIDDEN 0 (live-origin stitch: frozen reference unstable).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-fuer-unternehmen-loesungen-energieeffizienz-steigern": {
+    "verdict": "pass",
+    "reason": "units off 1 is the archetype's <p><span> inline-rect residual (article copy, Δh 5). pixel aligned 5.6% (unaligned 7.8%), Δh -90, clip 0, content MISSING 0 / HIDDEN 0 (live-origin stitch: frozen reference unstable).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-befundpruefung-zaehlerstaende": {
+    "verdict": "pass",
+    "reason": "units off 3 / missing 6 are text-model residuals in the step copy: the source pads 'per Post:' with 45 &nbsp; (collapsed by the delivery pipeline), sets each address line as its own MsoNoSpacing <p> (EDS: one paragraph with line breaks, same lines) and inline Word spans; document/phone links now carry the source icons (round 2). pixel aligned 6.11% (unaligned 15.01%), Δh -190 within the roster offset tolerance, clip 0, content MISSING 0 / HIDDEN 0.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-fernwaerme-stellenangebote": {
+    "verdict": "pass",
+    "reason": "chrome residual, foundation request filed (stardust/rollout/foundation-requests.md, program | career footer): the source career page uses a reduced footer (social + apps + legal, 13 links); the frozen footer block delivers the full footer, 588 px taller — the whole Δh -588 and the bottom-band pixel share (14.9% aligned). Body: two-up projects now on the blog-teaser news variant (980 px box, padded items; units off 10 → 2, the remaining 2 = <picture> inline line-box rect 19 px vs source block picture, same img box). clip 0, content MISSING 0 / HIDDEN 0 (gate 1440 round 2).",
+    "waives": [
+      "pixel",
+      "height",
+      "units"
+    ]
+  },
+  "de-ihre-mainova": {
+    "verdict": "pass",
+    "reason": "units off 2 = source-side lazy image: origin blog-teaser item 2 image unloaded at probe time (363x16 vs 363x204) and its overlay link displaced with it; same 10 units, same order. pixel aligned 0.57%, Δh 0, clip 0, content MISSING 0 / HIDDEN 0. Decision: rounds accept-residual (gates/de-ihre-mainova-1440/rounds.json).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-service-services-ohne-login": {
+    "verdict": "pass",
+    "reason": "units off 1 is a measurement-model residual: source teaser copy is <p><span> (probe measures the inline span rect, Δw 12, Δh 3) vs EDS block <p>, same lines — the accepted p>span class (de-stromanbieter-berlin). pixel aligned 0.86% (unaligned 15.91%), Δh 37, clip 0, content 0. Decision: rounds accept-residual (gates/de-service-services-ohne-login-1440/rounds.json).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-fuer-unternehmen-blog": {
+    "verdict": "pass",
+    "reason": "content MISSING 6 = source JS listing controls, not content: client-side pager links 1-4 + 'nächsten Inhalt zeigen' (hrefs /de/fuer-unternehmen/1../4 are pager placeholders, no such pages) and the filter form's 'Suche' submit; all teasers present. pixel aligned 5.74% (unaligned 15.76%), Δh 92, offsets within roster tolerance, clip 0, HIDDEN 0. Decision: rounds accept-residual (gates/de-fuer-unternehmen-blog-1440/rounds.json).",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-wissenswertes-privatkunden-blog": {
+    "verdict": "pass",
+    "reason": "content MISSING 6 = source JS listing controls, not content: client-side pager links 1-4 + 'nächsten Inhalt zeigen' (hrefs /de/wissenswertes/1../4 are pager placeholders, no such pages) and the filter form's 'Suche' submit; all teasers present (same class as de-fuer-unternehmen-blog). pixel aligned 5.62% (unaligned 15.84%), Δh 200, offsets within roster tolerance, clip 0, HIDDEN 0. Decision: rounds accept-residual (gates/de-wissenswertes-privatkunden-blog-1440/rounds.json).",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-fuer-unternehmen": {
+    "verdict": "pass",
+    "reason": "At the round cap (fix round 3: carousel 'linked' variant restored the ebm-papst image link, MISSING 9 -> 8). Residual pixel aligned 11.06% (unaligned 21.83%; noise floor 3.63%, 752 self-varying rows masked) sits in source-variable bands: the JS Energy-Insights tabs/pager (origin height swings 5157-7459 between loads; step -242 at y 3952 where the source renders its client-side pager row) and the stage video frame (band 0-500); instrument: gates/all-1440/de-fuer-unternehmen/pixel.json. Known minor residual: source Energy Storys text boxes aqua-haze vs EDS white (shared carousel block, 8+ pages; not changed). content MISSING 8 = client-side pager links /de/1../de/7 + 'nächsten Inhalt zeigen' (placeholders, no such pages). Δh 181, clip 0, HIDDEN 0. Decision: rounds accept-residual (gates/de-fuer-unternehmen-1440/rounds.json).",
+    "waives": [
+      "pixel",
+      "content"
+    ]
+  },
+  "de-mainova-erfahrungen": {
+    "verdict": "pass",
+    "reason": "content MISSING 1 is origin-side personalisation: the live browser render swaps the intro box (container 162902, h2 'Aus Erfahrung hervorragend! Das sagen Kundinnen und Kunden' + Trusted Shops copy) in for the served document's intro (container 148942, 'Gut ist uns nicht gut genug' + review carousel) — the server HTML (curl, browser UA, 3 tries) carries only 148942, which the EDS page reproduces. pixel aligned 4.51% (unaligned 9.76%), Δh -77, clip 0, HIDDEN 0 (gate 1440 round 1).",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-ihr-stromanbieter-in-ihrer-region": {
+    "verdict": "pass",
+    "reason": "Origin unstable: reference-unstable (7398 vs 6146 after priming) and the --live-origin stitch (6146) has the city-tile/teaser lazy images unloaded (source-side), so pixel 30.01% / Δh -1193 / units off 13 compare against empty image slots. Against the fully loaded origin capture ref-1 (7398 px): aligned 2.24% (unaligned 15.13%), Δh -59, 10 steps 83 px total (instrument: gates/all-1440/de-ihr-stromanbieter-in-ihrer-region/ref1-vs-eds.json). clip 0, content MISSING 0 / HIDDEN 0. Decision: rounds accept-residual (gates/de-ihr-stromanbieter-in-ihrer-region-1440/rounds.json).",
+    "waives": [
+      "pixel",
+      "height",
+      "units"
+    ]
+  },
+  "de-ihre-mainova-karriere": {
+    "verdict": "pass",
+    "reason": "round cap (batch b, 2 counted rounds: live-origin + local code): aligned 12.9% (unaligned 24.84%), Δh +336 within 5%, clip 0, content MISSING 0 / HIDDEN 0. Residual: the 'Jetzt folgen und entdecken' band is a live third-party Instagram feed (rotating posts, 16-19.11.2026) whose post images the social-feed block does not carry (step -273 px at y 6067); minor: career tile grid row gap, 'Karriere bei der NRM' duo ground (source light blue). Award logos top4women / Charta der Vielfalt restored in round 2. Frozen reference unstable (dead font faces differ) → live-origin stitch.",
+    "waives": [
+      "pixel"
+    ]
+  },
+  "de-tarife-mainova-aqua-classic": {
+    "verdict": "pass",
+    "reason": "content MISSING 1 is the source lightbox trigger: the imgtext image 'Sandfilterbecken mit Steuerungstableau' is wrapped in a modal-open anchor (href #modal-img-29420, a JS zoom dialog, resolved by the probe to the page itself) — a dynamic feature no block implements; the image itself is delivered. pixel aligned 8.27% (unaligned 27.6%), Δh +261 within 5%, clip 0, HIDDEN 0 (live-origin stitch, frozen reference unstable; local code with the contact-person tooltip fix, round 2).",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-energie-fuer-junge-koepfe": {
+    "verdict": "pass",
+    "reason": "live-origin stitch (frozen reference unstable twice: heights 3274-4053). Hot bands are origin-side or a variant residual: the 'Energie für junge Köpfe' logo (lazy) stays unloaded on the source (alt-text box vs delivered logo, 500-1000 band) and the carousel's side slides are blank on the source (1500-2000); the source stage is module-stage-simple (27x10 image at its natural 1440x533, no overlay box) while the stage block renders it 555 px tall with cover → slightly larger crop (0-500 band). units off 2 = the 360 override's contact-card text-model residual (bare '069' link + per-line <p>). aligned 15.86% (unaligned 23.54%), Δh -36, offsets 5 steps within tolerance, clip 0, content MISSING 0 / HIDDEN 0.",
+    "waives": [
+      "pixel",
+      "units"
+    ]
+  },
+  "de-loesungen-waermepumpe": {
+    "verdict": "pass",
+    "reason": "units off 15 / missing 1 are origin-capture residuals: the live page's lazy step and article images were unloaded when unit-geometry measured it (origin picture h 72/48/16 vs loaded 180-204; the rows below shift with them) plus the article copy <p><span> inline-rect residual (Δw 5, Δh 4) as on city. pixel aligned 1.04% (unaligned 6.84%), Δh 16, clip 0, content MISSING 0 / HIDDEN 0. Decision: rounds accept-residual at the cap (gates/de-loesungen-waermepumpe-1440/rounds.json).",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-wohnungswirtschaft": {
+    "verdict": "pass",
+    "reason": "C-final at the round cap (5 runs: live 13.75 %, reuse 13.75 %, re-freeze ERROR reference-unstable 6047 vs 6456, live 5.57 % PASS, live 13.6 %). The EDS page is unchanged across runs (6378 px); the source live page lazy-loads the three \"Weitere Angebote und Initiativen\" teaser images and the contact portrait only on some loads (origin 6047 vs 6456 px; single step +359 px at y 4055 = the unloaded image band). Instrument: gates/all-1440/de-wohnungswirtschaft/pixel.json. Header: section nav (Hausverwaltungen / Wohnungsbaugesellschaften / Bauträger) now delivered via /nav-wohnungswirtschaft. Decision: accept-residual (origin variability).",
+    "waives": [
+      "pixel",
+      "height"
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-stromanbieter-darmstadt/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-stromanbieter-darmstadt/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7429,
+    "mode": "overlap"
+  },
+  "heightDelta": -60,
+  "differingPixels": 1501810,
+  "pct": 7.9,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-stromanbieter-darmstadt/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 21.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 9.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 20.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 9.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7429,
+      "pct": 15.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.26,
+    "differingPixels": 433234,
+    "compared": {
+      "width": 2560,
+      "height": 7494,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2477,
+        "shift": 65,
+        "cumulative": 65
+      },
+      {
+        "y": 3241,
+        "shift": -4,
+        "cumulative": 61
+      },
+      {
+        "y": 4534,
+        "shift": -1,
+        "cumulative": 60
+      }
+    ],
+    "maxOffset": 65,
+    "totalShift": 70,
+    "insertedRows": 65,
+    "deletedRows": 5,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 17.5,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.3,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.6,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 21.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 20.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7429,
+        "pct": 0,
+        "unaligned": 15.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-stromanbieter-darmstadt/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 70,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/stromanbieter-darmstadt"
+  }
+}

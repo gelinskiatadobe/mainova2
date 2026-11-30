@@ -1,0 +1,183 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-mainova-erfahrungen/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-mainova-erfahrungen/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4946,
+    "mode": "overlap"
+  },
+  "heightDelta": -207,
+  "differingPixels": 1639735,
+  "pct": 12.95,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-mainova-erfahrungen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 20.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 15.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 40.8
+    },
+    {
+      "y0": 4500,
+      "y1": 4946,
+      "pct": 19
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.8,
+    "differingPixels": 1160414,
+    "compared": {
+      "width": 2560,
+      "height": 5153,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1158,
+        "shift": 146,
+        "cumulative": 146
+      },
+      {
+        "y": 1663,
+        "shift": 20,
+        "cumulative": 166
+      },
+      {
+        "y": 3694,
+        "shift": 31,
+        "cumulative": 197
+      },
+      {
+        "y": 3785,
+        "shift": 10,
+        "cumulative": 207
+      }
+    ],
+    "maxOffset": 207,
+    "totalShift": 207,
+    "insertedRows": 207,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 20.1,
+        "unaligned": 20.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 15.6,
+        "unaligned": 15.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 26.1,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 6.3,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.9,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.3,
+        "unaligned": 3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8.5,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 40.8
+      },
+      {
+        "y0": 4500,
+        "y1": 4946,
+        "pct": 0,
+        "unaligned": 19
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-mainova-erfahrungen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 207,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 207px total — +146px at y=1158, +20px at y=1663, +31px at y=3694, +10px at y=3785 (bound 49px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/mainova-erfahrungen"
+  }
+}

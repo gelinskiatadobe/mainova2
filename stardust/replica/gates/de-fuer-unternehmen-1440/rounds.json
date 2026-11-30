@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T17-55-00-948Z",
+          "at": "2026-11-23T17:55:00.949Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T18-01-46-931Z",
+          "at": "2026-11-23T18:01:46.932Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T19-09-37-736Z",
+          "at": "2026-11-23T19:09:37.736Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T19-37-22-542Z",
+          "at": "2026-11-23T19:37:22.542Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-05-49-086Z",
+          "at": "2026-11-23T20:05:49.087Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-46-58-590Z",
+          "at": "2026-11-23T20:46:58.591Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T20-50-50-086Z",
+          "at": "2026-11-23T20:50:50.087Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T22-42-56-956Z",
+          "at": "2026-11-23T22:42:56.959Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T03-21-46-784Z",
+          "at": "2026-11-24T03:21:46.787Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-22-08-865Z",
+          "at": "2026-11-24T04:22:08.867Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "round cap: pixel aligned 11.06% residual in source-variable JS tabs/pager band (origin 5157-7459 px) + stage video; content MISSING 8 = JS pager placeholders; fix round 3 restored ebm-papst image link (carousel linked) — override gates/all-1440/overrides.json, instrument gates/all-1440/de-fuer-unternehmen/pixel.json",
+          "at": "2026-11-23T20:51:34.665Z",
+          "counted": 7
+        }
+      ]
+    }
+  }
+}

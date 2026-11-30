@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-23T18-21-36-203Z",
+          "at": "2026-11-23T18:21:36.204Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-23T20-02-28-187Z",
+          "at": "2026-11-23T20:02:28.187Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-23T21-29-37-516Z",
+          "at": "2026-11-23T21:29:37.517Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T00-08-16-115Z",
+          "at": "2026-11-24T00:08:16.118Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T04-59-52-883Z",
+          "at": "2026-11-24T04:59:52.883Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-24T05-02-37-735Z",
+          "at": "2026-11-24T05:02:37.735Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap: origin unstable 5801-10208 (JS tabs/pager); offsets 533>510 tolerance, aligned 8.13%; content MISSING 6 = JS pager placeholders — override gates/all-360/overrides.json",
+          "at": "2026-11-23T21:41:40.342Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

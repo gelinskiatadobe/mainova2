@@ -1,0 +1,158 @@
+/*
+ * contact-person — source .module-contact (.module-introbox head) >
+ * .module-contact-person__wrapper (.module-contact-person__image-mask,
+ * .module-contact__box-wrapper--row). Values from oeb.css .module-contact*.
+ */
+main > .section.contact-person-container {
+  background-color: var(--color-aqua-haze);
+}
+
+main > .section.contact-person-container:has(.contact-person.white) {
+  background-color: var(--color-white);
+}
+
+/* section head (source .module-introbox: .module-headline + .module-introbox--text) */
+main > .section.contact-person-container > .default-content-wrapper {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.contact-person-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 auto;
+  padding: 0 10px 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.contact-person-container .default-content-wrapper p {
+  margin: 14px 0 0;
+  color: var(--color-tundora);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.contact-person .contact-person-card {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contact-person .contact-person-image {
+  width: 158px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.contact-person .contact-person-image picture {
+  display: inline;
+}
+
+.contact-person .contact-person-image img {
+  display: inline;
+  width: 144px;
+  height: auto;
+  clip-path: circle(70px);
+}
+
+.contact-person .contact-person-header {
+  margin-bottom: 16px;
+}
+
+.contact-person .contact-person-header :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.contact-person .contact-person-header p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.contact-person .contact-person-row {
+  display: flex;
+  flex-flow: row;
+  justify-content: flex-start;
+  margin-bottom: 16px;
+}
+
+.contact-person .contact-person-icon {
+  flex: none;
+  width: 32px;
+  height: 32px;
+}
+
+.contact-person .contact-person-row-content {
+  max-width: 250px;
+  padding-left: 10px;
+  text-align: left;
+}
+
+.contact-person .contact-person-row-content p {
+  margin: 0;
+}
+
+.contact-person .contact-person-label p {
+  color: var(--color-mainova-newblue);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.contact-person .contact-person-value p {
+  color: var(--color-mainova-blue);
+  font-size: .75rem;
+  line-height: 1.5;
+}
+
+.contact-person .contact-person-value a:any-link {
+  color: var(--color-mainova-blue);
+  text-decoration: none;
+}
+
+.contact-person .contact-person-note p {
+  color: var(--color-mainova-blue);
+  font-size: .75rem;
+  line-height: 1.5;
+}
+
+.contact-person .contact-person-cta p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  main > .section.contact-person-container > .default-content-wrapper {
+    margin-bottom: 40px;
+  }
+
+  .contact-person-container .default-content-wrapper :is(h2, h3) {
+    padding: 0 10px 10px;
+    font-size: 3rem;
+  }
+
+  .contact-person-container .default-content-wrapper p {
+    margin-top: 16px;
+    font-size: 1rem;
+  }
+
+  .contact-person .contact-person-card {
+    flex-direction: row;
+  }
+
+  .contact-person .contact-person-image {
+    flex: none;
+    margin: 0;
+    text-align: left;
+  }
+
+  .contact-person .contact-person-content {
+    margin-left: 32px;
+  }
+
+  .contact-person .contact-person-header {
+    margin-bottom: 24px;
+  }
+}

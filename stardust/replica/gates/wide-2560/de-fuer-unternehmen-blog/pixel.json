@@ -1,0 +1,216 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-blog/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-blog/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6067,
+    "mode": "overlap"
+  },
+  "heightDelta": 92,
+  "differingPixels": 2000164,
+  "pct": 12.88,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-blog/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 17.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 13.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 19
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 28.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 37.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5
+    },
+    {
+      "y0": 6000,
+      "y1": 6067,
+      "pct": 98
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.46,
+    "differingPixels": 1191903,
+    "compared": {
+      "width": 2560,
+      "height": 6244,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1312,
+        "shift": -3,
+        "cumulative": -3
+      },
+      {
+        "y": 4027,
+        "shift": -174,
+        "cumulative": -177
+      },
+      {
+        "y": 4702,
+        "shift": 1,
+        "cumulative": -176
+      },
+      {
+        "y": 6044,
+        "shift": 84,
+        "cumulative": -92
+      }
+    ],
+    "maxOffset": 177,
+    "totalShift": 262,
+    "insertedRows": 85,
+    "deletedRows": 177,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 17.7,
+        "unaligned": 17.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 13.9,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.9,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.8,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.2,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 34.9,
+        "unaligned": 19
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 28.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 37.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 5
+      },
+      {
+        "y0": 6000,
+        "y1": 6159,
+        "pct": 34.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-fuer-unternehmen-blog/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 62,
+    "totalShift": 262,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 262px total — −3px at y=1312, −174px at y=4027, +1px at y=4702, +84px at y=6044 (bound 62px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog"
+  }
+}

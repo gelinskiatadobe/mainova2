@@ -1,0 +1,128 @@
+{
+  "a": "stardust/replica/gates/all-360/de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536/origin.png",
+  "b": "stardust/replica/gates/all-360/de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2355,
+    "mode": "overlap"
+  },
+  "heightDelta": 19,
+  "differingPixels": 116174,
+  "pct": 13.7,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.53,
+  "textBoxes": 43,
+  "textPixels": 148378,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 13.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 28.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10
+    },
+    {
+      "y0": 2000,
+      "y1": 2355,
+      "pct": 10.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.42,
+    "differingPixels": 20660,
+    "compared": {
+      "width": 360,
+      "height": 2375,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 252,
+        "shift": -18,
+        "cumulative": -18
+      },
+      {
+        "y": 741,
+        "shift": -1,
+        "cumulative": -19
+      },
+      {
+        "y": 2175,
+        "shift": 1,
+        "cumulative": -18
+      },
+      {
+        "y": 2333,
+        "shift": -1,
+        "cumulative": -19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 21,
+    "insertedRows": 1,
+    "deletedRows": 20,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.2,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.8,
+        "unaligned": 28.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 10
+      },
+      {
+        "y0": 2000,
+        "y1": 2374,
+        "pct": 0.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-jetzt-verfuegbarkeit-des-tarifs-pruefen-38536/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 24,
+    "totalShift": 21,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/jetzt-verfuegbarkeit-des-tarifs-pruefen-38536"
+  }
+}

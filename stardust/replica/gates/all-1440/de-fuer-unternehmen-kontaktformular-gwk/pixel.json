@@ -1,0 +1,109 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-fuer-unternehmen-kontaktformular-gwk/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-fuer-unternehmen-kontaktformular-gwk/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1609,
+    "mode": "overlap"
+  },
+  "heightDelta": 6,
+  "differingPixels": 65282,
+  "pct": 2.92,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-kontaktformular-gwk/diff.png",
+  "masks": [
+    {
+      "yA": 1172,
+      "h": 56,
+      "yB": 1172
+    }
+  ],
+  "maskedRows": 56,
+  "textPct": 10.29,
+  "textBoxes": 44,
+  "textPixels": 141890,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.8
+    },
+    {
+      "y0": 1500,
+      "y1": 1609,
+      "pct": 7.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.36,
+    "differingPixels": 30452,
+    "compared": {
+      "width": 1440,
+      "height": 1553,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 657,
+        "shift": -6,
+        "cumulative": -6
+      }
+    ],
+    "maxOffset": 6,
+    "totalShift": 6,
+    "insertedRows": 0,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.6,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1500,
+        "y1": 1615,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-kontaktformular-gwk/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 16,
+    "totalShift": 6,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.16%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/kontaktformular-gwk"
+  }
+}

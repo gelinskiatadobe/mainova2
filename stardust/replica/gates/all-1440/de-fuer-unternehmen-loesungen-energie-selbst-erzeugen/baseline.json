@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T17:22:27.844Z",
+  "url": "https://www.mainova.de/de/fuer-unternehmen/loesungen/energie-selbst-erzeugen",
+  "width": 1440,
+  "vh": 900,
+  "height": 6028,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6028,
+    "pct": 0.85,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6028,
+    6028
+  ],
+  "noiseFloor": 0.85,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1652,
+      "h": 416,
+      "pct": 24.1
+    }
+  ],
+  "variableShare": 6.9,
+  "maskArg": "1652:416",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T17:23:09.804Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "decisions": [
+    {
+      "finding": "control-missing@390 Zusätzliche Informationen verfügbar",
+      "class": "accept-residual",
+      "reason": "Tooltip trigger of the campaign announcement bar (Mainova Energy Deals, bis 06.12.) — authored-volatile A/B bar left out of the chrome by the replica decision (stardust/replica/accepted.json, progress.json residual 'campaign announcement bar'); every other tooltip is built (scripts/ui.js createTip)."
+    },
+    {
+      "finding": "close-path@390 OnlineService",
+      "class": "instrument",
+      "reason": "On the live source today the mobile OnlineService panel covers the whole viewport (probe 2026-11-23: .main-nav__flyout rect 0,0,390,844; a click at 378,422 does not close it) — there is no outside region and the trigger is covered, as on the build (full-screen panel, top 0). The contract's outside/toggle closes were recorded with the 105 px announcement bar shifting the trigger and a 371 px panel box. Escape + focus return and the panel's own close button work on the build."
+    },
+    {
+      "finding": "panel-visual@390 OnlineService [click]",
+      "class": "instrument",
+      "reason": "Registration: the build record's panel box is the union of the revealed children (11,16 363x758) while the source box is the panel (0,0 371x774). Aligned on the same viewport origin, the build's open panel vs the source crop differs by 0.42 % (crop-compare, stardust/.work/foundation/d-os.png)."
+    }
+  ]
+}

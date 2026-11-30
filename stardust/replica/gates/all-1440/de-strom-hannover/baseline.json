@@ -1,0 +1,71 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T14:17:17.231Z",
+  "url": "https://www.mainova.de/de/strom-hannover",
+  "width": 1440,
+  "vh": 900,
+  "height": 6658,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 2,
+    "intervals": 2,
+    "chains": 0,
+    "delays": [
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6682,
+    "pct": 6.59,
+    "heightDelta": 24
+  },
+  "captures": 2,
+  "heights": [
+    6658,
+    6658
+  ],
+  "noiseFloor": 7.87,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 72,
+      "h": 596,
+      "pct": 97.1
+    }
+  ],
+  "variableShare": 8.95,
+  "maskArg": "72:596",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T14:18:02.632Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

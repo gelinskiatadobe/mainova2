@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T17:30:49.979Z",
+  "url": "https://www.mainova.de/de/fuer-unternehmen/tarife",
+  "width": 1440,
+  "vh": 900,
+  "height": 4090,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4090,
+    "pct": 10.53,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4090,
+    4090
+  ],
+  "noiseFloor": 14.41,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 72,
+      "h": 596,
+      "pct": 96.6
+    },
+    {
+      "y": 1292,
+      "h": 336,
+      "pct": 38.5
+    }
+  ],
+  "variableShare": 22.79,
+  "maskArg": "72:596,1292:336",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-23T17:31:34.418Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

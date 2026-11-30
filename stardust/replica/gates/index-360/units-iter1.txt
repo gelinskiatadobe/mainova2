@@ -1,0 +1,117 @@
+[live-session] waiting to pace live navigations to www.mainova.de (7500 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 7337 ms
+unit-geometry @ 360px, tol 4px — https://www.mainova.de/de/ vs http://localhost:8791/index-proposed.html
+unit 1 of key-facts-card (required) .module-key-facts__card=.facts__card: origin 16,981 161×95 vs served 16,981 161×95 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 64,16 32×32 | 64,16 32×32 | 0 | 0 | 0 | 0 | ✓ |
+| heading "engagement" | 8,55 145×24 | 8,55 145×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of key-facts-card (required) .module-key-facts__card=.facts__card: origin 193,981 151×95 vs served 193,981 151×95 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 60,16 32×32 | 60,16 32×32 | 0 | 0 | 0 | 0 | ✓ |
+| heading "tarifvielfalt" | 8,55 135×24 | 8,55 135×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of key-facts-card (required) .module-key-facts__card=.facts__card: origin 16,1092 161×95 vs served 16,1092 161×95 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 64,16 32×32 | 64,16 32×32 | 0 | 0 | 0 | 0 | ✓ |
+| heading "vorteilsprogramm" | 8,55 145×24 | 8,55 145×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of key-facts-card (required) .module-key-facts__card=.facts__card: origin 193,1092 151×95 vs served 193,1092 151×95 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 60,16 32×32 | 60,16 32×32 | 0 | 0 | 0 | 0 | ✓ |
+| heading "serviceangebot" | 8,55 135×24 | 8,55 135×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of article-teaser (required) .module-article__item=.articles__item: origin 16,1835 328×304 vs served 16,1899 328×472 → Δx 0 Δy +64 Δw 0 Δh +168  ✗ unit size; 7 elements: 0 within 4px, 3 off, 4 displaced (pushed by an off row above), 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,-10 328×19 | 0,170 328×19 | 0 | +180 | 0 | 0 | ✗ |
+| image "image:picture#1" | 0,-10 328×19 | 0,170 328×19 | 0 | +180 | 0 | 0 | ↓ displaced |
+| image "luftansicht frankfurt, in der mitte " | 0,0 328×16 | 0,0 328×185 | 0 | 0 | 0 | +169 | ✗ |
+| heading "versorgungssicherheit frankfurt" | 0,36 328×22 | 0,205 328×22 | 0 | +169 | 0 | 0 | ↓ displaced |
+| text "wärmepumpen, ladepunkte, neue rechen" | 0,70 283×156 | 0,236 295×160 | 0 | +166 | +12 | +4 | ✗ |
+| link "blogbeitrag lesen" | 0,248 136×24 | 0,416 136×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+| image "image:svg#1" | 0,248 24×24 | 0,416 24×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+unit 2 of article-teaser (required) .module-article__item=.articles__item: origin 16,2163 328×265 vs served 16,2396 328×434 → Δx 0 Δy +233 Δw 0 Δh +169  ✗ unit size; 7 elements: 0 within 4px, 4 off, 3 displaced (pushed by an off row above), 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,-10 186×19 | 0,170 328×19 | 0 | +180 | +142 | 0 | ✗ |
+| image "image:picture#1" | 0,-10 186×19 | 0,170 328×19 | 0 | +180 | +142 | 0 | ✗ |
+| image "kneipenwirt in frankfurt" | 0,0 186×16 | 0,0 328×185 | 0 | 0 | +142 | +169 | ✗ |
+| heading "es geht voran - energiezukunft in fr" | 0,36 328×43 | 0,205 328×43 | 0 | +169 | 0 | 0 | ↓ displaced |
+| text "mainova macht frankfurts energievers" | 0,91 283×96 | 0,258 295×100 | 0 | +167 | +12 | +4 | ✗ |
+| link "hier bauen wir an frankfurts energie" | 0,209 300×24 | 0,378 300×24 | 0 | +169 | 0 | 0 | ↓ displaced |
+| image "image:svg#1" | 0,209 24×24 | 0,378 24×24 | 0 | +169 | 0 | 0 | ↓ displaced |
+unit 3 of article-teaser (required) .module-article__item=.articles__item: origin 16,2452 328×204 vs served 16,2853 328×372 → Δx 0 Δy +401 Δw 0 Δh +168  ✗ unit size; 7 elements: 0 within 4px, 3 off, 4 displaced (pushed by an off row above), 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,-10 300×19 | 0,170 328×19 | 0 | +180 | +28 | 0 | ✗ |
+| image "image:picture#1" | 0,-10 300×19 | 0,170 328×19 | 0 | +180 | +28 | 0 | ✗ |
+| image "frankfurt skyline am abend mit licht" | 0,0 300×16 | 0,0 328×185 | 0 | 0 | +28 | +169 | ✗ |
+| heading "mehr fernwärme für frankfurt" | 0,36 328×22 | 0,205 328×22 | 0 | +169 | 0 | 0 | ↓ displaced |
+| text "zuverlässig und wartungsarm: informi" | 0,68 295×60 | 0,236 295×60 | 0 | +168 | 0 | 0 | ↓ displaced |
+| link "wärme für frankfurt" | 0,148 153×24 | 0,316 153×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+| image "image:svg#1" | 0,148 24×24 | 0,316 24×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+unit 4 of article-teaser (required) .module-article__item=.articles__item: origin 16,2680 328×224 vs served 16,3249 328×392 → Δx 0 Δy +569 Δw 0 Δh +168  ✗ unit size; 7 elements: 0 within 4px, 3 off, 4 displaced (pushed by an off row above), 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,-10 257×19 | 0,170 328×19 | 0 | +180 | +71 | 0 | ✗ |
+| image "image:picture#1" | 0,-10 257×19 | 0,170 328×19 | 0 | +180 | +71 | 0 | ✗ |
+| image "frau und kind vor rechenschieber" | 0,0 257×16 | 0,0 328×185 | 0 | 0 | +71 | +169 | ✗ |
+| heading "preisfakten" | 0,36 328×22 | 0,205 328×22 | 0 | +169 | 0 | 0 | ↓ displaced |
+| text "als verlässlicher energiepartner an " | 0,68 295×80 | 0,236 295×80 | 0 | +168 | 0 | 0 | ↓ displaced |
+| link "die preisfakten im detail" | 0,168 181×24 | 0,336 181×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+| image "image:svg#1" | 0,168 24×24 | 0,336 24×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+unit 5 of article-teaser (required) .module-article__item=.articles__item: origin 16,2927 328×284 vs served 16,3665 328×452 → Δx 0 Δy +738 Δw 0 Δh +168  ✗ unit size; 7 elements: 0 within 4px, 2 off, 5 displaced (pushed by an off row above), 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,-10 328×19 | 0,170 328×19 | 0 | +180 | 0 | 0 | ✗ |
+| image "image:picture#1" | 0,-10 328×19 | 0,170 328×19 | 0 | +180 | 0 | 0 | ↓ displaced |
+| image "junge menschen stehen in einer grupp" | 0,0 328×16 | 0,0 328×185 | 0 | 0 | 0 | +169 | ✗ |
+| heading "karrierestart bei mainova" | 0,36 328×22 | 0,205 328×22 | 0 | +169 | 0 | 0 | ↓ displaced |
+| text "willkommen an bord: im august haben " | 0,68 295×140 | 0,236 295×140 | 0 | +168 | 0 | 0 | ↓ displaced |
+| link "karrierestart bei mainova" | 0,228 185×24 | 0,396 185×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+| image "image:svg#1" | 0,228 24×24 | 0,396 24×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+unit 6 of article-teaser (required) .module-article__item=.articles__item: origin 16,3235 328×243 vs served 16,4142 328×411 → Δx 0 Δy +907 Δw 0 Δh +168  ✗ unit size; 7 elements: 0 within 4px, 2 off, 5 displaced (pushed by an off row above), 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,-10 328×19 | 0,170 328×19 | 0 | +180 | 0 | 0 | ✗ |
+| image "image:picture#1" | 0,-10 328×19 | 0,170 328×19 | 0 | +180 | 0 | 0 | ↓ displaced |
+| image "paar sitzt mit smartphone und tablet" | 0,0 328×16 | 0,0 328×185 | 0 | 0 | 0 | +169 | ✗ |
+| heading "service, der einfach funktioniert" | 0,36 328×22 | 0,205 328×22 | 0 | +169 | 0 | 0 | ↓ displaced |
+| text "zählerstände online melden oder absc" | 0,68 295×100 | 0,236 295×100 | 0 | +168 | 0 | 0 | ↓ displaced |
+| link "blogbeitrag lesen" | 0,188 136×24 | 0,356 136×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+| image "image:svg#1" | 0,188 24×24 | 0,356 24×24 | 0 | +168 | 0 | 0 | ↓ displaced |
+unit 1 of teaser-two-col (required) .module-teaser-two-col__item=.duo__item: origin 0,3649 360×521 vs served 0,4724 360×521 → Δx 0 Δy +1075 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,0 360×203 | 0,0 360×203 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 0,0 360×203 | 0,0 360×203 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.image-ratio#1" | 0,0 360×203 | 0,0 360×203 | 0 | 0 | 0 | 0 | ✓ |
+| heading "exklusiv für unsere kunden - immer b" | 16,235 328×60 | 16,235 328×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "im mainova newsletter informieren wi" | 16,313 328×98 | 16,313 328×98 | 0 | 0 | 0 | 0 | ✓ |
+| link "jetzt anmelden" | 16,445 157×44 | 16,445 157×44 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of teaser-two-col (required) .module-teaser-two-col__item=.duo__item: origin 0,4200 360×561 vs served 0,5275 360×561 → Δx 0 Δy +1075 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a#1" | 0,0 360×203 | 0,0 360×203 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 0,0 360×203 | 0,0 360×203 | 0 | 0 | 0 | 0 | ✓ |
+| image "mann geht mit umzugskarton eine trep" | 0,0 360×203 | 0,0 360×203 | 0 | 0 | 0 | 0 | ✓ |
+| heading "sie ziehen um – wir kümmern uns um i" | 16,235 328×60 | 16,235 328×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "steht bei ihnen ein umzug an? nehmen" | 16,314 326×134 | 16,314 326×134 | 0 | 0 | 0 | 0 | ✓ |
+| link "entspannter umziehen" | 16,485 201×44 | 16,485 201×44 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of trust-seal (required) .module-trust__item=.trust__item: origin 44,1370 120×27 vs served 44,1370 120×145 → Δx 0 Δy 0 Δw 0 Δh +118  ✗ unit size; 2 elements: 0 within 4px, 2 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 50,0 20×27 | 0,0 120×145 | -50 | 0 | +100 | +118 | ✗ |
+| image "image:img.image-ratio#1" | 50,0 20×23 | 0,0 120×138 | -50 | 0 | +100 | +115 | ✗ |
+unit 2 of trust-seal (required) .module-trust__item=.trust__item: origin 196,1370 120×160 vs served 196,1370 120×160 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 120×168 | 1,0 118×167 | +1 | 0 | -2 | -1 | ✓ |
+| image "energiewende award 2026/27: gewinner" | 0,0 120×160 | 1,0 118×160 | +1 | 0 | -2 | 0 | ✓ |
+unit 3 of trust-seal (required) .module-trust__item=.trust__item: origin 120,1562 120×96 vs served 120,1562 120×160 → Δx 0 Δy 0 Δw 0 Δh +64  ✗ unit size; 2 elements: 0 within 4px, 2 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 120×96 | 13,0 94×167 | +13 | 0 | -26 | +71 | ✗ |
+| image "preissieger mainova siegel von focus" | 0,0 120×96 | 13,0 94×160 | +13 | 0 | -26 | +64 | ✗ |
+Units: 15 compared; elements within 22, off 21, hidden 0, missing 0 → FAIL
+json → stardust/replica/gates/index-360/units-iter1.json

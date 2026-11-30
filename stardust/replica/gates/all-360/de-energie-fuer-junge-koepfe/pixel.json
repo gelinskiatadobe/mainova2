@@ -1,0 +1,183 @@
+{
+  "a": "stardust/replica/gates/all-360/de-energie-fuer-junge-koepfe/origin.png",
+  "b": "stardust/replica/gates/all-360/de-energie-fuer-junge-koepfe/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4192,
+    "mode": "overlap"
+  },
+  "heightDelta": 83,
+  "differingPixels": 420522,
+  "pct": 27.87,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-energie-fuer-junge-koepfe/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.49,
+  "textBoxes": 67,
+  "textPixels": 212026,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 44.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 22.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 39
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 15.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 44.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 33.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 18.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4192,
+      "pct": 26.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.84,
+    "differingPixels": 43791,
+    "compared": {
+      "width": 360,
+      "height": 4277,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 69,
+        "shift": -32,
+        "cumulative": -32
+      },
+      {
+        "y": 201,
+        "shift": -1,
+        "cumulative": -33
+      },
+      {
+        "y": 408,
+        "shift": 1,
+        "cumulative": -32
+      },
+      {
+        "y": 1147,
+        "shift": -41,
+        "cumulative": -73
+      },
+      {
+        "y": 2691,
+        "shift": -10,
+        "cumulative": -83
+      },
+      {
+        "y": 4076,
+        "shift": 1,
+        "cumulative": -82
+      },
+      {
+        "y": 4234,
+        "shift": -1,
+        "cumulative": -83
+      }
+    ],
+    "maxOffset": 83,
+    "totalShift": 87,
+    "insertedRows": 2,
+    "deletedRows": 85,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.7,
+        "unaligned": 44.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.9,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 9.8,
+        "unaligned": 39
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 44.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.1,
+        "unaligned": 33.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 18.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4275,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-energie-fuer-junge-koepfe/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 43,
+    "totalShift": 87,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 87px total — −32px at y=69, −1px at y=201, +1px at y=408, −41px at y=1147, −10px at y=2691, +1px at y=4076, … 1 more (bound 43px)"
+}

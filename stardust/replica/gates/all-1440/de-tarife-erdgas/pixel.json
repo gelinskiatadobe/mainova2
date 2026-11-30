@@ -1,0 +1,194 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-tarife-erdgas/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-tarife-erdgas/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5016,
+    "mode": "overlap"
+  },
+  "heightDelta": 86,
+  "differingPixels": 2194875,
+  "pct": 30.39,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-tarife-erdgas/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 30.58,
+  "textBoxes": 106,
+  "textPixels": 567094,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 67.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 26.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 35.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 18.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 38.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 32.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 23.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 23.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 19.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 16.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5016,
+      "pct": 100
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.53,
+    "differingPixels": 185960,
+    "compared": {
+      "width": 1440,
+      "height": 5103,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 0,
+        "shift": -57,
+        "cumulative": -57
+      },
+      {
+        "y": 836,
+        "shift": -29,
+        "cumulative": -86
+      },
+      {
+        "y": 2068,
+        "shift": -1,
+        "cumulative": -87
+      },
+      {
+        "y": 5102,
+        "shift": 1,
+        "cumulative": -86
+      }
+    ],
+    "maxOffset": 87,
+    "totalShift": 88,
+    "insertedRows": 1,
+    "deletedRows": 87,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 12.7,
+        "unaligned": 67.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 6.3,
+        "unaligned": 26.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 35.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.3,
+        "unaligned": 18.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 38.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 32.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 23.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 23.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.2,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5102,
+        "pct": 2.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-tarife-erdgas/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 51,
+    "totalShift": 88,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 88px total — −57px at y=0, −29px at y=836, −1px at y=2068, +1px at y=5102 (bound 51px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/tarife/erdgas"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T14:47:57.692Z",
+  "url": "https://www.mainova.de/de/stromanbieter-wiesbaden",
+  "width": 1440,
+  "vh": 900,
+  "height": 7593,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7431,
+    "pct": 18.28,
+    "heightDelta": -162
+  },
+  "captures": 2,
+  "heights": [
+    7593,
+    7431
+  ],
+  "noiseFloor": 18.28,
+  "heightSpread": 162,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 76,
+      "pct": 3.2
+    },
+    {
+      "y": 1532,
+      "h": 76,
+      "pct": 1.2
+    },
+    {
+      "y": 1972,
+      "h": 416,
+      "pct": 22.2
+    },
+    {
+      "y": 2412,
+      "h": 1456,
+      "pct": 52.6
+    },
+    {
+      "y": 3892,
+      "h": 2076,
+      "pct": 80
+    },
+    {
+      "y": 5992,
+      "h": 76,
+      "pct": 6.1
+    },
+    {
+      "y": 6092,
+      "h": 1339,
+      "pct": 100
+    }
+  ],
+  "variableShare": 74.22,
+  "maskArg": "812:76,1532:76,1972:416,2412:1456,3892:2076,5992:76,6092:1339",
+  "stable": false,
+  "reason": "heights 7593 vs 7431",
+  "frozenAt": "2026-11-23T14:48:55.519Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

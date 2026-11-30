@@ -1,0 +1,375 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T16:16:58.453Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.page",
+    "edsHostOverride": "https://main--67dd1727--aemcoder.aem.page",
+    "only": [
+      "de-das-kostet-strom-in-frankfurt",
+      "de-stromanbieter-augsburg",
+      "de-stromanbieter-wiesbaden"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 2,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 1,
+    "probeErrors": 1,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "de-das-kostet-strom-in-frankfurt",
+      "path": "/de/das-kostet-strom-in-frankfurt",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.6,
+      "textPct": 16.09,
+      "heightDelta": -28,
+      "originH": 5380,
+      "edsH": 5408,
+      "alignedPct": 2.01,
+      "alignedUsed": true,
+      "totalShift": 28,
+      "steps": [
+        {
+          "y": 1614,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 2297,
+          "shift": 22,
+          "cumulative": 28
+        }
+      ],
+      "offsetBound": 54,
+      "offsetTolerance": 269,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:33.6%",
+        "4000-4500:25.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-augsburg",
+      "path": "/de/stromanbieter-augsburg",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.58,
+      "textPct": 10.2,
+      "heightDelta": 10,
+      "originH": 6042,
+      "edsH": 6032,
+      "alignedPct": 6.67,
+      "alignedUsed": true,
+      "totalShift": 102,
+      "steps": [
+        {
+          "y": 2067,
+          "shift": -56,
+          "cumulative": -56
+        },
+        {
+          "y": 4342,
+          "shift": 46,
+          "cumulative": -10
+        }
+      ],
+      "offsetBound": 60,
+      "offsetTolerance": 302,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units",
+        "probe"
+      ],
+      "unwaived": [
+        "probe"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [
+        {
+          "probe": "content",
+          "error": "content-presence exit 1: content-presence error: page.goto: Timeout 90000ms exceeded."
+        }
+      ],
+      "reasons": [
+        "units off 13 hidden 0 missing 0",
+        "probe-error:content: content-presence exit 1: content-presence error: page.goto: Timeout 90000ms exceeded."
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 102px total, largest step 56px (strict bound 60px, tolerance 302px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 12,
+        "off": 13,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 13
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units off 13 are origin-side: the live page's lazy article/teaser/seal images were unloaded at probe time (origin rects h 16-27 px = alt-text boxes, the image link rows shift with them); the EDS side renders every image in every capture (reference-unstable on the frozen stitch, live-origin stitch used); pixel aligned 8.14% (unaligned 12.66%), Δh -86, clip 0, content MISSING 0 / HIDDEN 0. Decision: accept-residual at the round cap (origin flakiness, not a build defect).",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:15.1%",
+        "3500-4000:32.4%",
+        "4500-5000:24.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-stromanbieter-wiesbaden",
+      "path": "/de/stromanbieter-wiesbaden",
+      "template": "city",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.87,
+      "textPct": 19.95,
+      "heightDelta": 47,
+      "originH": 7593,
+      "edsH": 7546,
+      "alignedPct": 1.61,
+      "alignedUsed": true,
+      "totalShift": 49,
+      "steps": [
+        {
+          "y": 986,
+          "shift": -3,
+          "cumulative": -3
+        },
+        {
+          "y": 1077,
+          "shift": -6,
+          "cumulative": -9
+        },
+        {
+          "y": 1115,
+          "shift": -3,
+          "cumulative": -12
+        },
+        {
+          "y": 1851,
+          "shift": -16,
+          "cumulative": -28
+        },
+        {
+          "y": 1971,
+          "shift": -10,
+          "cumulative": -38
+        },
+        {
+          "y": 3441,
+          "shift": -1,
+          "cumulative": -39
+        },
+        {
+          "y": 3731,
+          "shift": -7,
+          "cumulative": -46
+        },
+        {
+          "y": 4698,
+          "shift": -1,
+          "cumulative": -47
+        },
+        {
+          "y": 7267,
+          "shift": 1,
+          "cumulative": -46
+        },
+        {
+          "y": 7592,
+          "shift": -1,
+          "cumulative": -47
+        }
+      ],
+      "offsetBound": 76,
+      "offsetTolerance": 379,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:28.5%",
+        "3500-4000:18.9%",
+        "4500-5000:34%",
+        "5500-6000:22.2%",
+        "6000-6500:18.7%",
+        "6500-7000:19.9%",
+        "7500-7546:26.6%"
+      ],
+      "error": null
+    }
+  ]
+}

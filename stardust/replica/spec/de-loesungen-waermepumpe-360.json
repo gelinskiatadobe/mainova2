@@ -1,0 +1,491 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-23T13:36:45.380Z",
+  "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.mainova.de/de/loesungen/waermepumpe",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 10365,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 42
+   },
+   {
+    "stack": "source-sans-bold, sans-serif",
+    "n": 32
+   },
+   {
+    "stack": "source-sans-semi, sans-serif",
+    "n": 12
+   }
+  ],
+  "loadedFaces": [
+   "source-sans-semi 600 normal",
+   "source-sans-bold 700 normal",
+   "Roboto 400 normal",
+   "Roboto 700 normal",
+   "Roboto 400 italic",
+   "Mouseflow Open Sans 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/21 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 14,
+    "roles": {
+     "p": 6,
+     "link": 8
+    },
+    "sample": "Jetzt Beratung anfragen! Rufen Sie das Kontaktformular auf und prüfen Sie, ob d…"
+   },
+   {
+    "key": "14/21 700 Roboto",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "link": 10
+    },
+    "sample": "Jetzt Beratung anfragen"
+   },
+   {
+    "key": "18/27 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "button": 8
+    },
+    "sample": "Wer ist mein Vertragspartner für die Wärmepumpenlösung?"
+   },
+   {
+    "key": "14/20 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "p": 8
+    },
+    "sample": "Zukunftssicher heizen – auch als Komplettangebot für Wärme, PV-Strom, Speicher …"
+   },
+   {
+    "key": "18/27 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Für Zuhause"
+   },
+   {
+    "key": "28/33.6 700 source-sans-bold",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h2": 6
+    },
+    "sample": "Wärmepumpe in der Modernisierung und im Neubau"
+   },
+   {
+    "key": "18/24 400 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "button": 2,
+     "span": 4
+    },
+    "sample": "Zur Wärmepumpe"
+   },
+   {
+    "key": "18/21.6 700 source-sans-bold",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "Starten Sie jetzt mit Ihrer neuen Energielösung"
+   },
+   {
+    "key": "14/18 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "li": 5
+    },
+    "sample": "Zukunftssichere Luft-Wasser-Technologie mit hochwertigen Komponenten"
+   },
+   {
+    "key": "20/30 400 source-sans-semi",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "span": 3
+    },
+    "sample": "1"
+   },
+   {
+    "key": "16/19 700 source-sans-bold",
+    "fontSize": 16,
+    "lineHeight": 19,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "Kontaktformular"
+   },
+   {
+    "key": "28/32 700 source-sans-bold",
+    "fontSize": 28,
+    "lineHeight": 32,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 1,
+     "h3": 1
+    },
+    "sample": "Energielösungen intelligent vernetzen"
+   },
+   {
+    "key": "18/50 400 source-sans-semi",
+    "fontSize": 18,
+    "lineHeight": 50,
+    "fontWeight": "400",
+    "fontFamily": "source-sans-semi",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "label": 2
+    },
+    "sample": "Tarife & Angebote"
+   },
+   {
+    "key": "12/18 400 Roboto",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 1,
+     "div": 1
+    },
+    "sample": "energieloesung@mainova.de"
+   },
+   {
+    "key": "24/24 700 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Wärmepumpe für zu Hause"
+   },
+   {
+    "key": "24/28.8 700 source-sans-bold",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "700",
+    "fontFamily": "source-sans-bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Produktteam Energielösung"
+   },
+   {
+    "key": "18/20.7 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 20.7,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   },
+   {
+    "key": "16/24 400 Roboto",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "E-Mail"
+   },
+   {
+    "key": "14/16.1 400 Roboto",
+    "fontSize": 14,
+    "lineHeight": 16.1,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Zusätzliche Informationen verfügbar"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 44, 119)",
+    "n": 32
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 29
+   },
+   {
+    "color": "rgb(77, 77, 77)",
+    "n": 16
+   },
+   {
+    "color": "rgb(216, 33, 48)",
+    "n": 6
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 2
+   },
+   {
+    "color": "rgb(0, 151, 211)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 16,
+   "right": 16,
+   "content": 328,
+   "leftCommon": {
+    "x": 16,
+    "n": 28
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":68,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":""},
+  {"i":1,"region":"main","y":68,"h":463,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div#117072.container--full-width","firstText":"Wärmepumpe für zu Hause"},
+  {"i":2,"region":"main","y":531,"h":1188,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#117242.container.container--grey","firstText":"Wärmepumpe in der Modernisierung und im Neubau"},
+  {"i":3,"region":"main","y":1718,"h":1420,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#117354.container.container--white","firstText":"Schnell und einfach zur zukunftssicheren Heizlösung"},
+  {"i":4,"region":"main","y":3139,"h":698,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#168174.container.container--grey","firstText":"Energielösungen intelligent vernetzen"},
+  {"i":5,"region":"main","y":3837,"h":995,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#117250.container.container--white","firstText":"So funktioniert die Wärmepumpe"},
+  {"i":6,"region":"main","y":4811,"h":74,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":20,"selectorHint":"div#168410.container.container-negative-padding","firstText":"Jetzt Beratung anfragen"},
+  {"i":7,"region":"main","y":4885,"h":1445,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#118022.container.container--grey","firstText":"Häufig gestellte Fragen zur Wärmepumpe"},
+  {"i":8,"region":"main","y":6331,"h":677,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#142204.container.container--white","firstText":"Stromtarif speziell für Wärmepumpen mit eigenem Zähler"},
+  {"i":9,"region":"main","y":7008,"h":574,"background":"rgb(240, 245, 247)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#168046.container.container--grey","firstText":"Wir beraten Sie zu intelligenten Energielösungen!"},
+  {"i":10,"region":"main","y":7582,"h":1359,"background":"rgb(255, 255, 255)","paddingTop":36,"paddingBottom":36,"selectorHint":"div#168290.container.container--white","firstText":"Photovoltaik für zu Hause"},
+  {"i":11,"region":"footer","y":8941,"h":1424,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"Für Zuhause"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Mainova (Link zur Startseite)","x":9,"y":14,"w":100,"h":28,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[87,24],"src":"https://www.mainova.de/resource/crblob/100574/224e25bf80e7a932c8f1cb892d2f5988/mainova-logo-2-svg-data.svg","href":"/de"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":201,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":241,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":281,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":318,"y":18,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Mann und Kind spielen auf der Terrasse ihres Einfamilienhauses, das mit einer W…","x":0,"y":68,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[320,180],"src":"https://www.mainova.de/resource/image/119768/landscape_ratio16x9/320/180/48ce812eb6fea2668dcfc4eaa18100c1/93EE51ECEE03DD51FF7F4B2A126AC50E/buehne-waermepumpe-viessmann.avif","href":"/de/loesungen/beratungsanfrage-energieloesung"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Wärmepumpe für zu Hause","x":38,"y":273,"w":284,"h":24,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Zukunftssicher heizen – auch als Komplettangebot für Wärme, PV-Strom, Speicher …","x":32,"y":331,"w":296,"h":60,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt Beratung anfragen","x":74,"y":425,"w":212,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/de/loesungen/beratungsanfrage-energieloesung"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Wärmepumpe in der Modernisierung und im Neubau","x":16,"y":567,"w":328,"h":109,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Starten Sie jetzt mit Ihrer neuen Energielösung","x":16,"y":685,"w":328,"h":43,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Sie suchen eine moderne Alternative oder fortschrittliche Ergänzung zu Ihrer Öl…","x":16,"y":742,"w":328,"h":300,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":13},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ihre neue Wärmepumpe","x":16,"y":1092,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Zukunftssichere Luft-Wasser-Technologie mit hochwertigen Komponenten","x":46,"y":1130,"w":298,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Kostenfreies und unverbindliches Beratungsgespräch","x":46,"y":1178,"w":298,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Regionale Wertschöpfung: Fachpartner aus der Region für Planung, Installation u…","x":46,"y":1226,"w":298,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Individualisierung Ihres Vorhabens und handwerklich einwandfreie Umsetzung","x":46,"y":1274,"w":298,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Alles aus einer Hand: auf Wunsch als Komplettangebot für Wärme, PV-Strom, Speic…","x":46,"y":1322,"w":298,"h":60,"fontFamily":"Roboto","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Für wen eignet sich diese Lösung? Das Angebot eignet sich für Besitzer von Ein-…","x":16,"y":1402,"w":328,"h":100,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Hinweis zur Heizungsförderung: Nach der Bundesförderung für effiziente Gebäude …","x":16,"y":1522,"w":328,"h":120,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":6},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Schnell und einfach zur zukunftssicheren Heizlösung","x":16,"y":1754,"w":328,"h":109,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Grafik von blauen beschriebenen Blättern und einen Stift in weißem Kreis auf gr…","x":31,"y":1893,"w":225,"h":127,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[250,140],"src":"https://www.mainova.de/resource/image/107316/landscape_ratio16x9/250/140/1695dc0d61d0a464180b2845310af542/1E7D3DB46AB7BD79141AEE9A875CE6CF/icon-stepmodule-vertrag.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"1","x":34,"y":1991,"w":10,"h":30,"fontFamily":"source-sans-semi","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Kontaktformular","x":31,"y":2039,"w":313,"h":19,"fontFamily":"source-sans-bold","fontSize":16,"lineHeight":19,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Jetzt Beratung anfragen! Rufen Sie das Kontaktformular auf und prüfen Sie, ob d…","x":31,"y":2072,"w":313,"h":168,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":8},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt Beratung anfragen!","x":31,"y":2074,"w":153,"h":16,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/loesungen/beratungsanfrage-energieloesung"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Blaue Sprechblase in weißem Kreis auf grauem Hintergrund","x":31,"y":2287,"w":225,"h":127,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[250,140],"src":"https://www.mainova.de/resource/image/120026/landscape_ratio16x9/250/140/d61bb4530f602df530516a1a682ca48/8E40B7C6C1BC962E94A0B5A31481FB13/icon-stepmodule-sprechblase.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"2","x":34,"y":2385,"w":10,"h":30,"fontFamily":"source-sans-semi","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Beratung & Angebot","x":31,"y":2434,"w":313,"h":19,"fontFamily":"source-sans-bold","fontSize":16,"lineHeight":19,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Je nach Wohnort wird sich der zuständige Fachpartner persönlich bei Ihnen melde…","x":31,"y":2467,"w":313,"h":147,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":7},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Blaue Hände in weißem Kreis auf grauem Hintergrund","x":31,"y":2661,"w":225,"h":127,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[250,140],"src":"https://www.mainova.de/resource/image/120020/landscape_ratio16x9/250/140/22b507d1b67886da5be36ba202f82299/5113F7181A369E418A166D609950001A/icon-stepmodule-handschuetteln.avif"},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"3","x":34,"y":2759,"w":10,"h":30,"fontFamily":"source-sans-semi","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Gut zu wissen","x":31,"y":2808,"w":313,"h":19,"fontFamily":"source-sans-bold","fontSize":16,"lineHeight":19,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Seit 2024 müssen sich neue Wärmepumpen vom Netzbetreiber steuern lassen. Dafür …","x":31,"y":2841,"w":313,"h":171,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":8},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt Beratung anfragen","x":16,"y":3059,"w":328,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/loesungen/beratungsanfrage-energieloesung"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Logos von EWR One, Lorenz Energie, Naturwärme, Betz Technik","x":0,"y":3175,"w":360,"h":240,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[738,492],"src":"https://www.mainova.de/resource/image/170504/landscape_ratio3x2/738/492/c49266cefc3c7f0439baf530cbf60732/B637ED01432BAA35030139C62B4F8599/highlight-teaser-partnerlogo-neu.avif","href":"/de/loesungen/beratungsanfrage-energieloesung"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Energielösungen intelligent vernetzen","x":16,"y":3447,"w":328,"h":64,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Das Zuhause intelligent vernetzen. Aus Photovoltaik plus Speicher, einer Wärmep…","x":16,"y":3521,"w":328,"h":168,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":8},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt Beratung anfragen","x":16,"y":3725,"w":212,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/loesungen/beratungsanfrage-energieloesung"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"So funktioniert die Wärmepumpe","x":16,"y":3873,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Im Gegensatz zu anderen Heizsystemen verbrennen Wärmepumpen keine fossilen Ener…","x":16,"y":3972,"w":328,"h":444,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(77, 77, 77)","lines":22},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":81,"y":4392,"w":24,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":16.1,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":null,"text":"Wärmepumpe Viessmann Vitocal an einer Häuserwand.","x":16,"y":4480,"w":328,"h":271,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,569],"src":"https://www.mainova.de/img/scale/119058/690/2b8aa47e28e041b5f331b1ba1a16f770/9D0E64817ED658F5AB4299597CF5F244/bild-vitocal-neu.avif"},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt Beratung anfragen","x":16,"y":4821,"w":328,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/loesungen/beratungsanfrage-energieloesung"},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Häufig gestellte Fragen zur Wärmepumpe","x":16,"y":4921,"w":328,"h":75,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":2},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Zur Wärmepumpe","x":21,"y":5032,"w":318,"h":49,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Zu Förderungen","x":21,"y":5089,"w":318,"h":49,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Wer ist mein Vertragspartner für die Wärmepumpenlösung?","x":49,"y":5193,"w":262,"h":81,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":5217,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Was muss ich vor der Planung meines Vorhabens beachten?","x":49,"y":5324,"w":262,"h":81,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":5348,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Wie effizient sind Wärmepumpen? Wie hoch ist ihr Verbrauch?","x":49,"y":5455,"w":262,"h":81,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":5479,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Was sind die Vorteile einer Luft-Wasser-Wärmepumpe?","x":49,"y":5586,"w":262,"h":81,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":5610,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Wie hoch sind die Investitionskosten?","x":49,"y":5717,"w":262,"h":54,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":2},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":5728,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Bis zu welcher maximalen Außentemperatur funktioniert eine Luft-Wasser-Wärmepum…","x":49,"y":5821,"w":262,"h":135,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":5},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":5872,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Gibt es bei Mainova einen Stromtarif speziell für Wärmepumpen?","x":49,"y":6006,"w":262,"h":108,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":4},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":6044,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"control","tag":"button","role":"button","text":"Brauche ich einen extra Stromzähler für die Wärmepumpe?","x":49,"y":6164,"w":262,"h":81,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":3},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":6188,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":8,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Stromtarif speziell für Wärmepumpen mit eigenem Zähler","x":16,"y":6367,"w":328,"h":109,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":3},
+  {"section":8,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":16,"y":6505,"w":328,"h":219,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[738,492],"src":"https://www.mainova.de/resource/image/172986/landscape_ratio3x2/738/492/f520947d80cb11fa120517b924045841/5686AB5B9484058222019300276B7757/buehne-waermepumpenstrom-2026.avif","href":"/de/tarife/strom/mainova-strom-waermepumpe"},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Wärmestrom","x":32,"y":6756,"w":296,"h":32,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"Mit einer Wärmepumpe heizen und Preisvorteil sichern: der Tarif mit Preisgarant…","x":32,"y":6798,"w":296,"h":42,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Angebot berechnen","x":32,"y":6876,"w":183,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(216, 33, 48)","lines":1,"href":"/de/tarife/strom/mainova-strom-waermepumpe"},
+  {"section":9,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Wir beraten Sie zu intelligenten Energielösungen!","x":16,"y":7044,"w":328,"h":109,"fontFamily":"source-sans-bold","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 44, 119)","lines":3},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"Sie haben Fragen zu Photovoltaik, Speicher, Wärmepumpe, Wallbox und Co? Wir sin…","x":16,"y":7167,"w":328,"h":63,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 77, 77)","lines":3},
+  {"section":9,"region":"main","kind":"image","tag":"picture","role":null,"text":"Ihr Kontakt zu Mainova","x":108,"y":7260,"w":144,"h":144,"fit":"fill","shape":{"pos":"50% 50%","clip":"circle(70px)"},"natural":[144,144],"src":"https://www.mainova.de/resource/image/23102/portrait_ratio1x1/144/144/970ead067d7200090813e3e3e60a78df/22FFEE47CE4338CA5E652B2E33606B54/kontakt-teaser-mnv.avif"},
+  {"section":9,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Produktteam Energielösung","x":16,"y":7443,"w":328,"h":29,"fontFamily":"source-sans-bold","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1},
+  {"section":9,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":16,"y":7488,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":9,"region":"main","kind":"text","tag":"div","role":null,"text":"E-Mail","x":58,"y":7488,"w":154,"h":24,"fontFamily":"Roboto","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 151, 211)","lines":1},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"energieloesung@mainova.de","x":58,"y":7514,"w":154,"h":14,"fontFamily":"Roboto","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 44, 119)","lines":1,"href":"mailto:energieloesung@mainova.de"},
+  {"section":10,"region":"main","kind":"image","tag":"picture","role":"link","text":"Photovoltaikanlage auf einem Dach","x":16,"y":7618,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/145676/landscape_ratio16x9/690/388/6caf8bc350c4cf9af6665cc99e61c485/1F25FBFD43F08E669D8F6A44F4B7A26D/buehne-photovoltaik.avif","href":"/de/loesungen/photovoltaik-beratung"},
+  {"section":10,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Photovoltaik für zu Hause","x":16,"y":7822,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Es gibt viele gute Gründe, Strom selbst zu erzeugen: Leistungsstarke PV-Module …","x":16,"y":7854,"w":295,"h":100,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":5},
+  {"section":10,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":7974,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/loesungen/photovoltaik-beratung"},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"PV-Strom selbst erzeugen","x":16,"y":7974,"w":189,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/loesungen/photovoltaik-beratung"},
+  {"section":10,"region":"main","kind":"image","tag":"picture","role":"link","text":"mainova-wallbox-buehne-neu","x":16,"y":8054,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/115860/landscape_ratio16x9/690/388/50a6d100547b152323b463d268103ceb/FA1C9D5797CF71C799C438854B81B4FE/mainova-wallbox-buehne-neu.avif","href":"/de/loesungen/elektromobilitaet/wallbox-kaufen"},
+  {"section":10,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Zu Hause laden","x":16,"y":8258,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Jetzt in die Elektromobilität starten: Über unseren Partner The Mobility House …","x":16,"y":8290,"w":295,"h":80,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":4},
+  {"section":10,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":8390,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/loesungen/elektromobilitaet/wallbox-kaufen"},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Private Ladestation","x":16,"y":8390,"w":148,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/loesungen/elektromobilitaet/wallbox-kaufen"},
+  {"section":10,"region":"main","kind":"image","tag":"picture","role":"link","text":"Ein weißes Elektroauto wird an einer Ladestation von Mainova aufgeladen.","x":16,"y":8470,"w":328,"h":185,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[690,388],"src":"https://www.mainova.de/resource/image/151238/landscape_ratio16x9/690/388/2245fae0252c364afbcb2bec92416297/E4F2D63A7AD6C2318CD8A46D3F463BF1/buehne-oeffentlich-laden-neu.avif","href":"/de/loesungen/elektromobilitaet/ladestationen"},
+  {"section":10,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Unterwegs aufladen","x":16,"y":8674,"w":328,"h":22,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":21.6,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Schnell zur nächsten Ladesäule: Mit der Shell Recharge-App laden Sie Ihr Fahrze…","x":16,"y":8706,"w":295,"h":100,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 77, 77)","lines":5},
+  {"section":10,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":8826,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/loesungen/elektromobilitaet/ladestationen"},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Öffentliche Ladesäulen","x":16,"y":8826,"w":171,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(216, 33, 48)","lines":1,"href":"/de/loesungen/elektromobilitaet/ladestationen"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":8986,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Zuhause","x":16,"y":8985,"w":119,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":9031,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/fuer-unternehmen"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Für Unternehmen","x":16,"y":9029,"w":161,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/fuer-unternehmen"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":9075,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Über Mainova","x":16,"y":9074,"w":130,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":9120,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/karriere"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":16,"y":9118,"w":87,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/karriere"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":9164,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":16,"y":9163,"w":163,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/ueber-uns/investor-relations"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":9209,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/ihre-mainova/presse"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Presse","x":16,"y":9207,"w":75,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/ihre-mainova/presse"},
+  {"section":11,"region":"footer","kind":"text","tag":"span","role":null,"text":"Kundenservice","x":16,"y":9272,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"OnlineService","x":16,"y":9316,"w":147,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/onlineservice/dashboard"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQ & Hilfecenter","x":16,"y":9380,"w":171,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/wissenswertes/faq"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Zählerstand erfassen","x":16,"y":9444,"w":194,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login"},
+  {"section":11,"region":"footer","kind":"text","tag":"span","role":null,"text":"Zählerstand übermitteln:","x":16,"y":9520,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"0800 0004263","x":16,"y":9560,"w":129,"h":27,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"tel:08000004263"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":16,"y":9560,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:08000004263"},
+  {"section":11,"region":"footer","kind":"control","tag":"button","role":"button","text":"Zusätzliche Informationen verfügbar","x":151,"y":9560,"w":24,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":20.7,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Mainova Newsletter","x":16,"y":9619,"w":185,"h":44,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/service/weitere-angebote/mainova-newsletter"},
+  {"section":11,"region":"footer","kind":"text","tag":"span","role":null,"text":"Folgen Sie uns auf","x":16,"y":9748,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":12,"y":9788,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/MainovaAG"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":52,"y":9788,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://twitter.com/MainovaService"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":92,"y":9788,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/mainova"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":132,"y":9788,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/mainovaag/"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":172,"y":9788,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.tiktok.com/@mainovaag"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":212,"y":9788,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/mainovaag"},
+  {"section":11,"region":"footer","kind":"text","tag":"span","role":null,"text":"Mainova App","x":16,"y":9843,"w":328,"h":24,"fontFamily":"source-sans-bold","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"image","tag":"picture","role":"link","text":"android","x":16,"y":9883,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90406/de16e8773b4fc92e0a177ad69c39e76b/A4EDDE66695FBAFDFF7D86BE858DA32D/logo-play-store.avif","href":"https://play.google.com/store/apps/details?id=de.mainova.mainova.app"},
+  {"section":11,"region":"footer","kind":"image","tag":"picture","role":"link","text":"apple","x":154,"y":9883,"w":122,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[432,128],"src":"https://www.mainova.de/img/raw/90408/369be46f6cd51f3901e7cc602ffbb27f/20BC2A8D6D647D74A11E2C495CF4F2E1/logo-apple-store.avif","href":"https://apps.apple.com/de/app/mainova-app/id1590992330"},
+  {"section":11,"region":"footer","kind":"text","tag":"label","role":null,"text":"Tarife & Angebote","x":16,"y":9993,"w":328,"h":50,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"text","tag":"label","role":null,"text":"Services & Informationen","x":16,"y":10043,"w":328,"h":51,"fontFamily":"source-sans-semi","fontSize":18,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Mainova AG","x":16,"y":10323,"w":107,"h":18,"fontFamily":"Roboto","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":10161,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/impressum"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":8,"y":10161,"w":94,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/impressum"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":114,"y":10161,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/datenschutz"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz","x":114,"y":10161,"w":102,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/datenschutz"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":10207,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vertrag kündigen","x":8,"y":10207,"w":130,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":150,"y":10207,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"● Vertrag widerrufen ●","x":150,"y":10207,"w":166,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/service/services-ohne-login/widerrufsformular"},
+  {"section":11,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":8,"y":10253,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/barrierefreiheit"},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Barrierefreiheit","x":8,"y":10253,"w":116,"h":24,"fontFamily":"Roboto","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 44, 119)","lines":1,"href":"/de/barrierefreiheit"}
+ ]
+}

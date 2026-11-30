@@ -1,0 +1,156 @@
+{
+  "a": "stardust/replica/gates/all-360/de-kontakt-zugangsdaten-anfordern/origin.png",
+  "b": "stardust/replica/gates/all-360/de-kontakt-zugangsdaten-anfordern/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3832,
+    "mode": "overlap"
+  },
+  "heightDelta": -60,
+  "differingPixels": 120528,
+  "pct": 8.74,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-kontakt-zugangsdaten-anfordern/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.47,
+  "textBoxes": 60,
+  "textPixels": 197781,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 16.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13.3
+    },
+    {
+      "y0": 3500,
+      "y1": 3832,
+      "pct": 21.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.51,
+    "differingPixels": 35199,
+    "compared": {
+      "width": 360,
+      "height": 3892,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1292,
+        "shift": 8,
+        "cumulative": 8
+      },
+      {
+        "y": 1575,
+        "shift": 28,
+        "cumulative": 36
+      },
+      {
+        "y": 2331,
+        "shift": 24,
+        "cumulative": 60
+      }
+    ],
+    "maxOffset": 60,
+    "totalShift": 60,
+    "insertedRows": 60,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.1,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 9.4,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.2,
+        "unaligned": 16.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 3500,
+        "y1": 3832,
+        "pct": 0,
+        "unaligned": 21.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-kontakt-zugangsdaten-anfordern/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 38,
+    "totalShift": 60,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 60px total — +8px at y=1292, +28px at y=1575, +24px at y=2331 (bound 38px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/kontakt/zugangsdaten-anfordern"
+  }
+}

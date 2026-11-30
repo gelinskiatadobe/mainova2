@@ -1,0 +1,97 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T22:33:38.291Z",
+  "url": "https://www.mainova.de/de/wohnungswirtschaft/hausverwaltungen",
+  "width": 1440,
+  "vh": 900,
+  "height": 7666,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7851,
+    "pct": 9.6,
+    "heightDelta": 185
+  },
+  "captures": 2,
+  "heights": [
+    7666,
+    7583
+  ],
+  "noiseFloor": 6.97,
+  "heightSpread": 83,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1952,
+      "h": 36,
+      "pct": 2.1
+    },
+    {
+      "y": 4412,
+      "h": 336,
+      "pct": 38.2
+    },
+    {
+      "y": 5072,
+      "h": 436,
+      "pct": 12.4
+    },
+    {
+      "y": 5552,
+      "h": 76,
+      "pct": 17.9
+    },
+    {
+      "y": 5652,
+      "h": 376,
+      "pct": 15.9
+    },
+    {
+      "y": 6052,
+      "h": 1531,
+      "pct": 100
+    }
+  ],
+  "variableShare": 36.81,
+  "maskArg": "1952:36,4412:336,5072:436,5552:76,5652:376,6052:1531",
+  "stable": false,
+  "reason": "heights 7666 vs 7583",
+  "frozenAt": "2026-11-23T22:34:33.374Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

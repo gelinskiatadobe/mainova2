@@ -1,0 +1,719 @@
+{
+  "slug": "de",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "stage",
+    "tariff-calculator",
+    "facts",
+    "awards",
+    "duo",
+    "blog-teaser",
+    "contact",
+    "floatnav"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "stage",
+    "calc-band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "floatnav"
+  ],
+  "canonShas": {
+    "header": "f95036645b38",
+    "footer": "4b9c4d9e2309",
+    "css": "55896c60ffc3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Mainova AG – Bundesweite Energieversorgung aus Frankfurt",
+    "description": "Mainova: Wir versorgen Privathaushalte und Unternehmen zuverlässig mit Strom, Erdgas, Wasser und Wärme. Zu den Tarifen und Dienstleistungen!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Mainova AG – Bundesweite Energieversorgung aus Frankfurt",
+    "description": "Mainova: Wir versorgen Privathaushalte und Unternehmen zuverlässig mit Strom, Erdgas, Wasser und Wärme. Zu den Tarifen und Dienstleistungen!",
+    "url": "https://www.mainova.de/de/"
+  },
+  "migratedAt": "2026-11-23T13:24:58Z",
+  "designMdSha": "6e3935d81524",
+  "designJsonSha": "518176fda2cd",
+  "sourceCurrentSha": "87b10bb39b9c",
+  "sourceProposedSha": "74f8b69c4d3a",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content/de/index.html = content/index.html byte-identical except media scope /media/de/; captures de.json vs index.json identical headings/links, body differs only by dropped chatbot widget"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 68,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/fuer-unternehmen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wohnungswirtschaft",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/karriere-verteiler",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fuer-unternehmen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wohnungswirtschaft",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/karriere-verteiler",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/tarife/strom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/tarife/strom/mainova-strom-direkt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/mainova-strom-extra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/solarstrom-fuer-mieter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/autostrom",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/mainova-strom-kombi",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/mainova-strom-classic",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/ersatzversorgung-strom",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/mainova-oeko-option",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/mainova-strom-waermepumpe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom/dynamischer-tarif",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/erdgas",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/tarife/erdgas/mainova-erdgas-direkt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/erdgas/mainova-erdgas-extra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/erdgas/mainova-erdgas-classic",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/erdgas/ersatzversorgung-erdgas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/erdgas/mainova-erdgas-balance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/waerme",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/tarife/waerme/anschlussleistung-fuer-fernwaerme",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/mainova-aqua-classic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/tarife/mainova-aqua-classic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/tarife",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/elektromobilitaet",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/elektromobilitaet/wallbox-kaufen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/loesungen/elektromobilitaet/ladestationen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/loesungen/elektromobilitaet/thg-quote-verkaufen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/loesungen/photovoltaik-beratung",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/photovoltaik-beratung",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/waermepumpe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/waermepumpe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/energieausweis-erstellen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/energieausweis-erstellen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/energieberater-finden",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/energieberater-finden",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/home-energy-management-system",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/home-energy-management-system",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/kundenservice-online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/kundenservice-online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/services-ohne-login",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/services-ohne-login/mainova-abschlagsrechner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/chatbot",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/notruf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/kuendigung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/zahlung-und-bankverbindung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/steuerbare-verbrauchseinrichtungen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/paragraph-22-enfg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-vor-ort",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/servicecenter",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/services-vor-ort/main-info-mobil",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-vor-ort/sicherheit-an-der-haustuer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/weitere-angebote",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/weitere-angebote/freundschaftswerbung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-pulse",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-newsletter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/podcast",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/podcast",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/energie-kompakt",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/energie-kompakt",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/faq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/faq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/preisfakten",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/energiesparen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/hilfsangebote",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/rechnungserklaerung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/stromzaehler-gaszaehler-ablesen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/foerdermittelauskunft",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/wasserqualitaet-und-wasserhaerte-mainova-trinkwasser",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/mainova-service-pin",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/marktlokations-id",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/onlineservice/uc03/zaehlerstand",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/uc01/ihre-abschlagsplaene",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/uc21/dokumente",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/uc28/meine-kundendaten",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/uc50-1/zaehlerstand-erfassen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/faq/erklaervideo-zum-onlineservice-63536",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/uc10-1/registrierung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/uc12-1/zugangsdaten-anfordern",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/chatbot",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/uc50-1/zaehlerstand-erfassen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/faq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/suche?query=",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/engagement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife#142728",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog/energieversorgung/versorgungssicherheit-93946",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/es-geht-voran-energiezukunft-in-frankfurt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/waerme-stromversorgung/fernwaerme",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/preisfakten",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/preisfakten",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog/regionales-engagement/start-ins-neue-ausbildungsjahr-125348",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/privatkunden-blog/energieversorgung/digitale-services-89508",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-newsletter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-newsletter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/onlineservice/dashboard",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/faq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/onlineservice/dashboard",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fuer-unternehmen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova/karriere",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/investor-relations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/presse",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/onlineservice/dashboard",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/faq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/services-ohne-login/zaehlerstandserfassung-ohne-login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/mainova-newsletter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tarife/strom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/tarife/erdgas",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/elektromobilitaet",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/loesungen/energieausweis-erstellen",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihr-stromanbieter-in-ihrer-region",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/wissenswertes/podcast",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/ratgeber/strom-gas-anmelden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/weitere-angebote/freundschaftswerbung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/stromkennzeichnung-der-mainova-strommix-im-ueberblick",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/profil/versorgungsbedingungen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/notruf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/chatbot",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihre-mainova/ueber-uns/profil/compliance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/impressum",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/datenschutz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/service/services-ohne-login/kuendigung/kuendigungsformular-kurz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/service/services-ohne-login/widerrufsformular",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/barrierefreiheit",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "de/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/_meta.json",
+  "driverVersion": "1"
+}

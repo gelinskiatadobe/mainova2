@@ -1,0 +1,1026 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-23T18:04:50.547Z",
+  "tol": 4,
+  "n": 6,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mainova.de/de/fuer-unternehmen/blog",
+  "at": "2026-11-23T17:47:54.659Z",
+  "docH": 6006
+ },
+ "eds": {
+  "url": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog",
+  "at": "2026-11-23T18:04:50.480Z",
+  "docH": 5914
+ },
+ "results": [
+  {
+   "sel": ".module-teaser-two-col__item=.duo .duo-item, .duo-light .duo-light-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".module-article__item=.blog-teaser .blog-teaser-item",
+   "family": null,
+   "required": true,
+   "originMatches": 13,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.module-article.module-article-oneitem > div.module-article__wrapper > div.module-article__item"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 352,
+        "h": 235
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 189,
+       "dw": 11,
+       "dh": -216,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:geschäftsfrau, die den thermostat im bür",
+       "role": "image",
+       "text": "geschäftsfrau, die den thermostat im büro einstellt",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 352,
+        "h": 235
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 11,
+       "dh": -31,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 384,
+        "y": 89,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": -384,
+       "dy": 179,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "energieeffizienz",
+       "boxed": false,
+       "x": 384,
+       "y": 0,
+       "w": 115,
+       "h": 18,
+       "absY": 1161,
+       "hidden": false,
+       "fs": 15,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 151, 211)",
+       "bg": null,
+       "position": "static",
+       "key": "text:energieeffizienz"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3.module-article__item-headline",
+       "text": "efficiency first! tipps zur senkung des energieverbrauchs",
+       "boxed": false,
+       "x": 384,
+       "y": 28,
+       "w": 556,
+       "h": 53,
+       "absY": 1189,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "700",
+       "color": "rgb(0, 44, 119)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:efficiency first! tipps zur senkung des "
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "06.11.2026",
+       "boxed": false,
+       "x": 384,
+       "y": 105,
+       "w": 556,
+       "h": 21,
+       "absY": 1266,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(171, 171, 171)",
+       "bg": null,
+       "position": "static",
+       "key": "text:06.11.2026"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "jede kilowattstunde, die nicht gebraucht wird, reduziert ene",
+       "boxed": false,
+       "x": 384,
+       "y": 140,
+       "w": 500,
+       "h": 80,
+       "absY": 1301,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:jede kilowattstunde, die nicht gebraucht"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 189,
+       "w": 363,
+       "h": 19,
+       "absY": 4294,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#aktuelle-veranstaltungen",
+       "text": "aktuelle veranstaltungen",
+       "boxed": false,
+       "x": 0,
+       "y": 224,
+       "w": 363,
+       "h": 34,
+       "absY": 4329,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(0, 44, 119)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:aktuelle veranstaltungen"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "tauschen sie sich vor ort auf messen und veranstaltungen mit",
+       "boxed": false,
+       "x": 0,
+       "y": 282,
+       "w": 326,
+       "h": 80,
+       "absY": 4387,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:tauschen sie sich vor ort auf messen und"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.arrow-link",
+       "text": "veranstaltungen",
+       "boxed": false,
+       "x": 0,
+       "y": 382,
+       "w": 130,
+       "h": 24,
+       "absY": 4487,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:veranstaltungen"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 382,
+       "w": 24,
+       "h": 24,
+       "absY": 4487,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 250,
+       "y": 1161,
+       "w": 940,
+       "h": 235
+      },
+      "eds": {
+       "x": 144,
+       "y": 4105,
+       "w": 363,
+       "h": 437
+      },
+      "dx": -106,
+      "dy": 2944,
+      "dw": -577,
+      "dh": 202
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 5,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.module-article.module-article-oneitem > div.module-article__wrapper > div.module-article__item"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 352,
+        "h": 235
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 189,
+       "dw": 11,
+       "dh": -216,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:mainova power active – strom für großunt",
+       "role": "image",
+       "text": "mainova power active – strom für großunternehmen",
+       "edsText": "stromtarife für gewerbe, mittelstand, großunternehmen und im",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 352,
+        "h": 235
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 11,
+       "dh": -31,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 384,
+        "y": 62,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": -384,
+       "dy": 206,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "energieerzeugung",
+       "boxed": false,
+       "x": 384,
+       "y": 0,
+       "w": 130,
+       "h": 18,
+       "absY": 1436,
+       "hidden": false,
+       "fs": 15,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 151, 211)",
+       "bg": null,
+       "position": "static",
+       "key": "text:energieerzeugung"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3.module-article__item-headline",
+       "text": "rechenzentren als wärmequelle",
+       "boxed": false,
+       "x": 384,
+       "y": 28,
+       "w": 556,
+       "h": 26,
+       "absY": 1464,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "700",
+       "color": "rgb(0, 44, 119)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:rechenzentren als wärmequelle"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "16.10.2026",
+       "boxed": false,
+       "x": 384,
+       "y": 78,
+       "w": 556,
+       "h": 21,
+       "absY": 1514,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(171, 171, 171)",
+       "bg": null,
+       "position": "static",
+       "key": "text:16.10.2026"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "abwärme ist eine strategisch wertvolle energiequelle. sie ka",
+       "boxed": false,
+       "x": 384,
+       "y": 113,
+       "w": 500,
+       "h": 80,
+       "absY": 1549,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:abwärme ist eine strategisch wertvolle e"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 189,
+       "w": 363,
+       "h": 19,
+       "absY": 4294,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#mediathek-für-unternehmen",
+       "text": "mediathek für unternehmen",
+       "boxed": false,
+       "x": 0,
+       "y": 224,
+       "w": 363,
+       "h": 34,
+       "absY": 4329,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(0, 44, 119)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:mediathek für unternehmen"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "aktuelle themen aus der energiebranche: co -bepreisung, mark",
+       "boxed": false,
+       "x": 0,
+       "y": 282,
+       "w": 326,
+       "h": 65,
+       "absY": 4387,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:aktuelle themen aus der energiebranche: "
+      },
+      {
+       "role": "text",
+       "tag": "sub",
+       "sel": "sub",
+       "text": "2",
+       "boxed": false,
+       "x": 280,
+       "y": 289,
+       "w": 7,
+       "h": 14,
+       "absY": 4395,
+       "hidden": false,
+       "fs": 12,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:2"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.arrow-link",
+       "text": "kompakte informationen",
+       "boxed": false,
+       "x": 0,
+       "y": 366,
+       "w": 183,
+       "h": 24,
+       "absY": 4472,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:kompakte informationen"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 366,
+       "w": 24,
+       "h": 24,
+       "absY": 4472,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 250,
+       "y": 1436,
+       "w": 940,
+       "h": 235
+      },
+      "eds": {
+       "x": 539,
+       "y": 4105,
+       "w": 363,
+       "h": 437
+      },
+      "dx": 289,
+      "dy": 2669,
+      "dw": -577,
+      "dh": 202
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 6,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.module-article.module-article-oneitem > div.module-article__wrapper > div.module-article__item"
+     },
+     "eds": {
+      "path": "div.blog-teaser-wrapper > div.blog-teaser.white > article.blog-teaser-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 352,
+        "h": 235
+       },
+       "eds": {
+        "x": 0,
+        "y": 189,
+        "w": 363,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 189,
+       "dw": 11,
+       "dh": -216,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:menschen in einem meeting und im vorderg",
+       "role": "image",
+       "text": "menschen in einem meeting und im vordergrund pflanzen",
+       "edsText": "bild_teaser_blogseite",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 352,
+        "h": 235
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 363,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 11,
+       "dh": -31,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "box:div.module-article__item-separator#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 384,
+        "y": 62,
+        "w": 32,
+        "h": 2
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 32,
+        "h": 2,
+        "sel": "div.blog-teaser-rule",
+        "role": "box"
+       },
+       "dx": -384,
+       "dy": 206,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "energiepolitik",
+       "boxed": false,
+       "x": 384,
+       "y": 0,
+       "w": 100,
+       "h": 18,
+       "absY": 1710,
+       "hidden": false,
+       "fs": 15,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 151, 211)",
+       "bg": null,
+       "position": "static",
+       "key": "text:energiepolitik"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3.module-article__item-headline",
+       "text": "green energy summit 2026",
+       "boxed": false,
+       "x": 384,
+       "y": 28,
+       "w": 556,
+       "h": 26,
+       "absY": 1738,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "700",
+       "color": "rgb(0, 44, 119)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:green energy summit 2026"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "13.08.2026",
+       "boxed": false,
+       "x": 384,
+       "y": 78,
+       "w": 556,
+       "h": 21,
+       "absY": 1789,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(171, 171, 171)",
+       "bg": null,
+       "position": "static",
+       "key": "text:13.08.2026"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "voll positiver energie in die zukunft: welche strategischen ",
+       "boxed": false,
+       "x": 384,
+       "y": 113,
+       "w": 500,
+       "h": 100,
+       "absY": 1824,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:voll positiver energie in die zukunft: w"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 189,
+       "w": 363,
+       "h": 19,
+       "absY": 4294,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#geschäftskunden-blog",
+       "text": "geschäftskunden blog",
+       "boxed": false,
+       "x": 0,
+       "y": 224,
+       "w": 363,
+       "h": 34,
+       "absY": 4329,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(0, 44, 119)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:geschäftskunden blog"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "kompakt informiert: wissenswertes zur energieversorgung in u",
+       "boxed": false,
+       "x": 0,
+       "y": 282,
+       "w": 326,
+       "h": 40,
+       "absY": 4387,
+       "hidden": false,
+       "fs": 14,
+       "lh": 20,
+       "fw": "400",
+       "color": "rgb(77, 77, 77)",
+       "bg": null,
+       "position": "static",
+       "key": "text:kompakt informiert: wissenswertes zur en"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.arrow-link",
+       "text": "energieversorgung im blick",
+       "boxed": false,
+       "x": 0,
+       "y": 342,
+       "w": 197,
+       "h": 24,
+       "absY": 4447,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:energieversorgung im blick"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 342,
+       "w": 24,
+       "h": 24,
+       "absY": 4447,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(216, 33, 48)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 250,
+       "y": 1710,
+       "w": 940,
+       "h": 235
+      },
+      "eds": {
+       "x": 933,
+       "y": 4105,
+       "w": 363,
+       "h": 437
+      },
+      "dx": 683,
+      "dy": 2395,
+      "dw": -577,
+      "dh": 202
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 5,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".module-trust__item=.awards .awards-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 0,
+  "off": 9,
+  "hidden": 0,
+  "missing": 12,
+  "errors": 2,
+  "requiredOff": 21
+ }
+}

@@ -1,0 +1,201 @@
+{
+  "a": "stardust/replica/gates/all-360/de-mainova-plus-teilnahmebedingungen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-mainova-plus-teilnahmebedingungen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6325,
+    "mode": "overlap"
+  },
+  "heightDelta": -4,
+  "differingPixels": 214693,
+  "pct": 9.43,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-mainova-plus-teilnahmebedingungen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.78,
+  "textBoxes": 267,
+  "textPixels": 857208,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 12.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 11.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 10.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 11.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6325,
+      "pct": 5.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.07,
+    "differingPixels": 1488,
+    "compared": {
+      "width": 360,
+      "height": 6329,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 261,
+        "shift": 4,
+        "cumulative": 4
+      }
+    ],
+    "maxOffset": 4,
+    "totalShift": 4,
+    "insertedRows": 4,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 12.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6325,
+        "pct": 0,
+        "unaligned": 5.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-mainova-plus-teilnahmebedingungen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 63,
+    "totalShift": 4,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/mainova-plus-teilnahmebedingungen"
+  }
+}

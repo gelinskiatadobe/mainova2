@@ -1,0 +1,127 @@
+{
+  "slug": "de-strom-muenchen",
+  "type": "city",
+  "renderBranch": "A'",
+  "template": "de-stromanbieter-berlin",
+  "modules": [
+    "stage",
+    "teaser",
+    "floatnav",
+    "metadata",
+    "imgtext",
+    "tariff-calculator",
+    "awards",
+    "blog-teaser"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "534598da2521",
+    "footer": "736a7ff44f02",
+    "css": "55896c60ffc3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Stromanbieter in München gesucht? Jetzt zu Mainova wechseln!",
+    "description": "Als bundesweiter Energiedienstleister beliefern wir auch München mit Strom: ✓ Faire Versorgung ✓ Attraktive Zusatzleistungen ► Hier Tarife vergleichen",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Stromanbieter in München gesucht? Jetzt zu Mainova wechseln!",
+    "description": "Als bundesweiter Energiedienstleister beliefern wir auch München mit Strom: ✓ Faire Versorgung ✓ Attraktive Zusatzleistungen ► Hier Tarife vergleichen",
+    "url": "https://www.mainova.de/de/strom-muenchen"
+  },
+  "migratedAt": "2026-11-23T14:06:40Z",
+  "designMdSha": "6e3935d81524",
+  "designJsonSha": "518176fda2cd",
+  "sourceCurrentSha": "7b653c23754c",
+  "sourceProposedSha": "bd3aba4b22d8",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-stromanbieter-berlin",
+  "archetypeSha": "0c4a91f30791",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content/de/strom-muenchen.html encoded verbatim from stardust/current/pages/de-strom-muenchen.html (convert: city encoder); published gate content MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "variance-probe": "stardust/.work/rollout/city/variance.json: content-height deltas only, no style family variance except imgtext inline picture (variant float-left)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/80020-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/80020-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/80020-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/80020-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-pulse",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/stromanbieter-berlin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/strom-muenchen/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "de/strom-muenchen/_meta.json",
+  "driverVersion": "1"
+}

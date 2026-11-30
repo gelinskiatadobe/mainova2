@@ -1,0 +1,117 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-24T00:38:59.377Z",
+  "url": "https://www.mainova.de/de/befundpruefung-zaehlerstaende",
+  "width": 2560,
+  "vh": 900,
+  "height": 5721,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5664,
+    "pct": 11.77,
+    "heightDelta": -57
+  },
+  "captures": 2,
+  "heights": [
+    5721,
+    5664
+  ],
+  "noiseFloor": 11.77,
+  "heightSpread": 57,
+  "outside": 0.03,
+  "variable": [
+    {
+      "y": 0,
+      "h": 1528,
+      "pct": 97.5
+    },
+    {
+      "y": 1632,
+      "h": 476,
+      "pct": 11
+    },
+    {
+      "y": 2132,
+      "h": 36,
+      "pct": 0.8
+    },
+    {
+      "y": 2372,
+      "h": 256,
+      "pct": 9.5
+    },
+    {
+      "y": 2692,
+      "h": 176,
+      "pct": 8.3
+    },
+    {
+      "y": 2912,
+      "h": 816,
+      "pct": 33.6
+    },
+    {
+      "y": 3792,
+      "h": 156,
+      "pct": 5.2
+    },
+    {
+      "y": 4012,
+      "h": 396,
+      "pct": 43.3
+    },
+    {
+      "y": 4452,
+      "h": 856,
+      "pct": 100
+    },
+    {
+      "y": 5332,
+      "h": 332,
+      "pct": 98.8
+    }
+  ],
+  "variableShare": 88.77,
+  "maskArg": "0:1528,1632:476,2132:36,2372:256,2692:176,2912:816,3792:156,4012:396,4452:856,5332:332",
+  "stable": false,
+  "reason": "heights 5721 vs 5664",
+  "frozenAt": "2026-11-24T00:39:45.276Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

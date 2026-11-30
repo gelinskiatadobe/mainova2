@@ -1,0 +1,137 @@
+{
+  "slug": "de-stromanbieter-augsburg",
+  "type": "city",
+  "renderBranch": "A'",
+  "template": "de-stromanbieter-berlin",
+  "modules": [
+    "stage",
+    "teaser",
+    "floatnav",
+    "metadata",
+    "imgtext",
+    "tariff-calculator",
+    "awards",
+    "accordion",
+    "blog-teaser"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "534598da2521",
+    "footer": "736a7ff44f02",
+    "css": "55896c60ffc3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Ihr Stromanbieter in Augsburg: einfach zu Mainova wechseln",
+    "description": "Strom in Augsburg von Mainova: ✓ 100 % Ökostrom (Strom aus erneuerbaren Energien gemäß § 3 Nr. 21 EEG) ✓ Einfache Bestellung ► Stromanbieter wechseln",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Ihr Stromanbieter in Augsburg: einfach zu Mainova wechseln",
+    "description": "Strom in Augsburg von Mainova: ✓ 100 % Ökostrom (Strom aus erneuerbaren Energien gemäß § 3 Nr. 21 EEG) ✓ Einfache Bestellung ► Stromanbieter wechseln",
+    "url": "https://www.mainova.de/de/stromanbieter-augsburg"
+  },
+  "migratedAt": "2026-11-23T14:06:40Z",
+  "designMdSha": "6e3935d81524",
+  "designJsonSha": "518176fda2cd",
+  "sourceCurrentSha": "d1769d14cee8",
+  "sourceProposedSha": "de886f04ae82",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-stromanbieter-berlin",
+  "archetypeSha": "0c4a91f30791",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content/de/stromanbieter-augsburg.html encoded verbatim from stardust/current/pages/de-stromanbieter-augsburg.html (convert: city encoder); published gate content MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "variance-probe": "stardust/.work/rollout/city/variance.json: content-height deltas only, no style family variance except imgtext inline picture (variant float-left)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/119346-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/119346-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/119346-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/onlineservice/uc34/tarifergebnis/119346-26808#26808",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihre-mainova/ueber-uns/profil/servicequalitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/wissenswertes/ratgeber/strom-gas-anmelden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/services-ohne-login/umzugshilfe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/plus",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/plus/gemeinsam-durchblicken-online-seminare-von-mainova",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/weitere-angebote/mainova-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/ihr-stromanbieter-in-ihrer-region",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/wissenswertes/privatkunden-blog",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/stromanbieter-augsburg/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "de/stromanbieter-augsburg/_meta.json",
+  "driverVersion": "1"
+}

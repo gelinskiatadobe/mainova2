@@ -1,0 +1,126 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-24T00:48:41.676Z",
+  "url": "https://www.mainova.de/de/energie-fuer-junge-koepfe",
+  "width": 2560,
+  "vh": 900,
+  "height": 4243,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4278,
+    "pct": 10.55,
+    "heightDelta": 35
+  },
+  "captures": 2,
+  "heights": [
+    4243,
+    3487
+  ],
+  "noiseFloor": 23.84,
+  "heightSpread": 756,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 0,
+      "h": 28,
+      "pct": 5
+    },
+    {
+      "y": 832,
+      "h": 36,
+      "pct": 1.8
+    },
+    {
+      "y": 1012,
+      "h": 36,
+      "pct": 1.2
+    },
+    {
+      "y": 1252,
+      "h": 36,
+      "pct": 1.5
+    },
+    {
+      "y": 1732,
+      "h": 176,
+      "pct": 9.1
+    },
+    {
+      "y": 1972,
+      "h": 36,
+      "pct": 11.2
+    },
+    {
+      "y": 2112,
+      "h": 56,
+      "pct": 5.2
+    },
+    {
+      "y": 2192,
+      "h": 136,
+      "pct": 4
+    },
+    {
+      "y": 2352,
+      "h": 36,
+      "pct": 0.7
+    },
+    {
+      "y": 2412,
+      "h": 56,
+      "pct": 1.1
+    },
+    {
+      "y": 2512,
+      "h": 975,
+      "pct": 100
+    }
+  ],
+  "variableShare": 46.09,
+  "maskArg": "0:28,832:36,1012:36,1252:36,1732:176,1972:36,2112:56,2192:136,2352:36,2412:56,2512:975",
+  "stable": false,
+  "reason": "heights 4243 vs 3487",
+  "frozenAt": "2026-11-24T00:49:30.455Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

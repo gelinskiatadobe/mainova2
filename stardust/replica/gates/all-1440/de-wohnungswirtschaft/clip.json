@@ -1,0 +1,67 @@
+{
+ "url": "https://main--67dd1727--aemcoder.aem.page/de/wohnungswirtschaft",
+ "at": "2026-11-24T04:27:46.935Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 5,
+  "offPage": 0,
+  "textNodes": 123,
+  "controls": 78,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.carousel-track",
+   "path": "div.carousel-list > div.carousel-slide > div.carousel-body > p",
+   "text": "wie umfangreich die zusammenarbeit mit mainova sein kann, ze",
+   "cutMin": 25,
+   "cutMax": 29
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.carousel-track",
+   "path": "div.carousel-slide > div.carousel-body > p.carousel-link > a.arrow-link",
+   "text": "referenz gwh immobilien",
+   "cutMin": 29,
+   "cutMax": 29
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.carousel-track",
+   "path": "div.carousel-list > div.carousel-slide > div.carousel-body > h3#energie-für-großkunden",
+   "text": "energie für großkunden",
+   "cutMin": 29,
+   "cutMax": 29
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 54,
+   "textNodes": 166,
+   "controls": 90,
+   "total": 2
+  }
+ }
+}

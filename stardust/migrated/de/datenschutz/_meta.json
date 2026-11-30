@@ -1,0 +1,89 @@
+{
+  "slug": "de-datenschutz",
+  "type": "static",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "page-headline",
+    "duo",
+    "floatnav",
+    "metadata"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "534598da2521",
+    "footer": "736a7ff44f02",
+    "css": "55896c60ffc3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Datenschutz – rechtliche Informationen der Mainova AG",
+    "description": "Hier finden Sie die Datenschutzbestimmungen für die offizielle Webseite der Mainova AG mit allen Hinweisen und Downloads. Infos zum Datenschutz abrufen!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Datenschutz – rechtliche Informationen der Mainova AG",
+    "description": "Hier finden Sie die Datenschutzbestimmungen für die offizielle Webseite der Mainova AG mit allen Hinweisen und Downloads. Infos zum Datenschutz abrufen!",
+    "url": "https://www.mainova.de/de/datenschutz"
+  },
+  "migratedAt": "2026-11-23T17:08:25Z",
+  "designMdSha": "6e3935d81524",
+  "designJsonSha": "518176fda2cd",
+  "sourceCurrentSha": "e07293afc109",
+  "sourceProposedSha": "781a84636340",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.mainova.de/resource/blob/162048/60146dd15554eb491d4ea72c3022303b/datenschutzinformation-mainova-ag-02-ab-24092026-data.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/resource/blob/164794/3952aa3c32af70a93972440416db7295/datenschutzinformation-fuer-geschaeftspartner-data.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/resource/blob/30508/137a42d4d8ec594e3ade0279430cd1af/datenschutz-informationsblatt-videoueberwachung-2024-data.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/mainova-plus-datenschut",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "&nbsp;https://www.taboola.com/policies/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.mainova.de/de/impressum",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.mainova.de/de/service/services-ohne-login/chatbot",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/datenschutz/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "de/datenschutz/_meta.json",
+  "driverVersion": "1"
+}

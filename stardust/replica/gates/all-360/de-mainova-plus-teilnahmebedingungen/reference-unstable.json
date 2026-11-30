@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T17:34:12.120Z",
+  "url": "https://www.mainova.de/de/mainova-plus-teilnahmebedingungen",
+  "width": 360,
+  "vh": 900,
+  "height": 6450,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|700|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 3,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6345,
+    "pct": 17.39,
+    "heightDelta": -105
+  },
+  "captures": 2,
+  "heights": [
+    6450,
+    6325
+  ],
+  "noiseFloor": 17.97,
+  "heightSpread": 125,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 0,
+      "h": 6325,
+      "pct": 99.6
+    }
+  ],
+  "variableShare": 100,
+  "maskArg": "0:6325",
+  "stable": false,
+  "reason": "heights 6450 vs 6325",
+  "frozenAt": "2026-11-23T17:34:50.278Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

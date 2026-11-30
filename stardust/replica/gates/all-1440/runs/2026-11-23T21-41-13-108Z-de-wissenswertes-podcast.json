@@ -1,0 +1,170 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-23T21:41:13.107Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.mainova.de",
+    "eds": "https://main--67dd1727--aemcoder.aem.live",
+    "edsHostOverride": null,
+    "only": [
+      "de-wissenswertes-podcast"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-wissenswertes-podcast",
+      "path": "/de/wissenswertes/podcast",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 24.15,
+      "textPct": 25.57,
+      "heightDelta": 184,
+      "originH": 6156,
+      "edsH": 5972,
+      "alignedPct": 5.45,
+      "alignedUsed": true,
+      "totalShift": 186,
+      "steps": [
+        {
+          "y": 1116,
+          "shift": -86,
+          "cumulative": -86
+        },
+        {
+          "y": 1561,
+          "shift": -76,
+          "cumulative": -162
+        },
+        {
+          "y": 3670,
+          "shift": -21,
+          "cumulative": -183
+        },
+        {
+          "y": 4973,
+          "shift": -1,
+          "cumulative": -184
+        },
+        {
+          "y": 5830,
+          "shift": 1,
+          "cumulative": -183
+        },
+        {
+          "y": 6155,
+          "shift": -1,
+          "cumulative": -184
+        }
+      ],
+      "offsetBound": 62,
+      "offsetTolerance": 307,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 186px total, largest step 86px (strict bound 62px, tolerance 307px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "content MISSING 2 = offscreen carousel slide: h3 'Frankfurter Persönlichkeiten' + its 'Thema …' link are authored (carousel slim white, slide 7) and in the served DOM, but sit outside the carousel viewport at capture (source Splide shows that slide at y 2251). pixel aligned 8.12% (unaligned 26.39%), Δh 258, offsets within roster tolerance, clip 0, HIDDEN 0. Decision: rounds accept-residual (gates/de-wissenswertes-podcast-1440/rounds.json).",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 552,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.06%)",
+      "reference": "stardust/replica/gates/all-1440/de-wissenswertes-podcast",
+      "noiseFloor": 1.06,
+      "variableRows": 552,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:31%",
+        "1500-2000:32.4%",
+        "2000-2500:39.1%",
+        "2500-3000:33.5%",
+        "4500-5000:48.8%",
+        "5000-5500:38.1%",
+        "5500-5972:19.1%"
+      ],
+      "error": null
+    }
+  ]
+}

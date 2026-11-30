@@ -1,0 +1,137 @@
+/*
+ * search-box — source .container-uc .introbox + .onsite-search (/de/suche),
+ * measured at 1440 / 360.
+ */
+main > .section.search-box-container {
+  padding: 0 16px 20px;
+}
+
+.search-box .search-box-head {
+  max-width: 576px;
+  margin: 24px auto 0;
+  padding: 16px 0;
+  text-align: center;
+}
+
+.search-box .search-box-icon {
+  margin-top: 10px;
+  line-height: 0;
+}
+
+.search-box .search-box-icon p {
+  margin: 0;
+}
+
+.search-box .search-box-icon .icon {
+  --icon-size: 36px;
+  --icon-fill-color: var(--color-mainova-newblue);
+
+  display: block;
+  margin: 0 auto;
+}
+
+.search-box .search-box-head :is(h1, h2) {
+  margin: 0;
+  color: var(--color-mainova-blue);
+  font-family: var(--heading-font-family);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.search-box .search-box-form {
+  display: flex;
+  justify-content: center;
+  margin: 36px 0 180px;
+}
+
+.search-box .search-box-field {
+  position: relative;
+  flex: 0 1 auto;
+  width: 100%;
+}
+
+.search-box .search-box-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.search-box .search-box-label p {
+  margin: 0;
+}
+
+.search-box .search-box-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 52px;
+  padding: 15px 25px;
+  border: 2px solid transparent;
+  border-radius: 100px;
+  background-color: var(--color-cararra);
+  color: #000;
+  font-family: var(--body-font-family);
+  font-size: 1rem;
+  line-height: 18.4px;
+}
+
+.search-box .search-box-clear {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 100px;
+  background-color: var(--color-silver-chalice);
+  cursor: pointer;
+}
+
+.search-box .search-box-clear .icon {
+  --icon-size: 24px;
+}
+
+.search-box .search-box-submit {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin-left: 10px;
+  padding: 1px 6px;
+  border: 0;
+  border-radius: 25px;
+  background-color: var(--color-mainova-red);
+  cursor: pointer;
+}
+
+.search-box .search-box-submit .icon {
+  --icon-size: 34px;
+}
+
+@media (width >= 768px) {
+  main > .section.search-box-container {
+    padding: 0 32px 40px;
+  }
+
+  .search-box .search-box-icon .icon {
+    --icon-size: 56px;
+  }
+
+  .search-box .search-box-head :is(h1, h2) {
+    font-size: 3.25rem;
+    line-height: 78px;
+  }
+
+  .search-box .search-box-field {
+    width: 500px;
+  }
+}

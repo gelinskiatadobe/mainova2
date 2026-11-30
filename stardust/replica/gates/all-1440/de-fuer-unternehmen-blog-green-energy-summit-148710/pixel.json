@@ -1,0 +1,237 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-fuer-unternehmen-blog-green-energy-summit-148710/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-fuer-unternehmen-blog-green-energy-summit-148710/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6628,
+    "mode": "overlap"
+  },
+  "heightDelta": -18,
+  "differingPixels": 494962,
+  "pct": 5.19,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-blog-green-energy-summit-148710/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.59,
+  "textBoxes": 253,
+  "textPixels": 1527284,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 13.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.7
+    },
+    {
+      "y0": 6500,
+      "y1": 6628,
+      "pct": 15.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.69,
+    "differingPixels": 162654,
+    "compared": {
+      "width": 1440,
+      "height": 6672,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2133,
+        "shift": -9,
+        "cumulative": -9
+      },
+      {
+        "y": 2363,
+        "shift": 9,
+        "cumulative": 0
+      },
+      {
+        "y": 2410,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2795,
+        "shift": 6,
+        "cumulative": 5
+      },
+      {
+        "y": 4316,
+        "shift": -16,
+        "cumulative": -11
+      },
+      {
+        "y": 4836,
+        "shift": 29,
+        "cumulative": 18
+      }
+    ],
+    "maxOffset": 18,
+    "totalShift": 70,
+    "insertedRows": 44,
+    "deletedRows": 26,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 8.4,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.3,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.3,
+        "unaligned": 5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 7.5,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 6500,
+        "y1": 6628,
+        "pct": 0,
+        "unaligned": 15.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-fuer-unternehmen-blog-green-energy-summit-148710/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 66,
+    "totalShift": 70,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 70px total — −9px at y=2133, +9px at y=2363, −1px at y=2410, +6px at y=2795, −16px at y=4316, +29px at y=4836 (bound 66px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--67dd1727--aemcoder.aem.page/de/fuer-unternehmen/blog/green-energy-summit-148710"
+  }
+}

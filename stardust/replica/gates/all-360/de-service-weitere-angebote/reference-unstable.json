@@ -1,0 +1,136 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-23T21:03:15.011Z",
+  "url": "https://www.mainova.de/de/service/weitere-angebote",
+  "width": 360,
+  "vh": 900,
+  "height": 6843,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [
+    "Roboto"
+  ],
+  "deadFaces": [
+    "roboto|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      5500,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6843,
+    "pct": 1.66,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6843,
+    6843
+  ],
+  "noiseFloor": 1.66,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 312,
+      "h": 136,
+      "pct": 14.8
+    },
+    {
+      "y": 852,
+      "h": 116,
+      "pct": 16.3
+    },
+    {
+      "y": 1392,
+      "h": 116,
+      "pct": 16.8
+    },
+    {
+      "y": 1972,
+      "h": 116,
+      "pct": 14.2
+    },
+    {
+      "y": 2492,
+      "h": 136,
+      "pct": 19.8
+    },
+    {
+      "y": 3072,
+      "h": 136,
+      "pct": 18.5
+    },
+    {
+      "y": 3632,
+      "h": 116,
+      "pct": 16.1
+    },
+    {
+      "y": 4272,
+      "h": 76,
+      "pct": 12.3
+    },
+    {
+      "y": 4812,
+      "h": 136,
+      "pct": 10.1
+    },
+    {
+      "y": 5212,
+      "h": 116,
+      "pct": 16.3
+    },
+    {
+      "y": 6632,
+      "h": 76,
+      "pct": 5.5
+    },
+    {
+      "y": 6732,
+      "h": 36,
+      "pct": 2.9
+    },
+    {
+      "y": 6792,
+      "h": 36,
+      "pct": 3.1
+    }
+  ],
+  "variableShare": 19.7,
+  "maskArg": "312:136,852:116,1392:116,1972:116,2492:136,3072:136,3632:116,4272:76,4812:136,5212:116,6632:76,6732:36,6792:36",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (Roboto vs none)",
+  "frozenAt": "2026-11-23T21:03:53.965Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}
